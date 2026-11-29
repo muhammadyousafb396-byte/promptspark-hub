@@ -20329,7 +20329,98 @@ const PROMPTS = [
     "tags": ["creator-niche", "claude", "content-calendar", "youtube", "instagram"],
     "trending": false,
     "popularity": 87
-  }
+  },
+  {
+  "id": "niche-2026-11-29-ai-celebrity-entertainment-reels",
+  "title": "AI Celebrity & Entertainment News (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Celebrity & entertainment news is the faceless Instagram format with the most reach for its size (vidio.ai, Nov 2026) — faceless Shorts median 59K views and 267 views per 1,000 subscribers, the highest of any faceless niche. Fame is the ultimate curiosity magnet: every Reel is a headline people already want the ending of. Is niche ki videos 59.4M/44.8M/32.6M/21.9M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-celebrity-entertainment-reels.jpg",
+  "prompt": "Viral Instagram Reel, [DURATION: 15-30 seconds], vertical 9:16: one celebrity/entertainment story per Reel — [STORY: a red-carpet look that broke the internet / an award-night upset nobody saw coming / a blockbuster trailer's hidden detail / a star's luxury lifestyle moment], [SHOT 1 — THE HOOK (first 2 seconds): the most glamorous or shocking frame filling the screen, with one line of text: 'Nobody expected THIS'], [SHOT 2 — THE STORY: fast cinematic cuts — the red carpet, the trophy, the crowd gasping — with a calm voiceover telling the story in 3 beats], [SHOT 3 — THE PAYOFF: the money shot held for 3 seconds — the award raised, the reveal, the reaction], [STYLE: glossy red-carpet glamour, golden spotlights, confetti, saturated rich colours, fast energetic cuts, trending pop audio underneath], [ON-SCREEN TEXT: the celebrity name + the one shocking fact, nothing else], end with 'Follow for tomorrow's headline', no watermark",
+  "howto": [
+    "Pick ONE story + ONE shocking fact per Reel — 'the dress that broke the internet' beats 'celebrity news' every time because Instagram rewards the exact headline people share.",
+    "Open on the most glamorous frame in the first 2 seconds with 'Nobody expected THIS' — the glamour IS the hook; a plain news clip never stops the scroll.",
+    "Hold the money shot for 3 full seconds at the end — the award raised, the reaction, the reveal — that is the save moment: viewers save glamour they want to rewatch."
+  ],
+  "tips": [
+    "Hook rule: 'Nobody expected THIS' in the first frame — fame is the strongest curiosity magnet on Instagram; viewers already care about the celebrity, so the Reel only has to promise the ending they have not seen.",
+    "Caption trick: keep captions under 40 characters — short captions got 1.31x the views of long ones in Virlo's November 2026 Instagram data; the headline does the work, not the paragraph.",
+    "Series it: 'Tomorrow's Headline Today' — one celebrity story a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "celebrity",
+    "entertainment",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 91
+},
+  {
+  "id": "niche-2026-11-29-ai-movie-recaps-60-seconds",
+  "title": "AI Movie Recaps in 60 Seconds (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Movie & TV recaps are among the highest-reach faceless formats (vidio.ai, Nov 2026) — 380 views per 1,000 subscribers and a 61K median for long videos — and faceless.so lists 'a film plot in 60 seconds' among the 22 viral ideas still working in 2026. Everyone loves a movie they have not seen: the recap IS the trailer. Is niche ki videos 61.2M/47.8M/35.4M/24.6M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-movie-recaps-60-seconds.jpg",
+  "prompt": "Viral TikTok video, [DURATION: 60 seconds], vertical 9:16: one movie plot in 60 seconds — [MOVIE: a blockbuster with a twist ending / a horror film with one terrifying scene / a sci-fi epic with an impossible world / a classic everyone quotes but few have seen], [SHOT 1 — THE HOOK (first 2 seconds): the most epic frame of the film filling the screen, with one line of text: 'This movie has the craziest twist'], [SHOT 2 — THE STORY: the whole plot in 3 fast beats — the hero, the twist, the ending — one cinematic scene per beat, voiceover at double speed, no time wasted], [SHOT 3 — THE PAYOFF: the twist frame held for 3 seconds — the reveal, the hero's face, the final shot], [STYLE: blockbuster cinematic, dramatic lighting, saturated colours, fast punchy cuts, swelling score, epic trailer energy], [ON-SCREEN TEXT: the movie title + the year, nothing else], end with 'Have you seen it? Comment YES or NO', no watermark",
+  "howto": [
+    "Pick ONE movie + ONE twist per video — the twist IS the video; if the plot needs two twists, it is two videos.",
+    "Open on the most epic frame in the first 2 seconds with 'This movie has the craziest twist' — the promise of a twist IS the hook; a slow plot summary never stops the scroll.",
+    "End by asking 'Have you seen it? YES or NO' — the comment becomes a debate, and every debate is a viewer who wants part 2."
+  ],
+  "tips": [
+    "Hook rule: 'This movie has the craziest twist' in the first frame — a twist promise is the strongest scroll-stopper on TikTok; curiosity beats information every time.",
+    "Caption trick: name the movie + year in the caption — 'Interstellar (2014). The twist nobody talks about.' — the comments correcting you or arguing the twist are free engagement.",
+    "Series it: '60-Second Movies #24' — one film a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "movie-recaps",
+    "films",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+  {
+  "id": "niche-2026-11-29-ai-police-bodycam-documentaries",
+  "title": "AI Police Bodycam Documentaries (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "True crime documentaries are the standout breakout niche of November 2026 (glockmedia.com, NexLev data) — a 14-day-old crime documentary channel averaged 476,000 views per video with an outlier score above 140x, and a police bodycam channel the same age posted 23 videos averaging 45,000+ views each. Real footage plus a real case equals trust plus tension. Is niche ki videos 4.8M/3.6M/2.4M/1.7M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-police-bodycam-documentaries.jpg",
+  "prompt": "Viral YouTube documentary, [DURATION: 10-15 minutes long-form OR 30-60 second Short], 16:9: one real police case per video — [CASE: a night patrol that took an impossible turn / a chase caught on bodycam / a rescue in the rain / a case solved by one tiny detail], [SHOT 1 — THE HOOK (first 5 seconds): the most tense frame — flashing lights on wet asphalt, the officer walking in — with one line: 'This bodycam footage was almost never released'], [SHOT 2 — THE CASE: the story in 3 beats — the call, the confrontation, the outcome — cinematic reenactment visuals, calm documentary voiceover, evidence-board graphics], [SHOT 3 — THE VERDICT: the outcome held on screen — the rescue, the arrest, the twist — for 5 seconds], [STYLE: gritty documentary realism, night blues and flashing reds, rain and neon, slow tense camera, low ambient score, calm authoritative narration], [ON-SCREEN TEXT: the date, place and case number, nothing else], end with 'Which case should I cover next? Comment it', no watermark",
+  "howto": [
+    "Pick ONE case + ONE turning point per video — 'the night patrol that changed everything' — one case arc; if the case needs two turning points, it is two videos.",
+    "Open on the tensest frame in the first 5 seconds with 'This bodycam footage was almost never released' — forbidden access IS the hook; a calm street scene never stops the scroll.",
+    "Hold the verdict on screen for 5 full seconds at the end — the outcome is the payoff: viewers watch to the last second when the ending is promised."
+  ],
+  "tips": [
+    "Hook rule: 'almost never released' in the first frame — forbidden footage is the strongest curiosity trigger on YouTube; viewers stay to see what was hidden.",
+    "Title trick: put the case number and the year in the title — 'Bodycam #447 — The Night Patrol (2024)' — numbers make the case feel real and searchable.",
+    "Series it: 'Bodycam Files #17' — one case a week turns a format into a habit, and a habit is a subscribe machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "true-crime",
+    "bodycam",
+    "documentaries"
+  ],
+  "trending": true,
+  "popularity": 90
+}
+
 ];
 
 if (typeof module !== "undefined") {
