@@ -20099,6 +20099,236 @@ const PROMPTS = [
     ],
     "trending": true,
     "popularity": 92
+  },
+{
+    "id": "tiny-chef-dollhouse-feast-veo3",
+    "title": "A Tiny Chef Cooks a Feast in a Dollhouse Kitchen — Veo 3 Prompt for Viral TikTok Food Niches",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "A thumb-sized chef in a dollhouse kitchen flips a pancake the size of a coin — and the whole tiny feast comes together. The miniature-food video TikTok's food niche watches on repeat.",
+    "prompt": "Cinematic close-up inside a miniature dollhouse kitchen, a tiny chef in a white apron and tall chef's hat cooks a feast on a stove the size of a coin, flipping a golden pancake with a tiny spatula, steam rising from a thimble-sized pot, miniature vegetables chopped on a dollhouse cutting board, warm cozy kitchen light glowing through a tiny window, the chef tasting the soup with a spoon smaller than a fingernail, rich warm colours, shallow depth of field, slow push-in on the tiny stove, whimsical and delightful mood, photorealistic, ultra detailed, 9:16 vertical, no text, no watermark",
+    "howto": [
+      "Open Veo 3 and start a new video generation.",
+      "Paste the full prompt above into the prompt box.",
+      "Set aspect ratio to 9:16 and duration to 8 seconds.",
+      "Generate 3 versions and keep the one where the tiny chef and the pancake flip are sharpest.",
+      "Add a soft sizzling sound bed and post as a Short with a hook like 'The world's smallest chef just made dinner.'"
+    ],
+    "tips": [
+      "The pancake flip is the money moment — if the flip reads blurry, add 'the golden pancake flipping in slow motion' near the start of the prompt.",
+      "Warm kitchen light sells the miniature scale — if the scene looks cold, add 'warm cozy kitchen light' twice."
+    ],
+    "tags": ["creator-niche", "veo 3", "food", "tiktok", "miniature"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "giant-koi-lantern-festival-veo3",
+    "title": "Giant Koi Fish Swim Through a Floating Lantern Festival — Veo 3 Prompt for Relaxing YouTube Shorts & Facebook Reels",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "Giant glowing koi fish swim slowly through the night sky between hundreds of floating paper lanterns — the calm, dreamlike clip the relaxation niche saves and shares.",
+    "prompt": "Dreamlike cinematic shot of giant glowing koi fish swimming gracefully through a night sky filled with hundreds of warm floating paper lanterns, the koi in orange, white and gold gliding between the lanterns as if through water, soft ripples of light trailing behind their fins, a quiet river town far below with tiny warm windows, deep indigo night sky, serene and magical mood, slow majestic camera drift following one koi, photorealistic, ultra detailed, 9:16 vertical, no text, no watermark",
+    "howto": [
+      "Open Veo 3 and start a new video generation.",
+      "Paste the full prompt above into the prompt box.",
+      "Set aspect ratio to 9:16 and duration to 8 seconds.",
+      "Generate 3 versions and keep the one where the koi and lantern glow feel most magical.",
+      "Add a gentle ambient music track and post as a Short with a hook like 'The fish swim through the sky tonight.'"
+    ],
+    "tips": [
+      "The light ripples behind the fins are the whole dream effect — if the koi look pasted on, add 'soft ripples of light trailing behind their fins'.",
+      "Loop the clip forward and back for a 16-second calming loop that relaxation channels play on repeat."
+    ],
+    "tags": ["creator-niche", "veo 3", "koi", "youtube", "facebook"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "paper-boat-teacup-storm-kling",
+    "title": "A Paper Boat Sails Through a Storm in a Teacup — Kling Prompt for Viral TikTok Story Niches",
+    "category": "Video Prompts",
+    "tool": "Kling",
+    "difficulty": "Beginner",
+    "desc": "A tiny paper boat battles a storm inside a teacup — lightning in the sugar bowl, waves over the rim. A wordless underdog story TikTok's story niche can't scroll past.",
+    "prompt": "A tiny folded paper boat sails bravely through a storm inside a giant teacup, waves of amber tea crashing over the rim, a sugar-cube lightning flash in the background, the little boat riding each wave and refusing to sink, a spoon standing like a lighthouse on the saucer, warm golden tea light against dark stormy shadows, dramatic and hopeful mood, camera low at the waterline following the boat, cinematic, photorealistic, 9:16 vertical, no text, no watermark",
+    "howto": [
+      "Open Kling and start a new image-to-video or text-to-video generation.",
+      "Paste the full prompt above into the prompt box.",
+      "Set aspect ratio to 9:16 and duration to 5-10 seconds.",
+      "Generate 3 versions and keep the one where the paper boat stays the clear hero of every frame.",
+      "Add a dramatic storm sound bed that drops to calm at the end, and post with a caption like 'The smallest sailor survived the storm.'"
+    ],
+    "tips": [
+      "The spoon lighthouse is the storytelling detail — if Kling drops it, add 'a spoon standing like a lighthouse on the saucer' to the prompt.",
+      "End on the boat still floating, not sinking — the underdog surviving is the share trigger."
+    ],
+    "tags": ["creator-niche", "kling", "story", "tiktok", "emotional"],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "whispering-library-books-sora",
+    "title": "The Library Where Books Whisper Their Stories at Night — Sora Prompt for Faceless YouTube Story Niches",
+    "category": "Video Prompts",
+    "tool": "Sora",
+    "difficulty": "Intermediate",
+    "desc": "At midnight the library wakes — books whisper their stories, pages flutter open, and one glowing book floats down to a reader's chair. A faceless story opener with a hook nobody scrolls past.",
+    "prompt": "Cinematic scene inside a grand old library at midnight, rows of ancient books on towering shelves, the books whispering to each other as their pages flutter open by themselves, golden dust motes glowing in moonlight streaming through tall windows, one glowing book floating gently down from a high shelf to an empty leather reading chair, warm candlelight against deep shadows, slow drifting camera through the shelves, mysterious and magical mood, photorealistic, ultra detailed, 16:9, no text, no watermark",
+    "howto": [
+      "Open Sora and start a new video generation.",
+      "Paste the full prompt above into the prompt box.",
+      "Set aspect ratio to 16:9 and duration to 10 seconds.",
+      "Generate 3 versions and keep the one where the floating book reads clearly in the first 2 seconds.",
+      "Add a soft page-flutter sound bed and use it as the cold open of a faceless story video."
+    ],
+    "tips": [
+      "The floating book must be visible instantly — if the first frames look like an empty library, add 'one glowing book floating down from a high shelf' near the start of the prompt.",
+      "Moonlight through tall windows is the whole midnight mood — if the room looks flat, add 'moonlight streaming through tall windows' twice."
+    ],
+    "tags": ["creator-niche", "sora", "story", "youtube", "fantasy"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "snow-globe-christmas-village-runway",
+    "title": "A Snow Globe Christmas Village Comes Alive — Runway Prompt for Viral Instagram Reels",
+    "category": "Video Prompts",
+    "tool": "Runway",
+    "difficulty": "Beginner",
+    "desc": "A hand shakes a snow globe — and inside it, the tiny Christmas village wakes up: lights flick on, a train circles the tree, and snow starts falling for real. The seasonal Reel Instagram shares all December.",
+    "prompt": "A crystal snow globe on a wooden table in a cozy living room, a hand gently shakes it and the tiny Christmas village inside comes alive — warm lights flick on in every miniature window, a tiny train circles the glowing Christmas tree, miniature villagers wave from the snowy streets, golden snowflakes swirling inside the glass, warm fireplace glow in the background, magical and nostalgic mood, slow push-in on the globe, cinematic, photorealistic, 9:16 vertical, no text, no watermark",
+    "howto": [
+      "Open Runway and start a new text-to-video generation.",
+      "Paste the full prompt above into the prompt box.",
+      "Set aspect ratio to 9:16 and duration to 5-10 seconds.",
+      "Generate 3 versions and keep the one where the tiny train circling the tree is clearly visible.",
+      "Add a soft Christmas music box sound bed and post as a Reel with a hook like 'Shake it — the village wakes up.'"
+    ],
+    "tips": [
+      "The train circling the tree is the living detail — if it blurs into the snow, add 'a tiny train circling the glowing Christmas tree' to the prompt.",
+      "Post in early December for peak seasonal search — Christmas Reels posted before the 10th get shared the longest."
+    ],
+    "tags": ["creator-niche", "runway", "christmas", "instagram", "seasonal"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "glass-marble-candy-world-flow",
+    "title": "A Glass Marble Rolls Through a Miniature Candy World — Google Flow Prompt for Satisfying TikTok & Facebook Reels",
+    "category": "Video Prompts",
+    "tool": "Google Flow",
+    "difficulty": "Beginner",
+    "desc": "One glass marble rolls down a track built from candy canes, jelly beans and chocolate bridges — the satisfying miniature ride that stops the scroll on TikTok and Facebook Reels.",
+    "prompt": "Extreme close-up tracking shot of a single sparkling glass marble rolling down a miniature track built entirely from candy, curving around striped candy canes, bouncing gently over jelly bean speed bumps, crossing a chocolate bridge, gumdrops glowing like street lights along the way, bright saturated colours, glossy and delicious detail, playful and satisfying mood, camera locked on the marble in smooth motion, cinematic, ultra detailed, 9:16 vertical, no text, no watermark",
+    "howto": [
+      "Open Google Flow and start a new video generation.",
+      "Paste the full prompt above into the prompt box.",
+      "Set aspect ratio to 9:16 and duration to 8 seconds.",
+      "Generate 3 versions and keep the one where the marble stays in sharp focus through the whole ride.",
+      "Add a soft rolling and tinkling sound bed and post as a Reel with a hook like 'Follow the marble — don't blink.'"
+    ],
+    "tips": [
+      "The marble must stay the hero — if Flow adds extra marbles, add 'a single glass marble, no other marbles' to the prompt.",
+      "Bright saturated candy colours are non-negotiable — if the scene looks dull, add 'bright saturated colours' twice."
+    ],
+    "tags": ["creator-niche", "google flow", "satisfying", "tiktok", "facebook"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "cozy-winter-cabin-illustration-midjourney",
+    "title": "Cozy Winter Cabin Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+    "category": "Image Prompts",
+    "tool": "Midjourney",
+    "difficulty": "Intermediate",
+    "desc": "A tiny log cabin glowing in a snowy forest, smoke curling from the chimney, warm light in every window — the cozy winter illustration pack Instagram art pages save all season.",
+    "prompt": "A tiny log cabin glowing warmly in a snowy pine forest at dusk, golden light spilling from every window onto fresh snow, smoke curling from the stone chimney into a violet evening sky, a lantern-lit path winding to the wooden door, snowflakes drifting through the pine branches, a deer watching quietly from the trees, cozy storybook illustration style, rich warm gold against cool blue snow, ultra detailed illustration, --ar 4:5 --style raw --v 6.1",
+    "howto": [
+      "Open Midjourney and paste the full prompt above into the imagine box.",
+      "Keep the --ar 4:5 ratio for Instagram and Facebook feeds.",
+      "Generate 4 variations and upscale the one with the warmest window glow against the blue snow.",
+      "Remix the same prompt swapping 'cabin' for 'treehouse', 'lighthouse' or 'bookshop' for a matching pack of 4 images.",
+      "Post as a carousel with the caption 'Which cozy place should glow next?' to drive saves and comments."
+    ],
+    "tips": [
+      "The warm-gold against cool-blue contrast is the signature — if the image goes all blue, add 'golden light spilling from every window' to the prompt.",
+      "One deer in the trees adds the story beat — ask for 'a deer watching quietly from the trees' if the scene feels empty."
+    ],
+    "tags": ["creator-niche", "midjourney", "winter", "instagram", "facebook"],
+    "trending": false,
+    "popularity": 88
+  },
+  {
+    "id": "faceless-niche-gold-rush-finder-chatgpt",
+    "title": "Faceless Niche Gold Rush Finder — ChatGPT Prompt to Find Untapped Faceless Niches for 2026",
+    "category": "Text Prompts",
+    "tool": "ChatGPT",
+    "difficulty": "Beginner",
+    "desc": "Every creator wants the next untapped niche before it gets crowded. This ChatGPT prompt mines faceless niches with real demand, low competition and a clear first video — ranked so you start this week.",
+    "prompt": "Act as a niche-research strategist for faceless YouTube, TikTok, Facebook and Instagram creators. Find me 10 untapped faceless niches for 2026 — topics where a creator never shows their face, the audience is hungry, and fewer than 20 active channels cover it well. For EACH niche give me: (1) the niche and the exact faceless format — animation, stock footage, AI video, screen recording, hands-only, (2) proof of demand — 3 search phrases people actually type, with why they prove hunger, (3) the competition level — how many channels over 10K subs already cover it, (4) the easiest first video idea I can make this weekend with free tools, (5) how it makes money — ads, affiliates, digital products, sponsorships. Rank the 10 niches from lowest competition to highest, flag the top 3 to start this month, and warn me about any niche that looks big but is actually a trap — low RPM, copyright risk, or a dying trend.",
+    "howto": [
+      "Open ChatGPT and paste the full prompt above.",
+      "Answer its follow-up questions about your skills and budget honestly — a niche you can actually make content for beats a bigger one you cannot.",
+      "Take the top 3 flagged niches and search each one on YouTube — if the top 5 videos are all 2+ years old, the niche is genuinely underserved.",
+      "Pick ONE niche and make 5 videos before judging it — new niches grow slow for 2 weeks, then compound.",
+      "Save the ranked list and re-run the prompt monthly — untapped niches get crowded fast, and early beats loud."
+    ],
+    "tips": [
+      "The 'trap warning' is the most valuable output — ask ChatGPT to name the trap explicitly when it flags one, so you do not waste a month on a dead niche.",
+      "The 'easiest first video this weekend' is the test — if you cannot make video 1 in 48 hours, the niche is wrong for you."
+    ],
+    "tags": ["creator-niche", "chatgpt", "niche-discovery", "youtube", "tiktok"],
+    "trending": true,
+    "popularity": 93
+  },
+  {
+    "id": "viral-hook-generator-gemini",
+    "title": "Viral Hook Generator — Gemini Prompt to Write 30 Scroll-Stopping Hooks for Any Niche",
+    "category": "Text Prompts",
+    "tool": "Gemini",
+    "difficulty": "Beginner",
+    "desc": "The first 3 seconds decide everything. This Gemini prompt writes 30 scroll-stopping hooks for your exact niche and platform — curiosity gaps, bold claims, pattern interrupts — ranked by viral potential.",
+    "prompt": "Act as a viral-hook copywriter for YouTube Shorts, TikTok, Facebook Reels and Instagram. My niche is [YOUR NICHE] and my platform is [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Write me 30 scroll-stopping hooks for my videos — the exact first 3 seconds, as words on screen, spoken out loud, or both. Mix these 6 hook types evenly: (1) curiosity gap — a question the viewer must stay to answer, (2) bold claim — a surprising statement that demands proof, (3) pattern interrupt — something visually or verbally unexpected, (4) mistake warning — 'stop doing this', (5) story opener — 'the day everything changed', (6) numbers hook — a specific number that promises value. For EACH hook give me: the hook text, the hook type, why it works for MY niche, and the platform it fits best. Then rank all 30 by viral potential and tell me which 5 to test first this week.",
+    "howto": [
+      "Open Gemini and paste the full prompt above, replacing the brackets with your niche and platform.",
+      "Test the top 5 ranked hooks on 5 different videos this week — same topic, different hooks, so the hook is the only variable.",
+      "Keep every hook under 10 words on screen — a hook the viewer cannot read in 2 seconds is not a hook.",
+      "Post the best-performing hook style on your strongest platform first, then adapt it for the other three.",
+      "Save the ranked list and re-run the prompt monthly — hook styles go stale, and fresh angles beat last month's winners."
+    ],
+    "tips": [
+      "Test hooks, not videos — filming the same topic 5 times with 5 hooks tells you more in a week than 5 random videos in a month.",
+      "The curiosity-gap hooks win most often for new channels — viewers stay to close an open loop they cannot ignore."
+    ],
+    "tags": ["creator-niche", "gemini", "hooks", "youtube", "tiktok"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "content-calendar-architect-claude",
+    "title": "30-Day Content Calendar Architect — Claude Prompt to Plan a Month of Viral Content in Any Niche",
+    "category": "Text Prompts",
+    "tool": "Claude",
+    "difficulty": "Intermediate",
+    "desc": "Random posting kills small channels. This Claude prompt builds a full 30-day content calendar for your niche — hooks, formats, platforms and posting times — so you never stare at a blank page again.",
+    "prompt": "Act as a content strategist for a creator in [YOUR NICHE] on [PLATFORM: YouTube / TikTok / Facebook / Instagram], posting [HOW MANY VIDEOS PER WEEK]. Build me a 30-day content calendar. For EACH day give me: (1) the video idea in one line, (2) the exact hook — the first 3 seconds, (3) the format — talking head, faceless, tutorial, story, reaction, list, challenge, (4) the platform it goes on and the best posting time, (5) why this video fits THIS day — trend, weekly rhythm, or audience habit. Balance the month across 4 content pillars: 40% value — teach something useful, 30% entertainment — make them laugh or feel, 20% story — your journey or a true story, 10% promotion — your product or offer. Then give me a weekly batching plan — which days I film, which days I edit — and flag the 5 highest-potential videos I should put the most effort into.",
+    "howto": [
+      "Open Claude and paste the full prompt above, filling in your niche, platform and weekly posting count.",
+      "Check the 5 flagged high-potential videos first — build those with your best effort and your best thumbnail.",
+      "Batch film on the days Claude suggests — one filming day for 3 videos beats filming every day.",
+      "After week 1, tell Claude which 3 videos performed best and ask it to re-balance the remaining 3 weeks around those winners.",
+      "Save the calendar and re-run the prompt monthly — a fresh calendar each month keeps the ideas ahead of the trends."
+    ],
+    "tips": [
+      "The 40/30/20/10 pillar balance is the whole system — channels that post only value burn out their audience, and channels that post only entertainment never sell anything.",
+      "Re-balance after week 1, not week 4 — a calendar that ignores your real data for a month is a plan, not a strategy."
+    ],
+    "tags": ["creator-niche", "claude", "content-calendar", "youtube", "instagram"],
+    "trending": false,
+    "popularity": 87
   }
 ];
 
