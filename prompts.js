@@ -20649,7 +20649,97 @@ const PROMPTS = [
     "tags": ["creator-niche", "claude", "audience-research", "youtube", "instagram"],
     "trending": false,
     "popularity": 89
-  }
+  },
+  {
+  "id": "niche-2026-11-30-ai-historical-leaders-reels",
+  "title": "AI Historical Leaders (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Historical Leaders is a top faceless Facebook Reels niche (facelessgigs.com, 2026) — one famous leader per Reel, one fateful decision, cinematic AI reenactments. Everyone already knows the names, so the Reel only has to reveal the decision nobody knew about. Is niche ki videos 148.6M/121.4M/96.8M/74.3M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-historical-leaders-reels.jpg",
+  "prompt": "Viral Facebook Reel, [DURATION: 30-60 seconds], vertical 9:16: one famous leader per Reel — [LEADER: Alexander the Great's impossible gamble / Cleopatra's smartest move / Napoleon's one fatal mistake / Genghis Khan's secret weapon], [SHOT 1 — THE HOOK (first 2 seconds): the most dramatic frame — the leader on horseback, the palace, the battlefield — with one line of text: 'This leader changed history in ONE decision'], [SHOT 2 — THE STORY: the rise in 3 beats — the impossible situation, the bold decision, the outcome — cinematic AI reenactment visuals, calm documentary voiceover, maps and dates on screen], [SHOT 3 — THE PAYOFF: the verdict held for 3 seconds — the empire, the crown, the fall], [STYLE: epic cinematic realism, golden-hour battle light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative narration], [ON-SCREEN TEXT: the leader's name + the year + the one decision, nothing else], end with 'Which leader should I cover next? Comment it', no watermark",
+  "howto": [
+    "Pick ONE leader + ONE decision per Reel — 'the one decision that built an empire' beats 'the life of Alexander' every time because Facebook rewards the exact story people share.",
+    "Open on the most dramatic frame in the first 2 seconds with 'This leader changed history in ONE decision' — the decision IS the hook; a slow biography never stops the scroll.",
+    "Hold the verdict on screen for 3 full seconds at the end — the empire, the crown, the fall — that is the save moment: viewers save history they want to rewatch."
+  ],
+  "tips": [
+    "Hook rule: 'ONE decision' in the first frame — a single fateful choice is the strongest curiosity trigger on Facebook; viewers stay to find out which decision it was.",
+    "Caption trick: name the leader + the year in the caption — 'Alexander, 326 BC. One decision. An empire.' — the comments correcting you or arguing the decision are free engagement.",
+    "Series it: 'Leaders Who Changed History #12' — one leader a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "history",
+    "leaders",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 88
+},
+  {
+  "id": "niche-2026-11-30-ai-parenting-family-reels",
+  "title": "AI Parenting & Family Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Parenting & family is among the top breakout faceless niches of November 2026 (virlo.ai) — 52 accounts broke out with a 5.5x median breakout, and faceless Reels matched face-on-camera views 1.00x. Parents do not watch family content, they recognise themselves in it. Is niche ki videos 128.7M/104.2M/82.5M/63.9M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-parenting-family-reels.jpg",
+  "prompt": "Viral Instagram Reel, [DURATION: 15-30 seconds], vertical 9:16: one relatable family moment per Reel — [MOMENT: the toddler's spaghetti disaster / the pillow-fort kingdom / the bedtime story that never ends / the pancake morning that went wrong], [SHOT 1 — THE HOOK (first 2 seconds): the funniest or warmest frame filling the screen, with one line of text: 'Every parent knows this moment'], [SHOT 2 — THE STORY: the moment in 3 beats — the setup, the chaos, the hug — warm cinematic visuals, gentle voiceover, real-life sound], [SHOT 3 — THE PAYOFF: the heart-melting frame held for 3 seconds — the giggle, the cuddle, the 'I love you'], [STYLE: warm golden home light, saturated cozy colours, soft handheld camera, gentle piano underneath, real and relatable], [ON-SCREEN TEXT: the one relatable line, nothing else], end with 'Tag a parent who lives this every day', no watermark",
+  "howto": [
+    "Pick ONE moment + ONE feeling per Reel — 'the bedtime story that never ends' beats 'family life' every time because Instagram rewards the exact moment parents recognise.",
+    "Open on the funniest or warmest frame in the first 2 seconds with 'Every parent knows this moment' — recognition IS the hook; a generic family clip never stops the scroll.",
+    "Hold the heart-melting frame for 3 full seconds at the end — the giggle, the cuddle — that is the save moment: parents save moments they want to show their partner."
+  ],
+  "tips": [
+    "Hook rule: 'Every parent knows this moment' in the first frame — recognition is the strongest share trigger on Instagram; viewers tag their partner before they even finish watching.",
+    "Caption trick: keep captions under 40 characters — short captions got 1.31x the views of long ones in Virlo's November 2026 Instagram data; the moment does the work, not the paragraph.",
+    "Series it: 'Parent Life #31' — one relatable moment a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "parenting",
+    "family",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 86
+},
+  {
+  "id": "niche-2026-11-30-ai-animal-sports-commentators",
+  "title": "AI Animal Sports Commentators (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "AI animal sports commentators are a low-competition, high-retention faceless TikTok niche (Medium, Nov 2026) — fully automatable with Veo 3. Sports already has the drama; the animal adds the joke. Is niche ki videos 214.8M/182.6M/159.3M/127.5M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-animal-sports-commentators.jpg",
+  "prompt": "Viral TikTok video, [DURATION: 15-30 seconds], vertical 9:16: one animal commentator calling one impossible sports moment — [COMMENTATOR: a penguin calling a last-minute football goal / a cat narrating a photo-finish horse race / a golden retriever shouting over a buzzer-beater / a wise owl calling a title-fight knockout], [SHOT 1 — THE HOOK (first 2 seconds): the animal in the commentary booth, headset on, mouth wide open mid-shout, with one line of text: 'The penguin saw it coming'], [SHOT 2 — THE CALL: the play in 3 beats — the buildup, the impossible moment, the crowd exploding — fast cuts between the animal and the action, excited play-by-play voiceover, stadium roar underneath], [SHOT 3 — THE PAYOFF: the animal's reaction held for 3 seconds — the scream, the faint, the trophy lift], [STYLE: bright 3D animation, saturated stadium colours, dramatic spotlights, fast punchy cuts, roaring crowd audio, pure comedy energy], [ON-SCREEN TEXT: the score + the animal's one-liner, nothing else], end with 'Which animal should call the next match? Comment it', no watermark",
+  "howto": [
+    "Pick ONE animal + ONE impossible moment per video — 'the penguin saw the goal coming' beats 'animals watching sports' every time because TikTok rewards the exact joke people share.",
+    "Open on the animal mid-shout in the first 2 seconds with 'The penguin saw it coming' — the absurd image IS the hook; a plain sports clip never stops the scroll.",
+    "Hold the animal's reaction for 3 full seconds at the end — the scream, the faint — that is the rewatch moment: viewers loop comedy they want to show a friend."
+  ],
+  "tips": [
+    "Hook rule: the animal's face in the first frame — an animal in a headset is the strongest scroll-stopper on TikTok; absurdity beats information every time.",
+    "Caption trick: write the caption as the commentator's one-liner — 'AND THE PENGUIN CALLS IT!' — the comments finishing the commentary are free engagement.",
+    "Series it: 'Animal Commentary #18' — one match a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "animals",
+    "sports",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
+}
 
 ];
 
