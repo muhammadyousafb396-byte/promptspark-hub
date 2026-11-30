@@ -20419,7 +20419,237 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 90
-}
+},
+  {
+    "id": "lighthouse-keepers-cat-storm-veo3",
+    "title": "A Lighthouse Keeper's Cat Guards the Storm — Veo 3 Prompt for Viral Faceless YouTube Shorts",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Intermediate",
+    "desc": "A brave little cat stands watch in a storm-battered lighthouse while waves crash below. This Veo 3 prompt creates the kind of cozy-hero animal clip faceless Shorts channels build entire audiences around.",
+    "prompt": "Create a cinematic vertical video, 8 seconds, of a small ginger tabby cat standing on the stone ledge of a lighthouse balcony during a dramatic night storm. Rain streaks sideways, lightning flashes far out at sea, and huge waves crash against the rocks below, spraying white foam. The cat's fur ripples in the wind but it sits perfectly still, tail curled around its paws, staring out at the sea like a tiny guardian. The lighthouse beam sweeps slowly across the dark water. Warm golden light glows from the lighthouse windows behind the cat. Camera: slow push-in from a wide shot to a close-up of the cat's determined face. Style: hyper-realistic, dramatic, warm and heroic, rich contrast, film grain, 4K.",
+    "howto": [
+      "Open Veo 3 and paste the full prompt, keeping the vertical framing and the 8-second length.",
+      "Generate 3 versions and pick the one where the cat stays still while the storm moves — stillness against chaos is the whole hook.",
+      "Add a one-line caption in your editor, for example 'The smallest guardian of the sea', and post it as a Short.",
+      "Post at peak evening hours for your audience and pin a comment asking viewers to name the cat.",
+      "Turn the winner into a series — same cat, new storm, new night — and link the episodes in a playlist."
+    ],
+    "tips": [
+      "The contrast is the magic: a tiny calm cat against a huge violent storm. If the cat looks scared, regenerate — it must look brave.",
+      "The slow push-in sells the hero moment. A static wide shot feels like stock footage; the push-in feels like a film."
+    ],
+    "tags": ["creator-niche", "veo-3", "faceless", "youtube", "cats"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "autumn-leaf-balloon-pumpkin-village-veo3",
+    "title": "A Hot-Air Balloon Made of Autumn Leaves Drifts Over a Pumpkin Village — Veo 3 Prompt for Cozy TikTok Niches",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "A balloon stitched from glowing autumn leaves floats over a tiny pumpkin village at golden hour. Pure cozy-season magic — the kind of clip TikTok's autumn niche watches on loop.",
+    "prompt": "Create a dreamy vertical video, 8 seconds, of a hot-air balloon made entirely of glowing orange, red and gold autumn leaves drifting slowly over a tiny village of pumpkin houses at golden hour. Smoke curls from chimneys, fallen leaves swirl in the warm wind, and a few leaves peel off the balloon and flutter down like sparks. The village glows with warm window light. Camera: slow aerial drift following the balloon, then a gentle tilt down to the pumpkin rooftops below. Style: storybook 3D animation, soft warm light, rich autumn colours, cozy and magical, 4K.",
+    "howto": [
+      "Open Veo 3, paste the prompt, and generate in vertical 9:16 for TikTok.",
+      "Generate 2-3 versions and choose the one with the warmest golden-hour light and the clearest leaf balloon.",
+      "Pair it with soft acoustic or lo-fi autumn music and a caption like 'The village where autumn never ends'.",
+      "Post with autumn and cozy hashtags while the season is still trending — timing is half the views.",
+      "Save the prompt and re-skin it for winter: a snowflake balloon over a gingerbread village."
+    ],
+    "tips": [
+      "Warm light is non-negotiable for cozy niches. If a generation comes out cold or blue, regenerate — the golden hour is the product.",
+      "The leaves peeling off the balloon are the loop moment. Viewers rewatch to catch them fall."
+    ],
+    "tags": ["creator-niche", "veo-3", "autumn", "tiktok", "cozy"],
+    "trending": false,
+    "popularity": 84
+  },
+  {
+    "id": "clockwork-owl-letter-delivery-kling",
+    "title": "A Clockwork Owl Delivers Letters Across a Sleeping Town — Kling Prompt for Viral TikTok Story Niches",
+    "category": "Video Prompts",
+    "tool": "Kling",
+    "difficulty": "Intermediate",
+    "desc": "A brass clockwork owl with glowing eyes flies a letter across a sleeping town at midnight. A tiny story with a beginning, middle and end — exactly what TikTok's story niche rewards.",
+    "prompt": "Create a cinematic vertical video, 10 seconds, of a beautiful brass clockwork owl with glowing amber eyes flying through a quiet town at midnight, carrying a small sealed letter in its talons. Gears tick softly inside its chest, moonlight glints off its copper feathers, and warm windows pass below. The owl swoops down to a tiny doorstep, drops the letter gently, and taps the door twice with its beak before flying off into the starry sky. Camera: smooth tracking shot following the owl, ending on the letter glowing on the doorstep. Style: whimsical steampunk storybook, cool moonlight with warm window glow, detailed, magical, 4K.",
+    "howto": [
+      "Open Kling, paste the prompt, and generate at 10 seconds so the story has room to breathe.",
+      "Check the ending frame: the glowing letter on the doorstep is the thumbnail and the mystery hook.",
+      "Add on-screen text at the end — 'Who sent the letter? Part 2 tomorrow' — to turn one video into a series.",
+      "Post it as the first episode of a tiny-story series and link the next part in the comments.",
+      "Re-skin the same structure with a new messenger — a clockwork fox, a paper crane — for episode 2."
+    ],
+    "tips": [
+      "A story needs an ending question. The glowing letter with no sender is what makes viewers follow for part 2.",
+      "Keep the owl's flight smooth. If Kling gives you jerky wings, regenerate — gliding reads as magic, flapping reads as a glitch."
+    ],
+    "tags": ["creator-niche", "kling", "storytelling", "tiktok", "fantasy"],
+    "trending": false,
+    "popularity": 86
+  },
+  {
+    "id": "baker-bakes-memories-bread-sora",
+    "title": "The Baker Who Bakes Memories Into Bread — Sora Prompt for Faceless YouTube Story Niches",
+    "category": "Video Prompts",
+    "tool": "Sora",
+    "difficulty": "Advanced",
+    "desc": "An old baker kneads glowing memories into his dough, and every loaf holds a moment from someone's life. A story-first Sora prompt for faceless channels that win on emotion.",
+    "prompt": "Create a cinematic vertical video, 10 seconds, inside a warm old bakery at dawn. An elderly baker with flour-dusted hands kneads a loaf of bread, and as he folds the dough, tiny glowing golden memories rise from it — a child's birthday candle, a first dance, a grandmother's smile — floating up like fireflies. The baker smiles softly as the memories swirl around him and settle back into the loaf. Warm oven light, drifting flour dust in sunbeams, the smell of fresh bread almost visible. Camera: slow orbit around the baker, ending close on his hands and the glowing loaf. Style: emotional, cinematic, warm golden tones, magical realism, filmic, 4K.",
+    "howto": [
+      "Open Sora and paste the full prompt, keeping the 10-second length so the memory sequence can unfold.",
+      "Generate 3 versions and pick the one where the glowing memories are clearly visible above the dough.",
+      "Add a soft piano track and a caption like 'Every loaf holds a memory. Which one would you taste?'",
+      "Post as a Short with a title that asks a question — questions earn comments, and comments earn reach.",
+      "Build a series around the same bakery: each episode bakes a different customer's memory."
+    ],
+    "tips": [
+      "The memories must read as tiny glowing scenes, not random sparkles. If they blur into light dots, tighten the prompt with one concrete memory — a birthday candle — and regenerate.",
+      "The baker's smile is the payoff. A neutral face makes the video pretty but forgettable; the smile makes it shareable."
+    ],
+    "tags": ["creator-niche", "sora", "storytelling", "youtube", "faceless"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "neon-koi-pond-rainy-alley-runway",
+    "title": "A Neon Koi Pond in a Rainy Tokyo Alley Comes Alive — Runway Prompt for Viral Instagram Reels",
+    "category": "Video Prompts",
+    "tool": "Runway",
+    "difficulty": "Intermediate",
+    "desc": "Rain ripples a neon koi pond hidden in a Tokyo alley, and the glowing fish swim through reflections of signs and lanterns. A hypnotic loop built for Reels.",
+    "prompt": "Create a hypnotic vertical video, 8 seconds, of a small koi pond glowing neon pink, cyan and gold in a narrow rainy Tokyo alley at night. Koi fish with luminous scales glide beneath the rippling surface, their light reflecting off wet cobblestones, paper lanterns and neon signs. Rain falls in soft streaks, each drop sending a ring of light across the water. A single koi rises to the surface and its glow flares, lighting the whole alley for a heartbeat. Camera: slow top-down drift that tilts into a low angle along the water. Style: neon-noir, ultra-vivid, cinematic, rain-slick reflections, 4K.",
+    "howto": [
+      "Open Runway, paste the prompt, and generate in vertical 9:16 for Reels.",
+      "Loop the clip seamlessly in your editor so the 8 seconds plays forever — loops double watch time.",
+      "Add a calm lo-fi track and no voiceover; the visuals and rain sounds carry it.",
+      "Post with a caption like 'Somewhere in Tokyo, the fish glow' and let the mystery do the work.",
+      "Re-skin the same prompt for a new city — neon koi in a rainy Seoul alley, a glowing pond in Venice."
+    ],
+    "tips": [
+      "The glow flare at the end is the rewatch trigger. If the koi never flares, the clip feels flat — regenerate until it does.",
+      "Reflections sell the scene. A dry-looking alley kills the mood, so keep the rain and wet cobblestones in every version."
+    ],
+    "tags": ["creator-niche", "runway", "instagram", "neon", "reels"],
+    "trending": false,
+    "popularity": 85
+  },
+  {
+    "id": "glowing-jelly-domino-marble-stairs-flow",
+    "title": "Glowing Jelly Cubes Cascade Down Marble Stairs — Google Flow Prompt for Satisfying TikTok & Facebook Reels",
+    "category": "Video Prompts",
+    "tool": "Google Flow",
+    "difficulty": "Beginner",
+    "desc": "Translucent jelly cubes in candy colours tumble down marble stairs in a perfect glowing cascade. Pure satisfying-loop energy for TikTok and Facebook Reels.",
+    "prompt": "Create a satisfying vertical video, 8 seconds, of hundreds of translucent jelly cubes in glowing pink, mint, lemon and sky-blue cascading down a grand white marble staircase in slow motion. Each cube wobbles, bounces and squishes softly as it lands, catching the light like stained glass. The cubes pile into a shimmering glowing mound at the bottom, still jiggling. Camera: smooth side tracking shot following the cascade down the stairs, ending on the wobbling glowing pile. Style: ultra-satisfying, bright candy colours, soft studio light, crisp, playful, 4K.",
+    "howto": [
+      "Open Google Flow, paste the prompt, and generate in vertical 9:16.",
+      "Generate 2-3 versions and pick the one with the cleanest cascade and the brightest candy colours.",
+      "Loop the clip in your editor and add a soft pop sound on each bounce — sound is half the satisfaction.",
+      "Post to TikTok and Facebook Reels the same day; satisfying content travels well on both.",
+      "Swap the cubes for a new object next time — glowing marbles, tiny glass fruits — same stairs, new loop."
+    ],
+    "tips": [
+      "Slow motion is what makes it satisfying. Full-speed jelly looks like a mess; slow motion lets the eye enjoy every wobble.",
+      "Bright candy colours against white marble give maximum contrast. Dark backgrounds swallow the glow."
+    ],
+    "tags": ["creator-niche", "google-flow", "satisfying", "tiktok", "facebook"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "golden-hour-desert-dunes-portrait-midjourney",
+    "title": "Golden Hour Desert Dunes Portrait Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+    "category": "Image Prompts",
+    "tool": "Midjourney",
+    "difficulty": "Beginner",
+    "desc": "Portraits shot against endless golden dunes at the exact minute the sun touches the sand. A Midjourney pack that makes art pages look like a fashion editorial.",
+    "prompt": "Portrait of a woman in flowing saffron fabric standing on a vast golden desert dune at golden hour, wind lifting the fabric into a sweeping arc, warm sunlight rim-lighting her silhouette, endless rippled sand dunes fading into a soft peach horizon, cinematic editorial photography, shallow depth of field, rich warm tones, ultra-detailed, 85mm lens look --ar 4:5 --style raw --v 6.1",
+    "howto": [
+      "Open Midjourney and paste the full prompt, keeping the --ar 4:5 ratio for Instagram and Facebook feeds.",
+      "Generate a grid of 4 and upscale the one with the strongest fabric arc and the cleanest rim light.",
+      "Vary the prompt to build the pack: swap saffron for teal, change the pose, try a male portrait, try a child with a kite.",
+      "Post the 4 best as a carousel with a caption about chasing golden hour in the desert.",
+      "Use the same pack style for your page's highlight covers so the feed looks like one editorial."
+    ],
+    "tips": [
+      "The fabric arc is the image. If the fabric hangs flat, re-roll — wind and motion are what separate this from a plain desert photo.",
+      "Keep --style raw on. The default Midjourney look over-smooths skin; raw keeps the editorial photography feel."
+    ],
+    "tags": ["creator-niche", "midjourney", "portraits", "instagram", "facebook"],
+    "trending": false,
+    "popularity": 83
+  },
+  {
+    "id": "rising-niche-radar-chatgpt",
+    "title": "Rising Niche Radar — ChatGPT Prompt to Find Fast-Growing Niches Before They Saturate",
+    "category": "Text Prompts",
+    "tool": "ChatGPT",
+    "difficulty": "Intermediate",
+    "desc": "Most creators chase niches after they are already crowded. This ChatGPT prompt scans for rising niches — growing fast, low competition — so you get in months before everyone else.",
+    "prompt": "Act as a niche-research analyst for a faceless creator on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Find me 10 RISING niches — topics where audience demand is growing fast but creator supply is still low. For EACH niche give me: (1) the niche name and one-line description, (2) proof it is rising — a trend, a search pattern, or a breakout channel, (3) competition level — how many big channels already own it, (4) the easiest first video to make in it, with a hook, (5) how to make it faceless, (6) how it can make money — ads, affiliates, products. Then rank the 10 by opportunity score and tell me which 3 I should start THIS week and why. Exclude niches I already listed: [PASTE YOUR CURRENT NICHES].",
+    "howto": [
+      "Open ChatGPT and paste the prompt, filling in your platform and pasting your current niches in the exclusion line.",
+      "Read the proof for each niche first — a niche with no proof is a guess, not a find.",
+      "Check the top 3 yourself: search the platform and count how many channels over 100K subscribers already cover it.",
+      "Pick ONE of the 3 and make its easiest first video this week — speed beats perfection in a rising niche.",
+      "Re-run the prompt monthly. Niches rise and saturate fast, and last month's gold rush is this month's crowd."
+    ],
+    "tips": [
+      "The exclusion line is the secret. Without it ChatGPT returns the same famous niches everyone already knows.",
+      "Trust the opportunity score, not your excitement. A niche you love with 50 big channels in it is a trap; a boring niche with 2 channels is a business."
+    ],
+    "tags": ["creator-niche", "chatgpt", "niche-research", "youtube", "tiktok"],
+    "trending": true,
+    "popularity": 93
+  },
+  {
+    "id": "viral-series-blueprint-gemini",
+    "title": "Viral Series Blueprint — Gemini Prompt to Turn One Video Into a 10-Part Binge Series",
+    "category": "Text Prompts",
+    "tool": "Gemini",
+    "difficulty": "Intermediate",
+    "desc": "One viral video is luck; a series is a system. This Gemini prompt turns your best video into a 10-part series with cliffhangers that make viewers binge your whole channel.",
+    "prompt": "Act as a series strategist for my [PLATFORM] channel in the niche [YOUR NICHE]. My best-performing video is: [TITLE + ONE-LINE SUMMARY + WHY IT WORKED]. Turn it into a 10-part video series viewers will binge. For EACH episode give me: (1) the title, (2) the hook — first 3 seconds, (3) the one idea it teaches or shows, (4) the cliffhanger that makes viewers click the next episode, (5) the runtime. The series must escalate — episode 1 easy and broad, episode 10 the hardest, most satisfying payoff. Add a series name, a posting schedule, and 3 ways to link the episodes so YouTube/TikTok keeps recommending the next one. End with the 3 biggest mistakes that kill a series after episode 2.",
+    "howto": [
+      "Open Gemini and paste the prompt, filling in your platform, niche and your best video's title and why it worked.",
+      "Read the episode 10 payoff first — if it does not feel bigger than episode 1, ask Gemini to raise the stakes.",
+      "Film episodes 1-3 before posting episode 1, so a binge viewer never hits a dead end.",
+      "Post on a fixed schedule and put the series name in every title so the algorithm groups them.",
+      "After episode 5, tell Gemini which episodes performed best and ask it to re-plan the final 5 around the winners."
+    ],
+    "tips": [
+      "The cliffhanger is the whole system. An episode that ends cleanly ends the binge; an episode that ends with a question starts the next view.",
+      "Escalation matters more than consistency. A series where every episode is the same difficulty feels like a playlist, not a journey."
+    ],
+    "tags": ["creator-niche", "gemini", "video-series", "youtube", "tiktok"],
+    "trending": false,
+    "popularity": 88
+  },
+  {
+    "id": "audience-pain-point-miner-claude",
+    "title": "Audience Pain-Point Miner — Claude Prompt to Find What Your Niche Desperately Wants Solved",
+    "category": "Text Prompts",
+    "tool": "Claude",
+    "difficulty": "Advanced",
+    "desc": "Channels grow when they solve real pains. This Claude prompt mines your niche for the frustrations people actually complain about — then turns each one into a video idea.",
+    "prompt": "Act as an audience researcher for a creator in the niche [YOUR NICHE] on [PLATFORM]. Find the 15 biggest PAIN POINTS real people in this niche complain about — the frustrations, confusions and expensive mistakes they post about in comments, forums and reviews. For EACH pain point give me: (1) the pain in the audience's own words, (2) where people complain about it, (3) how many people it affects — niche-wide or a small group, (4) the video that solves it — title, hook, and the exact answer in 3 bullets, (5) the best format — tutorial, list, story, or myth-bust. Then rank the 15 by urgency × audience size, and tell me which 5 videos to make first. Do not invent pains — only pains that real people actually voice.",
+    "howto": [
+      "Open Claude and paste the prompt, filling in your niche and platform.",
+      "Spot-check the top 5 pains yourself: search the platform for the exact phrases and confirm real people say them.",
+      "Make the number 1 pain your next video — urgency × audience size is your fastest path to views that matter.",
+      "Use the audience's own words in your title and hook. Their language is your click-through rate.",
+      "Re-run the prompt every quarter. Pains change as a niche matures, and yesterday's solved pain is today's boring video."
+    ],
+    "tips": [
+      "Never skip the spot-check. An invented pain makes a video nobody searches for and nobody shares.",
+      "Rank by urgency × size, not by what is easiest to film. The hardest pain to solve is usually the one with the least competition."
+    ],
+    "tags": ["creator-niche", "claude", "audience-research", "youtube", "instagram"],
+    "trending": false,
+    "popularity": 89
+  }
 
 ];
 
