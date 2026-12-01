@@ -20739,7 +20739,247 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 94
-}
+},
+  {
+    "id": "city-square-100-christmases-veo3",
+    "title": "A City Square Through 100 Christmases — Veo 3 Prompt for Viral YouTube Shorts",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Intermediate",
+    "desc": "One fixed camera, one city square, 100 Christmases flashing past in 30 seconds — horse carts become cars, gas lamps become neon, and the same Christmas tree grows taller every decade. Time-lapse history is a proven faceless YouTube niche, and December makes it seasonal gold.",
+    "prompt": "Viral YouTube Short, [DURATION: 25-35 seconds], vertical 9:16: one fixed camera angle on the same city square across 100 Christmases, 1925 to 2025 — [DECADE BEATS: 1925 horse-drawn cart and gas lamps / 1955 vintage cars and a small tree / 1985 neon shop signs and a bigger tree / 2025 drones, LED lights and a giant tree], [SHOT 1 — THE HOOK (first 2 seconds): the square in 1925, snow falling, a horse cart passing, with one line of text: 'Same square. 100 Christmases.'], [SHOT 2 — THE TIME-LAPSE: the square morphs decade by decade — buildings rise, fashions change, the tree grows taller each time, people walk faster, snow keeps falling], [SHOT 3 — THE PAYOFF: 2025, the giant lit tree, the square full of people taking photos, held for 3 seconds], [STYLE: cinematic realism, warm golden Christmas light, smooth morphing transitions, gentle snowfall throughout, nostalgic piano swelling into a modern beat], [ON-SCREEN TEXT: the year changing in the corner — 1925, 1955, 1985, 2025 — nothing else], end with 'Which Christmas would you visit?', no watermark",
+    "howto": [
+      "Lock ONE fixed camera angle for the whole clip — the magic is that nothing moves except time itself; a drifting camera kills the illusion.",
+      "Open on 1925 in the first 2 seconds with 'Same square. 100 Christmases.' — the century-spanning promise IS the hook; viewers stay to see the year they were born.",
+      "Change exactly one big thing per decade — the transport, the lights, the tree size — so each morph reads instantly even at 9:16 on a phone.",
+      "Let the year counter tick in the corner the whole time. It turns a pretty clip into a game: viewers watch for their birth year.",
+      "Hold the 2025 finale for 3 full seconds — the giant tree, the crowd, the lights — that is the rewatch moment people screenshot and share."
+    ],
+    "tips": [
+      "Hook rule: the year counter in the corner — people wait for their own decade, and waiting is retention.",
+      "Caption trick: ask 'Which Christmas would you visit?' — the comments become a nostalgia thread, and nostalgia threads are free reach.",
+      "Series it: 'Same Place, 100 Years #7' — one square, one beach, one street a day turns a format into a habit, and a habit is a follow machine."
+    ],
+    "tags": ["creator-niche", "veo 3", "youtube", "christmas", "time-lapse", "history"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "deep-sea-christmas-tree-lighting-veo3",
+    "title": "Deep-Sea Creatures Light the Ocean Christmas Tree — Veo 3 Prompt for Viral TikTok Niches",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "A giant glowing Christmas tree on the ocean floor, lit one bulb at a time by jellyfish, anglerfish and a very proud octopus. December + deep sea + cute animals is a triple-scroll-stopper for TikTok and Facebook Reels.",
+    "prompt": "Viral TikTok video, [DURATION: 15-30 seconds], vertical 9:16: deep-sea creatures lighting a giant Christmas tree on the ocean floor — [CREATURES: glowing jellyfish carrying bulbs / an anglerfish with a star on its lure / an octopus untangling the lights / a tiny seahorse hanging the last ornament], [SHOT 1 — THE HOOK (first 2 seconds): the dark ocean floor, one glowing bulb switching on, with one line of text: 'The ocean has a Christmas tree too'], [SHOT 2 — THE LIGHTING: the creatures work together in 3 beats — the jellyfish float the bulbs up, the octopus wraps the lights, the anglerfish places the star — each bulb lighting with a soft chime], [SHOT 3 — THE PAYOFF: the whole tree blazing with colour, the creatures gathered around it like a family photo, held for 3 seconds], [STYLE: bright bioluminescent colours against deep blue water, soft glowing light, gentle floating camera, magical music-box melody, pure wonder], [ON-SCREEN TEXT: 'The ocean has a Christmas tree too' + the star moment, nothing else], end with 'Which creature should light it next year?', no watermark",
+    "howto": [
+      "Open on darkness + one bulb in the first 2 seconds — 'The ocean has a Christmas tree too' is the hook; a fully lit tree in frame one gives the payoff away.",
+      "Give each creature ONE job — jellyfish carry, octopus wraps, anglerfish stars — one job each makes the scene readable at phone size.",
+      "Let each bulb light with its own soft chime. The sound of lights switching on one by one is the satisfying ASMR layer that makes people rewatch.",
+      "Hold the fully lit tree for 3 full seconds at the end — the family-photo moment is the screenshot people share to their stories.",
+      "Keep the water deep blue and the lights saturated — contrast is what stops the scroll on a dark December feed."
+    ],
+    "tips": [
+      "Hook rule: darkness first, then one light — the brain cannot resist watching the next light switch on.",
+      "Caption trick: end on a question — 'Which creature should light it next year?' — the comments pick the next star of the series.",
+      "Series it: 'Ocean Christmas #4' — one creature, one decoration a day through December turns a clip into a countdown people follow."
+    ],
+    "tags": ["creator-niche", "veo 3", "tiktok", "facebook", "christmas", "ocean"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "talking-snow-globe-predicts-day-kling",
+    "title": "The Talking Snow Globe That Predicts Your Day — Kling Prompt for Viral TikTok Comedy Niches",
+    "category": "Video Prompts",
+    "tool": "Kling",
+    "difficulty": "Intermediate",
+    "desc": "A tiny snowman inside a snow globe wakes up, looks at your calendar, and brutally roasts your day before it happens. Talking-object comedy is a proven TikTok niche — the globe gives it a fresh December face.",
+    "prompt": "Viral TikTok comedy video, [DURATION: 15-30 seconds], vertical 9:16: a tiny snowman inside a snow globe who predicts your day — [PREDICTIONS: 'You will snooze the alarm 4 times' / 'Your crush will leave you on read' / 'You will eat the whole pizza. Again.'], [SHOT 1 — THE HOOK (first 2 seconds): the snow globe shaking itself awake, the snowman rubbing his eyes, with one line of text: 'Your snow globe knows your day already'], [SHOT 2 — THE PREDICTIONS: 3 rapid predictions — each one a tiny scene inside the globe — the snoozed alarm, the unread message, the empty pizza box — the snowman deadpanning each one], [SHOT 3 — THE PAYOFF: the snowman shrugs, taps the glass and says 'Don't shoot the messenger', held for 3 seconds], [STYLE: bright 3D animation, saturated cozy colours, snappy comic timing, a tiny squeaky voiceover, laugh-track-free — the joke carries itself], [ON-SCREEN TEXT: each prediction as it lands, nothing else], end with 'Shake for your prediction', no watermark",
+    "howto": [
+      "Open on the globe shaking itself awake in the first 2 seconds — a snow globe waking up is the absurd image that stops the scroll.",
+      "Write predictions that are SPECIFIC and painfully relatable — 'snooze the alarm 4 times' beats 'you will have a bad day' every time because people tag friends it applies to.",
+      "Keep each prediction to one tiny scene inside the globe. Three fast beats in 20 seconds is the rhythm TikTok comedy rewards.",
+      "Give the snowman a deadpan delivery — the flatter he says it, the funnier the roast lands. Over-acting kills talking-object comedy.",
+      "End on 'Shake for your prediction' — it turns a video into a ritual, and rituals are what make viewers come back tomorrow."
+    ],
+    "tips": [
+      "Hook rule: the globe wakes up — a familiar object doing something impossible in frame one is the strongest comedy scroll-stopper.",
+      "Caption trick: post the day's prediction in the caption — 'Today's globe says: 4 snoozes' — the comments arguing with the globe are free engagement.",
+      "Series it: 'Snow Globe Says #12' — one prediction a day through December is a countdown format, and countdowns are follow machines."
+    ],
+    "tags": ["creator-niche", "kling", "tiktok", "comedy", "christmas", "talking-objects"],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "last-video-store-on-earth-sora",
+    "title": "The Last Video Store on Earth — Sora Prompt for Faceless YouTube Story Niches",
+    "category": "Video Prompts",
+    "tool": "Sora",
+    "difficulty": "Intermediate",
+    "desc": "One dusty video store still open in 2026, run by the last clerk who refuses to close — and every night the tapes play themselves. Nostalgia storytelling is a high-retention faceless YouTube niche, and the 'last one on Earth' framing is the hook.",
+    "prompt": "Faceless YouTube story video, [DURATION: 45-60 seconds], vertical 9:16: the last video rental store on Earth — [SCENES: the neon OPEN sign flickering at dusk / the clerk shelving tapes by hand / a kid finding a tape labelled with their own name / the tapes glowing and playing themselves after midnight], [SHOT 1 — THE HOOK (first 2 seconds): the dusty storefront at dusk, the neon sign buzzing, with one line of text: 'The last video store on Earth is still open'], [SHOT 2 — THE STORY: the clerk's evening in 3 beats — shelving the tapes, the kid's impossible find, the lights flickering as the tapes wake up], [SHOT 3 — THE PAYOFF: every TV in the store glowing at once, the clerk smiling like he knew all along, held for 3 seconds], [STYLE: warm nostalgic film grain, amber tungsten light, slow cinematic camera, soft 80s synth underneath, storybook wonder], [ON-SCREEN TEXT: 'The last video store on Earth is still open' + the tape's title, nothing else], end with 'What tape would you rent?', no watermark",
+    "howto": [
+      "Open on the flickering neon OPEN sign in the first 2 seconds — 'The last video store on Earth' is the hook; nostalgia does the rest.",
+      "Make the kid's tape personal — a tape labelled with the kid's own name is the impossible beat that makes viewers stay for the ending.",
+      "Keep the camera slow and the light warm. Nostalgia stories need breathing room; fast cuts turn wonder into noise.",
+      "Hold the glowing-TVs finale for 3 full seconds — the wall of light is the thumbnail moment and the screenshot people share.",
+      "Use real VHS-era details — the beep of the rental scanner, the plastic cases, the late-fee sign — details are what make nostalgia feel true."
+    ],
+    "tips": [
+      "Hook rule: 'the last one on Earth' — scarcity in the first frame makes any ordinary place feel like a story worth finishing.",
+      "Caption trick: ask 'What tape would you rent?' — the comments become a shared memory thread, and memory threads are free reach.",
+      "Series it: 'The Last One on Earth #5' — the last arcade, the last phone booth, the last video store — one dying place a week is a channel, not a video."
+    ],
+    "tags": ["creator-niche", "sora", "youtube", "nostalgia", "storytelling", "faceless"],
+    "trending": false,
+    "popularity": 88
+  },
+  {
+    "id": "frost-fairies-paint-christmas-windows-runway",
+    "title": "Frost Fairies Paint Christmas Windows — Runway Prompt for Viral Instagram Art Niches",
+    "category": "Video Prompts",
+    "tool": "Runway",
+    "difficulty": "Beginner",
+    "desc": "Tiny glowing fairies land on a frosted window and paint a Christmas scene with their wings — a tree, a reindeer, a snowman — then fly off as the morning sun melts it away. Gentle magic art loops are a proven Instagram Reels niche.",
+    "prompt": "Viral Instagram Reels art loop, [DURATION: 15-20 seconds], vertical 9:16: tiny frost fairies painting a Christmas scene on a frosted window — [PAINTING BEATS: the fairy traces a tree with her wing / a second fairy dots the ornaments / a third draws the reindeer / the snowman gets his carrot nose], [SHOT 1 — THE HOOK (first 2 seconds): a plain frosted window, one fairy landing with a sparkle, with one line of text: 'Watch the frost paint itself'], [SHOT 2 — THE PAINTING: the scene appears stroke by stroke — the tree, the ornaments, the reindeer, the snowman — each fairy leaving a trail of glitter], [SHOT 3 — THE PAYOFF: the finished window glowing in the morning light, the fairies waving goodbye, held for 3 seconds], [STYLE: soft watercolour glow, pastel frost blues and warm golds, gentle floating camera, delicate music-box melody, pure calm magic], [ON-SCREEN TEXT: 'Watch the frost paint itself' + nothing else], end with 'What should they paint tomorrow?', no watermark",
+    "howto": [
+      "Open on a plain frosted window + one landing fairy in the first 2 seconds — 'Watch the frost paint itself' is the hook; the blank window is the promise.",
+      "Paint the scene in 4 clear strokes — tree, ornaments, reindeer, snowman — each one a small satisfying reveal, so the loop rewards watching to the end.",
+      "Keep the palette frost-blue + warm gold. The contrast between cold window and warm glow is what makes the loop feel magical on a phone screen.",
+      "Hold the finished window for 3 full seconds — the glowing artwork is the save moment; people save beautiful loops to show someone later.",
+      "Loop it seamlessly: the last frame (fairies flying off) should flow back into the first (plain window) so the Reel replays without a visible cut."
+    ],
+    "tips": [
+      "Hook rule: a blank surface + a tiny artist — the brain stays to see what gets painted, and staying is retention.",
+      "Caption trick: ask 'What should they paint tomorrow?' — the comments become your next 10 video ideas, written by your audience.",
+      "Series it: 'Frost Fairies #9' — one window a day through December is an advent calendar, and advent calendars are follow machines."
+    ],
+    "tags": ["creator-niche", "runway", "instagram", "christmas", "art", "satisfying"],
+    "trending": true,
+    "popularity": 87
+  },
+  {
+    "id": "ice-crystals-bloom-winter-garden-flow",
+    "title": "Ice Crystals Bloom Into a Winter Garden — Google Flow Prompt for Satisfying Facebook Reels",
+    "category": "Video Prompts",
+    "tool": "Google Flow",
+    "difficulty": "Beginner",
+    "desc": "A single drop of water freezes on glass and blooms into a crystal garden — roses, ferns and snowflakes growing in fast-forward. Satisfying macro growth is a proven Facebook Reels niche, and December makes it seasonal.",
+    "prompt": "Satisfying Facebook Reel, [DURATION: 15-25 seconds], vertical 9:16: ice crystals blooming into a winter garden on a cold window — [GROWTH BEATS: one drop freezes / crystal ferns spread across the glass / a crystal rose blooms / a snowflake garden fills the whole window], [SHOT 1 — THE HOOK (first 2 seconds): one water drop on dark glass, the first crystal needle spreading, with one line of text: 'One drop. A whole garden.'], [SHOT 2 — THE BLOOM: the crystals grow in fast-forward — ferns, roses, snowflakes — each shape appearing with a soft crystalline chime], [SHOT 3 — THE PAYOFF: the full window glowing in the morning light, the whole crystal garden sparkling, held for 3 seconds], [STYLE: crisp macro realism, icy blues and whites against dark glass, soft golden morning light at the end, gentle piano, pure satisfaction], [ON-SCREEN TEXT: 'One drop. A whole garden.' + nothing else], end with 'Sound on for the chimes', no watermark",
+    "howto": [
+      "Open on ONE drop freezing in the first 2 seconds — 'One drop. A whole garden.' is the hook; a full garden in frame one gives the growth away.",
+      "Grow the crystals in 4 visible stages — drop, ferns, rose, full garden — each stage a small payoff, so viewers stay for the next one.",
+      "Add a soft chime each time a new shape blooms. Sound is half the satisfaction in macro growth videos; silent growth feels flat.",
+      "Hold the finished garden for 3 full seconds in morning light — the glowing window is the save moment people share to their stories.",
+      "Keep the background glass dark. Ice crystals only read as magic against darkness; a bright background washes them out."
+    ],
+    "tips": [
+      "Hook rule: one drop, one promise — the smaller the start, the bigger the payoff feels, and big payoffs get rewatches.",
+      "Caption trick: 'Sound on for the chimes' — telling viewers to unmute doubles watch time on a format that lives or dies by its audio.",
+      "Series it: 'Frozen Garden #6' — one drop a day, a new crystal shape each time, is a December countdown people check every morning."
+    ],
+    "tags": ["creator-niche", "google flow", "facebook", "tiktok", "satisfying", "winter"],
+    "trending": true,
+    "popularity": 88
+  },
+  {
+    "id": "new-years-eve-countdown-poster-pack-midjourney",
+    "title": "New Year's Eve Countdown Poster Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+    "category": "Image Prompts",
+    "tool": "Midjourney",
+    "difficulty": "Beginner",
+    "desc": "Ten bold countdown posters — 10 to 1 — each one a different New Year's Eve moment: fireworks, champagne, city skylines, confetti storms. Countdown art packs are a proven December niche for Instagram and Facebook theme pages.",
+    "prompt": "New Year's Eve countdown poster series, 10 posters numbered 10 to 1, bold festive poster art — [POSTER 10: a city skyline under the first fireworks / POSTER 7: champagne glasses clinking, golden bubbles rising / POSTER 5: a confetti storm over a dancing crowd / POSTER 3: a giant clock striking midnight / POSTER 1: the sky exploding with gold and colour], [STYLE: rich midnight blues, blazing golds and hot pinks, art-deco poster geometry, glowing light, crisp readable numbers, celebratory and premium], [FORMAT: portrait 4:5 for Instagram feed, the countdown number huge and centred, one festive scene behind it, no small text], [VARIATION: generate each number as its own poster, same palette, same style, so the 10 work as a matching set], --ar 4:5 --v 6 --style raw",
+    "howto": [
+      "Generate all 10 numbers in ONE style session — same palette, same art-deco geometry — so the set looks like a designed series, not 10 random posters.",
+      "Make the number huge and centred. On a phone feed, the number is the hook; the scene behind it is the reward for stopping.",
+      "Post one poster a day from 22 December to 31 December — a countdown is a built-in posting schedule, and schedules build habits.",
+      "Vary the scene behind each number — skyline, champagne, confetti, clock — so followers stay curious about tomorrow's poster.",
+      "Save the '1' poster for midnight itself. The finale post gets the most shares of the whole series, so make it the boldest image."
+    ],
+    "tips": [
+      "Hook rule: the number first — people count down with you, and counting down together is a reason to follow.",
+      "Caption trick: pair each poster with one line — '10 days. One skyline. Zero regrets.' — short lines get read, long captions get skipped.",
+      "Repurpose it: the same 10 posters become 10 Reels covers, 10 Story backgrounds and one carousel — one generation, four formats."
+    ],
+    "tags": ["creator-niche", "midjourney", "instagram", "facebook", "new-year", "poster-pack"],
+    "trending": true,
+    "popularity": 86
+  },
+  {
+    "id": "post-christmas-niche-gold-rush-chatgpt",
+    "title": "Post-Christmas Niche Gold Rush Finder — ChatGPT Prompt to Find Untapped Creator Niches",
+    "category": "Text Prompts",
+    "tool": "ChatGPT",
+    "difficulty": "Intermediate",
+    "desc": "Every 26 December, millions of people get new gadgets, new hobbies and new resolutions — and almost nobody makes content for that exact week. This ChatGPT prompt finds the post-Christmas niches that spike between Boxing Day and New Year, before they saturate.",
+    "prompt": "Act as a niche researcher for a faceless creator on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. It is 26 December. Millions of people just received gifts, started new hobbies and made resolutions. Find me 12 POST-CHRISTMAS niches that spike between 26 December and 7 January: niches about the gifts people just got (new camera, new console, new kitchen gadget), the hobbies they just started (knitting, guitar, running), and the resolutions they just made (fitness, money, learning). For EACH niche give me: (1) the niche in one line, (2) why it spikes this exact week, (3) the search volume signal — what people are typing right now, (4) 3 video ideas with hooks, (5) competition level — how many channels already own it. Then rank the 12 by spike size × low competition, and tell me which 3 to launch before 1 January. Only niches that genuinely spike in this window — no evergreen ideas.",
+    "howto": [
+      "Paste the prompt into ChatGPT and fill in your platform — the same niche behaves differently on TikTok (fast, funny) and YouTube (searchable, long).",
+      "Verify the top 3 niches yourself: search the platform for the exact phrases and count how many channels already cover them.",
+      "Launch before 1 January. The spike window is 12 days long; a niche found on 30 December is already half gone.",
+      "Make your first video about the gift itself — 'Your new camera can do this' beats 'Camera tips #47' because the gift is still in the box.",
+      "Re-run the prompt every 26 December. The gifts change every year, and last year's gadget niche is this year's dead channel."
+    ],
+    "tips": [
+      "Never skip the verification search. A niche ChatGPT invents is a video nobody searches for — the spike has to be real.",
+      "Rank by spike × low competition, not by what you like making. The ugliest unclaimed spike beats the prettiest saturated niche.",
+      "Pair it with a December countdown: post the niche reveal on 26 December and the first video on 27th — speed is the whole advantage."
+    ],
+    "tags": ["creator-niche", "chatgpt", "niche-discovery", "youtube", "tiktok", "christmas"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "january-first-week-content-sprint-gemini",
+    "title": "January First-Week Content Sprint — Gemini Prompt for TikTok & Shorts Niches",
+    "category": "Text Prompts",
+    "tool": "Gemini",
+    "difficulty": "Intermediate",
+    "desc": "The first week of January is the highest-intent week of the year — everyone is searching for a fresh start. This Gemini prompt plans a 7-day sprint: one video a day, each one riding a different New Year search wave, so your channel starts January already ahead.",
+    "prompt": "Act as a content strategist for a faceless creator in the niche [YOUR NICHE] on [PLATFORM: TikTok / YouTube Shorts / Instagram Reels]. Plan a 7-day content sprint for 1-7 January: one short video per day, each one riding a different New Year search wave — Day 1: the fresh-start hook, Day 2: the first small win, Day 3: the mistake everyone makes, Day 4: the tool or trick that makes it easy, Day 5: the before-and-after, Day 6: the myth to bust, Day 7: the 30-day challenge launch. For EACH day give me: (1) the video title, (2) the hook in the first 3 seconds, (3) the 3 beats of the video, (4) the caption + 5 hashtags, (5) the best time to post. Then tell me which day will get the most views and why, and what to film in advance so the whole week is ready by 31 December. Every idea must fit my niche — no generic New Year content.",
+    "howto": [
+      "Paste the prompt into Gemini with your niche and platform filled in — the sprint only works when every day is built on YOUR niche, not generic resolutions.",
+      "Film all 7 videos by 31 December. January's first week rewards the creator who posts daily while everyone else is still planning.",
+      "Post Day 1 on 1 January morning — the fresh-start search wave peaks before noon, and the first video sets the tone for the week.",
+      "Make Day 7 the challenge launch — '30 days of [your niche]' — so the sprint ends by converting a week of viewers into a month of followers.",
+      "Track which day wins and double down on that format for the rest of January. The sprint is a test, not just a schedule."
+    ],
+    "tips": [
+      "Never post the sprint late. A 7-day sprint posted over 14 days is just 7 random videos — the daily rhythm is the retention engine.",
+      "Batch the hooks first: write all 7 first-3-seconds before filming anything. If a hook does not stop YOU, it will not stop a stranger.",
+      "Repurpose Day 7: the challenge launch becomes a pinned post, a playlist and a Story highlight — one video, three permanent assets."
+    ],
+    "tags": ["creator-niche", "gemini", "tiktok", "youtube", "instagram", "new-year"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "niche-entry-exit-timer-claude",
+    "title": "Niche Entry & Exit Timer — Claude Prompt to Know Exactly When to Enter and Exit a Niche",
+    "category": "Text Prompts",
+    "tool": "Claude",
+    "difficulty": "Advanced",
+    "desc": "Every niche has a window: enter too early and nobody searches for it, enter too late and it is saturated, stay too long and you fade with it. This Claude prompt times any niche — when to enter, when to double down, and when to exit before the decline.",
+    "prompt": "Act as a niche timing analyst for a creator considering the niche [YOUR NICHE] on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Analyse this niche's lifecycle and give me a TIMING VERDICT: (1) the niche's current phase — emerging, growing, peaking, or declining — with the evidence, (2) the entry window — is NOW the right time to enter, or should I wait, with the exact signal to watch for, (3) the peak estimate — when will this niche saturate, and what will the first saturation sign look like, (4) the exit plan — the 3 warning signs that mean 'leave now', and the 2 adjacent niches to pivot into, (5) the double-down test — 3 numbers that tell me to invest MORE in this niche instead of leaving. Then give me a one-line verdict: ENTER NOW, WAIT, or SKIP — with the single strongest reason. Base everything on real platform behaviour, not guesses — flag anything you cannot verify.",
+    "howto": [
+      "Paste the prompt into Claude with your niche and platform — timing is platform-specific; a niche peaking on TikTok can still be emerging on YouTube.",
+      "Verify the phase yourself: check the top 10 channels in the niche and look at their view trend over the last 90 days — rising, flat or falling tells you the phase.",
+      "Set the 3 exit warning signs as a monthly check. Niches rarely die overnight; the signs appear months before the decline, and the creator who watches them exits early.",
+      "Prepare the pivot BEFORE you need it. When the exit signs appear, you should already have 5 videos ready in the adjacent niche.",
+      "Re-run the timing check every quarter. A niche that was 'WAIT' in October can be 'ENTER NOW' in January — timing is a moving target."
+    ],
+    "tips": [
+      "Never trust a single signal. One viral video does not make a growing niche — look for 5+ channels growing together before you enter.",
+      "The exit plan is the most valuable part. Creators who plan their exit keep their audience; creators who ride a niche to zero lose it.",
+      "Pair it with a small test: post 5 videos in the niche before committing. The test costs a week; a wrong commitment costs a quarter."
+    ],
+    "tags": ["creator-niche", "claude", "niche-discovery", "youtube", "tiktok", "strategy"],
+    "trending": false,
+    "popularity": 89
+  }
 
 ];
 
