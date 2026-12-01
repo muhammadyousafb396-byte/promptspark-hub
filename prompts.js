@@ -20980,7 +20980,97 @@ const PROMPTS = [
     "trending": false,
     "popularity": 89
   }
-
+,
+  {
+  "id": "niche-2026-12-01-ai-country-history-docs",
+  "title": "AI One-Country History Documentaries (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "AI one-country history documentaries are a booming faceless YouTube niche (openaimaster.com, Nov 2026) — one country, 3,000 years, one story. A famous country plus an impossible timespan equals a click and a full watch. Is niche ki videos 1.4M/1.1M/1.0M/0.5M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-country-history-docs.jpg",
+  "prompt": "Viral YouTube documentary, [DURATION: 8-12 minutes long-form / 60 seconds Short], horizontal 16:9 (or vertical 9:16 for Shorts): one country's entire history in one video — [COUNTRY: Iran 3000 BC to 2026 / Japan from samurai to superpower / Afghanistan: the graveyard of empires / Israel: 3,000 years in one land], [SHOT 1 — THE HOOK (first 3 seconds): the most dramatic frame — the ancient palace, the battlefield, the revolution — with one line of text: 'One country. 3,000 years. One story.'], [SHOT 2 — THE STORY: the history in 3 acts — the golden age, the fall, the rebirth — cinematic AI recreations, maps that move, calm storytelling narration, dates on screen], [SHOT 3 — THE PAYOFF: the country's today held for 5 seconds — the modern skyline over the ancient ruins — then the cliffhanger: 'but the hardest century was still coming'], [STYLE: epic cinematic realism, golden-hour light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative storytelling narration], [ON-SCREEN TEXT: the country name + the year + one line only], end with 'Which country should I cover next? Comment it', no watermark",
+  "howto": [
+    "Pick ONE country + ONE timespan promise per video — 'Iran: 3000 BC to 2026' beats 'the history of Iran' every time because YouTube rewards the exact curiosity people click.",
+    "Open on the most dramatic frame in the first 3 seconds with 'One country. 3,000 years. One story.' — the full-timespan promise IS the hook; a slow intro never stops the scroll.",
+    "End every episode with the country's next chapter as a cliffhanger — 'but the hardest century was still coming' — that is the subscribe moment: viewers follow a story that is not finished."
+  ],
+  "tips": [
+    "Hook rule: the full timespan in the title — 'Iran: 3000 BC to 2026' — a single country plus a huge timespan is the strongest curiosity trigger on YouTube; viewers click to see how one story fits in one video.",
+    "Title trick: country first, then the promise — 'Japan: From Samurai to Superpower' — the country is the keyword, the promise is the click.",
+    "Series it: 'One Country, One Story #14' — one country a week turns a format into a habit, and a habit is a subscribe machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "history",
+    "documentary",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+  {
+  "id": "niche-2026-12-01-ai-explainer-episodes",
+  "title": "AI Explainer Episodes (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "AI explainer episodes are the faceless format that swept Facebook in November 2026 — one big idea, one impossible visual, two minutes. People share the feeling of finally understanding something. Is niche ki videos 12.4M/9.8M/7.6M/5.2M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-explainer-episodes.jpg",
+  "prompt": "Viral Facebook Reel, [DURATION: 60-120 seconds], vertical 9:16: one big idea explained in one episode — [IDEA: a black hole bends time itself / your brain runs on 20 watts / compound interest is a money superpower / a rocket to Mars takes 7 months], [SHOT 1 — THE HOOK (first 2 seconds): the most visual frame — the glowing black hole, the electric brain, the golden coin tower — with one line of text: 'This bends time itself'], [SHOT 2 — THE EXPLANATION: the idea in 3 beats — the question, the simple visual proof, the 'wait, what?' twist — bright 3D animation, calm clear voiceover, one fact per shot], [SHOT 3 — THE PAYOFF: the one-sentence answer held for 3 seconds — the fact, the number, the twist], [STYLE: bright 3D explainer animation, saturated colours, smooth camera moves, clean modern look, friendly voiceover, light background music], [ON-SCREEN TEXT: the one big idea + the one number, nothing else], end with 'Which idea should I explain next? Comment it', no watermark",
+  "howto": [
+    "Pick ONE big idea + ONE 'you never knew' fact per episode — 'a black hole bends time' beats 'space explained' every time because Facebook rewards the exact idea people share.",
+    "Open on the most visual frame in the first 2 seconds with 'This bends time itself' — the impossible visual IS the hook; a talking head never stops the scroll.",
+    "Hold the one-sentence answer on screen for 3 full seconds at the end — the fact, the number, the twist — that is the save moment: viewers save explainers they want to show someone."
+  ],
+  "tips": [
+    "Hook rule: the impossible visual in the first frame — a glowing black hole or a brain made of lightning is the strongest scroll-stopper on Facebook; a visual beats a question every time.",
+    "Caption trick: put the one-sentence answer in the caption — 'A black hole bends time itself.' — the comments arguing the science are free engagement.",
+    "Series it: 'Explained in 2 Minutes #23' — one big idea a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "explainers",
+    "science",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 88
+},
+  {
+  "id": "niche-2026-12-01-ai-stick-figure-animation-reels",
+  "title": "AI Stick Figure Animation Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "AI stick figure animation Reels are the cheapest faceless format on Instagram (fuxux.com, Nov 2026) — two white figures, one lesson, no dialogue. Self-recognition is the share. Is niche ki videos 68.4M/52.7M/31.2M/21.7M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-stick-figure-animation-reels.jpg",
+  "prompt": "Viral Instagram Reel, [DURATION: 9-15 seconds], vertical 9:16: two white stick figures act out one lesson — [LESSON: PLANNING vs POSTING / SAVER vs SPENDER / DOER vs DREAMER / FOCUSED vs DISTRACTED], [SHOT 1 — THE HOOK (first 2 seconds): both figures side by side on a charcoal dark background, one hesitating, one acting, with two short labels: 'PLANNING' and 'POSTING'], [SHOT 2 — THE CONTRAST: the two figures in 3 beats — the hesitater stuck in a thought cloud, the doer climbing glowing stairs, the winner reaching the golden light — simple white-line animation, one glowing prop, no dialogue], [SHOT 3 — THE PAYOFF: the winner's frame held for 3 seconds — the doer on the glowing stairs, the light, the win], [STYLE: minimalist charcoal dark background, clean white stick figures, one glowing golden prop, bold high contrast, silent or soft music, works with sound off], [ON-SCREEN TEXT: the two labels only — PLANNING / POSTING — nothing else], end with 'Which one are you? Comment it', no watermark",
+  "howto": [
+    "Pick ONE lesson + TWO stick figures per Reel — 'the planner vs the doer' beats 'motivation tips' every time because Instagram rewards the exact contrast people recognise.",
+    "Open on the two figures side by side in the first 2 seconds with 'PLANNING vs POSTING' — the contrast IS the hook; a single figure alone never stops the scroll.",
+    "Hold the winner's frame for 3 full seconds at the end — the doer on the glowing stairs, the saver with the golden coin — that is the save moment: viewers save lessons they want to remember."
+  ],
+  "tips": [
+    "Hook rule: the two labels in the first frame — 'PLANNING vs POSTING' — a contrast people recognise in themselves is the strongest scroll-stopper on Instagram; self-recognition beats information every time.",
+    "Caption trick: put the lesson in the caption in one line — 'The doer always wins.' — the comments picking a side are free engagement.",
+    "Series it: 'Stick Figure Lessons #19' — one contrast a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "stick-figure",
+    "animation",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 95
+}
 ];
 
 if (typeof module !== "undefined") {
