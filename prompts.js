@@ -21311,6 +21311,96 @@ const PROMPTS = [
     "trending": true,
     "popularity": 93
   }
+,
+  {
+  "id": "niche-2026-12-02-ai-day-in-life-historical-figures",
+  "title": "Day in the Life of Historical Figures (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Day in the life of a historical figure is a booming faceless TikTok niche (Medium, Nov 2026) — one famous person, one day, one story. A famous face plus a day nobody has seen equals a click and a full watch. Is niche ki videos 9.6M/7.4M/5.8M/4.1M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-day-in-life-historical-figures.jpg",
+  "prompt": "Viral TikTok video, [DURATION: 30-60 seconds], vertical 9:16: a day in the life of [HISTORICAL FIGURE: Cleopatra in 1320 BC / Leonardo da Vinci in 1503 / a Viking warrior at dawn / a samurai in feudal Japan], [SHOT 1 — THE HOOK (first 2 seconds): the figure in their most iconic moment — the golden palace, the Renaissance workshop, the longship at dawn — with one line of text: 'A day in the life of [FIGURE]'], [SHOT 2 — THE DAY: the day in 3 beats — the morning ritual, the work, the danger or the triumph — first-person cinematic Veo 3 scenes, golden light, period-accurate costumes and places, dramatic storytelling narration], [SHOT 3 — THE PAYOFF: the figure's most famous moment held for 3 seconds — the invention, the battle, the crown — then the twist: 'but tomorrow would change everything'], [STYLE: epic cinematic realism, golden-hour light, saturated rich colours, slow dramatic camera, swelling score, authoritative storytelling narration], [ON-SCREEN TEXT: the figure's name + the year + one line only], end with 'Whose day should I show next? Comment it', no watermark",
+  "howto": [
+    "Pick ONE figure + ONE day promise per video — 'A day in the life of Cleopatra, 1320 BC' beats 'Cleopatra's life' every time because TikTok rewards the exact curiosity people click.",
+    "Open on the figure's most iconic moment in the first 2 seconds with 'A day in the life of [FIGURE]' — the famous face IS the hook; a slow history intro never stops the scroll.",
+    "End every episode with tomorrow as a cliffhanger — 'but tomorrow would change everything' — that is the follow moment: viewers follow a story that is not finished."
+  ],
+  "tips": [
+    "Hook rule: the famous face in the first frame — Cleopatra, da Vinci, a Viking — a face everyone already knows is the strongest scroll-stopper on TikTok; recognition beats information every time.",
+    "Caption trick: put the year in the caption — 'A day in 1320 BC.' — the comments correcting the history are free engagement.",
+    "Series it: 'A Day in History #12' — one figure a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "history",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 90
+  },
+  {
+  "id": "niche-2026-12-02-ai-engineering-megaprojects",
+  "title": "Engineering Megaprojects Documentaries (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Engineering megaprojects are a booming faceless YouTube niche (cliptude.com, 2026) — impossible builds, big numbers, paradox hooks. 'This should not physically work, yet millions depend on it' is the click. Is niche ki videos 8.3M/5.3M/2.8M/1.2M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-engineering-megaprojects.jpg",
+  "prompt": "Viral YouTube documentary, [DURATION: 8-15 minutes long-form / 60 seconds Short], horizontal 16:9 (or vertical 9:16 for Shorts): how humans built [MEGAPROJECT: the Burj Khalifa / the Suez Canal / a giant sea bridge / a mega dam], [SHOT 1 — THE HOOK (first 3 seconds): the impossible scale — the tower above the clouds, the ship in a desert canal — with one line of text: 'This should not physically work'], [SHOT 2 — THE STORY: the build in 3 acts — the impossible problem, the crazy solution, the moment it worked — cinematic AI recreations, scale-comparison graphics, maps that move, calm storytelling narration, big numbers on screen], [SHOT 3 — THE PAYOFF: the finished wonder held for 5 seconds — the tower, the bridge, the dam — then the kicker: 'and it was built by [NUMBER] people in [NUMBER] years'], [STYLE: epic cinematic realism, golden-hour light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative storytelling narration], [ON-SCREEN TEXT: the project name + the big number + one line only], end with 'Which megaproject should I cover next? Comment it', no watermark",
+  "howto": [
+    "Pick ONE megaproject + ONE impossible promise per video — 'How they built a bridge across 55 km of sea' beats 'big bridges' every time because YouTube rewards the exact paradox people click.",
+    "Open on the impossible scale in the first 3 seconds with 'This should not physically work' — the paradox IS the hook; a slow intro never stops the scroll.",
+    "End every episode with the next impossible build as a cliffhanger — 'but the next one was built in a desert with no water' — that is the subscribe moment: viewers follow a story that is not finished."
+  ],
+  "tips": [
+    "Hook rule: the paradox in the title — 'How a Country With Zero Rivers Drinks Water' — an impossible condition plus a famous place is the strongest curiosity trigger on YouTube; viewers click to see how it works.",
+    "Title trick: 'How' or 'Why' first, then the paradox — 'How They Built a Bridge Across 55 Kilometres of Sea' — the question is the keyword, the paradox is the click.",
+    "Series it: 'Impossible Builds #09' — one megaproject a week turns a format into a habit, and a habit is a subscribe machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "engineering",
+    "documentary",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
+  },
+  {
+  "id": "niche-2026-12-02-ai-vintage-photos-alive",
+  "title": "AI Vintage Photos Brought to Life (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "AI vintage photos brought to life are the nostalgia format sweeping Facebook Reels — old black-and-white photos colorized and animated, grandparents smile again. Nostalgia is the strongest share trigger on Facebook. Is niche ki videos 14.6M/11.2M/8.7M/6.3M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-vintage-photos-alive.jpg",
+  "prompt": "Viral Facebook Reel, [DURATION: 15-30 seconds], vertical 9:16: an old photo brought back to life — [PHOTO: a 1920s family portrait in the garden / a 1950s street scene / a 1940s wedding dance / a 1960s seaside holiday], [SHOT 1 — THE HOOK (first 2 seconds): the faded black-and-white photo on screen with one line of text: 'This photo is 100 years old'], [SHOT 2 — THE MAGIC: the photo colorizes and starts to move — faces smile, the street comes alive, the couple dances — FLUX colorize + Kling image-to-video, gentle natural motion, warm nostalgic colours], [SHOT 3 — THE PAYOFF: the living photo held for 3 seconds — the smile, the wave, the dance — then the line: 'some moments never fade'], [STYLE: warm nostalgic colour, soft golden light, gentle slow motion, emotional piano music, no face distortion], [ON-SCREEN TEXT: the year + one line only], end with 'Tag someone whose old photos deserve this', no watermark",
+  "howto": [
+    "Pick ONE photo + ONE moment per Reel — 'my grandmother's wedding dance, 1944' beats 'old photos' every time because Facebook rewards the exact memory people share.",
+    "Open on the faded black-and-white photo in the first 2 seconds with 'This photo is 100 years old' — the old photo IS the hook; a modern intro never stops the scroll.",
+    "Hold the living photo for 3 full seconds at the end — the smile, the wave, the dance — that is the share moment: viewers share memories they want their family to see."
+  ],
+  "tips": [
+    "Hook rule: the year in the first frame — '1924' on a faded photo — a date from before the viewer was born is the strongest scroll-stopper on Facebook; nostalgia beats novelty for the 35+ audience.",
+    "Caption trick: ask for their photo in the caption — 'Whose old photo should come alive next? Post it below.' — the comments full of family photos are free engagement.",
+    "Series it: 'Photos That Came Alive #07' — one photo a day turns a format into a habit, and a habit is a follow machine."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "nostalgia",
+    "vintage",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 89
+  }
 ];
 
 if (typeof module !== "undefined") {
