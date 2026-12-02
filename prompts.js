@@ -21070,7 +21070,247 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 95
-}
+},
+  {
+    "id": "first-snowfall-city-that-never-snows-veo3",
+    "title": "The First Snowfall in a City That Never Snows — Veo 3 Prompt for Viral YouTube Shorts",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Intermediate",
+    "desc": "A desert city wakes up to snow for the first time ever — palm trees in white, kids seeing flakes for the first time, a whole city stopping in wonder. 'First time ever' moments are the most shareable clips on YouTube Shorts, and December is when they peak.",
+    "prompt": "Viral YouTube Short, [DURATION: 25-35 seconds], vertical 9:16: the first snowfall in a city that has never seen snow — [SCENES: palm trees dusted white at dawn / a street vendor staring up, catching a flake on his tongue / kids in shorts building a snowman that melts by noon / the whole city square in a snowball fight by sunset], [SHOT 1 — THE HOOK (first 2 seconds): a palm tree in snow, one line of text: 'It snowed here. For the first time. EVER.'], [SHOT 2 — THE WONDER: 3 beats — the first flake landing on a hot pavement and surviving, a grandmother laughing as snow settles on her hair, kids pressing their faces to windows as the street turns white], [SHOT 3 — THE PAYOFF: the city square at golden hour, everyone outside, snow falling like confetti, held for 3 seconds], [STYLE: cinematic realism, bright cold blue against warm sandstone, soft falling snow, a wonder-filled orchestral swell, pure joy], [ON-SCREEN TEXT: 'It snowed here. For the first time. EVER.' + the melting snowman, nothing else], end with 'What would YOUR city do if it snowed?', no watermark",
+    "howto": [
+      "Open on the impossible image in the first 2 seconds — a palm tree in snow — because the contrast between what should not happen and what is happening IS the hook.",
+      "Shoot the wonder through people's faces, not the weather. A grandmother laughing at snow on her hair sells the moment; a weather report does not.",
+      "Keep the snow bright white against warm desert colours. The colour contrast is what stops the scroll on a feed full of grey winter clips.",
+      "Let the snowman melt by noon. A melting snowman is the bittersweet beat that makes viewers rewatch and share — joy with a deadline.",
+      "Hold the golden-hour square for 3 full seconds at the end — the whole city outside together is the screenshot people send to their group chats."
+    ],
+    "tips": [
+      "Hook rule: 'first time ever' is a promise — the viewer has to stay to see how the impossible ends.",
+      "Caption trick: ask 'What would YOUR city do if it snowed?' — the comments become a world tour of impossible weather, and world tours are free reach.",
+      "Series it: 'First Time Ever #6' — first rain in a desert, first snow in a jungle — impossible-weather moments are a format, and formats are follow machines."
+    ],
+    "tags": ["creator-niche", "veo 3", "youtube", "winter", "snow", "viral-shorts"],
+    "trending": true,
+    "popularity": 93
+  },
+  {
+    "id": "library-reads-you-bedtime-story-veo3",
+    "title": "The Library That Reads YOU a Bedtime Story — Veo 3 Prompt for Cozy TikTok Niches",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "A tiny midnight library where the books open themselves and read the reader a bedtime story — the pages glow, the words float off the paper, and the armchair pulls you in. Cozy fantasy is a proven TikTok niche, and December nights make it irresistible.",
+    "prompt": "Viral TikTok video, [DURATION: 20-30 seconds], vertical 9:16: a tiny midnight library that reads YOU a bedtime story — [SCENES: a dusty book opening itself on a wooden table / glowing words floating off the page like fireflies / the armchair sliding closer to the fire on its own / a blanket floating down over a sleeping reader], [SHOT 1 — THE HOOK (first 2 seconds): a book opening by itself in the dark, one line of text: 'This library reads YOU a bedtime story'], [SHOT 2 — THE MAGIC: 3 beats — the words lift off the page and swirl around the room, the fireplace crackles louder, the blanket floats down like a feather], [SHOT 3 — THE PAYOFF: the reader asleep in the armchair, the book closing itself gently, one glowing word left floating — 'tomorrow', held for 3 seconds], [STYLE: warm amber lamplight against deep blue night, soft golden glowing text, slow drifting camera, gentle music-box lullaby, pure cozy wonder], [ON-SCREEN TEXT: 'This library reads YOU a bedtime story' + the word 'tomorrow', nothing else], end with 'Which book would read to you?', no watermark",
+    "howto": [
+      "Open on the book opening itself in the first 2 seconds — an object acting alone in the dark is the hook; a normal library is just a room.",
+      "Let the words float off the page — glowing text drifting like fireflies is the visual nobody has seen before, and unseen visuals are what get saved.",
+      "Keep the room dark and the light warm. The amber-against-blue contrast is what makes the clip glow on a phone screen at midnight.",
+      "End on the single word 'tomorrow'. One word left floating is the open loop that makes viewers follow for the next chapter.",
+      "Keep the camera slow and drifting, like a tired reader's eyes. Fast cuts kill cozy — cozy is a slow scroll-stopper."
+    ],
+    "tips": [
+      "Hook rule: the book opens itself — the viewer has to stay to find out what it wants to say.",
+      "Caption trick: ask 'Which book would read to you?' — the comments become a reading list, and reading lists are free engagement.",
+      "Series it: 'The Midnight Library #8' — one book, one bedtime story a night turns a clip into a ritual, and rituals are follow machines."
+    ],
+    "tags": ["creator-niche", "veo 3", "tiktok", "cozy", "books", "fantasy"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "vending-machine-grants-wishes-kling",
+    "title": "The Vending Machine That Grants Wishes — Kling Prompt for Viral TikTok Comedy Niches",
+    "category": "Video Prompts",
+    "tool": "Kling",
+    "difficulty": "Intermediate",
+    "desc": "A rusty vending machine in a subway station that grants wishes — but it takes your coins literally. 'I wish I was rich' gets you a mountain of pennies. Literal-wish comedy is a proven TikTok niche, and the machine gives it a fresh face.",
+    "prompt": "Viral TikTok comedy video, [DURATION: 15-30 seconds], vertical 9:16: a vending machine that grants wishes literally — [WISHES: 'I wish I was rich' — a mountain of pennies buries the wisher / 'I wish I was taller' — stilts drop from the slot / 'I wish it would rain' — a single cloud appears above one person's head], [SHOT 1 — THE HOOK (first 2 seconds): a hand dropping a coin in, the machine's screen flashing 'WISH ACCEPTED', with one line of text: 'This machine grants wishes. Literally.'], [SHOT 2 — THE WISHES: 3 rapid literal wishes — each one a tiny disaster played completely straight, the machine humming innocently], [SHOT 3 — THE PAYOFF: a kid wishes for 'a million friends' and the machine prints one million tiny paper people, held for 3 seconds], [STYLE: bright 3D animation, saturated subway colours, snappy comic timing, deadpan machine beeps, laugh-track-free — the literal joke carries itself], [ON-SCREEN TEXT: each wish as it is granted, nothing else], end with 'What would YOU wish for?', no watermark",
+    "howto": [
+      "Open on the coin drop and 'WISH ACCEPTED' in the first 2 seconds — a machine granting wishes is the absurd premise that stops the scroll.",
+      "Make every wish LITERAL — 'rich' means pennies, 'taller' means stilts. The gap between what they meant and what they got IS the joke.",
+      "Play the disasters completely straight. The machine humming innocently while a person drowns in pennies is funnier than any reaction shot.",
+      "Keep each wish to one tiny scene. Three fast beats in 20 seconds is the rhythm TikTok comedy rewards.",
+      "End on the kid's million paper friends — the one wish that is sweet instead of disastrous is the twist that makes people share it."
+    ],
+    "tips": [
+      "Hook rule: 'WISH ACCEPTED' — the viewer has to stay to see what the machine does with it.",
+      "Caption trick: ask 'What would YOU wish for?' — the comments become a wish list, and the best ones are your next three videos.",
+      "Series it: 'Wish Machine #14' — one wish a day turns a clip into a running gag, and running gags are follow machines."
+    ],
+    "tags": ["creator-niche", "kling", "tiktok", "comedy", "wishes", "viral-shorts"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "lighthouse-guides-lost-stars-home-sora",
+    "title": "The Lighthouse That Guides Lost Stars Home — Sora Prompt for Faceless YouTube Story Niches",
+    "category": "Video Prompts",
+    "tool": "Sora",
+    "difficulty": "Intermediate",
+    "desc": "A lighthouse keeper who does not guide ships — he guides lost stars back into the sky, one beam at a time. When a star falls into the sea, he fishes it out and sends it home. Gentle wonder-storytelling is a high-retention faceless YouTube niche.",
+    "prompt": "Faceless YouTube story video, [DURATION: 45-60 seconds], vertical 9:16: a lighthouse keeper who guides lost stars home — [SCENES: a star falling into the dark sea at dusk / the keeper fishing it out in a little rowboat / the star glowing in a jar on his desk / the lighthouse beam carrying it back up into the sky], [SHOT 1 — THE HOOK (first 2 seconds): a star splashing into the sea, the lighthouse beam swinging toward it, with one line of text: 'He does not guide ships. He guides stars.'], [SHOT 2 — THE STORY: the keeper's night in 3 beats — the fall, the rescue in the rowboat, the star glowing in the jar like a firefly], [SHOT 3 — THE PAYOFF: the beam lifting the star back into the sky, the constellation complete again, the keeper waving goodbye, held for 3 seconds], [STYLE: deep blue night against warm golden lamplight, soft glowing starlight, slow cinematic camera, gentle piano underneath, storybook wonder], [ON-SCREEN TEXT: 'He does not guide ships. He guides stars.' + the star's name, nothing else], end with 'Which star would you send home?', no watermark",
+    "howto": [
+      "Open on the star splashing into the sea in the first 2 seconds — a falling star you can rescue is the impossible image that stops the scroll.",
+      "Make the keeper's job feel ordinary. He fishes out a star the way a fisherman fishes out a boot — ordinary hands on an impossible thing is what makes wonder land.",
+      "Keep the star small and glowing in a jar. A tiny light in a dark room is the most shareable frame in the whole clip — it is the thumbnail.",
+      "Let the beam do the lifting. The moment the lighthouse light carries the star home is the payoff — hold it for 3 full seconds.",
+      "End on the keeper waving goodbye. A wave is a goodbye the viewer feels, and feeling is what makes them subscribe."
+    ],
+    "tips": [
+      "Hook rule: 'He does not guide ships. He guides stars.' — a job description nobody has heard is the strongest story hook.",
+      "Caption trick: ask 'Which star would you send home?' — the comments become a sky full of names, and names are free engagement.",
+      "Series it: 'The Star Keeper #5' — one lost star a week turns a story into a series, and series are follow machines."
+    ],
+    "tags": ["creator-niche", "sora", "youtube", "story", "stars", "lighthouse"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "living-watercolour-christmas-cards-runway",
+    "title": "Living Watercolour Christmas Cards — Runway Prompt for Viral Instagram Art Niches",
+    "category": "Video Prompts",
+    "tool": "Runway",
+    "difficulty": "Beginner",
+    "desc": "A watercolour Christmas card that comes alive when you open it — the painted robin flies off the paper, the snow starts falling inside the card, and the little painted house lights its windows. Living-painting loops are a proven Instagram art niche, and December is their peak season.",
+    "prompt": "Viral Instagram Reels video, [DURATION: 15-25 seconds], vertical 9:16: a watercolour Christmas card that comes alive — [SCENES: a hand opening a painted card / the painted robin fluttering off the paper / snow beginning to fall inside the card / the tiny painted house lighting its windows one by one], [SHOT 1 — THE HOOK (first 2 seconds): a hand opening a card, the painted robin blinking, with one line of text: 'This card is alive'], [SHOT 2 — THE MAGIC: 3 beats — the robin flies a loop around the card, snow falls inside the paper world, the house windows glow warm one by one], [SHOT 3 — THE PAYOFF: the card fully alive, robin perched on the painted chimney, snow falling, held for 3 seconds], [STYLE: soft watercolour texture, warm reds and golds against snowy white, gentle paper grain, slow dreamy camera, soft music-box melody, pure handmade wonder], [ON-SCREEN TEXT: 'This card is alive' + the robin's return, nothing else], end with 'Tag someone who needs a card like this', no watermark",
+    "howto": [
+      "Open on the robin blinking in the first 2 seconds — a painting that moves is the hook; a pretty card is just a picture.",
+      "Keep the watercolour texture visible. The paper grain and bleeding edges are what make it feel handmade — handmade is what Instagram art pages save and share.",
+      "Let the snow fall INSIDE the card, not over it. Snow inside the paper world is the impossible detail that makes viewers rewatch to check what they saw.",
+      "Light the house windows one by one. Windows lighting in sequence is the satisfying beat that holds viewers to the end.",
+      "Hold the fully alive card for 3 full seconds — robin on the chimney, snow falling — that is the frame people screenshot for their stories."
+    ],
+    "tips": [
+      "Hook rule: the painting blinks — the viewer has to stay to see what else in the picture is alive.",
+      "Caption trick: 'Tag someone who needs a card like this' — tags are the cheapest reach on Instagram, and December cards are made to be sent.",
+      "Series it: 'Living Cards #9' — one card a day through December is an advent calendar, and advent calendars are follow machines."
+    ],
+    "tags": ["creator-niche", "runway", "instagram", "christmas", "watercolour", "art"],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "frozen-bubbles-bloom-into-flowers-flow",
+    "title": "Frozen Bubbles Bloom Into Flowers — Google Flow Prompt for Satisfying Facebook Reels",
+    "category": "Video Prompts",
+    "tool": "Google Flow",
+    "difficulty": "Beginner",
+    "desc": "Soap bubbles blown into freezing air — and instead of popping, each one blooms into a crystal flower. Macro satisfying content is a proven Facebook Reels niche, and frozen-bubble season only lasts a few weeks a year.",
+    "prompt": "Viral Facebook Reels video, [DURATION: 15-25 seconds], vertical 9:16: soap bubbles blown into freezing winter air, blooming into crystal flowers — [SCENES: a bubble drifting through cold morning light / frost crystals spreading across its skin like a fern / the bubble freezing solid mid-air / it blooming open into a perfect ice flower], [SHOT 1 — THE HOOK (first 2 seconds): a bubble freezing mid-air, frost racing across it, with one line of text: 'Winter turns bubbles into flowers'], [SHOT 2 — THE BLOOM: 3 beats — the frost spreading like a fern, the bubble holding its shape, the ice flower opening petal by petal], [SHOT 3 — THE PAYOFF: a whole garden of frozen bubble-flowers on a frosty branch, glittering in the morning sun, held for 3 seconds], [STYLE: macro photography, crystal-clear detail, cold blue morning light against warm gold sun, slow gentle camera, soft chimes underneath, pure satisfying wonder], [ON-SCREEN TEXT: 'Winter turns bubbles into flowers' + the first bloom, nothing else], end with 'Would you try this?', no watermark",
+    "howto": [
+      "Open on the frost racing across the bubble in the first 2 seconds — frost moving visibly is the hook; a still bubble is just a bubble.",
+      "Shoot macro and tight. The frost fern spreading across the skin is the detail people rewatch — wide shots waste it.",
+      "Keep the background dark and cold so the ice flower glows. Contrast is what stops the scroll on a feed full of bright clips.",
+      "Let each bloom open slowly, petal by petal. Slow opening is the satisfying payoff — rushing it kills the ASMR.",
+      "Hold the garden of frozen flowers for 3 full seconds — a whole branch of ice flowers is the frame people screenshot and share."
+    ],
+    "tips": [
+      "Hook rule: a bubble that does not pop — the brain expects a pop, and the bloom that replaces it is the surprise that holds attention.",
+      "Caption trick: ask 'Would you try this?' — the comments become a winter experiment thread, and experiment threads are free reach.",
+      "Series it: 'Frozen Science #7' — one impossible winter experiment a week turns a clip into a series, and series are follow machines."
+    ],
+    "tags": ["creator-niche", "google flow", "facebook", "satisfying", "winter", "macro"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "vintage-christmas-potion-labels-midjourney",
+    "title": "Vintage Christmas Potion Labels — Midjourney Prompt for Instagram & Facebook Art Pages",
+    "category": "Image Prompts",
+    "tool": "Midjourney",
+    "difficulty": "Beginner",
+    "desc": "Apothecary-style potion labels for Christmas magic — 'Reindeer Flight', 'Snowfall in a Bottle', 'One Silent Night' — aged paper, gold foil, tiny hand-drawn ingredients. Vintage label packs are a proven Instagram art niche, and December is when they get saved and shared most.",
+    "prompt": "A set of 9 vintage apothecary potion labels for Christmas magic, each a small square label on aged cream paper with ornate gold foil borders and tiny hand-drawn illustrations — [LABELS: 'Reindeer Flight — one sip, nine reindeer' with a tiny flying reindeer / 'Snowfall in a Bottle — shake gently' with a snowflake in a bottle / 'One Silent Night — do not shake' with a sleeping moon / 'Candy Cane Courage' / 'Mistletoe Luck' / 'Gingerbread Warmth' / 'North Star Light' / 'First Snow' / 'Christmas Morning'], [STYLE: 1890s apothecary label art, elegant serif lettering, faded ink, gold foil accents, hand-drawn botanical details, warm cream and deep green palette, soft paper texture, vintage print imperfections], [LAYOUT: 3x3 grid of matching labels, consistent borders, each label a different tiny illustration], --ar 1:1 --v 6.1 --style raw",
+    "howto": [
+      "Ask for the 3x3 grid in one prompt — a matching set of 9 labels is the saveable asset; single labels get liked, sets get saved and shared.",
+      "Name each potion with a tiny instruction — 'shake gently', 'do not shake' — the instructions are the charm that makes people read every label.",
+      "Keep the palette warm cream and deep green with gold foil. That palette reads 'vintage Christmas' instantly at thumbnail size on a phone.",
+      "Use --style raw so Midjourney keeps the lettering legible. Stylised modes mangle small text; raw keeps the potion names readable.",
+      "Post the full grid first, then crop each label as its own post across the week — one generation becomes 10 posts, and 10 posts are a series."
+    ],
+    "tips": [
+      "Hook rule: the grid itself — 9 tiny worlds in one image is the scroll-stopper; people stop to read them all.",
+      "Caption trick: ask 'Which potion would you drink?' — the comments pick favourites, and favourites are free engagement.",
+      "Series it: 'Potion Shop #4' — one new potion label a day through December is an advent calendar, and advent calendars are follow machines."
+    ],
+    "tags": ["creator-niche", "midjourney", "instagram", "facebook", "christmas", "vintage"],
+    "trending": true,
+    "popularity": 88
+  },
+  {
+    "id": "december-niche-audit-finder-chatgpt",
+    "title": "December Niche Audit Finder — ChatGPT Prompt to Find Niches That Peak in December and Carry Into January",
+    "category": "Text Prompts",
+    "tool": "ChatGPT",
+    "difficulty": "Intermediate",
+    "desc": "December niches die on January 1st — unless you pick the ones that carry over. This ChatGPT prompt audits any niche for its December spike AND its January survival, so you start the new year with momentum instead of an empty calendar.",
+    "prompt": "Act as a creator-niche strategist for a faceless channel on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Audit the niche [YOUR NICHE] for the December-to-January transition and give me a DECEMBER AUDIT: (1) the December spike — which 3 sub-topics in this niche peak in December, and what search or trend signal proves each one, (2) the January cliff — which of those 3 sub-topics will die on January 1st, and why, (3) the carry-over winners — the 2 sub-topics that will STILL grow in January, and the angle that keeps them alive after the holidays, (4) the bridge content — 10 video ideas that start as December content and end as January content, so the audience follows you across the new year, (5) the timing plan — what to post each week from December 2 to January 15, with the exact day to switch from holiday hooks to evergreen hooks. Then give me a one-line verdict: RIDE DECEMBER, BRIDGE TO JANUARY, or SKIP — with the single strongest reason. Base everything on real seasonal behaviour, not guesses — flag anything you cannot verify.",
+    "howto": [
+      "Paste the prompt into ChatGPT with your niche and platform — December behaviour is platform-specific; a TikTok spike and a YouTube spike are different animals.",
+      "Verify the December spike yourself: check the top 10 channels in the niche and look at which of their December videos from last year still get views today.",
+      "Build the bridge content FIRST, before the December videos. If the January videos are not ready, the December audience leaves on January 1st.",
+      "Watch the switch day. The exact day you drop holiday hooks for evergreen hooks is the moment your channel either survives January or does not.",
+      "Re-run the audit in mid-December. A niche that was 'RIDE DECEMBER' on December 2 can become 'BRIDGE TO JANUARY' by December 15 — seasons move fast."
+    ],
+    "tips": [
+      "The carry-over winners are the whole game. A niche with no January survivors is a December rental, not a channel.",
+      "Bridge content beats December content. A video that works in both months earns twice — once at the spike, once in the quiet.",
+      "Pair it with a small test: post 3 bridge videos in the last week of December. If they hold views into January, the niche survives."
+    ],
+    "tags": ["creator-niche", "chatgpt", "niche-discovery", "youtube", "tiktok", "december", "strategy"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "viral-sound-visual-pairing-finder-gemini",
+    "title": "Viral Sound & Visual Pairing Finder — Gemini Prompt to Match Trending Sounds With Your Niche",
+    "category": "Text Prompts",
+    "tool": "Gemini",
+    "difficulty": "Intermediate",
+    "desc": "A trending sound is useless if it does not fit your niche — and the right sound can double a video's reach. This Gemini prompt pairs this week's trending sounds with visuals from YOUR niche, so every clip rides the trend without looking like everyone else's.",
+    "prompt": "Act as a short-form trend analyst for a faceless creator in the niche [YOUR NICHE] on [PLATFORM: TikTok / Instagram Reels / YouTube Shorts / Facebook Reels]. Analyse this week's trending sounds and give me a SOUND PAIRING PLAN: (1) the top 5 trending sounds on my platform right now, with what each one is actually used for, (2) the fit score for each sound in MY niche — 1 to 10 — and the one reason it fits or fails, (3) the visual pairing for the top 3 sounds — the exact 3-second visual that makes each sound land in my niche, (4) the twist — how to use each sound differently from the 1,000 creators already using it, so my video stands out, (5) the expiry warning — which of these sounds will be dead in 7 days, and which one has 3 weeks left. Then give me a one-line verdict for each sound: USE NOW, USE WITH A TWIST, or SKIP — with the single strongest reason. Base everything on real platform behaviour, not guesses — flag anything you cannot verify.",
+    "howto": [
+      "Paste the prompt into Gemini with your niche and platform — trending sounds are platform-specific; a TikTok sound and a Reels sound are different trends.",
+      "Verify the top 3 sounds yourself: open the sound page and watch the top 10 videos using it — if they all look the same, the twist matters more than the sound.",
+      "Shoot the visual FIRST, then fit the sound. A great visual with an okay sound beats a great sound pasted over a boring visual every time.",
+      "Respect the expiry warning. A sound with 7 days left needs to be posted this week — a sound with 3 weeks left can wait for your best idea.",
+      "Re-run the pairing every Monday. Sounds turn over weekly, and the creator who checks on Monday rides the trend before the crowd arrives on Friday."
+    ],
+    "tips": [
+      "The twist is the whole game. Using a trending sound the same way as everyone else is invisible — the twist is what makes the algorithm pick YOUR video.",
+      "Fit score beats popularity. A sound with 10 million uses and a fit score of 3 will hurt your niche more than a sound with 100k uses and a fit score of 9.",
+      "Pair it with a small test: post the same visual with two different sounds. The winner tells you which sound your audience actually responds to."
+    ],
+    "tags": ["creator-niche", "gemini", "tiktok", "instagram", "youtube", "trending-sounds", "viral-content"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "2027-niche-portfolio-planner-claude",
+    "title": "2027 Niche Portfolio Planner — Claude Prompt to Build a 3-Niche Channel Empire for the New Year",
+    "category": "Text Prompts",
+    "tool": "Claude",
+    "difficulty": "Advanced",
+    "desc": "One niche is a channel. Three niches that feed each other is an empire. This Claude prompt plans your 2027 portfolio — a main niche, a seasonal niche, and an experimental niche — so one channel's slow month is another's peak.",
+    "prompt": "Act as a creator-business strategist for a faceless creator planning 2027 on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Build me a 3-NICHE PORTFOLIO for 2027: (1) the anchor niche — my main niche [YOUR MAIN NICHE], its 2027 outlook, and the 12-month content rhythm that keeps it growing, (2) the seasonal niche — a second niche that peaks when my anchor is quiet, with its peak months and the 20 videos that fill them, (3) the experimental niche — a third niche to test for 90 days, with the 10 test videos and the exact numbers that decide 'keep it' or 'kill it', (4) the crossover plan — 6 videos where the niches feed each other, so one audience discovers the next, (5) the risk map — the 3 things that could kill each niche in 2027, and the early warning sign for each. Then give me a one-line verdict for the portfolio: BALANCED, TOP-HEAVY, or TOO RISKY — with the single strongest reason. Base everything on real platform behaviour, not guesses — flag anything you cannot verify.",
+    "howto": [
+      "Paste the prompt into Claude with your main niche and platform — portfolio timing is platform-specific; a YouTube seasonal niche and a TikTok seasonal niche peak in different months.",
+      "Pick the seasonal niche by the calendar, not by passion. The seasonal niche exists to cover your anchor's quiet months — check when your anchor's views dip, then find a niche that peaks exactly there.",
+      "Run the 90-day experiment with real numbers. The test videos are the decision — if they do not hit the numbers Claude set, kill the niche and test another one.",
+      "Build the crossover videos early. A crossover in March is worth more than a crossover in December — it gives the audience 9 months to migrate.",
+      "Re-run the portfolio check every quarter. A portfolio that was BALANCED in January can be TOP-HEAVY by April — niches move, and the plan must move with them."
+    ],
+    "tips": [
+      "The seasonal niche is the most valuable part. Creators with one niche have dead months; creators with a portfolio have no dead months.",
+      "The risk map is the insurance. Knowing the early warning sign for each niche means you pivot before the decline, not after it.",
+      "Pair it with a small test: post 5 crossover videos before committing to the full portfolio. If the audiences cross over, the empire works."
+    ],
+    "tags": ["creator-niche", "claude", "niche-discovery", "youtube", "tiktok", "2027", "strategy"],
+    "trending": true,
+    "popularity": 93
+  }
 ];
 
 if (typeof module !== "undefined") {
