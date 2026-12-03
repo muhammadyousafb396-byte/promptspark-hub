@@ -21400,6 +21400,246 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 89
+  },
+{
+    "id": "city-folds-into-pocket-map-veo3",
+    "title": "The City That Folds Into a Pocket Map at Midnight — Veo 3 Prompt for Viral YouTube Shorts",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Intermediate",
+    "desc": "At midnight a whole city folds itself up like a paper map — streets crease, buildings flatten, and one small girl tucks it into her pocket. Impossible-city transformations are the most rewatched clips on YouTube Shorts, and this one turns a skyline into a keepsake.",
+    "prompt": "Viral YouTube Short, [DURATION: 25-35 seconds], vertical 9:16: a city that folds itself into a pocket map at midnight — [SCENES: a sleeping city under a full moon / the streets creasing like paper along their lines / whole buildings flattening neatly into the map / a small girl in a red coat tucking the folded city into her pocket and walking home], [SHOT 1 — THE HOOK (first 2 seconds): a whole street folding upward like paper, with one line of text: 'At midnight, the city folds itself up'], [SHOT 2 — THE FOLD: 3 beats — the roads creasing along their lines, the buildings flattening one by one, the streetlights folding down like paper lamps], [SHOT 3 — THE PAYOFF: the girl holding the folded city in her palm, unfolding one corner to peek at a tiny lit window, held for 3 seconds], [STYLE: cinematic realism, deep blue night against warm golden windows, crisp paper-fold detail, slow majestic camera, soft piano underneath, pure impossible wonder], [ON-SCREEN TEXT: 'At midnight, the city folds itself up' + the tiny lit window, nothing else], end with 'Which city would YOU fold up and keep?', no watermark",
+    "howto": [
+      "Open on the street folding upward in the first 2 seconds — a road creasing like paper is the impossible image that stops the scroll.",
+      "Fold the city in stages, not all at once. Streets first, then buildings, then lights — a slow fold is the satisfying beat viewers rewatch.",
+      "Keep the windows lit while the buildings flatten. Tiny lit windows on flat paper are the detail that makes the clip feel magical instead of mechanical.",
+      "Put the folded city in a small hand. Scale is the joke and the wonder — a whole city in one palm is the screenshot people send to their group chats.",
+      "Hold the girl peeking at one lit window for 3 full seconds — the tiny window is the emotional beat that makes viewers share it."
+    ],
+    "tips": [
+      "Hook rule: the fold itself — the viewer has to stay to see how small the city gets.",
+      "Caption trick: ask 'Which city would YOU fold up and keep?' — the comments become a world tour of hometowns, and hometowns are free reach.",
+      "Series it: 'Folded Cities #5' — one city a week turns a clip into a collection, and collections are follow machines."
+    ],
+    "tags": ["creator-niche", "veo 3", "youtube", "city", "fantasy", "viral-shorts"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "moon-came-down-for-tea-veo3",
+    "title": "The Night the Moon Came Down for Tea — Veo 3 Prompt for Cozy TikTok Niches",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "One cold December night the moon gets lonely, shrinks itself down, and comes to a little cottage for tea — the kettle glows, the teacups float, and the whole night smells of honey. Gentle moon stories are a proven cozy TikTok niche, and winter nights make them irresistible.",
+    "prompt": "Viral TikTok video, [DURATION: 20-30 seconds], vertical 9:16: the moon comes down for tea at a little cottage — [SCENES: the full moon shrinking itself small over a snowy rooftop / the moon in a tiny glowing teacup, steaming / a kettle pouring golden tea that lights up the room / the moon floating back up into the sky, leaving a warm glow behind], [SHOT 1 — THE HOOK (first 2 seconds): the moon shrinking over a cottage roof, with one line of text: 'The moon was lonely. So it came down for tea.'], [SHOT 2 — THE VISIT: 3 beats — the moon settling into a teacup, the kettle pouring golden tea, the cottage windows glowing like lanterns], [SHOT 3 — THE PAYOFF: the moon floating back up, the cottage still glowing warm, the teacup left steaming on the windowsill, held for 3 seconds], [STYLE: warm honey-gold lamplight against deep blue winter night, soft glowing moonlight, slow drifting camera, gentle music-box melody, pure cozy wonder], [ON-SCREEN TEXT: 'The moon was lonely. So it came down for tea.' + the steaming teacup, nothing else], end with 'Who would YOU invite for tea?', no watermark",
+    "howto": [
+      "Open on the moon shrinking in the first 2 seconds — a moon getting small is the impossible image that stops the scroll.",
+      "Keep the moon tiny and glowing in the teacup. A small light in a dark room is the most shareable frame in the whole clip — it is the thumbnail.",
+      "Let the tea glow golden as it pours. Golden tea lighting up the room is the visual nobody has seen before, and unseen visuals are what get saved.",
+      "Keep the room dark and the light warm. The honey-against-blue contrast is what makes the clip glow on a phone screen at midnight.",
+      "Hold the steaming teacup on the windowsill for 3 full seconds — the empty cup still warm is the bittersweet beat that makes viewers follow for the next visit."
+    ],
+    "tips": [
+      "Hook rule: the moon comes down — the viewer has to stay to see what a moon does at a tea table.",
+      "Caption trick: ask 'Who would YOU invite for tea?' — the comments become a guest list of impossible visitors, and guest lists are free engagement.",
+      "Series it: 'Visitors for Tea #7' — the moon, a star, a snow cloud — one guest a week turns a clip into a ritual, and rituals are follow machines."
+    ],
+    "tags": ["creator-niche", "veo 3", "tiktok", "cozy", "moon", "fantasy"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "grumpy-mailbox-love-letters-kling",
+    "title": "The Grumpy Mailbox That Turns Junk Mail Into Love Letters — Kling Prompt for Viral TikTok Comedy Niches",
+    "category": "Video Prompts",
+    "tool": "Kling",
+    "difficulty": "Intermediate",
+    "desc": "A grumpy old mailbox on a quiet street that is sick of junk mail — so it eats the flyers and bills and spits out handwritten love letters instead. Grumpy-object comedy is a proven TikTok niche, and a mailbox with opinions gives it a fresh face.",
+    "prompt": "Viral TikTok comedy video, [DURATION: 15-30 seconds], vertical 9:16: a grumpy mailbox that turns junk mail into love letters — [MAIL: a pizza flyer becomes a love letter to the pizza guy / a tax bill becomes a love letter to the postman / a credit card offer becomes a love letter to the cat next door], [SHOT 1 — THE HOOK (first 2 seconds): a hand stuffing junk mail into a rusty mailbox, the mailbox grumbling, with one line of text: 'This mailbox is sick of junk mail'], [SHOT 2 — THE TRANSFORMATION: 3 rapid letters — each piece of junk mail goes in grey and comes out pink, sealed with a wax heart, the mailbox sighing dramatically], [SHOT 3 — THE PAYOFF: the whole street reading love letters on their doorsteps, the mailbox finally smiling, held for 3 seconds], [STYLE: bright 3D animation, saturated street colours, snappy comic timing, deadpan mailbox grumbles, laugh-track-free — the transformation carries the joke], [ON-SCREEN TEXT: each letter as it is transformed, nothing else], end with 'What would YOUR mailbox turn into a love letter?', no watermark",
+    "howto": [
+      "Open on the grumbling mailbox in the first 2 seconds — a mailbox with an opinion is the absurd premise that stops the scroll.",
+      "Make every transformation instant and visual — grey junk in, pink letter out. The colour change IS the joke; a slow change wastes it.",
+      "Give the mailbox a personality in one sound: a sigh, a grumble, a happy hum. One sound is enough — the mailbox's mood is the running gag.",
+      "Keep each letter to one tiny scene. Three fast transformations in 20 seconds is the rhythm TikTok comedy rewards.",
+      "End on the whole street reading love letters — the one beat where the grumpy mailbox made everyone happy is the twist that makes people share it."
+    ],
+    "tips": [
+      "Hook rule: 'This mailbox is sick of junk mail' — the viewer has to stay to see what it does about it.",
+      "Caption trick: ask 'What would YOUR mailbox turn into a love letter?' — the comments become a junk-mail confessional, and confessionals are free engagement.",
+      "Series it: 'Grumpy Mailbox #11' — one letter a day turns a clip into a running gag, and running gags are follow machines."
+    ],
+    "tags": ["creator-niche", "kling", "tiktok", "comedy", "mailbox", "viral-shorts"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "last-candle-maker-sora",
+    "title": "The Last Candle Maker in a City That Forgot the Dark — Sora Prompt for Faceless YouTube Story Niches",
+    "category": "Video Prompts",
+    "tool": "Sora",
+    "difficulty": "Intermediate",
+    "desc": "A city so bright with neon that nobody remembers darkness — except one old candle maker in a tiny shop, who still makes candles for the people who miss the night. Quiet craft stories are a high-retention faceless YouTube niche, and this one ends with the whole city remembering the stars.",
+    "prompt": "Faceless YouTube story video, [DURATION: 45-60 seconds], vertical 9:16: the last candle maker in a city that forgot the dark — [SCENES: a neon city that never sleeps, all glare and no shadow / a tiny candle shop in an alley, the old maker dipping wicks by hand / a child buying one candle and carrying it home like treasure / the whole city turning its lights off for one minute to see the stars], [SHOT 1 — THE HOOK (first 2 seconds): a neon city at night with no stars at all, then one tiny candle flame in a dark alley, with one line of text: 'This city forgot the dark'], [SHOT 2 — THE STORY: the maker's day in 3 beats — the dipping of the wicks, the child's candle carried home, the first window going dark on purpose], [SHOT 3 — THE PAYOFF: the whole city dark for one minute, the stars coming back over the rooftops, the candle maker smiling in his doorway, held for 3 seconds], [STYLE: harsh neon glare against warm candlelight, deep blue night, slow cinematic camera, gentle piano underneath, storybook wonder], [ON-SCREEN TEXT: 'This city forgot the dark' + the first star, nothing else], end with 'When did you last see the stars?', no watermark",
+    "howto": [
+      "Open on the neon city with no stars in the first 2 seconds — a night sky with no stars is the impossible image that stops the scroll.",
+      "Make the candle shop feel like a different world. Warm candlelight against cold neon is the contrast that carries the whole story.",
+      "Let the child's candle be the turning point. One small flame carried home like treasure is the beat that makes the city remember.",
+      "Keep the maker's hands in frame. Hands dipping wicks is the craft detail that makes the story feel real — craft is what faceless story channels are built on.",
+      "Hold the city dark under the stars for 3 full seconds — the stars coming back is the payoff the viewer waited a minute for."
+    ],
+    "tips": [
+      "Hook rule: 'This city forgot the dark' — a city forgetting something everyone knows is the strongest story hook.",
+      "Caption trick: ask 'When did you last see the stars?' — the comments become a sky full of memories, and memories are free engagement.",
+      "Series it: 'The Last Maker #4' — the last candle maker, the last letter writer, the last map maker — one craft a month turns a story into a series, and series are follow machines."
+    ],
+    "tags": ["creator-niche", "sora", "youtube", "story", "candles", "city"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "quilt-remembers-whole-town-runway",
+    "title": "The Quilt That Remembers a Whole Town — Runway Prompt for Viral Instagram Art Niches",
+    "category": "Video Prompts",
+    "tool": "Runway",
+    "difficulty": "Beginner",
+    "desc": "A patchwork quilt sewn from a whole town's clothes — every square is a memory, and when the wind lifts it, the memories play out on the fabric: the wedding dress square dances, the baby blanket square rocks, the work shirt square waves goodbye. Living-textile loops are a proven Instagram art niche.",
+    "prompt": "Viral Instagram Reels video, [DURATION: 15-25 seconds], vertical 9:16: a patchwork quilt that remembers a whole town — [SQUARES: a wedding dress square where two figures dance / a baby blanket square rocking gently / a work shirt square waving goodbye at a train station / a school uniform square running through a field], [SHOT 1 — THE HOOK (first 2 seconds): a quilt hanging on a washing line, one square starting to move, with one line of text: 'Every square is a memory'], [SHOT 2 — THE MEMORIES: 3 beats — the wedding square dancing, the baby square rocking, the work shirt square waving at a train], [SHOT 3 — THE PAYOFF: the whole quilt alive at once, every square playing its memory, the wind holding it like a screen, held for 3 seconds], [STYLE: warm handmade textile texture, soft morning light, gentle fabric movement, slow dreamy camera, soft acoustic guitar, pure handmade wonder], [ON-SCREEN TEXT: 'Every square is a memory' + the wedding dance, nothing else], end with 'Which square would be YOUR memory?', no watermark",
+    "howto": [
+      "Open on the one square moving in the first 2 seconds — a piece of fabric that moves on its own is the hook; a pretty quilt is just a blanket.",
+      "Keep the textile texture visible. The stitching and frayed edges are what make it feel handmade — handmade is what Instagram art pages save and share.",
+      "Let each memory play inside its own square. A tiny scene inside a square of fabric is the impossible detail that makes viewers rewatch to check what they saw.",
+      "Light it with soft morning light. Warm light on old fabric is the palette that reads 'memory' instantly at thumbnail size on a phone.",
+      "Hold the whole quilt alive for 3 full seconds — every square playing its memory at once is the frame people screenshot for their stories."
+    ],
+    "tips": [
+      "Hook rule: the moving square — the viewer has to stay to see which memories the quilt is hiding.",
+      "Caption trick: ask 'Which square would be YOUR memory?' — the comments become a patchwork of lives, and lives are free engagement.",
+      "Series it: 'The Memory Quilt #6' — one square, one memory a week turns a clip into a serial, and serials are follow machines."
+    ],
+    "tags": ["creator-niche", "runway", "instagram", "quilt", "memories", "art"],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "autumn-leaves-fall-upward-flow",
+    "title": "Autumn Leaves Fall Upward Into the Sky — Google Flow Prompt for Satisfying Reels",
+    "category": "Video Prompts",
+    "tool": "Google Flow",
+    "difficulty": "Beginner",
+    "desc": "A quiet park in late autumn — and then the fallen leaves start rising, drifting UP into the sky like a flock of orange birds, until the bare trees are full again. Reversed-gravity satisfying content is a proven Facebook Reels niche, and leaves flying upward is the most shareable version of it.",
+    "prompt": "Viral Facebook Reels video, [DURATION: 15-25 seconds], vertical 9:16: autumn leaves falling upward into the sky — [SCENES: a carpet of orange and red leaves on a park path / the first leaf lifting off the ground / hundreds of leaves rising together like a flock of birds / the bare trees full of leaves again, glowing in the evening sun], [SHOT 1 — THE HOOK (first 2 seconds): a single leaf lifting off the ground and drifting UP, with one line of text: 'The leaves are falling. Up.'], [SHOT 2 — THE RISE: 3 beats — a few leaves rising, then a hundred, then the whole carpet of leaves lifting like a flock], [SHOT 3 — THE PAYOFF: the bare trees full of leaves again, the park glowing orange in the evening sun, held for 3 seconds], [STYLE: macro and wide mix, crisp leaf detail, warm orange and red against deep blue evening sky, slow graceful camera, soft strings underneath, pure satisfying wonder], [ON-SCREEN TEXT: 'The leaves are falling. Up.' + the flock of leaves, nothing else], end with 'What would you send back up into the sky?', no watermark",
+    "howto": [
+      "Open on the single leaf rising in the first 2 seconds — a leaf going the wrong way is the hook; a pile of leaves is just autumn.",
+      "Build the rise in stages. One leaf, then a few, then the whole carpet — a slow build is the satisfying beat viewers rewatch.",
+      "Keep the leaves sharp and the sky deep blue. Warm orange against blue is the contrast that stops the scroll on a feed full of grey autumn clips.",
+      "Let the flock move like birds, not like confetti. Leaves drifting in a flock is the impossible detail that makes people watch twice.",
+      "Hold the trees full of leaves again for 3 full seconds — the park restored is the frame people screenshot and share."
+    ],
+    "tips": [
+      "Hook rule: gravity going wrong — the brain expects leaves to fall, and the rise that replaces it is the surprise that holds attention.",
+      "Caption trick: ask 'What would you send back up into the sky?' — the comments become a wish list of lost things, and wish lists are free reach.",
+      "Series it: 'Gravity Reversed #8' — leaves up, rain up, snow up — one reversed force a week turns a clip into a series, and series are follow machines."
+    ],
+    "tags": ["creator-niche", "google flow", "facebook", "satisfying", "autumn", "leaves"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "art-deco-mermaid-lagoon-midjourney",
+    "title": "Art Deco Mermaid Lagoon Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+    "category": "Image Prompts",
+    "tool": "Midjourney",
+    "difficulty": "Beginner",
+    "desc": "Mermaids drawn like 1920s travel posters — gold geometric waves, teal lagoon water, a mermaid combing her hair on a rock under a huge deco sun. Art Deco illustration packs are a proven Instagram art niche, and mermaids give them a fresh, saveable face.",
+    "prompt": "A set of 9 Art Deco mermaid lagoon illustrations, each a 1920s travel-poster style scene with bold gold geometric waves, deep teal lagoon water and a huge rising sun — [SCENES: a mermaid combing her long hair on a rock / three mermaids diving through a golden arch of water / a mermaid queen on a shell throne / a mermaid reading under a palm of coral / a school of golden fish circling a mermaid / a mermaid with a lantern in a deep blue cave / two mermaids dancing in a whirlpool / a mermaid asleep on a floating lily / a mermaid waving from a wave that curls like a fan], [STYLE: 1920s Art Deco poster art, bold geometric shapes, gold foil lines, flat colour blocks, elegant elongated figures, teal and gold palette with coral accents, crisp clean edges, vintage print texture], [LAYOUT: 3x3 grid of matching posters, consistent sun motif, each poster a different lagoon scene], --ar 1:1 --v 6.1 --style raw",
+    "howto": [
+      "Ask for the 3x3 grid in one prompt — a matching set of 9 posters is the saveable asset; single posters get liked, sets get saved and shared.",
+      "Keep the sun motif in every poster. One repeated element — the huge deco sun — is what makes 9 different scenes feel like one collection.",
+      "Keep the palette teal and gold with coral accents. That palette reads 'Art Deco lagoon' instantly at thumbnail size on a phone.",
+      "Use --style raw so Midjourney keeps the geometric lines crisp. Stylised modes soften the deco edges; raw keeps the poster sharp.",
+      "Post the full grid first, then crop each poster as its own post across the week — one generation becomes 10 posts, and 10 posts are a series."
+    ],
+    "tips": [
+      "Hook rule: the grid itself — 9 golden lagoons in one image is the scroll-stopper; people stop to see them all.",
+      "Caption trick: ask 'Which mermaid would you be?' — the comments pick favourites, and favourites are free engagement.",
+      "Series it: 'Deco Lagoon #3' — one new lagoon poster a week turns a pack into a collection, and collections are follow machines."
+    ],
+    "tags": ["creator-niche", "midjourney", "instagram", "facebook", "mermaid", "art-deco"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "weird-local-festival-niche-finder-chatgpt",
+    "title": "Weird Local Festival Niche Finder — ChatGPT Prompt to Turn Small-Town Festivals Into Viral Channels",
+    "category": "Text Prompts",
+    "tool": "ChatGPT",
+    "difficulty": "Intermediate",
+    "desc": "Every small town has a festival nobody outside it has heard of — a cheese-rolling race, a frog-jumping contest, a night of burning effigies. This ChatGPT prompt finds the weird local festivals near you and turns them into a faceless channel nobody else can copy, because nobody else lives there.",
+    "prompt": "Act as a creator-niche strategist for a faceless channel on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Find me the WEIRD LOCAL FESTIVALS in [YOUR TOWN / REGION / COUNTRY] and turn them into a channel: (1) the festival hunt — 10 weird local festivals within reach of me, with what actually happens at each one and why a stranger would watch it, (2) the viral angle — for the top 3 festivals, the one 30-second hook that would stop a stranger mid-scroll, (3) the access plan — how a faceless creator films each festival without being there in person, or with one day of filming a year, (4) the year-round calendar — 30 video ideas that stretch one festival into 12 months of content, so the channel never goes quiet between festivals, (5) the moat — why nobody else can copy this channel, and the 3 things to film first before anyone else discovers the festival. Then give me a one-line verdict: HIDDEN GEM, FUN WEEKEND, or SKIP — with the single strongest reason. Base everything on real festivals, not invented ones — flag anything you cannot verify.",
+    "howto": [
+      "Paste the prompt into ChatGPT with your town or region — weird festivals are local; a global list is a travel show, a local list is a channel.",
+      "Verify the top 3 festivals yourself: check the festival's own page or a local news story and confirm the date, the place, and the weird bit.",
+      "Film the festival once, use it all year. One day of filming a cheese-rolling race is 30 videos — the race, the training, the history, the losers, the cheese.",
+      "Lead with the weirdest 5 seconds of the festival. A frog jumping contest is the hook; the history of the town is the second video, not the first.",
+      "Re-run the hunt when you travel. Every new town is a new festival, and a channel that hunts festivals never runs out of niches."
+    ],
+    "tips": [
+      "The moat is the whole game. A festival only you can reach is a niche nobody can steal — location is the strongest moat a faceless channel can have.",
+      "One festival beats ten festivals. A channel built on one weird festival grows deeper every year; a channel that chases every festival grows nowhere.",
+      "Pair it with a small test: post 3 festival videos in one week. If strangers watch a festival they have never heard of, the niche works."
+    ],
+    "tags": ["creator-niche", "chatgpt", "niche-discovery", "youtube", "tiktok", "festival", "local"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "dying-trend-eulogy-gemini",
+    "title": "Dying Trend Eulogy — Gemini Prompt to Spot Fading Niches Before They Kill Your Channel",
+    "category": "Text Prompts",
+    "tool": "Gemini",
+    "difficulty": "Intermediate",
+    "desc": "Every viral niche dies — the creators who leave early keep their audience, the ones who stay become a eulogy. This Gemini prompt reads the death signs in your niche and tells you whether to ride it out, pivot, or bury it and move on.",
+    "prompt": "Act as a short-form trend analyst for a faceless creator in the niche [YOUR NICHE] on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Write a DYING TREND EULOGY for my niche — a honest check on whether it is still alive: (1) the vital signs — the 5 numbers that prove a niche is alive or dying (search volume, top-channel views, new-channel growth, comment energy, copycat count) and my niche's score on each, (2) the death signs — the 3 warning signs that this niche is fading, with the exact signal to watch for each one, (3) the copycat test — how many new channels entered my niche in the last 90 days, and what that number means, (4) the exit plan — if the niche is dying, the 3 closest niches to pivot into, and the 5 bridge videos that carry my audience across, (5) the revival chance — one angle nobody has tried yet that could revive this niche, and the test video that proves it in one week. Then give me a one-line verdict: ALIVE AND GROWING, FADING — PIVOT SOON, or DEAD — MOVE ON — with the single strongest reason. Base everything on real platform behaviour, not guesses — flag anything you cannot verify.",
+    "howto": [
+      "Paste the prompt into Gemini with your niche and platform — death signs are platform-specific; a dying TikTok niche and a dying YouTube niche fade differently.",
+      "Verify the vital signs yourself: open the top 5 channels in the niche and compare their last 10 videos against their videos from 6 months ago.",
+      "Count the copycats, not the views. Views lag by months; new channels entering the niche is the earliest death sign there is.",
+      "Build the bridge videos before you need them. A pivot planned in advance keeps the audience; a pivot in a panic loses them.",
+      "Re-run the eulogy every month. A niche that was ALIVE in November can be FADING by December — trends die faster than channels do."
+    ],
+    "tips": [
+      "The copycat count is the whole game. Ten new channels in 90 days means the niche is crowded; fifty means it is a graveyard.",
+      "A revival angle beats a pivot. One untried angle can save a dying niche — test the revival video before you abandon a year of work.",
+      "Pair it with a small test: post the revival video this week. If it beats your last 10 videos, the niche lives; if it flops, start the bridge."
+    ],
+    "tags": ["creator-niche", "gemini", "niche-discovery", "youtube", "tiktok", "trends", "strategy"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "niche-lore-bible-claude",
+    "title": "The Niche Lore Bible — Claude Prompt to Give Your Faceless Channel a Mythology Viewers Follow",
+    "category": "Text Prompts",
+    "tool": "Claude",
+    "difficulty": "Advanced",
+    "desc": "Channels with lore keep viewers for years — a tiny world with its own rules, characters and mysteries that fans follow like a TV show. This Claude prompt builds a complete mythology for your faceless niche, so viewers come back for the story, not just the video.",
+    "prompt": "Act as a creator-worldbuilding strategist for a faceless channel in the niche [YOUR NICHE] on [PLATFORM: YouTube / TikTok / Facebook / Instagram]. Build me a NICHE LORE BIBLE — a mythology my viewers will follow: (1) the world — the one-sentence world my channel lives in, and the 3 rules of that world that never break, (2) the characters — 5 recurring characters or figures in my niche's world, with one quirk each that viewers will recognise in 2 seconds, (3) the mysteries — 7 open questions in my world that I never answer, one per month, so viewers keep coming back to solve them, (4) the rituals — 3 weekly rituals in my world (a recurring segment, a catchphrase, a visual) that make viewers feel like insiders, (5) the timeline — a 12-month story arc for my channel, with the 4 big events that change the world and the videos that carry them. Then give me a one-line verdict for the lore: RICH ENOUGH TO FOLLOW, NEEDS MORE MYSTERY, or TOO THIN — with the single strongest reason. Base everything on my niche's real content, not invented genres — flag anything that does not fit.",
+    "howto": [
+      "Paste the prompt into Claude with your niche and platform — lore is niche-specific; a lore bible for a cozy channel and a lore bible for a horror channel are different worlds.",
+      "Start with the 3 rules. Rules are what make a world feel real — if the moon can come down for tea, it must always come down on the same night.",
+      "Introduce one character at a time. Five characters in one video is noise; one character a month is a cast viewers learn to love.",
+      "Never answer the mysteries. An answered mystery is a closed door — an open mystery is a reason to watch next week.",
+      "Re-run the lore bible every quarter. A world that never changes gets boring — the 4 big events are what keep the story moving."
+    ],
+    "tips": [
+      "The mysteries are the whole game. A channel with 7 open questions has 7 reasons for a viewer to come back — a channel with none has zero.",
+      "Rituals beat production value. A catchphrase viewers wait for is worth more than a 4K camera — insiders stay, tourists leave.",
+      "Pair it with a small test: introduce one character in your next video. If the comments ask about the character, the lore works."
+    ],
+    "tags": ["creator-niche", "claude", "niche-discovery", "youtube", "tiktok", "lore", "strategy"],
+    "trending": true,
+    "popularity": 93
   }
 ];
 
