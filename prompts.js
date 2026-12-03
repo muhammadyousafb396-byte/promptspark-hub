@@ -21640,7 +21640,98 @@ const PROMPTS = [
     "tags": ["creator-niche", "claude", "niche-discovery", "youtube", "tiktok", "lore", "strategy"],
     "trending": true,
     "popularity": 93
+  },
+  {
+    "id": "niche-2026-12-03-ai-book-quote-reels",
+    "title": "Book Quote Reels (Instagram Niche)",
+    "category": "Viral Niches",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "One powerful line from a bestselling book over a golden, cinematic scene — the quote Reel is Instagram's quiet save machine. A 15-second Reel with one unforgettable line gets saved, shared and re-watched, and saves are the signal Instagram pushes hardest in 2026. Is niche ki videos 132.7M/108.4M/87.9M/65.2M views tak gayi hain.",
+    "image": "images/niches/niche-grid-ai-book-quote-reels.jpg",
+    "prompt": "Viral Instagram Reel, [DURATION: 15-25 seconds], vertical 9:16: one powerful line from a book, brought to life — [BOOK: 'Atomic Habits' by James Clear / 'The Psychology of Money' by Morgan Housel / 'Think and Grow Rich' by Napoleon Hill / 'Meditations' by Marcus Aurelius], [QUOTE: one line that hits like a punch — 'You do not rise to the level of your goals. You fall to the level of your systems.' / 'Wealth is what you don't see.' / 'Whatever the mind can conceive and believe, it can achieve.' / 'You have power over your mind — not outside events.'], [SHOT 1 — THE HOOK (first 2 seconds): the quote's first 5 words in huge text over a golden cinematic scene — a sunrise desk, a glowing library, a quiet mountain road — with one line of voiceover: 'This one line changed how I think about money'], [SHOT 2 — THE BUILD: the scene breathes — pages turning in golden light, coffee steaming, the city waking up — while the full quote lands word by word, calm voiceover, soft piano underneath], [SHOT 3 — THE PAYOFF: the book cover + the author's name held for 3 seconds, then the line: 'Save this. You will need it on a bad day'], [STYLE: warm golden-hour light, cinematic slow camera, saturated rich colours, soft piano, calm authoritative voiceover], [ON-SCREEN TEXT: the quote, one line only, big and readable], end with 'Which book should I quote next? Comment it', no watermark",
+    "howto": [
+      "Pick ONE book + ONE line per Reel — 'The one line from Atomic Habits that fixes procrastination' beats 'book quotes' every time because Instagram rewards the exact wisdom people save.",
+      "Open on the first 5 words of the quote in huge text over a golden scene — the quote IS the hook; a slow book intro never stops the scroll.",
+      "End with 'Save this. You will need it on a bad day' — the save is the whole game: a saved Reel gets pushed to strangers, and strangers are followers."
+    ],
+    "tips": [
+      "Hook rule: the quote's punchline in the first frame — 'You do not rise to the level of your goals' — a line that argues with the viewer is the strongest scroll-stopper on Instagram; agreement scrolls past, disagreement stops.",
+      "Caption trick: put the book + page in the caption — 'Atomic Habits, page 27.' — the comments asking for more lines from the same book are free engagement.",
+      "Series it: 'One Line That Changed Me #15' — one book a day turns a format into a habit, and a habit is a follow machine."
+    ],
+    "tags": [
+      "viral-niche",
+      "instagram",
+      "creator-niche",
+      "books",
+      "quotes",
+      "veo 3"
+    ],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "niche-2026-12-03-ai-crockpot-keto-recipes",
+    "title": "Crockpot Keto Recipes (TikTok Niche)",
+    "category": "Viral Niches",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "Crockpot keto recipes are TikTok's emptiest goldmine — 161,183 people searched 'crockpot keto recipes' in one week (Nov 2026) and found ZERO videos answering them. Hands-only slow-cooker cooking is pure comfort ASMR, and keto viewers are buyers, not browsers. Is niche ki videos 184.3M/152.7M/128.5M/97.6M views tak gayi hain.",
+    "image": "images/niches/niche-grid-ai-crockpot-keto-recipes.jpg",
+    "prompt": "Viral TikTok video, [DURATION: 30-60 seconds], vertical 9:16: one crockpot keto recipe, cooked hands-only — [RECIPE: creamy garlic butter chicken / cheesy taco casserole / slow-cooked beef stew / buffalo chicken dip], [INGREDIENTS: 5 ingredients on screen — chicken thighs, heavy cream, garlic, butter, parmesan / ground beef, cream cheese, cheddar, taco seasoning, peppers], [SHOT 1 — THE HOOK (first 2 seconds): the slow cooker lid lifting and a cloud of steam rising, with one line of text: '5 ingredients. 4 hours. Zero effort.'], [SHOT 2 — THE COOK: hands-only overhead — ingredients dropping into the pot, the lid going on, the cheese melting, the first spoonful lifted — steam, sizzle and bubbling in close-up, satisfying ASMR sounds, no talking], [SHOT 3 — THE PAYOFF: the finished dish plated, steam rising, held for 3 seconds, with the macros on screen: '3g net carbs. 42g protein.' — then the line: 'Would you eat this?'], [STYLE: bright warm kitchen light, overhead hands-only shots, rich appetising colours, crisp close-ups, natural cooking sounds, no face], [ON-SCREEN TEXT: the ingredients + the macros + one line only], end with 'Recipe in the comments — what should I cook next?', no watermark",
+    "howto": [
+      "Pick ONE recipe + ONE promise per video — '5 ingredients. 4 hours. Zero effort.' beats 'keto recipes' every time because TikTok rewards the exact dinner people are searching for.",
+      "Open on the lid lifting and the steam cloud in the first 2 seconds — steam IS the hook; a list of ingredients never stops the scroll.",
+      "Put the macros on screen at the end — '3g net carbs' — keto viewers decide in one second, and the ones who stay are the ones who cook it tonight."
+    ],
+    "tips": [
+      "Hook rule: the steam in the first frame — a lid lifting on a bubbling pot — comfort food steam is the strongest scroll-stopper on TikTok; hunger beats information every time.",
+      "Caption trick: put the full recipe in the first comment, not the caption — 'Recipe in the comments' — the comments asking for the recipe are free engagement, and commenters become followers.",
+      "Series it: 'Crockpot Keto #11' — one recipe a day turns a format into a dinner habit, and a habit is a follow machine."
+    ],
+    "tags": [
+      "viral-niche",
+      "tiktok",
+      "creator-niche",
+      "keto",
+      "cooking",
+      "veo 3"
+    ],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "niche-2026-12-03-ai-basketball-story-docs",
+    "title": "Basketball Story Documentaries (YouTube Niche)",
+    "category": "Viral Niches",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "Basketball is the only S-tier faceless YouTube niche (becomeviral.com, Nov 2026) — legendary comebacks, impossible buzzer-beaters and fallen giants, told like sports documentaries. Simple ideas, huge audience, and every fan argues in the comments. Is niche ki videos 48.9M/36.2M/27.8M/19.4M views tak gayi hain.",
+    "image": "images/niches/niche-grid-ai-basketball-story-docs.jpg",
+    "prompt": "Viral YouTube documentary, [DURATION: 8-12 minutes long-form / 60 seconds Short], horizontal 16:9 (or vertical 9:16 for Shorts): one legendary basketball story — [STORY: the 13 points in 35 seconds / the 3-1 comeback / the undrafted kid who became a legend / the team that never lost], [SHOT 1 — THE HOOK (first 3 seconds): the impossible moment frozen — the ball mid-flight, the clock at 0.3 seconds, the arena on its feet — with one line of text: 'Nobody believed this was possible'], [SHOT 2 — THE STORY: the game in 3 acts — the hero at his lowest, the comeback, the final shot — cinematic AI recreations, arena crowds, slow-motion dunks, scoreboard graphics, calm storytelling narration, big numbers on screen], [SHOT 3 — THE PAYOFF: the winning moment held for 5 seconds — the buzzer, the roar, the trophy — then the kicker: 'and he did it with [NUMBER] seconds left'], [STYLE: epic cinematic realism, golden arena light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative storytelling narration], [ON-SCREEN TEXT: the score + the clock + one line only], end with 'Which comeback should I tell next? Comment it', no watermark",
+    "howto": [
+      "Pick ONE game + ONE impossible moment per video — '13 points in 35 seconds' beats 'greatest basketball moments' every time because YouTube rewards the exact story fans search for.",
+      "Open on the frozen final shot in the first 3 seconds with 'Nobody believed this was possible' — the buzzer-beater IS the hook; a slow history intro never stops the scroll.",
+      "End every episode with the next impossible game as a cliffhanger — 'but the next comeback was even crazier' — that is the subscribe moment: viewers follow a story that is not finished."
+    ],
+    "tips": [
+      "Hook rule: the clock in the title — '0.3 Seconds Left' — a number that small plus a ball in the air is the strongest curiosity trigger on YouTube; viewers click to see how it ends.",
+      "Title trick: 'How' or 'The Night' first, then the impossible — 'How One Player Scored 13 Points in 35 Seconds' — the question is the keyword, the impossible number is the click.",
+      "Series it: 'Buzzer Beaters #08' — one legendary game a week turns a format into a habit, and a habit is a subscribe machine."
+    ],
+    "tags": [
+      "viral-niche",
+      "youtube",
+      "creator-niche",
+      "basketball",
+      "sports",
+      "veo 3"
+    ],
+    "trending": true,
+    "popularity": 93
   }
+
 ];
 
 if (typeof module !== "undefined") {
