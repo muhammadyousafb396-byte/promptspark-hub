@@ -21970,6 +21970,96 @@ const PROMPTS = [
     "tags": ["creator-niche", "claude", "youtube", "tiktok", "strategy", "series"],
     "trending": true,
     "popularity": 90
+  },
+  {
+    "id": "niche-2026-12-04-ai-zero-vs-thousand-version-reels",
+    "title": "$0 vs $1,000 Version Reels (Facebook Niche)",
+    "category": "Viral Niches",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "The $0 vs $1,000 version is one of December 2026's 8 viral short-form trends — the same hotel, meal or flight shown at both extremes in one Reel. Facebook viewers share it to argue which side they would pick, and the contrast does all the storytelling. Is niche ki videos 86.4M/64.2M/48.7M/31.5M views tak gayi hain.",
+    "image": "images/niches/niche-grid-ai-zero-vs-thousand-version-reels.jpg",
+    "prompt": "Viral Facebook Reel, [DURATION: 20-30 seconds], vertical 9:16: the $0 vs $1,000 version of [THING: a hotel room / a dinner / a flight seat / a wedding / a birthday party], [SHOT 1 — THE HOOK (first 2 seconds): split screen — left the $0 version looking hilariously basic, right the $1,000 version glowing like a palace, with one line of text: '$0 vs $1,000 — which one are you?'], [SHOT 2 — THE CONTRAST: 3 quick beats alternating sides — the $0 version creaks, leaks or wobbles while the $1,000 version sparkles, steams and shines — same camera angle both sides so the difference hits harder], [SHOT 3 — THE PAYOFF: both versions side by side held for 3 seconds, then the line: 'Be honest — left or right?'], [STYLE: bright saturated colours, cinematic realism, fast punchy cuts, playful music, exaggerated contrast, no face needed], [ON-SCREEN TEXT: '$0' over the left, '$1,000' over the right, nothing else], end with 'Tag someone who lives the $0 version', no watermark",
+    "howto": [
+      "Pick ONE thing everyone has an opinion about — hotel, dinner, flight, wedding. '$0 vs $1,000 hotel' beats a random luxury tour because viewers instantly place themselves on one side.",
+      "Open on the split screen in the first 2 seconds with '$0 vs $1,000 — which one are you?' — the question IS the hook; showing one side first wastes the contrast.",
+      "Keep the camera angle identical on both sides. Same framing, wildly different world — that is the visual joke Facebook viewers share to family groups."
+    ],
+    "tips": [
+      "Hook rule: both extremes in frame one — a $0 motel bed next to a palace suite stops thumbs because the brain wants to compare before it decides to scroll.",
+      "Caption trick: ask 'Be honest — left or right?' and pin the funniest confession. Self-deprecating comments ('$0 and proud') are the most-shared comments on Facebook.",
+      "Series it: '$0 vs $1,000 #12' — one thing a day turns a contrast gag into a daily argument your followers show up for."
+    ],
+    "tags": [
+      "viral-niche",
+      "facebook",
+      "creator-niche",
+      "comparison",
+      "luxury",
+      "veo 3"
+    ],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "niche-2026-12-04-ai-text-overload-read-loop-reels",
+    "title": "Text-Overload Read-Loop Reels (Instagram Niche)",
+    "category": "Viral Niches",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "A dense 5-point list over a calm scenic background, shown for only 6 seconds — viewers must pause or loop it 3 times to finish reading, and Instagram counts every loop. One such Reel hit 2.1M plays in December 2026 with zero face, zero filming. Is niche ki videos 21.4M/16.8M/12.3M/8.9M views tak gayi hain.",
+    "image": "images/niches/niche-grid-ai-text-overload-read-loop-reels.jpg",
+    "prompt": "Viral Instagram Reel, [DURATION: 6-7 seconds, seamless loop], vertical 9:16: a text-overload read-loop over a calm scenic background — [BACKGROUND: golden sunset over a calm ocean / a cozy sunrise desk by a window / a misty mountain lake at dawn / a rooftop at blue-hour dusk — slow gentle camera drift, saturated colours, calm lower half], [HOOK BANNER (top, bold red): 'I am begging you — [TOPIC: start a faceless page / fix your money habits / wake up at 5am]'], [THE LIST (5 numbered points, high-contrast boxes, readable but dense): '1. [STEP ONE] 2. [STEP TWO] 3. [STEP THREE] 4. [STEP FOUR] 5. [STEP FIVE — the money/success payoff]'], [VOICEOVER: one fast calm line reading only the hook, soft piano underneath], [STYLE: beautiful calm background, bold readable text, the list slightly too long to finish in one play so viewers pause and loop], end frame matches the start frame for a perfect loop, no watermark",
+    "howto": [
+      "Pick ONE topic with a real payoff — money, faceless income, productivity. The list must promise a result worth pausing for; vague motivation never gets re-read.",
+      "Write 5 short numbered steps that take about 12 seconds to read, then set the Reel to 6 seconds. The gap between reading time and runtime is the whole trick — loops are watch time.",
+      "Use a calm, beautiful background with a slow drift. The scenery earns the first watch; the dense list earns the next three."
+    ],
+    "tips": [
+      "Hook rule: a red 'I am begging you' banner on frame one — urgency plus a numbered promise is the pattern interrupt that stops Instagram thumbs.",
+      "Caption trick: put step 6 in the caption only — '6. The part nobody tells you…' — viewers who looped to read now open the caption, and caption opens are another ranking signal.",
+      "Series it: 'Read it twice #9' — one dense list a day on the same sunset background builds a recognisable save-and-loop ritual."
+    ],
+    "tags": [
+      "viral-niche",
+      "instagram",
+      "creator-niche",
+      "text-overlay",
+      "faceless",
+      "veo 3"
+    ],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "niche-2026-12-04-ai-stickman-would-you-rather-apocalypse",
+    "title": "Stickman Would-You-Rather Apocalypse (TikTok Niche)",
+    "category": "Viral Niches",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "A lone stick figure must choose between two apocalyptic fates — lava island or ice island, shark or whirlpool — and the comments become a survival debate. Virlo's 2 Dec 2026 analysis counted 767.1M views across stickman comedy breakouts, with would-you-rather apocalypse scenarios leading. Is niche ki videos 94.6M/71.2M/53.8M/38.4M views tak gayi hain.",
+    "image": "images/niches/niche-grid-ai-stickman-would-you-rather-apocalypse.jpg",
+    "prompt": "Viral TikTok video, [DURATION: 15-25 seconds], vertical 9:16: stickman would-you-rather apocalypse — [CHOICE: a lava volcano island vs a frozen ice island / a giant shark vs a whirlpool / a haunted castle vs an alien spaceship / raining fireballs vs raining giant snowballs], [SHOT 1 — THE HOOK (first 2 seconds): a brave white stick figure standing between the two fates, both sides dramatic and colourful, with one line of text: 'You can only pick ONE. Choose wisely.'], [SHOT 2 — THE DANGER: 3 quick beats — the left fate gets scarier, the right fate gets scarier, the stick figure looks left, right, left — sweat drop, shaking knees, cartoon tension, dramatic music rising], [SHOT 3 — THE FREEZE: freeze on the stick figure mid-step toward one side, then the line: 'I picked [LEFT/RIGHT]. Comment your choice — wrong answers only'], [STYLE: bold flat cartoon, simple white stick figure, saturated apocalyptic backgrounds, fast cuts, cartoon sound effects, no dialogue], [ON-SCREEN TEXT: 'A' over the left fate, 'B' over the right, nothing else], end on the freeze frame so it loops, no watermark",
+    "howto": [
+      "Pick two fates that are both terrible in opposite ways — lava vs ice, shark vs whirlpool. If one side is obviously safer, there is no debate and no comments.",
+      "Show both fates and the stick figure in frame one with 'You can only pick ONE' — the choice IS the hook; a slow build-up loses TikTok viewers in 2 seconds.",
+      "Freeze before the outcome and ask for A or B in the comments. Never reveal the 'right' answer — the argument in the comments is the distribution engine."
+    ],
+    "tips": [
+      "Hook rule: the impossible choice in frame one — binary survival decisions turn viewers into players, and players comment before they scroll.",
+      "Caption trick: 'Wrong answers only' or 'Defend your choice' — forcing a justification doubles comment length, and long comments are a top TikTok ranking signal.",
+      "Series it: 'Choose or Die #23' — one apocalypse a day with the same stick figure builds a cast viewers return to protect."
+    ],
+    "tags": [
+      "viral-niche",
+      "tiktok",
+      "creator-niche",
+      "stickman",
+      "would-you-rather",
+      "veo 3"
+    ],
+    "trending": true,
+    "popularity": 92
   }
 
 ];
