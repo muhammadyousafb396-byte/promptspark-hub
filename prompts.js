@@ -21730,6 +21730,246 @@ const PROMPTS = [
     ],
     "trending": true,
     "popularity": 93
+  },
+  {
+    "id": "bridge-grows-flowers-kind-words-veo3",
+    "title": "The Bridge That Grows a Flower for Every Kind Word — Veo 3 Prompt for Viral YouTube Shorts",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Beginner",
+    "desc": "An old stone bridge over a river where a flower blooms out of the cracks every time someone crossing says something kind — by sunset the whole bridge is a garden. Wholesome impossible transformations are the most shared clips on YouTube Shorts, and this one literally grows on viewers.",
+    "prompt": "Viral YouTube Short, [DURATION: 25-35 seconds], vertical 9:16: a bridge that grows a flower for every kind word said on it — [SCENES: a bare grey stone bridge at dawn / a woman telling a stranger 'you look lovely today' and a red rose blooming from the railing / children complimenting each other as flowers burst open along the whole bridge / the bridge at sunset, a river of colour over the water], [SHOT 1 — THE HOOK (first 2 seconds): a kind word spoken, a rose blooming instantly from bare stone, with one line of text: 'This bridge grows a flower for every kind word'], [SHOT 2 — THE BLOOMING: 3 beats — a thank-you sprouting daisies, a compliment opening sunflowers, laughter making the whole railing erupt in colour], [SHOT 3 — THE PAYOFF: the flower-covered bridge reflected in the river at golden sunset, held for 3 seconds], [STYLE: cinematic realism, golden morning light, saturated flower colours against grey stone, slow majestic camera, soft piano underneath, pure wholesome wonder], [ON-SCREEN TEXT: 'This bridge grows a flower for every kind word' + the first rose, nothing else], end with 'What kind word would YOU say on this bridge?', no watermark",
+    "howto": [
+      "Open on the first rose blooming from bare stone in the first 2 seconds — a flower appearing from a spoken word is the impossible image that stops the scroll.",
+      "Sync every bloom to a spoken kind word. The word-then-flower rhythm is the satisfying beat viewers rewatch and send to friends.",
+      "Keep the bridge grey at the start. The grey-to-garden transformation only works if the before looks truly bare.",
+      "Escalate the flowers: one rose, then a railing of daisies, then the whole bridge in colour. Escalation is what holds viewers to the sunset payoff.",
+      "Hold the sunset reflection for 3 full seconds — the flower bridge mirrored in the river is the screenshot people save as wallpaper."
+    ],
+    "tips": [
+      "Hook rule: the first bloom — the viewer has to stay to see how colourful the bridge gets.",
+      "Caption trick: ask 'What kind word would YOU say?' — the comments fill with compliments, and a comment section full of kindness is free reach.",
+      "Series it: 'The Kindness Bridge #6' — one new bridge, one new town each week turns a clip into a feel-good ritual."
+    ],
+    "tags": ["creator-niche", "veo 3", "youtube", "wholesome", "flowers", "viral-shorts"],
+    "trending": true,
+    "popularity": 92
+  },
+  {
+    "id": "soup-pot-cooks-memories-veo3",
+    "title": "The Soup Pot That Cooks Whatever Memory You Whisper Into It — Veo 3 Prompt for Cozy TikTok Niches",
+    "category": "Video Prompts",
+    "tool": "Veo 3",
+    "difficulty": "Intermediate",
+    "desc": "A grandmother's old soup pot with a secret: whisper a memory into it and it cooks that exact moment — grandma's kitchen, a rainy childhood afternoon, the soup tastes like the day itself. Memory-food stories are a proven cozy TikTok niche, and December nostalgia makes them irresistible.",
+    "prompt": "Viral TikTok video, [DURATION: 20-30 seconds], vertical 9:16: a soup pot that cooks whatever memory you whisper into it — [SCENES: an old copper pot steaming in a cozy kitchen / a young woman whispering 'grandma's kitchen, 1998' into the steam / the steam rising and forming a tiny glowing kitchen scene above the pot / her first spoonful, eyes closing, a tear and a smile], [SHOT 1 — THE HOOK (first 2 seconds): a whisper into the steam, the steam glowing gold, with one line of text: 'Whisper a memory. The pot cooks it.'], [SHOT 2 — THE MEMORY: 3 beats — the steam shaping a tiny kitchen, a small grandmother stirring a pot inside the steam, the smell visibly curling through the room], [SHOT 3 — THE PAYOFF: the first spoonful, her eyes closing, the tiny steam-kitchen fading like a happy sigh, held for 3 seconds], [STYLE: warm amber lamplight, rich steam detail, soft glowing memory scenes, slow drifting camera, gentle music-box melody, pure cozy nostalgia], [ON-SCREEN TEXT: 'Whisper a memory. The pot cooks it.' + the steam kitchen, nothing else], end with 'What memory would YOU whisper?', no watermark",
+    "howto": [
+      "Open on the whisper and the golden steam in the first 2 seconds — a secret told to a pot is the curiosity image that stops the scroll.",
+      "Show the memory INSIDE the steam. A tiny glowing kitchen floating above the pot is the frame nobody has seen, and unseen frames get saved.",
+      "Keep the memory small and specific — one kitchen, one grandmother, one year. Specific memories make viewers think of their own, and that is the share trigger.",
+      "Let the steam glow warm against the dim kitchen. The amber-against-shadow contrast is what makes the clip glow on a phone at night.",
+      "Hold the first spoonful for 3 full seconds — the closed eyes and the tear-smile are the emotional beat that makes viewers follow for the next memory."
+    ],
+    "tips": [
+      "Hook rule: the whisper — the viewer has to stay to see what memory comes out of the pot.",
+      "Caption trick: ask 'What memory would YOU whisper?' — the comments become a wall of grandmothers and childhood kitchens, and nostalgia walls are free engagement.",
+      "Series it: 'The Memory Pot #4' — one whispered memory a week turns a clip into a Sunday ritual."
+    ],
+    "tags": ["creator-niche", "veo 3", "tiktok", "cozy", "nostalgia", "food"],
+    "trending": true,
+    "popularity": 91
+  },
+  {
+    "id": "sassy-houseplant-judges-you-kling",
+    "title": "The Sassy Houseplant That Judges Your Life Choices — Kling Prompt for Viral TikTok Comedy Niches",
+    "category": "Video Prompts",
+    "tool": "Kling",
+    "difficulty": "Beginner",
+    "desc": "A houseplant on a windowsill that has seen everything — it wilts dramatically when you order takeout again, slow-claps its leaves at your 3am scrolling, and blooms only when you finally drink water. Judgy-object comedy is a proven TikTok niche, and a plant with opinions is painfully relatable.",
+    "prompt": "Viral TikTok comedy video, [DURATION: 15-30 seconds], vertical 9:16: a sassy houseplant judging its owner's life choices — [JUDGEMENTS: the owner ordering takeout for the third night, the plant wilting in disgust / the owner scrolling at 3am, the plant slow-clapping two leaves / the owner finally drinking a glass of water, the plant blooming with pride], [SHOT 1 — THE HOOK (first 2 seconds): the plant staring deadpan at the camera while its owner eats noodles in bed, with one line of text: 'My plant judges me'], [SHOT 2 — THE JUDGING: 3 rapid beats — the dramatic wilt, the leaf slow-clap, the proud bloom — each with one tiny caption], [SHOT 3 — THE PAYOFF: the owner apologising to the plant and watering it, the plant nodding one leaf like 'finally', held for 3 seconds], [STYLE: bright 3D animation, sunny apartment colours, snappy comic timing, expressive leaf acting, no dialogue — the plant's body language carries the joke], [ON-SCREEN TEXT: one tiny caption per judgement, nothing else], end with 'What would YOUR plant judge you for?', no watermark",
+    "howto": [
+      "Open on the deadpan plant stare in the first 2 seconds — a plant with an opinion is the absurd premise that stops the scroll.",
+      "Make every judgement instant and physical: wilt, clap, bloom. The leaf acting IS the joke; a slow reaction wastes it.",
+      "Pick judgements everyone is guilty of — takeout again, 3am scrolling. Relatability is the share button in comedy niches.",
+      "Keep each judgement to one tiny scene. Three fast judgements in 20 seconds is the rhythm TikTok comedy rewards.",
+      "End on the apology and the nod — the one beat where the plant forgives its owner is the twist that makes people tag their friends."
+    ],
+    "tips": [
+      "Hook rule: 'My plant judges me' — the viewer has to stay to see what it judges first.",
+      "Caption trick: ask 'What would YOUR plant judge you for?' — the comments become a confessional, and confessionals are free engagement.",
+      "Series it: 'Judgy Plant #9' — one judgement a day turns a clip into a running gag, and running gags are follow machines."
+    ],
+    "tags": ["creator-niche", "kling", "tiktok", "comedy", "houseplant", "relatable"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "cartographer-maps-places-not-exist-sora",
+    "title": "The Cartographer Who Maps Places That Don't Exist Yet — Sora Prompt for Faceless YouTube Story Niches",
+    "category": "Video Prompts",
+    "tool": "Sora",
+    "difficulty": "Intermediate",
+    "desc": "An old mapmaker in a candlelit workshop who draws maps of places that do not exist — and every morning, one of his invented islands has appeared on the real charts. Quiet wonder stories are a high-retention faceless YouTube niche, and this one asks what imagination is actually for.",
+    "prompt": "Faceless YouTube story video, [DURATION: 45-60 seconds], vertical 9:16: the cartographer who maps places that do not exist yet — [SCENES: a candlelit workshop covered in impossible maps / the old mapmaker drawing an island shaped like a sleeping fox / sailors at dawn finding that exact island on the horizon / the mapmaker smiling, drawing one more coastline], [SHOT 1 — THE HOOK (first 2 seconds): a hand drawing an island that glows faintly as the ink dries, with one line of text: 'He maps places that do not exist. Yet.'], [SHOT 2 — THE STORY: 3 beats — the fox island finished at midnight, the sailors' shock at dawn, the island exactly as drawn, down to the lighthouse], [SHOT 3 — THE PAYOFF: the mapmaker drawing a new coastline while, far away, mist begins to shape itself into land, held for 3 seconds], [STYLE: warm candlelight against deep blue night, rich parchment and ink detail, slow cinematic camera, gentle piano underneath, storybook wonder], [ON-SCREEN TEXT: 'He maps places that do not exist. Yet.' + the glowing ink, nothing else], end with 'What place would YOU draw into existence?', no watermark",
+    "howto": [
+      "Open on the glowing ink in the first 2 seconds — a drawing that glows as it dries is the impossible detail that stops the scroll.",
+      "Make the invented island unmistakable — fox-shaped, one lighthouse. The match between map and real island is the proof shot viewers wait for.",
+      "Keep the workshop candlelit and quiet. Slow craft plus one impossible result is the exact rhythm faceless story channels retain on.",
+      "Show the sailors' shock in one face, not a crowd. One stunned sailor sells the miracle better than twenty.",
+      "Hold the mist shaping into new land for 3 full seconds — the story continuing beyond the frame is what makes viewers subscribe for the next map."
+    ],
+    "tips": [
+      "Hook rule: 'Yet.' — one word that turns a mapmaker into a mystery the viewer has to solve.",
+      "Caption trick: ask 'What place would YOU draw into existence?' — the comments become an atlas of imagined worlds, and imagined worlds are free reach.",
+      "Series it: 'The Cartographer #3' — one invented place a week turns a story into a world viewers return to."
+    ],
+    "tags": ["creator-niche", "sora", "youtube", "story", "maps", "fantasy"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "raindrops-land-as-tiny-bells-runway",
+    "title": "The Garden Where Raindrops Land as Tiny Bells — Runway Prompt for Viral Instagram Art Niches",
+    "category": "Video Prompts",
+    "tool": "Runway",
+    "difficulty": "Beginner",
+    "desc": "A lush garden in soft rain where every raindrop, the moment it lands on a leaf, turns into a tiny golden bell that rings once and dissolves into sparkles. Impossible gentle transformations are the most saved clips on Instagram Reels, and this one sounds as beautiful as it looks.",
+    "prompt": "Viral Instagram Reel, [DURATION: 15-25 seconds], vertical 9:16: a garden where raindrops land as tiny bells — [SCENES: soft rain over giant green leaves / a raindrop landing and becoming a tiny golden bell that rings / hundreds of bells chiming across the garden in ripples / a child cupping her hands to catch one bell before it sparkles away], [SHOT 1 — THE HOOK (first 2 seconds): one raindrop landing on a leaf and ringing like a bell, with one line of text: 'In this garden, rain rings'], [SHOT 2 — THE CHIMING: 3 beats — bells rippling across the leaves, a frog sitting proudly under a leaf umbrella of bells, the whole garden shimmering gold and green], [SHOT 3 — THE PAYOFF: the child opening her hands, one last bell ringing and dissolving into sparkles, held for 3 seconds], [STYLE: lush saturated greens, warm golden bells, soft diffused rain light, slow macro camera, delicate bell chimes as the only sound, pure gentle magic], [ON-SCREEN TEXT: 'In this garden, rain rings' + the first bell, nothing else], end with 'Send this to someone who loves rain', no watermark",
+    "howto": [
+      "Open on the first bell ringing in the first 2 seconds — rain that makes a bell sound is the impossible detail that stops the scroll.",
+      "Let the bells ripple outward like a wave. A ripple gives the eye a path to follow, and followed paths are rewatched.",
+      "Keep the garden deep green and the bells warm gold. Green-against-gold is the colour pairing that glows on a phone screen.",
+      "Add one small character — the frog under its leaf umbrella. One cute face turns a pretty clip into a shareable one.",
+      "Hold the last bell dissolving in the child's hands for 3 full seconds — the gentle ending is what makes viewers save it for a rainy day."
+    ],
+    "tips": [
+      "Hook rule: rain that rings — the viewer has to stay to hear the whole garden chime.",
+      "Caption trick: 'Send this to someone who loves rain' — a named recipient is the strongest share prompt on Instagram.",
+      "Series it: 'Impossible Gardens #5' — rain bells, snow lanterns, wind chimes of light — one garden a week is a follow machine."
+    ],
+    "tags": ["creator-niche", "runway", "instagram", "garden", "rain", "satisfying"],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "soap-bubbles-freeze-glass-planets-flow",
+    "title": "Rainbow Soap Bubbles Freeze Into Tiny Glass Planets — Google Flow Prompt for Satisfying Facebook Reels",
+    "category": "Video Prompts",
+    "tool": "Google Flow",
+    "difficulty": "Beginner",
+    "desc": "Giant rainbow soap bubbles drifting into freezing air, where each one slowly crystallises into a tiny glass planet with swirling colours locked inside — then they hang in the air like a miniature galaxy. Slow satisfying transformations are Facebook Reels gold, and frozen bubbles are endlessly rewatchable.",
+    "prompt": "Satisfying Facebook Reel, [DURATION: 20-30 seconds], vertical 9:16: rainbow soap bubbles freezing into tiny glass planets — [SCENES: a giant iridescent bubble drifting over snow / frost crystals creeping across its surface in fern patterns / the bubble fully frozen, rainbow swirls locked inside glass / dozens of frozen bubble-planets hanging in the cold air, catching the light], [SHOT 1 — THE HOOK (first 2 seconds): frost racing across a rainbow bubble in close-up, with one line of text: 'Watch the bubble freeze'], [SHOT 2 — THE FREEZE: 3 beats — crystal ferns spreading, the colours locking into swirls, the bubble turning solid and glassy with a soft crackle], [SHOT 3 — THE PAYOFF: a whole sky of frozen bubble-planets glittering over the snow, held for 3 seconds], [STYLE: macro detail, iridescent rainbow against white snow and pale blue sky, slow smooth camera, soft crackling ice sounds, pure satisfying calm], [ON-SCREEN TEXT: 'Watch the bubble freeze' + the first crystal fern, nothing else], end with 'Which planet is your favourite?', no watermark",
+    "howto": [
+      "Open on the frost racing across the bubble in the first 2 seconds — crystals spreading over rainbow film is the satisfying image that stops the scroll.",
+      "Freeze in stages, not instantly. The creeping crystal ferns are the beat viewers rewatch; an instant freeze wastes it.",
+      "Keep the colours locked inside the glass. Rainbow swirls trapped in ice are the detail that makes each bubble look like a real planet.",
+      "End wide: one bubble is pretty, a sky full of bubble-planets is the screenshot that gets shared to family groups.",
+      "Hold the glittering sky for 3 full seconds — the calm final frame is what makes Facebook viewers save it and watch again."
+    ],
+    "tips": [
+      "Hook rule: the freeze itself — the viewer has to stay to see the finished glass planet.",
+      "Caption trick: ask 'Which planet is your favourite?' — picking a favourite is the easiest comment on Facebook, and easy comments are reach.",
+      "Series it: 'Frozen Worlds #7' — bubbles, flowers, waterfalls — one frozen transformation a week is a satisfying ritual."
+    ],
+    "tags": ["creator-niche", "google flow", "facebook", "satisfying", "bubbles", "winter"],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "mushroom-cottage-village-midjourney",
+    "title": "Mushroom Cottage Village Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+    "category": "Image Prompts",
+    "tool": "Midjourney",
+    "difficulty": "Beginner",
+    "desc": "A whole village of mushroom cottages with glowing windows, tiny stone paths, fireflies and a miniature market square — one prompt that generates a full pack of cozy storybook illustrations for art pages, wallpapers and print-on-demand. Cozy cottage art is evergreen on Instagram and Facebook, and mushroom villages never go out of season.",
+    "prompt": "Cozy storybook illustration pack, [SUBJECT: a mushroom cottage village at dusk — red-capped and amber-capped cottages with round glowing windows, tiny stone paths, a miniature market square with lantern stalls, fireflies drifting], [VARIATIONS: the village square at dusk / one cottage interior with a tiny fireplace and books / the village in gentle snowfall / a close-up of the mushroom bakery with steam curling from its chimney], [STYLE: rich saturated storybook colours, warm golden window light against teal dusk, detailed hand-painted texture, soft glow, whimsical and cozy], [FORMAT: vertical 4:5 for Instagram and Facebook posts, no text, no watermark, no people larger than the cottages]",
+    "howto": [
+      "Generate the village square first — it is the establishing shot that makes followers want the whole pack, so it leads the carousel.",
+      "Keep the window light warm gold in every variation. Consistent golden windows are what make separate images feel like one collectible set.",
+      "Post as a carousel: square, interior, snowfall, bakery. Carousels of one cozy world get saved far more than single images.",
+      "Add one tiny detail per image — a cat in a window, smoke shaped like a heart. Tiny details are what commenters point out to each other.",
+      "Pin a comment asking which cottage viewers would live in — choosing a home is the easiest engagement in cozy art niches."
+    ],
+    "tips": [
+      "Hook rule: glowing windows at dusk — the warm-against-teal contrast is what stops thumbs on art pages.",
+      "Caption trick: 'Pick your cottage: 1, 2, 3 or 4?' — numbered choices turn scrollers into commenters.",
+      "Series it: 'Mushroom Village, Part 12' — a village that grows weekly gives followers a reason to never unfollow."
+    ],
+    "tags": ["creator-niche", "midjourney", "instagram", "facebook", "cozy", "illustration"],
+    "trending": true,
+    "popularity": 88
+  },
+  {
+    "id": "micro-problem-niche-finder-chatgpt",
+    "title": "Micro-Problem Niche Finder — ChatGPT Prompt to Find Tiny Everyday Annoyances Worth a Channel",
+    "category": "Text Prompts",
+    "tool": "ChatGPT",
+    "difficulty": "Beginner",
+    "desc": "Big niches are crowded, but tiny everyday annoyances are wide open: tangled cables, squeaky doors, phones that die at 20 percent. This prompt mines 25 micro-problems people search for weekly and scores each one as a faceless channel — small problem, loyal audience, zero competition.",
+    "prompt": "Act as a niche researcher who finds channels hiding inside tiny everyday annoyances. My constraints: [FACELESS: yes/no], [TIME PER VIDEO: under 1 hour / half a day], [SKILLS I HAVE: e.g. basic editing, no camera]. Step 1: list 25 micro-problems people hit at least once a week (home, phone, kitchen, car, sleep, money) that are annoying enough to search for a fix. Step 2: for each, give the exact search phrase a frustrated person types, one 30-second video idea that fixes it, and a competition score out of 10 with one line of evidence. Step 3: rank the top 5 by (search demand x low competition x how filmable it is for me) and write the first 10 video titles for the winner, each under 50 characters with the problem in the first 4 words. Step 4: warn me which 3 micro-problems look tempting but die after 20 videos, and why. Be specific and honest — no generic 'life hacks' filler.",
+    "howto": [
+      "Fill the constraints honestly — a micro-problem channel only works if every fix is filmable with what you actually have.",
+      "Judge by the search phrase, not the idea. If you cannot imagine a frustrated person typing it at midnight, it is not a micro-problem niche.",
+      "Check the top 5 phrases on YouTube and TikTok yourself. Fewer than 10 decent videos on the exact phrase means the lane is yours.",
+      "Film the winner's first 10 titles before judging. Micro-problem channels grow on the 7th video, not the 1st, because search compounds.",
+      "Keep one problem per video, fixed in under 30 seconds. The whole niche promise is 'tiny problem, instant fix' — never break it."
+    ],
+    "tips": [
+      "Hook rule: the annoyance in the first 2 seconds — show the tangled cable before you fix it, or nobody feels the pain.",
+      "Caption trick: end every video with 'What tiny thing annoys YOU daily?' — the comments become your next 100 video ideas, free.",
+      "Series it: 'Tiny Fixes #42' — numbering tiny fixes turns random hacks into a collection viewers binge."
+    ],
+    "tags": ["creator-niche", "chatgpt", "youtube", "tiktok", "niche-discovery", "faceless"],
+    "trending": true,
+    "popularity": 90
+  },
+  {
+    "id": "comment-section-goldmine-gemini",
+    "title": "Comment Section Goldmine — Gemini Prompt to Turn Your Comments Into the Next 30 Videos",
+    "category": "Text Prompts",
+    "tool": "Gemini",
+    "difficulty": "Beginner",
+    "desc": "Your next 30 videos are already written — in your comment section. This prompt reads pasted comments and sorts them into questions, arguments, requests and confessions, then turns each cluster into ready-to-film video ideas your audience literally asked for. Works for YouTube, TikTok, Facebook and Instagram creators at any size.",
+    "prompt": "You are a content strategist who mines comment sections. I will paste comments from my channel about [MY NICHE]. Step 1: sort every comment into 4 buckets — QUESTIONS (things they want answered), ARGUMENTS (things they disagree about), REQUESTS (things they asked me to make), CONFESSIONS (personal stories they shared). Step 2: for each bucket, find the 3 most repeated themes and quote the single best comment as proof. Step 3: turn the top themes into 30 video ideas: 10 answering questions, 10 settling arguments (title format: 'You argued about X — here is the truth'), 10 fulfilling requests. Each idea gets a title under 50 characters, a 2-second hook line, and the comment that inspired it. Step 4: flag any theme that is a trap — high comments but off-niche or brand-unsafe — and tell me to skip it. Here are my comments: [PASTE 50-200 COMMENTS]",
+    "howto": [
+      "Paste at least 50 comments — themes only appear in volume. Pull from your 5 most-commented videos, not your newest one.",
+      "Film the ARGUMENT videos first. A video that settles a comment-section fight gets shared by both sides, and both sides comment again.",
+      "Show the inspiring comment on screen in the first 3 seconds. 'You asked, I made it' is the strongest loyalty hook a small channel has.",
+      "Reply to the original commenter with the new video link. That one reply often brings back your most active viewer.",
+      "Re-run the prompt monthly. Your comment section refills with fresh demand faster than any trend tool can track."
+    ],
+    "tips": [
+      "Hook rule: the viewer's own words on screen — nothing stops a scroll like seeing your own comment in a video.",
+      "Caption trick: pin 'Best comment becomes next week's video' — you have just turned commenting into a contest.",
+      "Series it: 'You Asked #18' — a numbered audience-request series makes viewers comment just to get picked."
+    ],
+    "tags": ["creator-niche", "gemini", "youtube", "tiktok", "facebook", "instagram", "comments"],
+    "trending": true,
+    "popularity": 89
+  },
+  {
+    "id": "hundred-video-moat-claude",
+    "title": "The 100-Video Moat — Claude Prompt to Build a Niche No Copycat Can Steal",
+    "category": "Text Prompts",
+    "tool": "Claude",
+    "difficulty": "Intermediate",
+    "desc": "Anyone can copy your best video tomorrow. Nobody can copy 100 connected videos with their own lore, rankings and running story. This prompt designs a 100-video moat for your niche: connected series, a viewer-voted leaderboard, and callbacks that make new viewers binge from video one.",
+    "prompt": "Act as a channel architect who builds copy-proof content systems. My niche: [NICHE], my platform: [YouTube/TikTok/Facebook/Instagram], my format: [faceless voiceover / on-camera / animation], videos I can make per week: [NUMBER]. Design my 100-video moat in 4 parts. Part 1 — THE SPINE: one connected series of 40 videos where each episode references the last (a journey, a ranking, a mystery, a collection), with episode 1, 10, 20, 30 and 40 outlined. Part 2 — THE LEADERBOARD: a viewer-voted ranking inside my niche that updates every 10 videos, so comments literally change the series. Part 3 — THE LORE: 5 running jokes, characters or mysteries only regulars understand, and how each is planted in the first 10 videos without confusing newcomers. Part 4 — THE COPYCAT TEST: assume a bigger channel copies my best video next month; list exactly what they cannot copy and the 3 moves I make in response. End with my first 10 video titles in filming order.",
+    "howto": [
+      "Pick a spine you can actually finish — a 40-episode journey you abandon at episode 9 is worse than no spine at all.",
+      "Plant lore lightly: one running joke per video maximum. New viewers must enjoy every episode alone; lore is a bonus, never homework.",
+      "Update the leaderboard on camera every 10 videos and read viewer votes aloud. A ranking the audience controls is a ranking they defend.",
+      "Number every spine episode in the title. Numbers tell new viewers there is a beginning to binge from, and bingeing is the moat working.",
+      "Run the copycat test honestly before filming. If a bigger channel could copy everything, deepen the lore and leaderboard first."
+    ],
+    "tips": [
+      "Hook rule: 'Part 17' in the title — a high number promises a deep world, and deep worlds get subscribed to.",
+      "Caption trick: end each episode with the leaderboard question — votes in the comments are engagement the algorithm cannot ignore.",
+      "Series it: the moat IS the series — 100 connected videos is the difference between a channel and a collection."
+    ],
+    "tags": ["creator-niche", "claude", "youtube", "tiktok", "strategy", "series"],
+    "trending": true,
+    "popularity": 90
   }
 
 ];
