@@ -22060,7 +22060,317 @@ const PROMPTS = [
     ],
     "trending": true,
     "popularity": 92
-  }
+  },
+{
+  "category": "Video Prompts",
+  "desc": "Every night an old postman climbs a ladder of rooftops and chimney smoke to hand-deliver letters to a smiling Moon, who writes back in silver light. A gentle impossible job that viewers share with someone they miss.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3, choose 9:16, and paste the full prompt keeping the knock on the Moon in the first 2 seconds.",
+    "Generate 2-3 versions and pick the one where the Moon's door and smile read clearly at phone size.",
+    "Keep the climb to three beats so the reply letter lands before viewers scroll.",
+    "Add gentle piano and a caption asking who they would write to.",
+    "Post as a Short and pin a comment inviting letter ideas for part two."
+  ],
+  "id": "postman-delivers-letters-to-moon-veo3",
+  "popularity": 91,
+  "prompt": "Viral YouTube Short, vertical 9:16, 25-35 seconds: an elderly postman with a leather satchel climbs a staircase made of rooftops, chimneys and drifting chimney smoke under a huge glowing full Moon, [SHOT 1 HOOK first 2 seconds: he knocks politely on the Moon's surface and a small round door opens in the craters, on-screen text 'He delivers letters to the Moon every night'], [SHOT 2: three quick beats — a child handing him a letter at a window, the postman climbing smoke steps past sleeping cats, the Moon reading the letter and smiling with warm silver light], [SHOT 3 PAYOFF: the Moon slips a glowing reply into his satchel, he descends as dawn breaks and delivers the shining letter to the child's doorstep], cinematic storybook realism, deep blue night, warm amber windows, saturated moonlight, slow majestic camera, soft piano, no watermark",
+  "tags": [
+    "creator-niche",
+    "veo 3",
+    "youtube",
+    "wholesome",
+    "moon",
+    "viral-shorts"
+  ],
+  "tips": [
+    "Hook rule: knocking on the Moon is the impossible image — never start with the climb.",
+    "Caption trick: 'Who would you write a letter to?' turns nostalgia into comments.",
+    "Series it: a different letter writer every night builds a returning audience."
+  ],
+  "title": "The Postman Who Delivers Letters to the Moon — Veo 3 Prompt for Viral YouTube Shorts",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A little girl presses four buttons in a brass elevator and each floor opens onto a different season — cherry blossom spring, beach summer, golden autumn, snowy winter — all in one ride.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3, set 9:16, and paste the prompt with the blossom flood as the opening frame.",
+    "Generate variations until each season reads instantly — petals, wave, leaves, snow.",
+    "Cut on each door opening so the rhythm feels like a game.",
+    "Add a caption asking viewers which floor they would live on.",
+    "Reply to top comments with a part-two elevator for holidays or planets."
+  ],
+  "id": "elevator-that-visits-every-season-veo3",
+  "popularity": 90,
+  "prompt": "Viral TikTok video, vertical 9:16, 20-30 seconds: a vintage brass elevator with four glowing buttons labelled with tiny season icons, a curious young girl in a yellow raincoat presses them one by one, [SHOT 1 HOOK first 2 seconds: doors open and cherry blossom petals flood in around her, on-screen text 'This elevator stops at every season'], [SHOT 2: doors open to a sunny beach with a wave stopping at her shoes, then golden autumn leaves swirling in, then soft snowflakes and a robin landing on her mitten], [SHOT 3 PAYOFF: all four seasons swirl together inside the elevator for one magical second before the doors close on her delighted laugh], bright saturated colours, cozy storybook realism, smooth locked-off camera inside the elevator, playful orchestral music, no watermark",
+  "tags": [
+    "creator-niche",
+    "veo 3",
+    "tiktok",
+    "seasons",
+    "cozy",
+    "viral-video"
+  ],
+  "tips": [
+    "Hook rule: petals flooding an elevator explains the whole concept in one frame.",
+    "Keep the camera locked inside — the changing doorway is the star.",
+    "Series it: 'The Elevator #4' with new floors turns one clip into a franchise."
+  ],
+  "title": "The Elevator That Stops at Every Season — Veo 3 Prompt for Cozy TikTok Niches",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A lovesick toaster pops heart-shaped toast to impress the elegant fridge across the kitchen, who finally blushes and opens her door to reveal a cake. Kitchen-appliance romance is comedy gold.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Kling, choose 9:16, and paste the prompt keeping the heart-toast pop in frame one.",
+    "Generate until the toaster's eyes and heart toast are unmistakable.",
+    "Time each beat to the music — ding, shuffle, blush, cake reveal.",
+    "Caption it like a soap opera episode to invite naming the couple.",
+    "Ask in comments which appliances should fall in love next."
+  ],
+  "id": "toaster-falls-in-love-with-fridge-kling",
+  "popularity": 92,
+  "prompt": "Viral TikTok comedy, vertical 9:16, 15-25 seconds: a cute retro chrome toaster with big expressive eyes on a sunny kitchen counter, gazing lovestruck at a tall elegant mint-green fridge across the room, [SHOT 1 HOOK first 2 seconds: the toaster pops out two slices of toast shaped like hearts with a dramatic ding, on-screen text 'He has a crush on the fridge'], [SHOT 2: three beats — the toaster shuffling closer trailing its cord like a tail, offering a bouquet of breadsticks, the fridge pretending not to notice while her door light flickers like a blush], [SHOT 3 PAYOFF: the fridge door swings open to reveal a heart-shaped cake inside, both appliances' eyes turn into hearts, confetti of flour in the air], bright cheerful kitchen, Pixar-style 3D animation, exaggerated cartoon expressions, bouncy romantic music, no dialogue, no watermark",
+  "tags": [
+    "creator-niche",
+    "kling",
+    "tiktok",
+    "comedy",
+    "cute",
+    "viral-video"
+  ],
+  "tips": [
+    "Hook rule: heart-shaped toast is the whole love story in one pop.",
+    "Give appliances one clear emotion each — shy toaster, proud fridge.",
+    "Series it: 'Kitchen Love Stories' gives you endless appliance pairings."
+  ],
+  "title": "The Toaster That Fell in Love With the Fridge — Kling Prompt for Viral TikTok Comedy Niches",
+  "tool": "Kling",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "After closing time, the people inside famous-style paintings climb out of their frames and swap homes — a sailor tries a ballroom, a queen tries a stormy sea — and race back before dawn.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Sora and paste the prompt, keeping the sailor stepping out as the opening shot.",
+    "Choose 16:9 for a story video or 9:16 for Shorts before generating.",
+    "Check that each swap is readable — sailor in ballroom, queen at sea.",
+    "Add calm narration or captions telling it as a bedtime mystery.",
+    "End on the guard's confusion and ask viewers which painting they would visit."
+  ],
+  "id": "museum-paintings-swap-places-sora",
+  "popularity": 88,
+  "prompt": "Faceless YouTube story video, 16:9 or 9:16, 30-45 seconds: a grand marble museum at midnight, moonlight through tall windows, figures inside ornate golden paintings quietly climbing out of their frames, [SHOT 1 HOOK first 3 seconds: a painted sailor steps out of a stormy seascape dripping real seawater onto the marble floor, on-screen text 'The paintings swap places every night'], [SHOT 2: three beats — the sailor waltzing stiffly in a ballroom painting, a painted queen sailing a tiny boat across the storm canvas laughing, a painted farmer picnicking inside a royal portrait], [SHOT 3 PAYOFF: the first grey light of dawn, every figure scrambling back into the wrong frames, final shot of the morning guard puzzling at a queen holding a fishing net], cinematic painterly realism, rich gold and midnight blue, slow gliding camera, hushed orchestral score, no watermark",
+  "tags": [
+    "creator-niche",
+    "sora",
+    "youtube",
+    "story",
+    "museum",
+    "faceless"
+  ],
+  "tips": [
+    "Hook rule: a painting dripping real seawater sells the magic instantly.",
+    "The wrong-frame ending is the screenshot moment — hold it two seconds.",
+    "Series it: a different museum wing every episode keeps the format fresh."
+  ],
+  "title": "The Museum Where Paintings Swap Places at Night — Sora Prompt for Faceless YouTube Story Niches",
+  "tool": "Sora",
+  "trending": false
+},
+{
+  "category": "Video Prompts",
+  "desc": "Hundreds of glowing origami cranes, each carrying a handwritten wish, rise from a snowy rooftop and stream across a twilight city like a river of light.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Runway, set 9:16, and paste the prompt with the single crane release first.",
+    "Generate until the crane river reads as one flowing stream of light.",
+    "Keep the palette blue-and-gold so the clip stops thumbs in a busy feed.",
+    "Add a caption inviting viewers to drop their wish in the comments.",
+    "Post in the evening when cozy winter content performs best."
+  ],
+  "id": "paper-cranes-carry-wishes-runway",
+  "popularity": 87,
+  "prompt": "Viral Instagram Reel, vertical 9:16, 15-25 seconds: a snowy city rooftop at blue twilight strung with warm fairy lights, a young woman in a red scarf releasing a glowing origami paper crane from her hands, [SHOT 1 HOOK first 2 seconds: the crane unfolds its paper wings and lifts off trailing golden sparkles, on-screen text 'Every crane carries one wish'], [SHOT 2: the camera follows as hundreds of glowing cranes rise from rooftops, balconies and windows across the whole city, forming a flowing river of warm light above the snowy streets], [SHOT 3 PAYOFF: the crane river curves around a clock tower and dissolves into falling snow that glows gold where it lands], dreamy painterly animation, deep blue and warm gold palette, smooth aerial camera, gentle piano and soft wind, no watermark",
+  "tags": [
+    "creator-niche",
+    "runway",
+    "instagram",
+    "origami",
+    "winter",
+    "art"
+  ],
+  "tips": [
+    "Hook rule: one glowing crane leaving her hands is the emotional trigger.",
+    "Wish comments are engagement gold — reply to a few with crane emojis.",
+    "Series it: cranes for exams, weddings and new years give seasonal sequels."
+  ],
+  "title": "Paper Cranes Carry Wishes Over a Winter City — Runway Prompt for Viral Instagram Art Niches",
+  "tool": "Runway",
+  "trending": false
+},
+{
+  "category": "Video Prompts",
+  "desc": "Liquid gold streams into intricate crystal snowflake moulds, cooling from glowing orange to mirror-bright gold as frost sparkles around the edges. Pure satisfying loop material.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Google Flow, choose 9:16, and paste the prompt keeping the pour in frame one.",
+    "Generate until the gold fills the snowflake arms symmetrically without spilling.",
+    "Trim so the lift-off flows straight back into the pour for a seamless loop.",
+    "Keep the original pouring audio or layer crisp ASMR sounds.",
+    "Post to Facebook Reels and TikTok with satisfying-loop hashtags."
+  ],
+  "id": "molten-gold-crystal-snowflakes-flow",
+  "popularity": 89,
+  "prompt": "Satisfying Facebook Reel, vertical 9:16, 10-20 seconds, seamless loop: extreme macro shot of molten liquid gold pouring in a smooth glowing stream into an intricate crystal snowflake mould on dark frosted slate, [SHOT 1 HOOK first 2 seconds: the glowing stream hits the centre of the snowflake and races along every crystal arm, on-screen text 'Wait for it to cool'], [SHOT 2: the gold fills each delicate branch in perfect symmetry, colour shifting from bright orange to rich yellow, tiny frost crystals sparkling and melting at the edges, wisps of steam curling up], [SHOT 3 PAYOFF: the finished golden snowflake lifts free of the mould, mirror-bright and flawless, rotating slowly as light dances across it, then loops back to the pour], hyper-detailed macro photography, dark background, dramatic rim light, crisp pouring and cooling sounds, no hands, no watermark",
+  "tags": [
+    "creator-niche",
+    "google flow",
+    "facebook",
+    "satisfying",
+    "asmr",
+    "loop"
+  ],
+  "tips": [
+    "Hook rule: glowing gold racing through crystal arms is impossible to scroll past.",
+    "Symmetry is the satisfaction — regenerate any lopsided fill.",
+    "Series it: gold into stars, hearts and leaves gives a whole mould collection."
+  ],
+  "title": "Molten Gold Pours Into Crystal Snowflakes — Google Flow Prompt for Satisfying Facebook Reels",
+  "tool": "Google Flow",
+  "trending": true
+},
+{
+  "category": "Image Prompts",
+  "desc": "A cozy gingerbread observatory with a candy telescope pointed at a peppermint moon, icing snow, gumdrop stars — a December illustration pack your art page followers will save and share.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Midjourney and paste the full prompt including the aspect ratio flags.",
+    "Generate the main observatory scene first, then run the three listed variations.",
+    "Upscale the versions with the clearest icing detail and warmest windows.",
+    "Post as a carousel: wide shot, close-up, interior, village.",
+    "Ask followers which gingerbread building you should draw next."
+  ],
+  "id": "gingerbread-observatory-midjourney",
+  "popularity": 86,
+  "prompt": "Whimsical storybook illustration pack, a gingerbread astronomy observatory on a snowy hill at night, walls of golden gingerbread with white icing trim, a big brass-and-candy telescope poking through a peppermint-striped dome roof aimed at a glowing peppermint moon, gumdrop stars and icing-snow drifts, warm light in round candy windows, a tiny gingerbread astronomer in a scarf taking notes, pine trees dusted with powdered sugar, deep teal night sky with soft aurora ribbons, rich saturated colours, cozy children's book style, ultra detailed --ar 4:5 --style raw --v 6.1, variations: close-up of the telescope and moon, interior with star charts made of icing, wide shot of the whole gingerbread village below",
+  "tags": [
+    "creator-niche",
+    "midjourney",
+    "instagram",
+    "facebook",
+    "christmas",
+    "illustration"
+  ],
+  "tips": [
+    "December rule: gingerbread plus astronomy is a save-worthy combo nobody else posts.",
+    "Keep the teal-and-gold palette consistent so the pack looks like one series.",
+    "Offer the wide shot as a free phone wallpaper in your caption to boost shares."
+  ],
+  "title": "Gingerbread Astronomy Observatory Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "tool": "Midjourney",
+  "trending": false
+},
+{
+  "category": "Text Prompts",
+  "desc": "Have a job, studies or kids? This prompt finds faceless niches you can honestly run in two hours a week — batchable, low-edit, and still growing in 2026.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open ChatGPT and replace the bracket with your real skills and interests.",
+    "Paste the full prompt and read the ranked list before asking follow-ups.",
+    "Ask it to expand your top pick into 30 video titles.",
+    "Batch-film or generate a month of videos in one sitting using its plan.",
+    "Post on a fixed schedule and review results after 30 days."
+  ],
+  "id": "two-hour-week-niche-finder-chatgpt",
+  "popularity": 91,
+  "prompt": "Act as a creator-niche strategist for busy people. I have only 2 hours per week, a phone, no camera confidence, and [YOUR SKILLS/INTERESTS: e.g. history, cooking, football]. Find me 10 faceless creator niches for YouTube Shorts, TikTok and Facebook Reels that I can run in that time in 2026. For each niche give me: (1) the niche name and platform, (2) why it fits a 2-hour week — batching method and editing time per video, (3) 5 ready video ideas, (4) the exact AI tools to make each video, (5) how it makes money first (affiliate, digital product, brand deals), (6) competition level and one way to stand out. Rank them by income-per-hour potential, then give me a week-by-week 30-day launch plan using only my 2 hours, plus the one niche you would pick for me and why. Be honest about which niches will NOT work on this schedule.",
+  "tags": [
+    "creator-niche",
+    "chatgpt",
+    "youtube",
+    "tiktok",
+    "faceless",
+    "niche-finder"
+  ],
+  "tips": [
+    "Honesty filter: the 'will NOT work' list saves you months of dead-end effort.",
+    "Income-per-hour ranking beats view counts when your time is scarce.",
+    "Re-run the prompt monthly — your skills and the platforms both change."
+  ],
+  "title": "Two-Hour-a-Week Niche Finder — ChatGPT Prompt to Find Creator Niches That Fit a Busy Life",
+  "tool": "ChatGPT",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Stop making different content for every app. This prompt turns one good video idea into native versions for Shorts, TikTok, Reels, Facebook, Pinterest, X and a community post.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Gemini and paste your best recent idea or script into the bracket.",
+    "Copy each platform version into your notes before you start editing.",
+    "Edit once, then export the seven variants using its change list.",
+    "Follow the staggered calendar instead of posting everything at once.",
+    "Compare metrics after a week and double down on the winning platform."
+  ],
+  "id": "one-idea-seven-platforms-gemini",
+  "popularity": 88,
+  "prompt": "Act as a cross-platform content strategist. Here is my one video idea: [PASTE YOUR IDEA OR SCRIPT]. Remix it into native versions for 7 platforms without making it feel copy-pasted: (1) YouTube Shorts — hook line, title, description, hashtags; (2) TikTok — first-2-seconds hook, on-screen text, caption that drives comments; (3) Instagram Reels — cover text, caption, save-worthy tip to add; (4) Facebook Reels — share-trigger angle and caption for an older audience; (5) Pinterest Idea Pin — title and 3 slide texts; (6) X post — a thread version in 5 posts; (7) YouTube community post — a poll that teases the video. For each platform tell me exactly what to change in the edit (length, text, ending), the best posting time, and the one metric to watch. End with a 7-day posting calendar that staggers the versions so they boost each other instead of competing.",
+  "tags": [
+    "creator-niche",
+    "gemini",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook"
+  ],
+  "tips": [
+    "Native beats identical: each platform rewards its own hook style.",
+    "The community poll before the Short primes your subscribers to watch.",
+    "One idea a week, remixed seven ways, beats seven rushed ideas."
+  ],
+  "title": "One Idea, Seven Platforms — Gemini Prompt to Remix a Single Video Everywhere",
+  "tool": "Gemini",
+  "trending": false
+},
+{
+  "category": "Text Prompts",
+  "desc": "Took a month (or a year) off? This prompt builds an honest comeback: what to post first, how to address the gap, and a 30-day rhythm that wins back the algorithm and your viewers.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Claude and fill in your niche, subscriber count and best old titles.",
+    "Read the audit first — it tells you what to keep and what to drop.",
+    "Make the comeback video exactly as briefed; do not over-explain the break.",
+    "Follow the 30-day rhythm and re-activate old viewers as instructed.",
+    "Check the day-30 metrics and adjust using its fallback advice."
+  ],
+  "id": "channel-comeback-plan-claude",
+  "popularity": 87,
+  "prompt": "Act as a YouTube growth coach who specialises in channel comebacks. My channel is about [NICHE], I have [SUBSCRIBER COUNT] subscribers, my best videos were [LIST 3 TITLES], and I have not posted in [TIME AWAY] because [REASON, if you want to share it]. Build my comeback plan: (1) an honest audit — what my old audience still wants and what has changed in the niche while I was away; (2) the exact first comeback video — title, hook, and how to address the break in under 15 seconds without over-apologising; (3) a 30-day posting rhythm I can sustain, with 12 video ideas ranked by comeback power; (4) how to re-activate old viewers — community posts, pinned comments, end screens from my best old videos; (5) the metrics that tell me the comeback is working by day 30, and what to change if they are not. Keep it encouraging but realistic — no overnight-viral promises.",
+  "tags": [
+    "creator-niche",
+    "claude",
+    "youtube",
+    "comeback",
+    "growth",
+    "strategy"
+  ],
+  "tips": [
+    "Never lead with a long apology — viewers came for the content, not the excuse.",
+    "Your old best videos are free billboards: end-screen them to the comeback video.",
+    "Consistency for 30 days beats one perfect video after a break."
+  ],
+  "title": "The Channel Comeback Plan — Claude Prompt to Restart After a Break Without Losing Your Audience",
+  "tool": "Claude",
+  "trending": false
+}
 
 ];
 
