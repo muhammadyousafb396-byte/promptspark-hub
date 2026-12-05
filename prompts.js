@@ -22371,7 +22371,97 @@ const PROMPTS = [
   "tool": "Claude",
   "trending": false
 }
-
+,
+{
+  "id": "niche-2026-12-05-ai-born-as-character-stories",
+  "title": "Born-As Character Life Stories (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Second-person life story of a famous-style character from birth to legend — 'What if you were born as a warrior prince?' One such video hit 4.8M views in 8 days, and a channel reached 7.5M views with just 8 videos. Is niche ki videos 4.8M/3.1M/1.5M/1.1M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-born-as-character-stories.jpg",
+  "prompt": "Viral YouTube video, [DURATION: 8-13 minutes long-form, or 45-60s Shorts version], 16:9: 'What If You Were Born As [CHARACTER: a warrior prince / a special-forces legend / a dragon / a street footballer who becomes a champion]?' — second-person life story told to the viewer: [ACT 1 — BIRTH: you open your eyes in [SETTING], the one detail that makes your life different, hook line in first 5 seconds: 'You were born with nothing… except one impossible gift'], [ACT 2 — PAIN & GROWTH: 3 rising beats — loss, training, first victory — cinematic AI scenes, same character ageing consistently], [ACT 3 — THE LEGEND MOMENT: the famous scene everyone knows, played at full epic scale], [ENDING TWIST: 'And that is why, even today, people still whisper your name'], [STYLE: vibrant cinematic animation, saturated colours, dramatic light, consistent character design, emotional orchestral music, calm storytelling voiceover in second person 'you'], no watermark",
+  "howto": [
+    "Pick a character type viewers already love — warrior, dragon, footballer, soldier. Familiar archetype = instant click; original characters need months to build.",
+    "Write the life in 3 acts: birth with one impossible gift, pain/training, legend moment. Second person ('you') in every line — the viewer IS the character.",
+    "Generate scenes with the same character description pasted every time so the face/outfit stays consistent as they age."
+  ],
+  "tips": [
+    "Hook rule: title = 'What If You Were Born As [X]?' and the first 5 seconds show the baby + the gift. Curiosity about identity beats any plot summary.",
+    "Thumbnail trick: baby version on the left, legend version on the right, one arrow between them. Before/after of a whole life in one glance.",
+    "Series it: 'Born As #7' — same format, new character weekly. Viewers binge the catalogue, and session time is YouTube's favourite signal."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "storytelling",
+    "what-if",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "niche-2026-12-05-ai-food-eating-itself-reels",
+  "title": "Food Eating Itself Reels (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A cheeseburger bites itself, a pizza slice eats its own tip — impossible, funny, impossible to scroll past. 'Food eating itself' is one of the 15 viral AI formats creators are monetizing on Facebook Reels right now. Is niche ki videos 72.8M/54.6M/39.2M/27.4M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-food-eating-itself-reels.jpg",
+  "prompt": "Viral Facebook Reel, [DURATION: 10-15 seconds], vertical 9:16: food eating itself — [FOOD: a giant cheeseburger / a pepperoni pizza slice / a chocolate cake slice / a watermelon character] with a cute expressive face and tiny arms, [SHOT 1 — THE HOOK (first 2 seconds): the food looks at the camera, then takes a HUGE bite out of itself, cheese/frosting/juice stretching, on-screen text: 'He couldn't resist himself'], [SHOT 2 — THE FEAST: 3 quick bites, each bigger, happy chewing sounds, crumbs and sprinkles flying, background colour pops brighter each bite], [SHOT 3 — THE PAYOFF: only a tiny happy crumb remains, it burps, winks at camera, text: 'Worth it.'], [STYLE: photorealistic food, bright studio background, saturated colours, exaggerated cartoon expressions, ASMR chewing sounds], seamless loop back to the full food, no watermark",
+  "howto": [
+    "Pick one beloved food per Reel — burger, pizza, cake, watermelon. One food, one gag, zero dialogue: it works in every language on Facebook.",
+    "Frame one must show the first bite already happening. 'Food eating itself' is understood in half a second — that instant comprehension is the scroll-stopper.",
+    "Loop it: end on the tiny crumb, cut back to the full food. Facebook counts replays, and a 12-second loop can triple watch time."
+  ],
+  "tips": [
+    "Hook rule: bite in frame one, text 'He couldn't resist himself' — the joke lands before the thumb can move.",
+    "Caption trick: 'Tag someone who would eat themselves if they were a burger' — tag-bait is Facebook's strongest share signal for the 35+ audience.",
+    "Series it: 'Self-Eating Snacks #18' — one food a day, same bright background. Recognisable series get followed, random clips get forgotten."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "food",
+    "funny",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 91
+},
+{
+  "id": "niche-2026-12-05-ai-year-recap-montage-reels",
+  "title": "Year Recap 'Done Nothing' Montage Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Opens with 'I feel like I haven't done much this year' — then a month-by-month montage proves the opposite. This recap trend exploded in November 2026 and peaks in December. Is niche ki videos 48.6M/36.2M/24.5M/17.9M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-year-recap-montage-reels.jpg",
+  "prompt": "Viral Instagram Reel, [DURATION: 20-30 seconds], vertical 9:16: year recap montage — [SHOT 1 — THE HOOK (first 2 seconds): a quiet, slightly sad scene, person staring out a rainy window, bold text: 'I feel like I haven't done much this year…'], [SHOT 2 — THE PROOF: 12 quick month beats, 1-2 seconds each — [JANUARY: snowy coffee morning] [MARCH: first spring trip] [JUNE: beach picnic with friends laughing] [SEPTEMBER: mountain road trip, arms raised] [DECEMBER: fairy lights, hot chocolate, big smile] — each with a small month label, warm saturated colours, emotional piano building], [SHOT 3 — THE PAYOFF: final golden-hour smile, text: 'Turns out, I lived a lot.'], [STYLE: warm cinematic photo-film look, gentle zooms, nostalgic grade, emotional music swell on the last beat], no watermark",
+  "howto": [
+    "December is the peak window — post while everyone is reflecting on their year. The same Reel in March does a fraction of the views.",
+    "Use 12 month beats, 1-2 seconds each, brightest memory first after the sad hook. Contrast is the whole engine: 'done nothing' vs a year full of life.",
+    "Faceless version: generate the 12 scenes with AI (no face, hands/scenery only) so anyone can copy the format without a camera roll."
+  ],
+  "tips": [
+    "Hook rule: the sad confession in frame one — viewers who feel the same stop scrolling because the Reel is talking about THEM.",
+    "Caption trick: 'Your turn — post your 12 months' with a tag-a-friend line. Recap Reels spread by imitation, and every copy sends viewers back to yours.",
+    "Series it: end-of-month mini-recaps all next year ('January, you were kind') so December's big recap has an audience waiting."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "recap",
+    "montage",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 90
+}
 ];
 
 if (typeof module !== "undefined") {
