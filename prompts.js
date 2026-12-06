@@ -22771,6 +22771,96 @@ const PROMPTS = [
   "title": "Signature Series Designer — Claude Prompt to Turn Random Videos Into a Series Viewers Follow",
   "tool": "Claude",
   "trending": false
+},
+{
+  "id": "niche-2026-12-06-ai-micro-drama-episodes",
+  "title": "AI Micro-Drama Episodes (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Numbered AI soap-opera episodes with the same cast and a cliffhanger every 60 seconds — one micro-drama account holds 5.3M followers with episodes near 1M plays. Is niche ki videos 18.6M/12.4M/9.8M/7.2M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-micro-drama-episodes.jpg",
+  "prompt": "Viral TikTok AI micro-drama, [EPISODE: Ep. 7], [DURATION: 60-90 seconds], vertical 9:16: serialized soap-opera with a FIXED cast — [HEROINE: a woman in a red dress, same face/outfit every episode], [HERO: a poor young man hiding that he is a billionaire], [VILLAIN: his jealous twin / the wedding crasher] — [SCENE 1 — HOOK (first 2 seconds): heroine stares at a glowing phone, gasps, on-screen text: 'He lied about everything…'], [SCENE 2 — ESCALATION: the secret is almost revealed in a luxury hotel lobby, onlookers gasp], [SCENE 3 — CLIFFHANGER ENDING: door bursts open, freeze on shocked faces, text: 'Ep. 8 tomorrow — follow so you don't miss it'], [STYLE: vibrant cinematic drama, saturated teal-and-gold light, exaggerated expressions, fast cuts every 3 seconds, dramatic piano sting on the reveal], no watermark",
+  "howto": [
+    "Fix your cast first: write one exact face/outfit description per character and paste it into every generation so Ep. 1 and Ep. 20 look like the same show.",
+    "Write a 20-episode arc before posting: one secret, revealed one inch per episode. Never resolve the main secret before Ep. 15.",
+    "End every episode mid-gasp on a freeze frame with 'Ep. [N+1] tomorrow' — the unfinished moment is what converts viewers into followers."
+  ],
+  "tips": [
+    "Hook rule: first frame = shocked face + glowing phone + 4-word text. TikTok decides in 2 seconds; the gasp IS the thumbnail.",
+    "Caption trick: 'Ep. 7 — should she forgive him? YES or NO' — binary comment bait doubles comments, and comments push the episode to new viewers.",
+    "Post 1 episode daily at the same time and pin Ep. 1. New viewers binge backwards through the catalogue, multiplying watch time."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "micro-drama",
+    "storytelling",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "niche-2026-12-06-ai-mythology-cinematic-music-videos",
+  "title": "AI Mythology Cinematic Music Videos (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Epic mythology battles cut as 1-minute cinematic music videos — a Ramayana AI video hit 7.0M views at 200.8K views/day, 992x its channel's audience. Is niche ki videos 7.0M/5.4M/3.8M/2.6M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-mythology-cinematic-music-videos.jpg",
+  "prompt": "Viral YouTube mythology music video, [DURATION: 60-90 seconds Short, or 3-4 minute long-form], [ASPECT: 9:16 Shorts / 16:9 long-form]: epic battle from [EPIC: Ramayana / Mahabharata / Greek myths / Norse legends] — [HERO: a prince drawing a glowing golden bow at sunrise], [VILLAIN: a ten-headed demon king before a burning golden palace], [BEAT 1 — HOOK (first 3 seconds): the villain roars, lightning splits the sky, text: 'He challenged a god…'], [BEAT 2 — THE CLASH: hero leaps across a glowing ocean / goddess raises many arms with shining weapons, cuts land exactly on the music's drum hits], [BEAT 3 — THE PAYOFF: one golden arrow of light ends the battle, silence, then choir swell], [STYLE: vibrant cinematic painted realism, saturated orange-and-teal grade, movie-poster scale, epic orchestral + choir music, no dialogue], no watermark",
+  "howto": [
+    "Pick ONE famous battle per video — viewers already know the story, so the first frame carries instant emotion with zero explanation.",
+    "Generate 8-12 epic stills/clips (hero, villain, clash, payoff) and cut them ON the drum hits of an epic track; music-sync is the whole retention engine.",
+    "Keep characters consistent: same armour, same colours, same face description pasted into every prompt."
+  ],
+  "tips": [
+    "Hook rule: villain roaring in frame one + 'He challenged a god…' — the clash is promised before the thumb can move.",
+    "Title trick: '[HERO] vs [VILLAIN] — Epic AI Music Video' with the two names big in the thumbnail, facing each other. Versus framing doubles clicks.",
+    "Series it by epic: Ramayana Ep. 1-10, then Mahabharata. Devotional + epic audiences binge whole playlists and share to family groups."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "mythology",
+    "music-video",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "niche-2026-12-06-ai-xray-skeleton-explainers",
+  "title": "AI X-Ray Skeleton Explainers (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Glowing X-ray skeletons reveal what your body is really doing — gripping, running, thinking, heartbeat — one impossible body fact per Reel. Is niche ki videos 42.6M/31.8M/24.5M/17.9M views tak gayi hain.",
+  "image": "images/niches/niche-grid-ai-xray-skeleton-explainers.jpg",
+  "prompt": "Viral Facebook Reel, [DURATION: 20-30 seconds], vertical 9:16: X-ray skeleton explainer — [BODY ACTION: a hand gripping an apple / a runner mid-sprint / a skull with a glowing brain / a ribcage with a beating heart], [SHOT 1 — HOOK (first 2 seconds): normal body in motion, bold text: 'Your bones do THIS every second…'], [SHOT 2 — THE REVEAL: skin turns translucent, electric-blue skeleton glows through, joints light up orange as they move, camera pushes in slowly], [SHOT 3 — THE FACT PAYOFF: one shocking number appears — '27 bones. One grip.' / 'Your heart beats 100,000 times a day' — skeleton freezes, glow pulses once], [STYLE: vibrant 3D medical animation, dark background, electric blue + orange glow, saturated colours, calm voiceover, soft whoosh on the reveal], seamless loop, no watermark",
+  "howto": [
+    "One body action + one shocking number per Reel. '27 bones, one grip' is remembered and shared; a list of five facts is forgotten.",
+    "Generate the normal-body clip and the X-ray version from the same pose description so the skin-to-skeleton morph lines up perfectly.",
+    "Loop it: end on the frozen glowing skeleton, cut back to the normal body. Facebook counts replays and a 25-second loop triples watch time."
+  ],
+  "tips": [
+    "Hook rule: normal body first, X-ray reveal at second 2 — the transformation is the scroll-stopper, not the fact.",
+    "Caption trick: 'Tag someone whose knees crack like this' — body facts spread on Facebook by tagging, the 35+ audience's strongest share signal.",
+    "Series it by body part: Hands #1, Knees #2, Brain #3 — a recognisable glowing-skeleton cover makes your whole page grid an advert."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "body-facts",
+    "explainer",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 91
 }
 ];
 
