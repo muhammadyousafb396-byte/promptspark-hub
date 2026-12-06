@@ -22461,6 +22461,316 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 90
+},
+{
+  "category": "Video Prompts",
+  "desc": "A shivering baby dragon tries to light one candle and accidentally thaws a whole snowbound village — a one-sneeze payoff built for Shorts replays.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the one-sneeze cause-and-effect exactly as written.",
+    "Generate 3 takes and pick the one where the golden wave clearly travels down the street.",
+    "Trim so the sneeze lands around second 4 — the thaw is the payoff viewers replay.",
+    "Post as a YouTube Short with a title like 'He Only Wanted to Light One Candle' and pin a comment asking what he should warm next."
+  ],
+  "id": "tiny-dragon-warms-frozen-village-veo3",
+  "popularity": 92,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a tiny round baby dragon with oversized amber eyes stands in a frozen storybook village at blue-hour dawn, icicles hanging from every roof, villagers' windows dark and frosted. The little dragon shivers, takes a huge breath to light one small candle in a window, its cheeks puff up comically, then it lets out one enormous golden sneeze of warm sparkles. A wave of golden light rolls down the street, icicles melt into sparkling droplets, snow slides off roofs, windows glow warm one by one, steam curls from chimneys and the whole village wakes up smiling. Camera pushes in slowly on the dragon's proud, surprised face as a single snowflake lands on its nose. Vibrant saturated colours, soft painted 3D animation style, joyful orchestral swell, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "dragon",
+    "winter",
+    "veo3"
+  ],
+  "tips": [
+    "The comedy is scale: tiny dragon, village-sized result. Never make the dragon big or scary.",
+    "Series it by season — the same dragon cooling a heatwave village in summer doubles the catalogue.",
+    "End on the snowflake-on-nose close-up; cute final frames drive shares to family chats."
+  ],
+  "title": "A Tiny Dragon Warms a Frozen Village With One Sneeze — Veo 3 Prompt for Viral YouTube Shorts",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A miniature steam train hauls glowing stars in open wagons across snowy hills, dropping one above every dark rooftop — pure cozy-loop material.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3, choose 9:16, and paste the prompt unchanged.",
+    "Generate until the stars clearly rise from the wagons — that motion is the hook.",
+    "Loop the clip by matching the final wide shot back to the opening hillside.",
+    "Add a soft music-box or lo-fi piano track in your editor at low volume.",
+    "Post in the evening with cozy hashtags and a caption asking viewers which house gets a star first."
+  ],
+  "id": "tiny-train-carries-stars-veo3",
+  "popularity": 89,
+  "prompt": "Vertical 9:16 dreamy cinematic animation, 8 seconds: a tiny brass-and-red steam train puffs along a snowy hillside track at night, its open wagons filled with glowing golden stars that bounce gently like lanterns. Below, a sleeping village sits in deep blue shadow with dark rooftops. As the train crosses a small arched bridge, stars float up from the wagons one by one and settle above each house, windows flickering warm beneath them, until the whole village glows like a constellation on the ground. Soft snowflakes drift through the starlight, the train's little whistle sends up a heart-shaped puff of steam, camera tracks alongside then rises for a final wide shot. Rich teal-and-gold palette, painterly 3D style, gentle music-box audio mood, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "cozy",
+    "train",
+    "veo3"
+  ],
+  "tips": [
+    "Cozy content performs best posted 8–11pm local time, when viewers are winding down.",
+    "Swap stars for moons, fireflies or tiny suns to spin a whole 'delivery train' series.",
+    "Keep the village dark at the start — the before/after glow is what gets saved."
+  ],
+  "title": "A Tiny Train Carries Stars to a Sleeping Village — Veo 3 Prompt for Cozy TikTok Niches",
+  "tool": "Veo 3",
+  "trending": false
+},
+{
+  "category": "Video Prompts",
+  "desc": "Nobody decorated him, so he did it himself — badly. A grumpy pine with tiny arms, tangled lights and maximum attitude.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16.",
+    "Paste the prompt and keep the eyebrow-raise ending — it is the screenshot moment.",
+    "Generate 3 takes; choose the one with the clearest facial expressions.",
+    "Add a trending comedy sound or a dry voiceover line like 'Fine. I'll do it myself.'",
+    "Post to TikTok with a caption asking viewers to rate his decorating out of 10."
+  ],
+  "id": "grumpy-christmas-tree-decorates-itself-kling",
+  "popularity": 91,
+  "prompt": "Vertical 9:16 comedy animation, 8 seconds: a grumpy cartoon Christmas tree with a deeply unimpressed face, heavy-lidded eyes and tiny twig arms stands undecorated in a cozy living room while a family sleeps on the sofa in the background. He sighs loudly, grabs a box of decorations, and decorates himself in fast, chaotic motion: lights tangled around his branches and one ear, baubles stuck at crooked angles, tinsel worn like a scarf, and finally he stretches both arms up to plonk a glowing star on his own head, slightly sideways. He folds his arms, looks straight at camera and raises one eyebrow as if to say 'you're welcome'. Warm indoor lighting, exaggerated facial expressions, snappy comedic timing, vibrant colours, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "christmas",
+    "comedy",
+    "kling"
+  ],
+  "tips": [
+    "Attitude beats cuteness in December comedy — grumpy characters get quoted in comments.",
+    "Give him a name in the caption and bring him back weekly; named characters build followers.",
+    "The crooked star is the detail viewers point out — never let the AI make it perfect."
+  ],
+  "title": "The Grumpy Christmas Tree That Decorates Itself — Kling Prompt for Viral TikTok Comedy Niches",
+  "tool": "Kling",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Every night he repairs one broken yesterday — a missed train, an unsaid sorry, a lost photograph — in this gentle faceless story format.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Sora and paste the prompt in 16:9 for a long-form story channel, or 9:16 for Shorts.",
+    "Generate the scene, then chain a second clip: the customer returning to collect the watch.",
+    "Write a 60-second voiceover telling whose yesterday it was — narration carries this niche.",
+    "Keep one repair per video so viewers comment with the yesterday they would fix.",
+    "End every episode with the same line: 'One yesterday, repaired.' for series identity."
+  ],
+  "id": "clock-repairman-fixes-yesterday-sora",
+  "popularity": 88,
+  "prompt": "Cinematic 16:9 story scene, 10 seconds: an elderly clock repairman with silver hair and round spectacles works alone in a lamplit workshop where hundreds of clocks tick softly on the walls. A customer-shaped shadow leaves a small broken pocket watch on his counter and vanishes. He opens the watch and instead of gears there is a tiny glowing scene inside: a young man at a station platform watching a train pull away. With tweezers, the repairman gently turns one golden gear backwards; inside the watch, the train rolls back into the station, the young man looks up in disbelief, and a woman steps down from the carriage smiling. The repairman closes the watch with a soft click, every clock in the shop chimes once together, and he smiles into his tea. Warm amber light, shallow depth of field, photorealistic with a storybook softness, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "faceless",
+    "story",
+    "clock",
+    "sora"
+  ],
+  "tips": [
+    "The comment prompt is the growth engine: 'Which yesterday would you repair?'",
+    "Rotate the tiny scene inside the watch — missed train, unsaid sorry, lost dog, last dance.",
+    "Warm lamplight and ticking ambience make this instantly recognisable in a feed."
+  ],
+  "title": "The Clock Repairman Who Fixes Yesterday — Sora Prompt for Faceless YouTube Story Niches",
+  "tool": "Sora",
+  "trending": false
+},
+{
+  "category": "Video Prompts",
+  "desc": "Blue and violet ink blooms across wet paper and resolves into pine trees, a frozen lake and falling snow — art-process content that begs to be saved.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16.",
+    "Paste the prompt, keeping the three ink colours and the pull-back reveal.",
+    "Generate 3 takes and pick the bloom with the clearest tree silhouettes.",
+    "Slow the first two seconds slightly in your editor to savour the bloom.",
+    "Post as an Instagram Reel with a cover frame of the finished painting and a 'wait for it' caption."
+  ],
+  "id": "ink-drops-bloom-winter-forest-runway",
+  "popularity": 87,
+  "prompt": "Vertical 9:16 macro art video, 8 seconds: extreme close-up of a single drop of deep blue ink falling onto wet white watercolour paper, blooming outward in feathery fractal edges. A second drop of violet and a third of teal bloom beside it, and as the colours spread they resolve into a winter forest scene — the ink edges become pine tree silhouettes, a pale wash forms a frozen lake, tiny white specks appear as falling snow, and a soft golden circle blooms in the sky as a low winter sun. The camera slowly pulls back to reveal the finished painting on a wooden desk beside brushes and a steaming mug. Real watercolour physics, granulating pigment texture, soft window light, deeply satisfying transformation, no hands, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "watercolour",
+    "art",
+    "runway"
+  ],
+  "tips": [
+    "Art-transformation Reels get saved as inspiration — always show the finished piece at the end.",
+    "Change the palette per season: spring greens, autumn rusts, monsoon greys.",
+    "Pin a comment asking which scene to paint next; requests become your content calendar."
+  ],
+  "title": "Ink Drops Bloom Into a Winter Forest on Wet Paper — Runway Prompt for Viral Instagram Art Niches",
+  "tool": "Runway",
+  "trending": false
+},
+{
+  "category": "Video Prompts",
+  "desc": "A split pomegranate pours thousands of glossy ruby seeds down white marble steps in slow motion — colour, shine and cascade in one loop.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Google Flow and create a new video scene in 9:16.",
+    "Paste the prompt and generate; check the seeds read as individual gems, not red mush.",
+    "Trim to the strongest cascade and loop it seamlessly.",
+    "Add gentle glass-clink ASMR audio in your editor for the Facebook audience.",
+    "Post to Facebook Reels with a caption asking viewers their favourite satisfying fruit."
+  ],
+  "id": "pomegranate-ruby-waterfall-flow",
+  "popularity": 86,
+  "prompt": "Vertical 9:16 ultra-satisfying macro video, 8 seconds: a ripe pomegranate splits open in slow motion on white marble, and thousands of glossy ruby-red seeds pour out in a glittering cascade down a staircase of polished white marble steps. Each seed catches the light like a tiny gem, bouncing and rolling in waves, juice droplets sparkling in the air, a few seeds landing in a clear glass bowl at the bottom with soft glassy clinks. Deep red against bright white, crisp studio lighting, extreme detail on every translucent seed, smooth slow-motion flow that loops perfectly back to the whole fruit. Photorealistic, vibrant, no hands, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "tiktok",
+    "satisfying",
+    "asmr",
+    "google-flow"
+  ],
+  "tips": [
+    "Red-on-white is a scroll-stopper on Facebook's blue-and-white feed.",
+    "Build a fruit series — blueberries, grapes, cherries — same marble steps every time.",
+    "Slow motion plus a perfect loop is the combination that triples watch time."
+  ],
+  "title": "Pomegranate Seeds Cascade Into a Ruby Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+  "tool": "Google Flow",
+  "trending": false
+},
+{
+  "category": "Image Prompts",
+  "desc": "Sleeping, reading and ladder-climbing cats in a golden old bookshop — a warm illustration pack made for art pages and print-on-demand.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Midjourney and paste the prompt with the --ar 4:5 flag for feed posts.",
+    "Generate a grid, then upscale the four strongest cat scenes.",
+    "Re-run with one cat swapped (calico, white, grey) to build a matching pack of 8–12.",
+    "Post as an Instagram carousel with the sleeping ginger cat first — it stops thumbs.",
+    "Offer the pack as phone wallpapers in your caption to drive saves and shares."
+  ],
+  "id": "cozy-bookshop-cats-midjourney",
+  "popularity": 90,
+  "prompt": "Cozy storybook illustration of cats living in an old bookshop: a ginger cat asleep on a stack of leather-bound books, a black cat wearing tiny round glasses reading by lamplight, a tabby kitten climbing a rolling ladder between tall wooden shelves, warm golden window light, dust motes in sunbeams, rich amber, teal and burgundy palette, detailed fur, whimsical children's-book painting style, soft gouache texture, charming and heartwarming --ar 4:5 --style raw --v 6.1",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "cats",
+    "illustration",
+    "midjourney"
+  ],
+  "tips": [
+    "Cats plus books is two beloved niches in one image — double the audience.",
+    "Keep the amber-teal palette locked so every post looks like one recognisable series.",
+    "The glasses-wearing reader cat is your profile-picture and sticker candidate."
+  ],
+  "title": "Cozy Bookshop Cats Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "tool": "Midjourney",
+  "trending": false
+},
+{
+  "category": "Text Prompts",
+  "desc": "Your day job is a content goldmine you cannot see. This prompt translates your skills, hobbies and life experience into ranked, monetisable niches.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open ChatGPT and fill every bracket honestly — vague inputs give generic niches.",
+    "Paste the prompt and read the unfair-advantage ranking first.",
+    "Pick the top niche and ask for full scripts for the first 3 test videos.",
+    "Post the 14 test videos before judging; one video proves nothing.",
+    "Use its continue-or-quit numbers at day 14 instead of guessing."
+  ],
+  "id": "skills-to-niche-translator-chatgpt",
+  "popularity": 91,
+  "prompt": "Act as a creator-niche strategist. Here is my raw material: my job is [YOUR JOB], my hobbies are [YOUR HOBBIES], things people always ask me for help with are [LIST THEM], and my life experience includes [E.G. raised 3 kids, moved countries, lost 20kg, repaired phones for 10 years]. I want a faceless or low-face channel on YouTube Shorts, TikTok or Facebook Reels. Translate my raw material into 12 creator niches I am uniquely qualified for. For each niche give me: (1) the niche name and best platform, (2) why my background gives me an unfair advantage over generic AI channels, (3) 5 video ideas only someone with my experience could make, (4) how it makes its first money, (5) competition level in 2026 and the exact angle that makes mine different. Rank the 12 by unfair-advantage strength, then build a 14-day test plan for the top niche: 14 video titles, posting schedule, and the numbers that tell me to continue or quit. Warn me honestly about any niche where my experience does NOT actually help.",
+  "tags": [
+    "creator-niche",
+    "chatgpt",
+    "youtube",
+    "tiktok",
+    "niche-finder",
+    "faceless"
+  ],
+  "tips": [
+    "Experience is the one thing copycat AI channels cannot fake — lead with it.",
+    "The 'people ask me for help with' list usually contains your best niche.",
+    "Re-run it after any life change; new experience means new unfair advantages."
+  ],
+  "title": "Skills-to-Niche Translator — ChatGPT Prompt to Turn Your Job and Hobbies Into Creator Niches",
+  "tool": "ChatGPT",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Hooks get the view, endings get the save. This prompt rewrites your last 5 seconds into loops, checklists and lines worth screenshotting.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Gemini and paste your real script — generic scripts get generic endings.",
+    "Read the diagnosis first; it usually reveals a summary ending that kills replays.",
+    "Film the loop ending and the checklist ending as your first A/B test.",
+    "Post both versions a few days apart and compare saves and replays, not just views.",
+    "Make the winning style your channel's signature ending."
+  ],
+  "id": "save-worthy-ending-lab-gemini",
+  "popularity": 88,
+  "prompt": "Act as a short-form retention editor who specialises in endings. Here is my video: niche [YOUR NICHE], platform [TIKTOK / SHORTS / REELS], my current script or outline is [PASTE IT], and my current ending is [PASTE YOUR LAST LINE]. My analytics show viewers drop off before the end and almost nobody saves my videos. Give me: (1) a diagnosis of why my current ending leaks viewers, in plain language; (2) 10 rewritten endings in 5 styles — the seamless loop back to my first line, the screenshot checklist, the one-line summary worth saving, the open-loop tease for part 2, and the comment-bait question — two of each, written word-for-word for my exact video; (3) for each ending, the on-screen text and the exact final frame to hold; (4) which ending fits my niche best and why; (5) a simple A/B test plan: how to post two versions and which metric (saves, shares, replays, comments) decides the winner for each style. Keep every ending under 5 seconds of speaking time.",
+  "tags": [
+    "creator-niche",
+    "gemini",
+    "tiktok",
+    "instagram",
+    "retention",
+    "hooks"
+  ],
+  "tips": [
+    "Saves and shares outweigh likes for reach on TikTok and Reels in 2026.",
+    "A loop ending that repeats your first line can double average watch time.",
+    "Hold the final frame one extra second — screenshots need time to happen."
+  ],
+  "title": "Save-Worthy Ending Lab — Gemini Prompt to Write Endings Viewers Save and Share",
+  "tool": "Gemini",
+  "trending": false
+},
+{
+  "category": "Text Prompts",
+  "desc": "Random videos get views; named series get followers. This prompt designs your repeatable format — name, ritual, episode engine and 30 episode ideas.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Claude and fill in your real best videos — the series should grow from what already worked.",
+    "Choose the series name whose promise you can keep for a year.",
+    "Use the ritual lines verbatim in every episode; repetition is the point.",
+    "Work through the 30 ranked episode ideas in order, two per week minimum.",
+    "Judge the series after 10 episodes using its metrics, not after two."
+  ],
+  "id": "signature-series-designer-claude",
+  "popularity": 89,
+  "prompt": "Act as a channel-format designer. My niche is [YOUR NICHE], my platform is [YOUTUBE / TIKTOK / FACEBOOK / INSTAGRAM], my best-performing videos so far are [LIST 3-5 TITLES OR TOPICS], and I post [HOW OFTEN]. Right now my videos feel random and viewers watch once without following. Design me a signature series I can repeat for a year: (1) three series name options with the promise each name makes; (2) the repeatable ritual — the exact opening line, visual signature, and closing line every episode uses, word-for-word; (3) the episode engine — the formula that generates a new episode from any topic in my niche, with the variable parts clearly marked; (4) 30 episode ideas using the engine, ranked by likely performance; (5) how each episode points to the next one so viewers binge the catalogue; (6) the thumbnail/cover template in words — layout, colours, text limit — so every episode is recognisable in a feed; (7) how to know after 10 episodes whether the series is working, and what to tweak if it is not. Make it something I can produce on my current schedule without burning out.",
+  "tags": [
+    "creator-niche",
+    "claude",
+    "youtube",
+    "facebook",
+    "series",
+    "strategy"
+  ],
+  "tips": [
+    "Viewers follow formats, not topics — the ritual is what they come back for.",
+    "Number your episodes in titles; numbering quietly promises a catalogue to binge.",
+    "A recognisable cover template turns your whole profile grid into an advert."
+  ],
+  "title": "Signature Series Designer — Claude Prompt to Turn Random Videos Into a Series Viewers Follow",
+  "tool": "Claude",
+  "trending": false
 }
 ];
 
