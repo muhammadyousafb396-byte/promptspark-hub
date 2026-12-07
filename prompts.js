@@ -23171,6 +23171,96 @@ const PROMPTS = [
   ],
   "trending": false,
   "popularity": 89
+},
+{
+  "id": "niche-2026-12-07-ai-giant-animal-city-reels",
+  "title": "AI Giant Animal City Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Giant animals towering over skyscrapers — a colossal cat between towers, a panda climbing a glass building. Impossible scale that stops every scroll. Videos in this niche have reached 94.6M/71.3M/52.8M/38.4M views.",
+  "image": "images/niches/niche-grid-ai-giant-animal-city-reels.jpg",
+  "prompt": "Viral Instagram Reel, [DURATION: 8-12 seconds], vertical 9:16: GIANT ANIMAL CITY — [ANIMAL: a colossal fluffy orange cat / a giant baby panda / a huge golden retriever / a friendly giant elephant], [CITY: glowing skyscrapers at sunset / neon avenue at dusk / a bridge over a river at sunrise], [SHOT 1 — HOOK (first 2 seconds): normal city street, tiny cars and people, then a shadow falls and the giant animal's paw lands softly between two towers], [SHOT 2 — THE REVEAL: camera tilts up slowly, the animal is taller than the skyscrapers, looking down curiously, ears twitching, golden light on its fur], [SHOT 3 — THE CUTE PAYOFF: the giant animal gently rests its head on a rooftop / sprays sparkling water from its trunk / wags its tail and knocks a cloud sideways, tiny crowd cheers below], [STYLE: vibrant photorealistic AI video, saturated sunset colours, epic scale contrast, smooth slow camera, soft city ambience + one deep happy animal sound], seamless loop, no text, no watermark",
+  "howto": [
+    "Pick ONE animal + ONE city moment per Reel. The whole joke is scale: tiny cars, tiny people, one enormous gentle animal.",
+    "Generate the street-level hook first, then the tilt-up reveal from the same scene description so the light and buildings match.",
+    "End on the cute payoff (head on rooftop, tail through clouds) and loop back to the quiet street — replays are Instagram's strongest signal here."
+  ],
+  "tips": [
+    "Hook rule: shadow + paw landing in the first 2 seconds. Never start with the full animal — the reveal IS the retention.",
+    "Caption trick: 'Which animal should visit your city next?' — city-name comments from every viewer multiply reach city by city.",
+    "Series it by animal: Giant Cat #1, Giant Panda #2, Giant Dog #3 — one recognisable cover style makes your whole grid an advert."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "giant-animals",
+    "scale",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "niche-2026-12-07-ai-animal-podcast-reels",
+  "title": "AI Animal Podcast Reels (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Animals hosting a podcast with tiny microphones and very strong opinions — a smug cat host, a husky who howls his takes. Videos in this niche have reached 68.4M/52.7M/39.2M/27.6M views.",
+  "image": "images/niches/niche-grid-ai-animal-podcast-reels.jpg",
+  "prompt": "Viral TikTok AI animal podcast, [DURATION: 20-35 seconds], vertical 9:16: [HOST: a smug orange cat with headphones / a wise owl with round glasses], [CO-HOST: a dramatic husky / a grumpy bulldog / a tiny hamster], [TOPIC: why humans are late with dinner / the vacuum cleaner conspiracy / squirrels: friend or enemy], [SHOT 1 — HOOK (first 2 seconds): host leans into the tiny microphone, on-screen text: 'Unpopular opinion…' then the shocking take], [SHOT 2 — THE ARGUMENT: co-host reacts with exaggerated shock, paws on the table, headphones sliding off, quick zoom punch on the funniest face], [SHOT 3 — THE PUNCHLINE: host sips from a tiny mug, deadpan final line, co-host faints / howls / covers its ears], [STYLE: vibrant podcast studio, neon rim light, professional microphones sized for animals, expressive funny faces, fast cuts every 3 seconds, clear comedic voices], no watermark",
+  "howto": [
+    "Fix your two hosts first: one exact description per animal, reused every episode, so viewers follow characters, not random clips.",
+    "Write the take before generating: one unpopular opinion, one argument, one deadpan punchline. The script is the video; the animals are the delivery.",
+    "Keep it under 35 seconds and end on the reaction face — TikTok loops the punchline back into the hook."
+  ],
+  "tips": [
+    "Hook rule: 'Unpopular opinion…' + the take in the first 2 seconds, host already mid-sentence. No intro, no logo.",
+    "Caption trick: 'Is the cat right? YES or NO' — binary comment bait turns a funny clip into a debate thread.",
+    "Post one episode daily with numbered titles (Ep. 12) and pin Ep. 1 — new viewers binge the catalogue backwards."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "animal-podcast",
+    "comedy",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "niche-2026-12-07-ai-nursery-rhyme-videos",
+  "title": "AI Nursery Rhyme Videos (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Animated kids' nursery rhymes with cute 3D characters — baby elephants, five little ducks, a twinkling star. Evergreen search demand parents replay daily. Videos in this niche have reached 124.8M/98.6M/76.3M/54.9M views.",
+  "image": "images/niches/niche-grid-ai-nursery-rhyme-videos.jpg",
+  "prompt": "Viral YouTube nursery rhyme video, [DURATION: 2-3 minutes, or 45-second Short], [ASPECT: 16:9 long-form / 9:16 Shorts]: [RHYME: Five Little Ducks / Twinkle Twinkle Little Star / Wheels on the Bus / Baby Elephant Song], [CHARACTERS: cute round 3D baby animals with big eyes, same design in every scene], [SCENE 1 — HOOK (first 3 seconds): the cutest character waves at camera, bright title-free opening, first line of the rhyme starts immediately], [SCENE 2 — THE SONG: one simple action per lyric line, characters bounce gently on the beat, colours change with each verse], [SCENE 3 — THE LOOP ENDING: all characters dance together, wave goodbye, final note leads straight back into verse one], [STYLE: bright saturated 3D cartoon, soft rounded shapes, sunny meadows and candy colours, slow gentle camera, cheerful children's singing voice, clear simple lyrics], no text, no watermark",
+  "howto": [
+    "One rhyme, one character family per video. Parents search the rhyme name, so title it exactly: 'Five Little Ducks | Nursery Rhymes for Kids'.",
+    "Generate one scene per lyric line with the same character description pasted in, so the ducks look identical from verse to verse.",
+    "Make the ending loop into the beginning — toddlers replay, and YouTube counts every replay as watch time."
+  ],
+  "tips": [
+    "Hook rule: cutest character + first lyric in 3 seconds. Parents decide instantly; kids decide by colour and motion.",
+    "Title trick: rhyme name first, 'Nursery Rhymes & Kids Songs' after — that is the exact phrase parents type into search.",
+    "Compile your best 5 rhymes into a 15-minute compilation monthly — compilations are where kids' channels earn their biggest watch time."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "nursery-rhymes",
+    "kids",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
 }
 ];
 
