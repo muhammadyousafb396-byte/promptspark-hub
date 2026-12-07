@@ -22861,6 +22861,316 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 91
+},
+{
+  "id": "fog-night-market-veo3",
+  "title": "The Night Market That Only Appears in Fog — Veo 3 Prompt for Viral YouTube Shorts",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Lanterns bloom through thick fog as a hidden night market appears for one hour — pure mystery and colour built for faceless Shorts.",
+  "prompt": "Cinematic vertical 9:16 video, 8 seconds: a quiet cobblestone street swallowed in thick blue fog at night, then warm golden lanterns bloom one by one through the mist as a hidden night market materialises — silk stalls, steam rising from dumpling baskets, a violinist under a red umbrella, strings of paper stars swaying overhead. Camera pushes slowly forward through the fog, lanterns reflecting on wet stones, a small cat with a tiny lantern trotting ahead as guide. Rich teal and amber palette, saturated colour, dreamy volumetric light, photorealistic with storybook warmth, gentle crowd murmur and soft chimes in the audio, no text, no watermark.",
+  "howto": [
+    "Open Veo 3 and set vertical 9:16 for YouTube Shorts and TikTok.",
+    "Paste the prompt exactly; keep the cat guide — it gives viewers a character to follow.",
+    "Generate 3 takes and pick the one where lanterns bloom in sequence, not all at once.",
+    "Chain a second clip inside the market (dumpling steam close-up) for a 15-second version.",
+    "Post with the hook caption: 'This market only exists when it is foggy.'"
+  ],
+  "tips": [
+    "Fog plus warm lanterns is a proven scroll-stopper: mystery first, colour second.",
+    "Make it a series — the fog market in rain, snow, and festival night.",
+    "End on the cat looking back at camera; that frame becomes your cover."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "veo 3",
+    "fantasy",
+    "faceless"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "baby-elephant-paints-veo3",
+  "title": "A Baby Elephant Learns to Paint With Its Trunk — Veo 3 Prompt for Viral TikTok Niches",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A clumsy baby elephant dips its trunk in rainbow paint and creates a masterpiece — cute animal art that viewers share instantly.",
+  "prompt": "Adorable photorealistic vertical 9:16 video, 8 seconds: a baby elephant in a sunny flower meadow dips the tip of its trunk into pots of bright rainbow paint, sneezes a joyful spray of colour dots, then carefully paints a big smiling sun on a white canvas easel. Paint speckles its ears, it flaps them proudly and trumpets at its finished artwork while butterflies circle. Golden afternoon light, vivid saturated greens and rainbow colours, shallow depth of field, expressive eyes, gentle playful piano in the audio, heartwarming and funny, no text, no watermark.",
+  "howto": [
+    "Open Veo 3, choose 9:16, and paste the prompt.",
+    "Generate until the sneeze spray and the proud ear-flap both read clearly.",
+    "Add a caption asking viewers to rate the painting from 1 to 10 — ratings drive comments.",
+    "Post at family viewing hours; cute-animal art peaks on weekend mornings.",
+    "Follow up weekly: the elephant paints a rainbow, a portrait, a self-portrait."
+  ],
+  "tips": [
+    "Animals doing human hobbies is an evergreen viral format on every platform.",
+    "The sneeze is the shareable moment — make sure it lands in the first 3 seconds.",
+    "A visible finished painting gives viewers a payoff worth waiting for."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "veo 3",
+    "animals",
+    "cute"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "fridge-magnet-council-kling",
+  "title": "The Fridge Magnet Council Holds an Emergency Meeting — Kling Prompt for Viral TikTok Comedy Niches",
+  "category": "Video Prompts",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "Fruit-shaped fridge magnets argue about who ate the last slice of cake — tiny kitchen comedy with huge comment potential.",
+  "prompt": "Funny stop-motion style vertical 9:16 video, 8 seconds: at midnight in a cozy kitchen, colourful fruit-shaped fridge magnets come alive on the fridge door and hold a dramatic emergency meeting — a stern strawberry magnet bangs a tiny spoon like a gavel, a banana magnet waves a shopping-list scroll, a grape magnet faints in shock as a cake-slice magnet confesses. Exaggerated wobbling movements, expressive painted faces, warm fridge-door light spilling across the scene, playful pizzicato music and tiny squeaky voices in the audio, vibrant colours, no text, no watermark.",
+  "howto": [
+    "Open Kling, set 9:16, and paste the prompt.",
+    "Pick the take with the clearest gavel-bang and faint — physical comedy reads without sound.",
+    "Add your own voiceover lines for each magnet to build recurring characters.",
+    "End on the confession and ask in the caption: 'Who should be punished?'",
+    "Series it: the council debates the missing leftovers, the expired milk, the new magnet."
+  ],
+  "tips": [
+    "Household objects with politics is a comedy niche with almost no competition.",
+    "Recurring magnet characters turn one funny clip into a followable series.",
+    "Keep episodes under 10 seconds so the loop replays the joke."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "instagram",
+    "kling",
+    "comedy",
+    "animation"
+  ],
+  "trending": false,
+  "popularity": 89
+},
+{
+  "id": "village-moves-street-sora",
+  "title": "The Village That Moves One Street Every Night — Sora Prompt for Faceless YouTube Story Niches",
+  "category": "Video Prompts",
+  "tool": "Sora",
+  "difficulty": "Intermediate",
+  "desc": "Every morning one street has quietly relocated — a gentle mystery village that begs for a part two.",
+  "prompt": "Cinematic vertical 9:16 video, 10 seconds: dawn over a storybook hillside village of crooked colourful houses, morning mist in the lanes, an old postman stops in confusion because the bakery street has moved to the other side of the square overnight — fresh wheel tracks curve through the dew, the baker waves cheerfully from his new corner as if nothing happened, church bell tolls, birds scatter. Slow aerial drift descending to street level, warm golden sunrise, saturated storybook realism, soft orchestral wonder in the audio, mysterious but cozy, no text, no watermark.",
+  "howto": [
+    "Open Sora, choose vertical 9:16, and paste the prompt.",
+    "Generate a matching second clip: the postman follows the wheel tracks at night.",
+    "Narrate one question over the clip: 'Why does the village move?'",
+    "Pin a comment asking viewers which street should move next.",
+    "Release parts weekly; unresolved gentle mysteries build loyal subscribers."
+  ],
+  "tips": [
+    "A mystery without danger fits family and faceless story channels perfectly.",
+    "The cheerful baker acting normal is the detail viewers quote in comments.",
+    "Aerial-to-street camera moves make AI villages feel like real places."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "sora",
+    "story",
+    "faceless"
+  ],
+  "trending": false,
+  "popularity": 90
+},
+{
+  "id": "stained-glass-story-runway",
+  "title": "A Stained-Glass Window Tells a Story in Moving Light — Runway Prompt for Viral Instagram Art Niches",
+  "category": "Video Prompts",
+  "tool": "Runway",
+  "difficulty": "Intermediate",
+  "desc": "Sunlight pours through stained glass and the coloured figures begin to move — art-history magic for Reels.",
+  "prompt": "Mesmerising vertical 9:16 video, 8 seconds: inside a quiet old chapel, morning sunlight streams through a huge stained-glass window showing a ship on jewel-blue waves; as the light strengthens, the glass ship begins to sail, glass waves ripple in ruby, emerald and gold, coloured light pools move across the stone floor like water, dust motes sparkle in the beams. Camera tilts slowly upward from the glowing floor to the moving window, rich saturated jewel tones, painterly realism, soft choir hum in the audio, reverent and magical, no text, no watermark.",
+  "howto": [
+    "Open Runway, set 9:16, and paste the prompt.",
+    "Choose the take where the ship's movement is gentle — slow magic beats fast chaos here.",
+    "Pair it with a trending calm audio or keep the choir hum for saves.",
+    "Caption it with one line of story: 'The window sails every sunrise.'",
+    "Build a pack: stained-glass dragon, garden, and star-map windows."
+  ],
+  "tips": [
+    "Jewel tones on a dark chapel background stop thumbs in bright feeds.",
+    "Art pages grow on saves — this is built to be saved as a calming loop.",
+    "Loop the final frame back to the still window for seamless replays."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "runway",
+    "art",
+    "satisfying"
+  ],
+  "trending": false,
+  "popularity": 88
+},
+{
+  "id": "honeycomb-golden-rivers-flow",
+  "title": "A Honeycomb Melts Into Golden Rivers — Google Flow Prompt for Satisfying Facebook Reels",
+  "category": "Video Prompts",
+  "tool": "Google Flow",
+  "difficulty": "Beginner",
+  "desc": "Extreme macro honeycomb slowly collapses into shining golden rivers — pure satisfying gold for Reels.",
+  "prompt": "Extreme macro vertical 9:16 video, 8 seconds: a perfect golden honeycomb fills the frame, warm light glowing through translucent wax cells; slowly the centre cells soften and collapse, thick honey pours out in glossy amber rivers that merge and cascade over the comb edge in slow motion, tiny bubbles rise and pop, light refracts through every droplet like liquid jewels. Rich amber and gold palette, ultra-detailed macro texture, slow luxurious motion, soft dripping sounds in the audio, deeply satisfying, no hands, no text, no watermark.",
+  "howto": [
+    "Open Google Flow, choose vertical 9:16, and paste the prompt.",
+    "Generate 3 takes; keep the one with the slowest, glossiest collapse.",
+    "Trim to the best 6 seconds and loop the pour for replay value.",
+    "Post to Facebook Reels with a one-line caption about pure honey.",
+    "Rotate the series: melting chocolate, pouring caramel, cracking creme brulee."
+  ],
+  "tips": [
+    "Golden macro food is Facebook's most-shared satisfying category.",
+    "Slow motion plus gloss equals watch time — never rush the pour.",
+    "No hands keeps it clean, brand-safe, and endlessly repostable."
+  ],
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "tiktok",
+    "google flow",
+    "satisfying",
+    "macro"
+  ],
+  "trending": true,
+  "popularity": 91
+},
+{
+  "id": "cloud-train-station-midjourney",
+  "title": "Retro Train Station in the Clouds Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "category": "Image Prompts",
+  "tool": "Midjourney",
+  "difficulty": "Beginner",
+  "desc": "A vintage station platform floating above sunset clouds, trains arriving from the sky — a dreamy pack for art pages.",
+  "prompt": "Dreamy storybook illustration of a retro train station floating on clouds at sunset: a small cream-and-teal vintage train arriving on tracks that curve through pink and gold clouds, brass lamps glowing on the platform, travellers with suitcases and umbrellas waiting, a station clock and hanging flower baskets, birds flying below the platform edge, warm peach, lavender and teal palette, soft gouache texture, whimsical children's-book painting style, detailed and heartwarming --ar 4:5 --style raw --v 6.1",
+  "howto": [
+    "Open Midjourney and paste the prompt with the --ar 4:5 flag for feed posts.",
+    "Upscale the strongest arrival scene for your cover image.",
+    "Re-run with night, dawn, and rainy variations to build a matching pack of 8-12.",
+    "Post as an Instagram carousel: sunset arrival first, night departure last.",
+    "Offer the pack as phone wallpapers in your caption to drive saves."
+  ],
+  "tips": [
+    "Trains plus sky is two beloved niches in one image — double the audience.",
+    "Lock the peach-lavender-teal palette so the whole pack reads as one series.",
+    "The clock and lamps give viewers details to zoom into and comment on."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "midjourney",
+    "illustration",
+    "dreamy"
+  ],
+  "trending": false,
+  "popularity": 89
+},
+{
+  "id": "grandparent-skill-niche-chatgpt",
+  "title": "Grandparent-Skill Niche Finder — ChatGPT Prompt to Turn Old-School Skills Into Viral Channels",
+  "category": "Text Prompts",
+  "tool": "ChatGPT",
+  "difficulty": "Beginner",
+  "desc": "Mending, preserving, whittling, handwriting — forgotten skills are exploding with young viewers. Find your angle.",
+  "prompt": "Act as a creator-niche strategist specialising in nostalgia and heritage skills. I can film or learn these old-school skills: [LIST SKILLS YOU OR YOUR FAMILY KNOW, e.g. sewing, pickling, carpentry, calligraphy, gardening, shoe repair], and I want a faceless or hands-only channel on YouTube Shorts, TikTok, Facebook Reels or Instagram. Find me 10 viral channel angles built on forgotten skills. For each give me: (1) the niche name and best platform, (2) why young viewers are hungry for it in 2026, (3) 10 video ideas with scroll-stopping first frames, (4) how it makes its first money, (5) competition level and the exact twist that makes mine different. Rank the 10 by easiest to film at home, then build a 14-day starter plan for the top pick: 14 titles, filming setup using only a phone, and the numbers that tell me to continue or quit. Be honest about any skill that looks good but does not retain viewers.",
+  "howto": [
+    "Open ChatGPT and list real skills from your family — authenticity is the whole angle.",
+    "Paste the prompt and read the easiest-to-film ranking first.",
+    "Film the top niche's first 3 ideas hands-only with natural window light.",
+    "Post one per day for 14 days before judging the niche.",
+    "Use its continue-or-quit numbers instead of guessing from one video."
+  ],
+  "tips": [
+    "Heritage-skill videos get shared to family groups — free distribution.",
+    "Hands-only filming means no face, no studio, and timeless content.",
+    "The 'my grandmother taught me' framing outperforms generic tutorials."
+  ],
+  "tags": [
+    "creator-niche",
+    "chatgpt",
+    "youtube",
+    "facebook",
+    "niche-finder",
+    "faceless"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "first-three-seconds-doctor-gemini",
+  "title": "First 3 Seconds Doctor — Gemini Prompt to Fix the Opening That Loses Your Viewers",
+  "category": "Text Prompts",
+  "tool": "Gemini",
+  "difficulty": "Intermediate",
+  "desc": "Most viewers leave before second three. This prompt diagnoses your opening and rewrites it ten ways.",
+  "prompt": "Act as a short-form retention editor who specialises in video openings. My niche is [YOUR NICHE], my platform is [TIKTOK / SHORTS / REELS], my video topic is [TOPIC], and my current opening line and first frame are: [PASTE YOUR FIRST LINE AND DESCRIBE YOUR FIRST FRAME]. My analytics show most viewers swipe away in the first 3 seconds. Give me: (1) a blunt diagnosis of why my opening leaks viewers; (2) 10 rewritten openings in 5 styles — the shocking result first, the open question, the mistake warning, the before-and-after flash, and the pattern interrupt — two of each, written word-for-word with the exact first frame and on-screen text for each; (3) which style fits my niche best and why; (4) a simple test plan: how to post two versions and which metric decides the winner. Keep every opening under 3 seconds of speaking time and never use clickbait my video cannot pay off.",
+  "howto": [
+    "Open Gemini and paste your real opening line and first-frame description.",
+    "Read the diagnosis first — it usually reveals a slow greeting or logo intro.",
+    "Film the result-first and question versions as your first A/B test.",
+    "Compare swipe-away rate at 3 seconds, not total views.",
+    "Make the winning style your channel's standard opening formula."
+  ],
+  "tips": [
+    "Showing the result first is the single biggest retention fix in short-form.",
+    "Delete greetings and logos — the hook IS the introduction.",
+    "Honest hooks retain; clickbait gets views once and kills trust."
+  ],
+  "tags": [
+    "creator-niche",
+    "gemini",
+    "tiktok",
+    "youtube",
+    "retention",
+    "hooks"
+  ],
+  "trending": false,
+  "popularity": 90
+},
+{
+  "id": "one-day-batch-studio-claude",
+  "title": "One-Day Batch Studio — Claude Prompt to Film a Week of Videos in a Single Day",
+  "category": "Text Prompts",
+  "tool": "Claude",
+  "difficulty": "Intermediate",
+  "desc": "Stop filming daily. This prompt builds your one-day batch system: scripts, shot list, schedule and captions.",
+  "prompt": "Act as a one-person content studio producer. My niche is [YOUR NICHE], my platforms are [YOUTUBE / TIKTOK / FACEBOOK / INSTAGRAM], I can film [NUMBER] hours in one day each week, and my current bottleneck is [SCRIPTS / FILMING / EDITING / IDEAS]. Design my one-day batch system: (1) a weekly topic engine that generates 7 video ideas from one theme so filming feels like one session, not seven; (2) a fill-in script template for my niche with hook, body and ending slots, plus 7 example hooks for this week; (3) an hour-by-hour filming schedule with setup changes grouped together, outfit and background tricks so videos do not look same-day; (4) an editing checklist that cuts edit time in half; (5) captions, titles and hashtags written in batch; (6) what to do when a batch day fails — the emergency 1-hour version. Make it realistic for one person with a phone, no team and no studio.",
+  "howto": [
+    "Open Claude and fill in your real hours and bottleneck honestly.",
+    "Block one fixed batch day and protect it like a job shift.",
+    "Use the topic engine every Sunday so Monday filming needs no decisions.",
+    "Group shots by setup, not by video, to halve filming time.",
+    "Judge the system after 3 batch days, not after one tiring day."
+  ],
+  "tips": [
+    "Batching is how small creators post daily without burning out.",
+    "One theme per week makes seven videos feel like one filming session.",
+    "Write captions in batch while the videos are fresh in your mind."
+  ],
+  "tags": [
+    "creator-niche",
+    "claude",
+    "youtube",
+    "instagram",
+    "productivity",
+    "strategy"
+  ],
+  "trending": false,
+  "popularity": 89
 }
 ];
 
