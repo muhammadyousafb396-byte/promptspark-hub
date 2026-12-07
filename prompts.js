@@ -1223,15 +1223,15 @@ const PROMPTS = [
     desc: "Copy-paste Veo 3 master prompt for the viral underwater sea-creature niche — swap the creature, keep the hook, post on TikTok, Shorts and Reels. Videos in this niche routinely cross 200M views.",
     prompt: "Ultra-macro underwater video, crystal-clear tropical seawater. A giant [CREATURE: spiny lobster / tiger shrimp / red octopus / moray eel / horseshoe crab] moves slowly across a sandy seabed scattered with shells and small rocks. Brilliant god rays pierce down from the water surface, tiny glowing particles drift in the current. A diver's slim metal probe tool enters from the left edge of frame and gently approaches the creature. The creature reacts — antennae sway, tentacles curl, it darts slightly. Cinematic shallow depth of field, National Geographic documentary realism, hyper-detailed textures: wet glistening shell, compound eyes, moving mouthparts. Mysterious deep-sea ambiance, teal-and-orange color grade. No humans visible, only the tool. Vertical 9:16, 8 seconds, seamless loop feel.",
     howto: [
-      "Har video mein sirf CREATURE badlo — same prompt, nayi video.",
-      "Pehle 1 second mein creature ka close-up rakho — hook wahi hai.",
-      "8–15 second max; loop jaisa feel hona chahiye.",
-      "Veo 3 (ya Kling/Sora) mein 9:16 vertical aur 8-second clip generate karo, phir trending ocean sound lagao."
+      "In every video, change only the CREATURE — same prompt, new video.",
+      "Put a close-up of the creature in the first 1 second — that is the hook.",
+      "8–15 seconds max; it should feel like a seamless loop.",
+      "Generate a 9:16 vertical, 8-second clip in Veo 3 (or Kling/Sora), then add a trending ocean sound."
     ],
     tips: [
-      "TikTok caption mein 'Wait for it' likho aur trending ocean sound use karo.",
-      "YouTube Shorts ke title mein creature ka naam zaroor dalo — search se views aate hain.",
-      "FB Reels par pehle comment mein 'Part 2?' likho — comments = reach."
+      "Write 'Wait for it' in the TikTok caption and use a trending ocean sound.",
+      "Always put the creature's name in the YouTube Shorts title — search brings the views.",
+      "On FB Reels, write 'Part 2?' in the first comment — comments = reach."
     ],
     tags: ["viral-niche", "tiktok", "youtube", "facebook", "faceless", "video"],
     trending: true,
@@ -1479,7 +1479,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "ASMR satisfaction triggers an involuntary \"one more watch\" loop — the brain rewards prediction (where will the knife land?) and completion (the clean slice). Every loop is a retention event Instagram's algorithm reads as high quality. Is niche ki videos 112.5M/89.3M/64.7M/48.9M views tak gayi hain.",
+    "desc": "ASMR satisfaction triggers an involuntary \"one more watch\" loop — the brain rewards prediction (where will the knife land?) and completion (the clean slice). Every loop is a retention event Instagram's algorithm reads as high quality. Videos in this niche have reached 112.5M/89.3M/64.7M/48.9M views.",
     "image": "images/niches/niche-grid-soap-cutting-asmr.jpg",
     "prompt": "Generate a hyper-detailed [CAMERA ANGLE: extreme close-up/macro/top-down] photo of a [SOAP TYPE: layered pastel soap/glitter gold soap/neon swirl soap/flower-shaped soap] being sliced by a [TOOL: metal wire cutter/sharp knife], [ACTION DETAIL: one clean cut lifting a translucent petal curl / perfect cube slices falling / thin slices fanning like petals], [COLOR PALETTE: pastel rainbow pink-lavender-mint / gold and champagne / electric blue-teal swirls / pink-orange-purple], [LIGHTING: soft studio light / dramatic dark background], oddly satisfying ASMR aesthetic, no text, no watermark",
     "howto": [
@@ -1509,7 +1509,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Kinetic sand slicing hits three dopamine levers at once: sensory ASMR (visual + sound), pattern completion (the perfect slice), and novelty (a new shape every video). TikTok's algorithm reads the resulting replays as elite retention. Is niche ki videos 214.6M/176.2M/158.8M/93.4M views tak gayi hain.",
+    "desc": "Kinetic sand slicing hits three dopamine levers at once: sensory ASMR (visual + sound), pattern completion (the perfect slice), and novelty (a new shape every video). TikTok's algorithm reads the resulting replays as elite retention. Videos in this niche have reached 214.6M/176.2M/158.8M/93.4M views.",
     "image": "images/niches/niche-grid-kinetic-sand-cutting.jpg",
     "prompt": "AI video, [DURATION: 8-15 seconds], vertical 9:16: close-up of [SAND TYPE: rainbow layered kinetic sand / metallic black-gold sand / giant fruit-shaped sand block / pastel galaxy swirl tower] being sliced by a [BLADE: sharp chef knife / wire slicer], [CUT STYLE: perfect cube slices / thin shimmering ribbons / clean halves revealing a patterned interior], [COLOR PALETTE: neon rainbow stripes / black and gold metallic / watermelon red-green / purple-pink-teal galaxy], [LIGHTING: soft studio light / dramatic dark background], synchronized slicing sound, oddly satisfying ASMR aesthetic, seamless loop ending, no text, no watermark",
     "howto": [
@@ -1539,7 +1539,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Urbex is curiosity you can't resolve by scrolling — a place frozen in time triggers the \"what happened here?\" gap, and viewers keep watching to close it. High average view duration is YouTube's core ranking signal, and this niche manufactures it. Is niche ki videos 38.6M/52.3M/24.1M/15.9M views tak gayi hain.",
+    "desc": "Urbex is curiosity you can't resolve by scrolling — a place frozen in time triggers the \"what happened here?\" gap, and viewers keep watching to close it. High average view duration is YouTube's core ranking signal, and this niche manufactures it. Videos in this niche have reached 38.6M/52.3M/24.1M/15.9M views.",
     "image": "images/niches/niche-grid-urbex-abandoned-places.jpg",
     "prompt": "Cinematic AI video sequence, [SHOT STYLE: explorer POV with flashlight / aerial drone sweep / slow interior dolly], of [LOCATION: abandoned grand hotel lobby / derelict hospital corridor / overgrown amusement park at golden hour / sunken shipwreck ballroom], key detail: [HAUNTING ELEMENT: cobwebbed chandelier / rusted wheelchair / empty ferris wheel silhouette / diver's light through a broken porthole], [ATMOSPHERE: dust particles in light shafts / vines creeping through broken windows / dramatic sunset], found-footage-realistic textures, subtle camera shake, no people shown fully, no text, no watermark",
     "howto": [
@@ -4191,7 +4191,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Redemption arc + empathy overload: viewers feel the animal's pain, then get the dopamine payoff of the transformation — and sharing it signals kindness, so every view recruits the next viewer. Is niche ki videos 96.4M/72.8M/55.2M/41.7M views tak gayi hain.",
+    "desc": "Redemption arc + empathy overload: viewers feel the animal's pain, then get the dopamine payoff of the transformation — and sharing it signals kindness, so every view recruits the next viewer. Videos in this niche have reached 96.4M/72.8M/55.2M/41.7M views.",
     "image": "images/niches/niche-grid-animal-rescue-heartwarming.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Sora / Kling) — paste as-is:\n\n\"Create a 15-second emotional vertical video of a [ANIMAL] rescue story in three beats. BEAT 1 (0-4s): the [ANIMAL] found [LOCATION], looking [EMOTION: scared / injured / abandoned], desaturated cold tones, shaky handheld camera. BEAT 2 (4-9s): a rescuer's hands gently [ACTION: lifting it out / bottle-feeding / wrapping it in a blanket], warm light slowly rising, hopeful music swell. BEAT 3 (9-15s): full transformation — the [ANIMAL] [HAPPY ENDING: running on a beach / playing with its new family / thriving at a sanctuary], saturated golden colors, pure joy. Photorealistic, cinematic, no on-screen text inside the video.\"\n\n[VARIABLE] slots to remix: [ANIMAL], [LOCATION], [EMOTION], [ACTION], [HAPPY ENDING]",
     "howto": [
@@ -4220,7 +4220,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Identity projection + aspirational dressing: everyone imagines THEMSELVES in the outfit, and extreme swaps trigger the 'how did it change so fast?!' replay loop — fashion content is also the most saved category on Instagram. Is niche ki videos 88.9M/67.3M/54.6M/39.2M views tak gayi hain.",
+    "desc": "Identity projection + aspirational dressing: everyone imagines THEMSELVES in the outfit, and extreme swaps trigger the 'how did it change so fast?!' replay loop — fashion content is also the most saved category on Instagram. Videos in this niche have reached 88.9M/67.3M/54.6M/39.2M views.",
     "image": "images/niches/niche-grid-ai-fashion-lookbook.jpg",
     "prompt": "IMAGE PROMPT (Midjourney) — paste as-is:\n\n\"/imagine prompt: full-body fashion lookbook photograph of a model wearing [OUTFIT], [ERA/STYLE: cyberpunk streetwear / 70s disco glam / avant-garde couture], photographed at [LOCATION: neon night street / golden sunset rooftop / minimalist white gallery], hyper-detailed fabric textures, dramatic [LIGHTING: neon rim light / warm sun flare / studio spotlight], high-fashion editorial photography, vibrant saturated colors, shot on 85mm --ar 4:5 --style raw\"\n\n[VARIABLE] slots to remix: [OUTFIT], [ERA/STYLE], [LOCATION], [LIGHTING]. Generate 6-10 variations per theme, then animate into a reel.",
     "howto": [
@@ -4249,7 +4249,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Scale shock + primal thrill: a fish bigger than the fisherman breaks the brain's size expectations, and the 'how big is it really?!' curiosity gap forces full watch-through plus comment guessing — TikTok's favorite engagement combo. Is niche ki videos 189.5M/164.2M/131.7M/98.3M views tak gayi hain.",
+    "desc": "Scale shock + primal thrill: a fish bigger than the fisherman breaks the brain's size expectations, and the 'how big is it really?!' curiosity gap forces full watch-through plus comment guessing — TikTok's favorite engagement combo. Videos in this niche have reached 189.5M/164.2M/131.7M/98.3M views.",
     "image": "images/niches/niche-grid-deep-sea-fishing-catch.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Kling) — paste as-is:\n\n\"Create a 15-second adrenaline vertical video of a deep-sea fishing catch in three beats. BEAT 1 (0-3s): POV of a fishing line straining hard over deep blue open ocean, rod bent double, tense. BEAT 2 (3-8s): the water EXPLODES as a giant [FISH: bluefin tuna / marlin / glowing squid] [ACTION: breaches the surface in slow motion / is hauled aboard the deck], massive splash frozen in the air. BEAT 3 (8-15s): the angler's stunned face next to the massive catch — full-body scale comparison shot proving how huge it is, [SETTING: golden sunrise boat deck / night deck under floodlights]. Hyper-realistic, high adrenaline, no on-screen text inside the video.\"\n\n[VARIABLE] slots to remix: [FISH], [ACTION], [SETTING]",
     "howto": [
@@ -4278,7 +4278,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Transformation arc + money curiosity: viewers get the dopamine of a full build in minutes, then the cost reveal triggers comments ('no way that's $22K!') — aspiration plus an argument equals watch time and shares. Is niche ki videos 18.4M/12.7M/9.3M/6.8M views tak gayi hain.",
+    "desc": "Transformation arc + money curiosity: viewers get the dopamine of a full build in minutes, then the cost reveal triggers comments ('no way that's $22K!') — aspiration plus an argument equals watch time and shares. Videos in this niche have reached 18.4M/12.7M/9.3M/6.8M views.",
     "image": "images/niches/niche-grid-tiny-house-timelapse.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Sora / Kling) — paste as-is:\n\n\"Create a cinematic timelapse-style video of a [HOUSE_STYLE: A-frame / container / cabin-on-wheels] tiny house being built in [LOCATION: pine forest / desert / lakeside]. PHASE 1: empty lot at dawn, foundation going down. PHASE 2: rapid timelapse of framing and walls rising under [DAY_PHASE: golden-hour light]. PHASE 3: interior fit-out — [DETAIL: wood stove glowing / loft bed with fairy lights / tiny marble kitchen]. PHASE 4 (the money shot): slow drone glide around the finished tiny home at sunset, warm light in every window, cozy and aspirational. Photorealistic, 16:9, no on-screen text inside the video.\"\n\n[VARIABLE] slots to remix: [HOUSE_STYLE], [LOCATION], [DETAIL], [DAY_PHASE]",
     "howto": [
@@ -4307,7 +4307,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Instant payoff + self-efficacy: the viewer thinks 'I could do that this weekend' — that feeling drives saves, and saves are the #1 share trigger on Facebook home content. Is niche ki videos 88.2M/64.5M/51.9M/37.4M views tak gayi hain.",
+    "desc": "Instant payoff + self-efficacy: the viewer thinks 'I could do that this weekend' — that feeling drives saves, and saves are the #1 share trigger on Facebook home content. Videos in this niche have reached 88.2M/64.5M/51.9M/37.4M views.",
     "image": "images/niches/niche-grid-diy-home-hacks.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Kling) — paste as-is:\n\n\"Create a vertical 20-second DIY home hack video. FIRST HALF (0-8s): a [ROOM] in [BEFORE_STATE: cluttered / dated / dark and dull], slightly desaturated, handheld camera panning across the mess. SECOND HALF (8-20s): instant magical transformation using [HACK: peel-and-stick wallpaper / LED strip lighting / tension-rod storage / spray-paint refresh] — bright saturated colors, smooth glide shot of the finished space, sunlight streaming in, [PROP: fresh flowers / styled shelf / new cushion] as the hero detail. Satisfying, hyper-clean, no on-screen text inside the video.\"\n\n[VARIABLE] slots to remix: [ROOM], [BEFORE_STATE], [HACK], [PROP]",
     "howto": [
@@ -4336,7 +4336,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Aspiration + status signaling: viewers project themselves into the life, and sharing it signals taste — every share is a free ad to a lookalike audience that wants the same dream. Is niche ki videos 96.7M/74.2M/58.6M/42.1M views tak gayi hain.",
+    "desc": "Aspiration + status signaling: viewers project themselves into the life, and sharing it signals taste — every share is a free ad to a lookalike audience that wants the same dream. Videos in this niche have reached 96.7M/74.2M/58.6M/42.1M views.",
     "image": "images/niches/niche-grid-luxury-lifestyle-reels.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Runway) — paste as-is:\n\n\"Create a glossy 7-second vertical luxury lifestyle clip: a [LUXURY_ITEM: black supercar / gold chronograph watch / modern mansion with infinity pool / private yacht deck] in [SETTING: neon city street at night / marble penthouse / tropical coastline at dusk], shot in [LIGHTING: cinematic rim light / golden-hour glow / moody neon reflections], with [MOVEMENT: slow push-in / smooth orbit / elegant pan]. Ultra-premium, high contrast, rich colors, aspirational mood, no on-screen text inside the video.\"\n\n[VARIABLE] slots to remix: [LUXURY_ITEM], [SETTING], [LIGHTING], [MOVEMENT]",
     "howto": [
@@ -4365,7 +4365,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Rescue arc = instant empathy + relief dopamine: viewers stay for the happy ending (retention) and share to spread the 'good feeling' — emotional shares are TikTok's strongest viral fuel. Is niche ki videos 182.4M/147.9M/119.3M/86.5M views tak gayi hain.",
+    "desc": "Rescue arc = instant empathy + relief dopamine: viewers stay for the happy ending (retention) and share to spread the 'good feeling' — emotional shares are TikTok's strongest viral fuel. Videos in this niche have reached 182.4M/147.9M/119.3M/86.5M views.",
     "image": "images/niches/niche-grid-ai-baby-animal-rescue.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Kling / Sora) — paste as-is:\n\n\"Create a vertical 25-second emotional baby animal rescue story. SCENE 1 (0-6s): a tiny [ANIMAL: elephant calf / panda cub / kitten / duckling] stuck in [DANGER: mud / rain / a cardboard box / a shallow stream], trembling, big sad eyes, close-up, soft morning light. SCENE 2 (6-16s): gentle human hands rescue it, wrap it in a [ITEM: colorful blanket / warm towel], it slowly stops shaking. SCENE 3 (16-25s): the same baby now clean, fed and playing happily in [HAPPY_PLACE: sunny meadow / cozy shelter], tail wagging, pure joy. Photorealistic, warm vibrant colors, emotional storytelling, no on-screen text inside the video.\"\n\n[VARIABLE] slots to remix: [ANIMAL], [DANGER], [ITEM], [HAPPY_PLACE]",
     "howto": [
@@ -4394,7 +4394,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Kling",
     "difficulty": "Beginner",
-    "desc": "Maps turn chaos into a story the brain can follow: every arrow is a mini cliffhanger, so viewers keep watching 'just to see the next move' — strategy curiosity plus clear visuals equals long retention. Is niche ki videos 42.7M/31.5M/24.8M/17.2M views tak gayi hain.",
+    "desc": "Maps turn chaos into a story the brain can follow: every arrow is a mini cliffhanger, so viewers keep watching 'just to see the next move' — strategy curiosity plus clear visuals equals long retention. Videos in this niche have reached 42.7M/31.5M/24.8M/17.2M views.",
     "image": "images/niches/niche-grid-animated-battle-maps.jpg",
     "prompt": "VIDEO PROMPT (Kling / Veo 3 / Sora) — paste as-is:\n\n\"Create a stylized animated strategy-map video of the Battle of [BATTLE] in [YEAR]. Start with a detailed illustrated map of [REGION] with mountains, rivers and castles. Animate [SIDE_A: red] troop blocks advancing along glowing arrows from the [DIRECTION_A], while [SIDE_B: blue] forces reposition from the [DIRECTION_B]. Show the flanking move, the clash at [KEY_LOCATION], and the final encirclement with flags falling. Clean flat-cartoon map style, rich colors, smooth camera zooms into each turning point, no on-screen text inside the video (add labels in editing).\"\n\n[VARIABLE] slots to remix: [BATTLE], [YEAR], [REGION], [SIDE_A], [SIDE_B], [DIRECTION_A], [DIRECTION_B], [KEY_LOCATION]",
     "howto": [
@@ -4423,7 +4423,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Scale + generosity: a meal cooked for everyone triggers comfort, nostalgia and 'food for the soul' sharing — older Facebook audiences share village-cooking videos to family groups more than almost any other food format. Is niche ki videos 134.6M/98.2M/76.4M/53.9M views tak gayi hain.",
+    "desc": "Scale + generosity: a meal cooked for everyone triggers comfort, nostalgia and 'food for the soul' sharing — older Facebook audiences share village-cooking videos to family groups more than almost any other food format. Videos in this niche have reached 134.6M/98.2M/76.4M/53.9M views.",
     "image": "images/niches/niche-grid-village-cooking-big.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Kling) — paste as-is:\n\n\"Create a vibrant 30-second village cooking video. SCENE 1: a giant [VESSEL: iron pot / huge wok / clay oven] over a roaring open wood fire in a rural courtyard, flames and sparks rising. SCENE 2: a smiling village cook adds a MOUNTAIN of [DISH: biryani rice / flatbreads / stir-fry vegetables / roasted meats] — steam exploding, spices in bright colors, close-ups of sizzling oil. SCENE 3: the finished feast served on huge platters to a happy crowd of [PEOPLE: village families / children / elders] outdoors at golden hour. Photorealistic, warm saturated colors, mouth-watering close-ups, no on-screen text inside the video.\"\n\n[VARIABLE] slots to remix: [VESSEL], [DISH], [PEOPLE]",
     "howto": [
@@ -4452,7 +4452,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Before/after = instant curiosity gap + transformation payoff: the brain cannot scroll away mid-change, and the satisfying reveal triggers saves and shares — the two signals Instagram pushes hardest. Is niche ki videos 94.3M/71.8M/56.2M/38.7M views tak gayi hain.",
+    "desc": "Before/after = instant curiosity gap + transformation payoff: the brain cannot scroll away mid-change, and the satisfying reveal triggers saves and shares — the two signals Instagram pushes hardest. Videos in this niche have reached 94.3M/71.8M/56.2M/38.7M views.",
     "image": "images/niches/niche-grid-home-makeover-before-after.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Kling / Sora) — paste as-is:\n\n\"Create a vertical 12-second home makeover transformation. Start in a dull, messy [ROOM: living room / kitchen / bedroom / backyard] with [OLD FLAWS: peeling paint / cramped clutter / dim yellow light]. Camera pushes in slowly. At second 4, a golden light sweep wipes across the frame and the SAME room instantly transforms into a stunning [NEW STYLE: modern luxury / cozy boho / marble chef kitchen / dream garden patio] with [HERO FEATURE: floor-to-ceiling windows / marble island / fairy lights and plants / glowing pool]. End with a slow reveal pan, bright sunlight, vibrant colors, photorealistic, no text inside the video.\"\n\n[VARIABLE] slots to remix: [ROOM], [OLD FLAWS], [NEW STYLE], [HERO FEATURE]",
     "howto": [
@@ -4481,7 +4481,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Order-from-chaos is pure brain candy: clicking sounds + watching a shape complete itself holds retention to the last second, and the seamless loop quietly doubles watch time — TikTok's favorite metric. Is niche ki videos 203.4M/168.9M/142.5M/97.6M views tak gayi hain.",
+    "desc": "Order-from-chaos is pure brain candy: clicking sounds + watching a shape complete itself holds retention to the last second, and the seamless loop quietly doubles watch time — TikTok's favorite metric. Videos in this niche have reached 203.4M/168.9M/142.5M/97.6M views.",
     "image": "images/niches/niche-grid-magnetic-ball-sculptures.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Kling / Sora) — paste as-is:\n\n\"Create a vertical 18-second hyper-satisfying magnetic ball build in timelapse. Hundreds of tiny shiny [COLOR SCHEME: rainbow / neon / gold-and-silver] magnetic balls roll, click and snap together on their own, rapidly forming a [SCULPTURE: Eiffel Tower / castle / dragon / giant cube]. Macro close-ups, balls clicking with crisp ASMR sounds, sparkling light reflections. Final 3 seconds: the finished sculpture collapses in slow motion and instantly rebuilds into a perfect spinning sphere — seamless loop, vibrant colors, no text inside the video.\"\n\n[VARIABLE] slots to remix: [COLOR SCHEME], [SCULPTURE]",
     "howto": [
@@ -4511,7 +4511,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Kling",
     "difficulty": "Beginner",
-    "desc": "Aspirational escapism: viewers get a free taste of a life they cannot afford (yet), so they watch long, save for 'one day', and share as a dream — high watch time plus high-intent travel audience equals strong CPM. Is niche ki videos 47.8M/33.4M/26.1M/18.9M views tak gayi hain.",
+    "desc": "Aspirational escapism: viewers get a free taste of a life they cannot afford (yet), so they watch long, save for 'one day', and share as a dream — high watch time plus high-intent travel audience equals strong CPM. Videos in this niche have reached 47.8M/33.4M/26.1M/18.9M views.",
     "image": "images/niches/niche-grid-luxury-hotel-tours.jpg",
     "prompt": "VIDEO PROMPT (Kling / Veo 3 / Sora) — paste as-is:\n\n\"Create a cinematic 8-10 minute luxury hotel tour in smooth gimbal walkthrough style. Open the door of a [ROOM TYPE: penthouse suite / overwater villa / skyline spa suite / mountain lodge suite] in [LOCATION: Dubai / Maldives / New York / Swiss Alps]. Slow push-in reveal of [HERO VIEW: glittering sunset skyline / turquoise ocean and infinity pool / marble tub with tower view / fireplace facing snowy peaks]. Glide room to room: bed, bathroom, balcony, hidden details (minibar, lighting, textures). Golden warm light, ultra-detailed, aspirational mood, gentle piano music, no people, no text inside the video.\"\n\n[VARIABLE] slots to remix: [ROOM TYPE], [LOCATION], [HERO VIEW]",
     "howto": [
@@ -4540,7 +4540,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Runway",
     "difficulty": "Beginner",
-    "desc": "Two cravings collide — food and the impossible: glass you can slice triggers a curiosity gap ('how does that even sound?'), and the crisp slice sound delivers the ASMR payoff that keeps viewers replaying. Is niche ki videos 187.3M/142.8M/118.5M/86.2M views tak gayi hain.",
+    "desc": "Two cravings collide — food and the impossible: glass you can slice triggers a curiosity gap ('how does that even sound?'), and the crisp slice sound delivers the ASMR payoff that keeps viewers replaying. Videos in this niche have reached 187.3M/142.8M/118.5M/86.2M views.",
     "image": "images/niches/niche-grid-glass-fruit-cutting-asmr.jpg",
     "prompt": "VIDEO PROMPT (Runway / Kling / Veo 3) — paste as-is:\n\n\"Create a vertical 15-second ultra-macro glass fruit ASMR clip. A razor-sharp chef's knife slowly slices a translucent crystal-clear glass [FRUIT: watermelon / strawberry / orange / pineapple] on a dark reflective cutting board. Sparkling crystal shards scatter in slow motion, rainbow light refractions dance through the glass fruit, crisp slicing sounds, hyper-detailed, glossy, vibrant colors, satisfying loop ending — no text inside the video.\"\n\n[VARIABLE] slots to remix: [FRUIT]",
     "howto": [
@@ -4570,7 +4570,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Scale contrast is instant visual candy — the brain loves spotting tiny details, so people zoom, screenshot and tag friends; every tag is free distribution. Is niche ki videos 156.4M/121.7M/98.3M/74.9M views tak gayi hain.",
+    "desc": "Scale contrast is instant visual candy — the brain loves spotting tiny details, so people zoom, screenshot and tag friends; every tag is free distribution. Videos in this niche have reached 156.4M/121.7M/98.3M/74.9M views.",
     "image": "images/niches/niche-grid-ai-mini-workers.jpg",
     "prompt": "IMAGE PROMPT (Midjourney) — paste as-is:\n\n\"Whimsical miniature photography scene: tiny workers in [UNIFORM: yellow hard hats / chef whites / painter overalls / repair jumpsuits] doing a [JOB: building / cooking / painting / repairing] on top of a giant [OBJECT: sneaker / pizza slice / strawberry / smartphone], ladders, ropes and scaffolding, extreme scale contrast, vibrant colors, playful, ultra-detailed, cinematic lighting, vertical 4:5 composition --ar 4:5 --style raw, no text\"\n\n[VARIABLE] slots to remix: [UNIFORM], [JOB], [OBJECT]",
     "howto": [
@@ -4600,7 +4600,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Hunger is a physiological hook — sizzling mega portions at night fire mirror-neurons for taste and smell, so viewers save it for later, and saves are TikTok's #1 virality lever. Is niche ki videos 231.8M/198.4M/164.2M/129.7M views tak gayi hain.",
+    "desc": "Hunger is a physiological hook — sizzling mega portions at night fire mirror-neurons for taste and smell, so viewers save it for later, and saves are TikTok's #1 virality lever. Videos in this niche have reached 231.8M/198.4M/164.2M/129.7M views.",
     "image": "images/niches/niche-grid-night-market-street-food.jpg",
     "prompt": "VIDEO PROMPT (Veo 3 / Kling) — paste as-is:\n\n\"Create a vertical 12-second sizzling street food money-shot. [DISH: giant meat skewers / loaded noodle wok / towering fried chicken stack / steaming soup dumplings] cooking over roaring open flames at a neon-lit Asian night market. Sparks flying, steam billowing, glistening mega portions, slow-motion flip at the peak sizzle, ultra-detailed food cinematography, vibrant night colors, mouth-watering — no text inside the video\"\n\n[VARIABLE] slots to remix: [DISH]",
     "howto": [
@@ -4630,7 +4630,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3 / Kling",
     "difficulty": "Beginner",
-    "desc": "Completionism + curiosity: viewers cannot stop watching until they see the finished build. Pure process content with no narration creates an ASMR-like loop effect and huge retention — YouTube's algorithm rewards watch time directly. Is niche ki videos 58.9M/46.3M/38.7M/29.4M views tak gayi hain.",
+    "desc": "Completionism + curiosity: viewers cannot stop watching until they see the finished build. Pure process content with no narration creates an ASMR-like loop effect and huge retention — YouTube's algorithm rewards watch time directly. Videos in this niche have reached 58.9M/46.3M/38.7M/29.4M views.",
     "image": "images/niches/niche-grid-primitive-tech-builds.jpg",
     "prompt": "Hyper-realistic cinematic video of a [CRAFTSMAN] building a [STRUCTURE] from scratch using only [MATERIALS: mud / bamboo / stone], in a [LOCATION: lush tropical clearing / jungle riverbank / mountain valley]. Sequence: 1) gathering raw materials with bare hands, 2) shaping and molding [MATERIALS] in close-up, 3) assembling the structure brick-by-brick or pole-by-pole, 4) testing the finished [STRUCTURE] — water flowing / fire lit / tool working. Natural sunlight, no narration, pure process sounds, satisfying build payoff.",
     "howto": [
@@ -4658,7 +4658,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Emotional resonance + shareability: quotes over beautiful nature trigger a micro-emotional moment that people forward to friends. Facebook's share-first audience multiplies reach, and shares are the strongest ranking signal on Reels. Is niche ki videos 147.2M/118.6M/92.3M/71.8M views tak gayi hain.",
+    "desc": "Emotional resonance + shareability: quotes over beautiful nature trigger a micro-emotional moment that people forward to friends. Facebook's share-first audience multiplies reach, and shares are the strongest ranking signal on Reels. Videos in this niche have reached 147.2M/118.6M/92.3M/71.8M views.",
     "image": "images/niches/niche-grid-nature-quote-reels.jpg",
     "prompt": "Breathtaking [LANDSCAPE: mountain sunrise / misty forest / ocean sunset / desert night sky] at [TIME: golden hour / dawn / twilight], ultra detailed, dramatic vibrant colors, awe-inspiring serene mood, negative space in the upper third for [QUOTE TEXT]. Generate the [QUOTE TEXT]: '[SHORT INSPIRATIONAL QUOTE about perseverance / gratitude / fresh starts — max 12 words]'. Cinematic, photorealistic, 9:16 vertical.",
     "howto": [
@@ -4686,7 +4686,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney / Veo 3",
     "difficulty": "Beginner",
-    "desc": "Calm loops = infinite replays: viewers rewatch peaceful anime loops 3-5x while the music plays, which reads as extreme retention. Instagram pushes high-completion Reels hard, and the aesthetic audience saves and shares for mood boards. Is niche ki videos 61.2M/48.7M/39.5M/28.9M views tak gayi hain.",
+    "desc": "Calm loops = infinite replays: viewers rewatch peaceful anime loops 3-5x while the music plays, which reads as extreme retention. Instagram pushes high-completion Reels hard, and the aesthetic audience saves and shares for mood boards. Videos in this niche have reached 61.2M/48.7M/39.5M/28.9M views.",
     "image": "images/niches/niche-grid-lofi-anime-aesthetic.jpg",
     "prompt": "Cozy lofi anime aesthetic illustration of [SCENE: rainy window with city lights / midnight tram / autumn train station / cliffside lighthouse] at [TIME: night / dusk], featuring [CHARACTER: girl with cat / traveler with backpack / empty nostalgic space], [WEATHER: soft rain / drifting leaves / glowing fog]. Hand-painted style, vibrant cozy colors, peaceful dreamy vibe. Animate in Veo 3: gentle 8-second loop — [MOTION: rain sliding down glass / lanterns flickering / leaves falling], seamless return to frame one.",
     "howto": [
@@ -4715,7 +4715,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Kling / Veo 3",
     "difficulty": "Beginner",
-    "desc": "Tiny worlds trigger awe and protectiveness; the seamless loop turns every re-watch into retention gold. TikTok's algorithm reads looped replays as high watch time and pushes the video to the FYP automatically. Is niche ki videos 208.3M/174.6M/149.2M/118.8M views tak gayi hain.",
+    "desc": "Tiny worlds trigger awe and protectiveness; the seamless loop turns every re-watch into retention gold. TikTok's algorithm reads looped replays as high watch time and pushes the video to the FYP automatically. Videos in this niche have reached 208.3M/174.6M/149.2M/118.8M views.",
     "image": "images/niches/niche-grid-miniature-world-asmr.jpg",
     "prompt": "Hyper-detailed miniature world diorama video: [WORLD_TYPE: glowing night city / underwater coral reef / enchanted forest / cozy tiny kitchen / tiny desert oasis]. Macro photography style, extreme detail on every tiny element, slow cinematic camera orbit, subtle ambient motion (flickering lights, flowing water, rising steam), vibrant saturated colors, magical lighting. Loop the motion seamlessly so the ending matches the beginning — a perfect natural loop. Vertical 9:16, [DURATION: 8-12 seconds]. No text on screen.",
     "howto": [
@@ -4744,13 +4744,13 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Google Flow / Veo 3",
     "difficulty": "Beginner",
-    "desc": "Transformation content hijacks the brain's completion instinct — viewers physically cannot scroll before seeing the finished result. Before/after is one of YouTube's highest-retention formats, and the algorithm rewards that watch time directly. Is niche ki videos 64.7M/52.1M/41.9M/34.5M views tak gayi hain.",
+    "desc": "Transformation content hijacks the brain's completion instinct — viewers physically cannot scroll before seeing the finished result. Before/after is one of YouTube's highest-retention formats, and the algorithm rewards that watch time directly. Videos in this niche have reached 64.7M/52.1M/41.9M/34.5M views.",
     "image": "images/niches/niche-grid-ai-house-restoration.jpg",
     "prompt": "Take this [BEFORE_PHOTO] of a [ROOM_TYPE: living room / kitchen / bedroom / house facade] — dilapidated, damaged, overgrown. Create a seamless before/after restoration transformation video: same camera angle throughout, the scene gradually morphs — debris dissolves, walls rebuild, paint freshens, furniture appears — ending on a stunning fully renovated [RESTORED_STYLE: modern luxury / farmhouse / Victorian] result with warm inviting light. Smooth 6-second morph, photorealistic, cinematic slow dolly push-in. No text on screen.",
     "howto": [
       "Source before-photos (abandoned-house listings, Reddit abandoned-places communities, old real-estate photos) — same angle and framing matter most.",
       "Generate the restored after-version in Midjourney/Flux image-to-image, keeping the exact composition of the before-photo.",
-      "Animate the morph in Google Flow / Veo 3 image-to-video; narrate what got fixed each beat. Hook rule = show the AFTER for 1 second first, then 'yeh kaise bana?' open loop; title keyword-first: 'Abandoned Since [YEAR] → Dream [STYLE] Home (AI Restoration)'."
+      "Animate the morph in Google Flow / Veo 3 image-to-video; narrate what got fixed each beat. Hook rule = show the AFTER for 1 second first, then 'how was this made?' open loop; title keyword-first: 'Abandoned Since [YEAR] → Dream [STYLE] Home (AI Restoration)'."
     ],
     "tips": [
       "Title formula: '[Room] Restoration — You Won't Believe the After' — the before/after gap is the click.",
@@ -4773,7 +4773,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Kling / Veo 3",
     "difficulty": "Beginner",
-    "desc": "Scale contrast (tiny chef, real food) creates instant delight, and food is Facebook's highest-share category. Every share pushes the reel into new feeds, and Facebook search indexes captions — keyword-rich captions keep it discoverable for months. Is niche ki videos 196.7M/161.3M/138.9M/109.4M views tak gayi hain.",
+    "desc": "Scale contrast (tiny chef, real food) creates instant delight, and food is Facebook's highest-share category. Every share pushes the reel into new feeds, and Facebook search indexes captions — keyword-rich captions keep it discoverable for months. Videos in this niche have reached 196.7M/161.3M/138.9M/109.4M views.",
     "image": "images/niches/niche-grid-miniature-cooking.jpg",
     "prompt": "Ultra-realistic AI miniature cooking video: a tiny chef [CHEF_ACTION: flipping a coin-sized pancake / grilling a thumb-sized burger / piping frosting on a thimble cake / plating a matchbox sushi set] in a hyper-detailed miniature [KITCHEN_STYLE: rustic farmhouse kitchen / modern chef kitchen / outdoor BBQ]. Sizzle implied through visible steam and bubbling, extreme close-up macro shots, shallow depth of field, warm appetizing lighting, satisfying slow-motion final reveal of the finished tiny [DISH]. Square or vertical format, 20-35 seconds. No text on screen.",
     "howto": [
@@ -4803,7 +4803,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney / Kling",
     "difficulty": "Beginner",
-    "desc": "The brain can't resist 'ugly → beautiful' contrast — it's the same dopamine loop as power-washing videos. The seamless morph makes viewers rewatch to catch the exact moment it changes, and replays count as retention that Instagram's algorithm rewards. Is niche ki videos 162.4M/128.7M/104.2M/81.5M views tak gayi hain.",
+    "desc": "The brain can't resist 'ugly → beautiful' contrast — it's the same dopamine loop as power-washing videos. The seamless morph makes viewers rewatch to catch the exact moment it changes, and replays count as retention that Instagram's algorithm rewards. Videos in this niche have reached 162.4M/128.7M/104.2M/81.5M views.",
     "image": "images/niches/niche-grid-floor-transformation.jpg",
     "prompt": "Seamless AI floor transformation reel: a room interior where the [FLOOR_TYPE: glossy white marble with gold veins / herringbone parquet / emerald epoxy resin / blue-and-white ornate tiles] materializes and replaces a cracked, stained old floor in one continuous camera sweep. First frame = wrecked, dirty floor; last frame = the same room with the pristine new floor gleaming. Hyper-realistic interior photography, warm vibrant sunlight, smooth single-take camera move, vertical 9:16. No text on screen.\n\n[VARIABLES]: [FLOOR_TYPE] (pick one per reel), [ROOM_TYPE: living room / bedroom / kitchen / hallway], [LIGHTING: golden morning / bright noon / warm sunset].",
     "howto": [
@@ -4833,7 +4833,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3 + TTS",
     "difficulty": "Beginner",
-    "desc": "Food is universal and faces are magnetic — a talking burger hijacks both. Relatable dialogue in a food's voice ('the pizza judges your diet') makes people tag friends, and tags are TikTok's strongest organic growth signal. Is niche ki videos 178.9M/145.3M/119.8M/92.6M views tak gayi hain.",
+    "desc": "Food is universal and faces are magnetic — a talking burger hijacks both. Relatable dialogue in a food's voice ('the pizza judges your diet') makes people tag friends, and tags are TikTok's strongest organic growth signal. Videos in this niche have reached 178.9M/145.3M/119.8M/92.6M views.",
     "image": "images/niches/niche-grid-talking-food.jpg",
     "prompt": "Talking food character comedy short: a [FOOD_ITEM: cheeseburger with sunglasses / pair of tacos / mischievous donut / ramen bowl with noodle hair] with big expressive cartoon eyes and an animated mouth, delivering a funny 6-second monologue in a [PERSONALITY: sarcastic teenager / dramatic soap-opera diva / overly confident gym bro / anxious overthinker]. 3D animation style, vibrant colors, expressive lip-sync and exaggerated facial reactions, colorful matching food background, vertical 9:16.\n\nDIALOGUE (copy/paste into your TTS): \"[DIALOGUE: 1-2 short funny lines, relatable complaint or boast — e.g. 'You say diet starts Monday. I've seen 14 Mondays.']\"\n\n[VARIABLES]: [FOOD_ITEM], [PERSONALITY], [DIALOGUE].",
     "howto": [
@@ -4863,7 +4863,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney + Kling / Google Flow",
     "difficulty": "Beginner",
-    "desc": "Secret spaces + transformation + discovery = three of YouTube's strongest retention triggers stacked in one video. Viewers stay for the 'what's behind the next door' loop, and long watch time is exactly what the YouTube algorithm pays for with recommendations. Is niche ki videos 47.3M/35.8M/28.4M/19.6M views tak gayi hain.",
+    "desc": "Secret spaces + transformation + discovery = three of YouTube's strongest retention triggers stacked in one video. Viewers stay for the 'what's behind the next door' loop, and long watch time is exactly what the YouTube algorithm pays for with recommendations. Videos in this niche have reached 47.3M/35.8M/28.4M/19.6M views.",
     "image": "images/niches/niche-grid-secret-bunker.jpg",
     "prompt": "Secret bunker restoration video: a hidden underground bunker [BUNKER_TYPE: Cold-War military shelter / luxury doomsday apartment / forest-cabin hidden vault / glass-ceiling sky bunker] discovered behind [ENTRANCE: a bookshelf door / a floor hatch / a rock panel], restored room-by-room into a cinematic luxury hideout. Story arc: mysterious entrance reveal → dusty derelict rooms → satisfying restoration montage → final golden-lit reveal walkthrough. Cinematic hyper-realistic, dramatic lighting contrast, 16:9, slow push-in camera moves. No on-screen text; narration-driven.\n\nNARRATION STYLE: [TONE: documentary / mysterious whisper / survival-guide].\n\n[VARIABLES]: [BUNKER_TYPE], [ENTRANCE], [TONE], [THEME: military / luxury / cozy / futuristic].",
     "howto": [
@@ -4893,18 +4893,18 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Insaan ka dimaagh unfinished stories ko bhool nahi sakta (Zeigarnik effect) — cliffhanger + cute fruit characters = share + follow ka cocktail. Is niche ki videos 168.9M/134.2M/109.7M/83.6M views tak gayi hain.",
+    "desc": "The human brain cannot forget unfinished stories (the Zeigarnik effect) — cliffhanger + cute fruit characters = a share + follow cocktail. Videos in this niche have reached 168.9M/134.2M/109.7M/83.6M views.",
     "image": "images/niches/niche-grid-drama-fruit-videos.jpg",
     "prompt": "Create a 45-second cinematic 3D-animated soap-opera scene: expressive Pixar-style fruit characters in a dramatic moment — [FRUIT CHARACTER A] and [FRUIT CHARACTER B] in a [RELATIONSHIP: lovers / rivals / family] at a [SETTING: restaurant / stage / home]. The story beat is [PLOT TWIST: betrayal / secret revealed / love confession / shocking return]. Exaggerated facial expressions, tears, gasps, dramatic slow-motion close-ups, soap-opera lighting with warm spotlights, emotional orchestral music swells. End on a cliffhanger freeze-frame with the twist unresolved.",
     "howto": [
-      "Veo 3 me master prompt paste karo — [VARIABLE] slots apni story se fill karo (har video nayi mini-drama: 'banana ne apple ko dhokha diya!').",
-      "CapCut/ElevenLabs AI voice me dramatic narration add karo — 8–10 sec setup, phir twist: 'lekin phir...'.",
-      "Facebook Reels me upload karo — caption me episode number + 'Part 2 chahiye? Comment karo' (comments = algorithm boost)."
+      "Paste the master prompt into Veo 3 — fill the [VARIABLE] slots with your story (every video a new mini-drama: 'the banana betrayed the apple!').",
+      "Add dramatic narration with a CapCut/ElevenLabs AI voice — 8–10 sec setup, then the twist: 'but then...'.",
+      "Upload to Facebook Reels — episode number in the caption + 'Want Part 2? Comment below' (comments = algorithm boost)."
     ],
     "tips": [
-      "HOOK RULE: pehle 3 second me twist ka glimpse dikhao (reverse-engineered hook).",
-      "CAPTION TRICK: story ke 2 possible endings likho, viewers ko vote karne do.",
-      "SERIES FORMAT: episode numbers — followers binge karte hain, watch time explode hota hai."
+      "HOOK RULE: show a glimpse of the twist in the first 3 seconds (reverse-engineered hook).",
+      "CAPTION TRICK: write 2 possible endings for the story and let viewers vote.",
+      "SERIES FORMAT: episode numbers — followers binge-watch and watch time explodes."
     ],
     "tags": [
       "viral-niche",
@@ -4922,17 +4922,17 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Log spiritual quotes ko save aur share karte hain — saves + shares Instagram algorithm ke do sab se powerful signals hain; beautiful visuals = instant stop-scroll. Is niche ki videos 142.6M/118.4M/94.2M/72.8M views tak gayi hain.",
+    "desc": "People save and share spiritual quotes — saves + shares are the Instagram algorithm's two most powerful signals; beautiful visuals = instant stop-scroll. Videos in this niche have reached 142.6M/118.4M/94.2M/72.8M views.",
     "image": "images/niches/niche-grid-spiritual-philosophy-shorts.jpg",
     "prompt": "Ancient illuminated manuscript style artwork: [SYMBOL: golden tree of life / cosmic temple / meditating sage / glowing orb] rendered in gold leaf and intricate detail, luminous mystical glow, [COLOR PALETTE: sunrise gold / deep teal / rose dawn], serene and awe-inspiring, ultra-detailed, cinematic lighting, no text. On-screen text overlay (added in edit): '[ANCIENT WISDOM QUOTE — 1 to 2 lines]'.",
     "howto": [
-      "Midjourney me master prompt chalao — har video ke liye naya symbol + color palette.",
-      "CapCut me quote text overlay lagao — serif font, gold color, slow zoom-in.",
-      "Instagram Reels me post karo — caption me quote + 'Save karo, kal phir yaad aayega' (saves = reach)."
+      "Run the master prompt in Midjourney — a new symbol + color palette for every video.",
+      "Add a quote text overlay in CapCut — serif font, gold color, slow zoom-in.",
+      "Post to Instagram Reels — quote in the caption + 'Save this, you will need it tomorrow' (saves = reach)."
     ],
     "tips": [
       "HOOK RULE: pehli line aisi jo dil ko lage ('Tumhari sab se badi taqat...').",
-      "CAPTION TRICK: comment me poochho 'Part 2 me kaunsi wisdom chahiye?'.",
+      "CAPTION TRICK: ask in the comments, 'Which wisdom should Part 2 cover?'.",
       "POSTING TIME: subah 7–9 AM PKT (US evening) — spiritual content ka golden hour."
     ],
     "tags": [
@@ -4951,17 +4951,17 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Kling / Sora",
     "difficulty": "Beginner",
-    "desc": "Moral dilemmas dimaagh ko judge karne pe majboor karte hain — log comment kiye baghair reh nahi sakte; healthy controversy + storytelling = comment-section explosion = algorithm push. Is niche ki videos 201.4M/176.9M/152.3M/124.7M views tak gayi hain.",
+    "desc": "Moral dilemmas force the brain to judge — people cannot resist commenting; healthy controversy + storytelling = comment-section explosion = algorithm push. Videos in this niche have reached 201.4M/176.9M/152.3M/124.7M views.",
     "image": "images/niches/niche-grid-ai-reddit-storytime.jpg",
     "prompt": "Cinematic 3D-animated looping background scene for a narrated Reddit story: [SCENE TYPE: courtroom drama / rainy night window / detective desk with mysterious letter / wedding plot twist], moody dramatic lighting, rich colors, subtle looping motion (rain falling / embers rising / clouds moving), no people speaking, no text, vertical 9:16. The story being narrated: '[STORY HOOK: AITA for ___ / I caught my ___ / My wedding was ruined when ___]'.",
     "howto": [
-      "Kling/Sora me master prompt se 8-second looping background generate karo.",
-      "Reddit se gripping story uthao (r/AITA, r/confession) — apne words me summarize karo, AI voice me narrate karo, 60–90 sec.",
-      "TikTok pe post karo — on-screen captions ON (85% log mute pe dekhte hain), hook text first 2 sec me."
+      "Generate an 8-second looping background from the master prompt in Kling/Sora.",
+      "Take a gripping story from Reddit (r/AITA, r/confession) — summarize it in your own words and narrate with an AI voice, 60–90 sec.",
+      "Post on TikTok — on-screen captions ON (85% of people watch on mute), hook text in the first 2 sec."
     ],
     "tips": [
       "HOOK RULE: story ki sab se shocking line pehle bolo.",
-      "CAPTION TRICK: 'Am I wrong? Comments me batao' (comments = viral fuel).",
+      "CAPTION TRICK: 'Am I wrong? Tell me in the comments' (comments = viral fuel).",
       "LENGTH: 60–90 sec = Creator Rewards eligible."
     ],
     "tags": [
@@ -4981,16 +4981,16 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3 / Sora",
     "difficulty": "Beginner",
-    "desc": "Insaan history ko textbook se nahi, aankhon se dekhna chahta hai — 'time travel' ka fantasy + vlog ka personal connection = parasocial bond; har episode nayi era = binge-watching. Is niche ki videos 14.8M/11.2M/8.6M/5.9M views tak gayi hain.",
+    "desc": "People want to see history with their own eyes, not from a textbook — the 'time travel' fantasy + the vlog's personal connection = parasocial bond; every episode a new era = binge-watching. Videos in this niche have reached 14.8M/11.2M/8.6M/5.9M views.",
     "image": "images/niches/niche-grid-ai-time-traveller-history.jpg",
     "prompt": "Cinematic first-person AI time-traveller vlog scene: [MAIN CHARACTER: young explorer in modern jacket, holding a camera — keep identical across episodes] arriving in [HISTORICAL ERA + YEAR: e.g. ancient Rome 44 BC / Tudor London 1536 / Titanic 1912], at [LOCATION: e.g. Colosseum arena / bustling market / grand ship deck]. Period-accurate details: [COSTUMES], [ARCHITECTURE], [DAILY ACTIVITY: gladiators training / merchants shouting / passengers strolling]. The character reacts with wonder and curiosity, vlog-style. Golden cinematic lighting, photorealistic, immersive wide shots + close-up reactions. NO modern objects accidentally in frame.",
     "howto": [
-      "Veo 3 / Sora me master prompt paste karo — [VARIABLE] slots apni kahani se fill karo (Titanic ka deck? Cleopatra ka darbaar? Har episode nayi era).",
-      "Consistent main character rakho — same time-traveller ka reference image har episode me reuse karo (character consistency = series feel, followers return).",
-      "YouTube pe 8–12 min video banao — title me 'I Time Travelled to...' format, pehle 15 sec me era reveal (hook). Chapters add karo (0:00 Arrival, 2:00 The Market...)."
+      "Paste the master prompt into Veo 3 / Sora — fill the [VARIABLE] slots with your story (the Titanic's deck? Cleopatra's court? Every episode a new era).",
+      "Keep a consistent main character — reuse the same time-traveller reference image in every episode (character consistency = series feel, followers return).",
+      "Make an 8–12 min video on YouTube — 'I Time Travelled to...' format in the title, era reveal in the first 15 sec (hook). Add chapters (0:00 Arrival, 2:00 The Market...)."
     ],
     "tips": [
-      "HOOK RULE: pehle 15 sec me sab se shocking visual dikhao (jaise 'yeh hai Titanic ka asli deck!').",
+      "HOOK RULE: show the most shocking visual in the first 15 sec (like 'this is the Titanic's real deck!').",
       "TITLE TRICK: 'I Time Travelled to [Era]' format — curiosity gap unbeatable.",
       "DESCRIPTION: history hashtags (#AlternateHistory #TimeTravel) + pinned comment me 'Next era kaunsi ho?' (comments = ranking signal)."
     ],
@@ -5011,18 +5011,18 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Nostalgia sab se powerful emotion hai — cozy fantasy scenes viewers ko bachpan wali safe feeling deti hain; log aise content ko share karte hain taake doosre bhi khush hon. Is niche ki videos 214.8M/176.3M/149.7M/121.5M views tak gayi hain.",
+    "desc": "Nostalgia is the most powerful emotion — cozy fantasy scenes give viewers a safe, childhood feeling; people share such content so others can feel happy too. Videos in this niche have reached 214.8M/176.3M/149.7M/121.5M views.",
     "image": "images/niches/niche-grid-ghibli-style-stories.jpg",
     "prompt": "Cozy hand-painted anime fantasy style illustration, Studio Ghibli inspired charm: [SUBJECT: little girl with red umbrella / sleepy baby dragon / tiny witch on broomstick] in a [MAGICAL SETTING: glowing flower meadow at dusk / cloud-top cottage / cherry blossom train tunnel / sparkling ocean at sunset]. Add a [MAGICAL ELEMENT: drifting fireflies / floating lanterns / falling petals / leaping dolphins]. Warm nostalgic color palette, soft magical light, dreamy and heartwarming, ultra-detailed, no text.",
     "howto": [
-      "Midjourney me master prompt chalao — [VARIABLE] slots fill karke har video ke liye naya magical scene (4–6 second ke cozy clips ki series).",
-      "CapCut me soft piano + fireflies/fireplace SFX add karo — emotional 60-sec mini-story (discovery → wonder → warm payoff).",
-      "Facebook Reels pe upload karo — caption me 'Yeh dekh kar dil khush ho gaya 🥺 Tag someone who needs this' (shares = reach)."
+      "Run the master prompt in Midjourney — fill the [VARIABLE] slots for a new magical scene in every video (a series of 4–6 second cozy clips).",
+      "Add soft piano + fireflies/fireplace SFX in CapCut — an emotional 60-sec mini-story (discovery → wonder → warm payoff).",
+      "Upload to Facebook Reels — caption: 'This made my heart happy 🥺 Tag someone who needs this' (shares = reach)."
     ],
     "tips": [
       "HOOK RULE: pehle 2 sec me sab se magical frame (glow + wonder) — scroller ruk jaye.",
-      "CAPTION TRICK: 'POV: tumhari childhood wali khushboo' + tag-a-friend line.",
-      "SHARE BAIT: cozy content log apne pyaron ko bhejte hain — shares Facebook ka kingmaker signal hai."
+      "CAPTION TRICK: 'POV: the scent of your childhood' + a tag-a-friend line.",
+      "SHARE BAIT: people send cozy content to their loved ones — shares are Facebook's kingmaker signal."
     ],
     "tags": [
       "viral-niche",
@@ -5040,18 +5040,18 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3 / Kling",
     "difficulty": "Beginner",
-    "desc": "Ambiguity dimaagh ko pareshan karti hai — 'real hai ya fake?' ka sawaal logon ko comment karne pe majboor karta hai; mystery + debate = comments + shares ka double engine. Is niche ki videos 188.2M/152.6M/127.9M/99.4M views tak gayi hain.",
+    "desc": "Ambiguity troubles the brain — the 'real or fake?' question forces people to comment; mystery + debate = a double engine of comments + shares. Videos in this niche have reached 188.2M/152.6M/127.9M/99.4M views.",
     "image": "images/niches/niche-grid-ai-cryptid-sightings.jpg",
     "prompt": "Realistic found-footage style cryptid encounter frame: [CRYPTID: massive hairy Bigfoot / long-necked lake monster / glowing-eyed winged mothman / hovering desert orbs] spotted in a [LOCATION: dense redwood forest / misty mountain lake at dawn / dark pine woods / desert ranch at dusk], captured in [FOOTAGE STYLE: trail camera still / night-vision with flashlight beam / dashcam at night]. Tense mysterious atmosphere, slightly grainy and candid like real wildlife footage, no people speaking, no text.",
     "howto": [
-      "Veo 3 / Kling me master prompt se 8–10 sec realistic encounter clip generate karo — [VARIABLE] slots se har video naya cryptid + location.",
-      "Trail-cam / night-vision aesthetic rakho — thodi grain, thodi shakiness; zyada perfect mat banao (imperfection = believability).",
-      "Instagram Reels pe post karo — caption: 'REAL ya AI? 🤔 Comments me vote karo' + suspenseful audio. AI label lagana mat bhoolo (platform policy)."
+      "Generate an 8–10 sec realistic encounter clip from the master prompt in Veo 3 / Kling — a new cryptid + location in every video via the [VARIABLE] slots.",
+      "Keep a trail-cam / night-vision aesthetic — a little grain, a little shakiness; do not make it too perfect (imperfection = believability).",
+      "Post to Instagram Reels — caption: 'REAL or AI? 🤔 Vote in the comments' + suspenseful audio. Do not forget the AI label (platform policy)."
     ],
     "tips": [
       "HOOK RULE: pehle 1.5 sec me cryptid ka glimpse — 'did I just see that?' moment.",
-      "CAPTION TRICK: 'Real ya AI?' debate bait — comments explode hote hain, saves bhi.",
-      "TRENDING AUDIO: creepy ambient sounds use karo — watch time barhta hai."
+      "CAPTION TRICK: 'Real or AI?' debate bait — comments explode, and saves too.",
+      "TRENDING AUDIO: use creepy ambient sounds — watch time increases."
     ],
     "tags": [
       "viral-niche",
@@ -5070,7 +5070,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Wanderlust plus ASMR triggers a genuine relaxation response, and with no spoken language the audience is the entire planet. Seamless loops inflate average watch time — the single metric TikTok's algorithm rewards hardest. Is niche ki videos 184.2M/156.7M/132.4M/98.9M views tak gayi hain.",
+    "desc": "Wanderlust plus ASMR triggers a genuine relaxation response, and with no spoken language the audience is the entire planet. Seamless loops inflate average watch time — the single metric TikTok's algorithm rewards hardest. Videos in this niche have reached 184.2M/156.7M/132.4M/98.9M views.",
     "image": "images/niches/niche-grid-silent-pov-travel-asmr.jpg",
     "prompt": "AI video prompt: \"[VARIABLE: LOCATION] first-person POV [VARIABLE: WALKING / DRIVING / BOAT RIDE], no people visible, no talking, no text overlays. Golden-hour cinematic lighting, ultra-detailed 4K. Natural ASMR soundscape only: [VARIABLE: SOUNDSCAPE — e.g. footsteps on gravel / waves lapping / market ambience / tires on snow]. Slow steady camera movement, 45-60 seconds, ending that loops seamlessly back to the start.\"",
     "howto": [
@@ -5100,7 +5100,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Kling",
     "difficulty": "Beginner",
-    "desc": "Fear plus curiosity is the strongest retention cocktail on YouTube — horror audiences binge late at night in long sessions, feeding the session-time metric the algorithm optimizes for. Stories are infinite, free to source, and never go out of season. Is niche ki videos 29.4M/24.8M/19.6M/14.3M views tak gayi hain.",
+    "desc": "Fear plus curiosity is the strongest retention cocktail on YouTube — horror audiences binge late at night in long sessions, feeding the session-time metric the algorithm optimizes for. Stories are infinite, free to source, and never go out of season. Videos in this niche have reached 29.4M/24.8M/19.6M/14.3M views.",
     "image": "images/niches/niche-grid-ai-horror-story-docs.jpg",
     "prompt": "AI visual prompt (Kling / Sora image mode): \"Dark cinematic horror-documentary still for a true scary story video. Scene: [VARIABLE: LOCATION — e.g. abandoned school hallway / foggy forest road / Victorian mansion in a thunderstorm]. One flickering light source, deep shadows, subtle film grain, no text, no faces looking at camera. Mood: [VARIABLE: MOOD — e.g. oppressive silence before a scream / something watching from the dark]. 16:9, photorealistic.\" Voiceover prompt (ElevenLabs / TTS): \"Narrate this true horror story in a slow, low, calm documentary voice: [VARIABLE: STORY — 800-1200 words, first-person witness account, open-loop cliffhanger every 3 minutes].\"",
     "howto": [
@@ -5129,7 +5129,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Curiosity gaps are neurologically irresistible — the brain hates an unanswered question and watches to close it. Facts are universally shareable across Facebook's 35-55 core demographic, and every share is free distribution to a lookalike audience. Is niche ki videos 168.5M/142.3M/117.8M/89.4M views tak gayi hain.",
+    "desc": "Curiosity gaps are neurologically irresistible — the brain hates an unanswered question and watches to close it. Facts are universally shareable across Facebook's 35-55 core demographic, and every share is free distribution to a lookalike audience. Videos in this niche have reached 168.5M/142.3M/117.8M/89.4M views.",
     "image": "images/niches/niche-grid-did-you-know-fact-reels.jpg",
     "prompt": "AI visual prompt (Midjourney / Veo 3): \"Hyper-vivid documentary-style visual for a mind-blowing fact. Subject: [VARIABLE: FACT SUBJECT — e.g. blue whale next to a scuba diver for scale / pyramids of Giza at sunset / giant octopus on a glowing coral reef]. Extreme detail, saturated colors, awe-inspiring composition, vertical 9:16, no text. The fact to visualize: '[VARIABLE: FACT — one shocking true sentence]'.\"",
     "howto": [
@@ -5389,7 +5389,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Your brain is wired to seek self-knowledge — mind-blowing psychology facts trigger the information-gap curiosity loop, and they get saved 3-5x more than talking-head videos because viewers bookmark them to re-read. Is niche ki videos 96.2M/74.8M/58.3M/42.7M views tak gayi hain.",
+    "desc": "Your brain is wired to seek self-knowledge — mind-blowing psychology facts trigger the information-gap curiosity loop, and they get saved 3-5x more than talking-head videos because viewers bookmark them to re-read. Videos in this niche have reached 96.2M/74.8M/58.3M/42.7M views.",
     "image": "images/niches/niche-grid-ai-dark-psychology-reels.jpg",
     "prompt": "AI video, [DURATION: 10-20 seconds], vertical 9:16: cinematic scene illustrating [MIND TRICK: the 'doorway effect' making you forget why you entered a room / the Zeigarnik effect keeping unfinished tasks in your mind / mirroring body language to build instant trust / the foot-in-the-door technique / scarcity making objects feel more valuable / the Baader-Meinhof phenomenon / the 'Ben Franklin effect'], visual style: [VISUAL STYLE: glowing brain neurons in purple and gold / puppet-master chessboard with golden strings / hypnotic galaxy spiral reflected in an eye / silhouetted figure among frozen statues], lighting: [LIGHTING: neon magenta-cyan glow on dark / dramatic spotlight / moonlit blue vs warm amber], suspenseful cinematic camera drift, the [KEY MOMENT: the realization hits at second 8 — a visual punch like the strings snapping], mysterious, curiosity-driving, no text, no watermark, no people speaking",
     "howto": [
@@ -5422,7 +5422,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Fear is the strongest retention drug — cliffhanger horror storytime turns viewers into binge-watchers, and TikTok reads the resulting completion rate as elite quality. Is niche ki videos 198.4M/167.2M/143.8M/115.9M views tak gayi hain.",
+    "desc": "Fear is the strongest retention drug — cliffhanger horror storytime turns viewers into binge-watchers, and TikTok reads the resulting completion rate as elite quality. Videos in this niche have reached 198.4M/167.2M/143.8M/115.9M views.",
     "image": "images/niches/niche-grid-ai-horror-storytime.jpg",
     "prompt": "AI video, [DURATION: 45-60 seconds], vertical 9:16: [SCENE: abandoned asylum corridor with flickering lights / child's bedroom at midnight with a dark silhouette in the closet / foggy forest road with a handprint on the windshield / flooded basement with a rocking chair moving alone], [STORY BEAT: the narrator reaches the twist — the figure steps closer / the silhouette's head turns / the handprint appears FROM INSIDE / the chair stops as the light swings to reveal...], [MOOD: found-footage realism / slow cinematic dread / sudden jump-scare payoff], desaturated [COLOR GRADE: blue-grey with blood-red accent / cold moonlight blue vs sickly amber], camera moves like a frightened person backing away slowly, pure dread, no text, no watermark, no visible actors' faces",
     "howto": [
@@ -5455,7 +5455,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "AI erased Hollywood's budget barrier — bedroom creators now make blockbuster fantasy mini-movies that trigger awe, the rarest and most shareable emotion on YouTube. Is niche ki videos 61.4M/48.7M/35.2M/27.8M views tak gayi hain.",
+    "desc": "AI erased Hollywood's budget barrier — bedroom creators now make blockbuster fantasy mini-movies that trigger awe, the rarest and most shareable emotion on YouTube. Videos in this niche have reached 61.4M/48.7M/35.2M/27.8M views.",
     "image": "images/niches/niche-grid-ai-fantasy-mini-movies.jpg",
     "prompt": "AI video, [DURATION: 8-12 seconds per shot, chain 6-10 shots], 16:9 cinematic: [SHOT: a colossal dragon with emerald scales circling a moonlit cliffside castle / a mermaid warrior in pearl armor riding a giant seahorse through bioluminescent coral arches / a lone hero raising a flaming sword before a colossal stone golem awakening / luminous sky whales gliding past floating islands and a tiny airship], [FANTASY WORLD DETAIL: ancient runes glowing on stone / waterfalls pouring off floating islands / star-waterfalls in the night sky], [LIGHTING: moonlit teal and gold / bioluminescent blue-magenta / ember-lit orange and purple / pink-violet sunset], epic blockbuster cinematography, slow majestic camera moves, orchestral-scale grandeur, no text, no watermark, no modern objects",
     "howto": [
@@ -5790,7 +5790,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Google Flow",
     "difficulty": "Beginner",
-    "desc": "Realistic AI craftsman videos so lifelike viewers can't tell they're AI — pages in this niche run 9.8M+ followers on pure AI content. Is niche ki videos 189.4M/164.8M/141.2M/117.6M views tak gayi hain.",
+    "desc": "Realistic AI craftsman videos so lifelike viewers can't tell they're AI — pages in this niche run 9.8M+ followers on pure AI content. Videos in this niche have reached 189.4M/164.8M/141.2M/117.6M views.",
     "image": "images/niches/niche-grid-ai-diy-craft-builds.jpg",
     "prompt": "Realistic AI video, [DURATION: 6-8 seconds], 9:16 vertical: [SCENE: a skilled craftsman assembling a miniature wooden cabin in a warm workshop / the same craftsman repairing a vintage radio on a cluttered workbench / hands carving an ornate wooden owl, wood curls flying / tiny craftsmen building a tiny house on a giant workbench], [CHARACTER: describe once and reuse in EVERY video, e.g. 'weathered man in a brown leather apron, rolled-up sleeves, silver-streaked beard'], warm tungsten workshop lighting, shallow depth of field, hyper-detailed wood grain and tool textures, subtle camera push-in, photorealistic, no text, no watermark, no cartoon look, no morphing",
     "howto": [
@@ -5823,7 +5823,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Impossible AI-generated luxury homes — floating mansions, cave villas, treehouse estates — the most-saved content format on Reels. Is niche ki posts 148.3M/121.9M/103.7M/84.5M views tak gayi hain.",
+    "desc": "Impossible AI-generated luxury homes — floating mansions, cave villas, treehouse estates — the most-saved content format on Reels. Videos in this niche have reached 148.3M/121.9M/103.7M/84.5M views.",
     "image": "images/niches/niche-grid-ai-dream-home-tours.jpg",
     "prompt": "Cinematic architectural photograph, [HOME: a glass mansion floating above a waterfall at sunset, infinity pool merging into the sky / a luxury villa carved inside a glowing cave with a turquoise underground pool, lanterns and tropical plants / an extravagant multi-level treehouse mansion at dusk, glowing windows, rope bridges / a futuristic glass dome home in a desert at twilight, purple-orange sky, stars appearing], [LIGHTING DETAIL: dramatic sunset clouds / warm lantern glow / magical dusk light / violet twilight], ultra-luxury interior design visible, 8k architectural photography, dramatic composition --ar 4:5 --style raw",
     "howto": [
@@ -5856,7 +5856,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Unsolved-mystery retellings with dark cinematic AI visuals — the faceless storytelling format that dominates TikTok's top Creator Rewards RPM. Is niche ki videos 173.6M/149.8M/126.4M/98.2M views tak gayi hain.",
+    "desc": "Unsolved-mystery retellings with dark cinematic AI visuals — the faceless storytelling format that dominates TikTok's top Creator Rewards RPM. Videos in this niche have reached 173.6M/149.8M/126.4M/98.2M views.",
     "image": "images/niches/niche-grid-ai-true-crime-cold-cases.jpg",
     "prompt": "Dark cinematic AI video, [DURATION: 7-10 seconds], 9:16 vertical: [SCENE: an abandoned cabin in a foggy forest at night, one window glowing / a detective's evidence board with pinned photos and red string in a lamplit dark room / an empty foggy highway at night, distant headlights approaching / old case files, a magnifying glass and a flickering candle on a desk in a dark archive], eerie unresolved mood, single strong light source, dramatic shadows, film-noir teal-and-amber grade, slow creeping camera push-in, no people in close-up, no text, no watermark",
     "howto": [
@@ -6199,7 +6199,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Google Flow",
     "difficulty": "Intermediate",
-    "desc": "Colourful Kurzgesagt-style AI explainer animations — black holes, deep oceans, dinosaur extinctions, DNA — the faceless niche with premium CPMs. Is niche ki videos 42.8M/31.5M/24.9M/18.2M views tak gayi hain.",
+    "desc": "Colourful Kurzgesagt-style AI explainer animations — black holes, deep oceans, dinosaur extinctions, DNA — the faceless niche with premium CPMs. Videos in this niche have reached 42.8M/31.5M/24.9M/18.2M views.",
     "image": "images/niches/niche-grid-ai-kurzgesagt-style-explainers.jpg",
     "prompt": "Colourful flat-vector explainer animation in Kurzgesagt style, 16:9: [TOPIC: a tiny astronaut drifting beside a giant swirling purple-orange black hole with cartoon planets / a tiny diver descending into a glowing deep-ocean trench beside a giant friendly whale shark / a giant blazing meteor streaking toward cartoon dinosaurs looking up in panic / a tiny lab-suited character walking across a giant twisting pink-cyan DNA bridge with cute round bacteria floating like balloons], minimalist geometric shapes, rich gradient backgrounds, tiny character for scale, calm curiosity mood, subtle parallax motion, no text, no watermark, no photorealism",
     "howto": [
@@ -6232,7 +6232,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Anthropomorphic pets with first-person narration — pet confessions, sibling drama, treat heists; the most-shareable format on Facebook Reels. Is niche ki videos 148.6M/119.3M/96.8M/74.2M views tak gayi hain.",
+    "desc": "Anthropomorphic pets with first-person narration — pet confessions, sibling drama, treat heists; the most-shareable format on Facebook Reels. Videos in this niche have reached 148.6M/119.3M/96.8M/74.2M views.",
     "image": "images/niches/niche-grid-talking-pet-diaries.jpg",
     "prompt": "Photorealistic funny AI video, 9:16 vertical, [PET + SCENE: golden retriever in a kitchen mid-confession, one paw raised like it's telling a story, confetti falling / sassy tabby cat at a tiny desk like a talk-show host, dramatic paw point at camera, spotlight / pug in a detective trench coat with a tiny magnifying glass, caught beside a giant cookie jar, tongue out / two fluffy kittens in a soap-opera showdown on a couch, one accusing paw pointed, spilled treat bowl between them], [PERSONALITY: overconfident golden retriever / judgmental tabby host / sneaky pug detective / dramatic kitten duo — reuse the SAME pet description in every video], expressive human-like gestures, warm cinematic lighting, natural lip-sync-ready pacing, no text, no watermark, no cartoon look",
     "howto": [
@@ -6265,7 +6265,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Counterfactual scenarios in cinematic AI imagery — Rome never falls, dinosaurs in modern cities, a 1969 moon colony — polarizing comments drive massive reach. Is niche ki reels 86.4M/69.7M/52.3M/38.9M views tak gayi hain.",
+    "desc": "Counterfactual scenarios in cinematic AI imagery — Rome never falls, dinosaurs in modern cities, a 1969 moon colony — polarizing comments drive massive reach. Videos in this niche have reached 86.4M/69.7M/52.3M/38.9M views.",
     "image": "images/niches/niche-grid-historical-what-if-reels.jpg",
     "prompt": "Cinematic photorealistic alternate-history scene, [SCENARIO: Roman soldiers in classical armour beside a futuristic glass skyscraper in a sunlit neo-Roman city, flying ships above marble temples, golden-hour light / giant brachiosaurus walking through a modern city street between glass skyscrapers, tiny amazed onlookers, dramatic sunset / 1969-style astronauts planting a flag outside a retro-futuristic glass moon colony dome, Earth rising over the lunar horizon / the ancient Library of Alexandria reimagined intact and vast, soaring marble halls, holographic star maps, warm god-rays], epic scale contrast, dramatic lighting, ultra-detailed, 8k, --ar 4:5 --style raw",
     "howto": [
@@ -6618,7 +6618,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Greek/Norse myths retold as epic cinematic AI shorts — Zeus, Medusa, the Kraken and the Underworld with open-loop cliffhangers. Is niche ki videos 192.5M/167.4M/143.8M/118.9M views tak gayi hain.",
+    "desc": "Greek/Norse myths retold as epic cinematic AI shorts — Zeus, Medusa, the Kraken and the Underworld with open-loop cliffhangers. Videos in this niche have reached 192.5M/167.4M/143.8M/118.9M views.",
     "image": "images/niches/niche-grid-ai-mythology-legends.jpg",
     "prompt": "Epic cinematic AI mythology scene, [MYTH FIGURE: Zeus hurling a lightning bolt from storm clouds above Mount Olympus, marble temples trembling below / Medusa emerging from shadow in a dark ancient temple, snake hair writhing, petrified warriors in the foreground / a kraken's colossal tentacles rising from a stormy sea beside a Greek trireme, waves crashing / Cerberus guarding the gates of the underworld, rivers of glowing blue fire], dramatic god-light, slow cinematic camera push, volumetric fog, ultra-detailed, mythological epic scale, 9:16 vertical, photorealistic fantasy",
     "howto": [
@@ -6651,7 +6651,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Midjourney",
     "difficulty": "Beginner",
-    "desc": "Calm AI bedtime narrations for adults over dreamy AI worlds — whales in starry seas, lantern forests, moonlit cabins. Is niche ki videos 24.6M/19.8M/15.4M/11.7M views tak gayi hain.",
+    "desc": "Calm AI bedtime narrations for adults over dreamy AI worlds — whales in starry seas, lantern forests, moonlit cabins. Videos in this niche have reached 24.6M/19.8M/15.4M/11.7M views.",
     "image": "images/niches/niche-grid-ai-sleep-stories.jpg",
     "prompt": "Dreamlike serene illustration, [DREAM SCENE: a giant glowing whale floating across a starry night ocean under the Milky Way, bioluminescent waves below / a cozy lantern-lit forest path winding into soft glowing mist, fireflies drifting, a tiny lit door in an ancient tree / an enormous full moon rising over misty purple mountains, a small warm-lit cabin below / floating islands with waterfalls pouring into golden clouds, a tiny airship drifting through dream light], soft luminous glow, deep blues and warm amber, slow drifting camera, painterly detail, cozy wonder, no people, ultra-detailed --ar 16:9 --style raw",
     "howto": [
@@ -6684,7 +6684,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Personal-finance hacks and money-moment AI visuals for Facebook Reels — vault bursts, golden coin rains, mansion sunsets. Is niche ki reels 178.9M/152.4M/129.7M/104.3M views tak gayi hain.",
+    "desc": "Personal-finance hacks and money-moment AI visuals for Facebook Reels — vault bursts, golden coin rains, mansion sunsets. Videos in this niche have reached 178.9M/152.4M/129.7M/104.3M views.",
     "image": "images/niches/niche-grid-ai-money-finance-reels.jpg",
     "prompt": "Luxurious cinematic money-moment scene, [MONEY MOMENT: a rain of golden coins and dollar bills falling into outstretched hands, glowing vault light behind / a luxury mansion with a supercar at golden sunset, cinematic aerial angle / a giant rising stock chart built from glowing gold bars ascending through clouds / a massive bank-vault door swinging open, golden light bursting out, coins spilling forward], rich golds and deep greens, dramatic rim light, slow cinematic camera move, ultra-detailed, aspirational financial fantasy, 9:16 vertical, photorealistic",
     "howto": [
@@ -7026,7 +7026,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "15-30 second AI productivity tip Reels for Instagram — glowing desk setups, desk transformations and calendar hacks that viewers save and share. Is niche ki reels 142.8M/118.5M/96.3M/74.1M views tak gayi hain.",
+    "desc": "15-30 second AI productivity tip Reels for Instagram — glowing desk setups, desk transformations and calendar hacks that viewers save and share. Videos in this niche have reached 142.8M/118.5M/96.3M/74.1M views.",
     "image": "images/niches/niche-grid-ai-productivity-hacks-reels.jpg",
     "prompt": "Bright energetic productivity scene, [PRODUCTIVITY MOMENT: a glowing futuristic desk with holographic checklists floating above a laptop at sunrise / a chaotic messy desk transforming into a perfectly organized neon desk in one smooth morph / a smartphone with a giant glowing calendar and colorful app icons bursting out of the screen / a cozy plant-filled workspace with a laptop dashboard, coffee and hourglass in golden morning light], vivid saturated colors, crisp detail, motivational energy, 9:16 vertical, photorealistic",
     "howto": [
@@ -7058,7 +7058,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Viral workplace revenge and karma stories for TikTok — smug bosses, sticky-note pranks and triumphant walkouts told in 60-second AI shorts. Is niche ki videos 196.3M/171.8M/148.2M/122.6M views tak gayi hain.",
+    "desc": "Viral workplace revenge and karma stories for TikTok — smug bosses, sticky-note pranks and triumphant walkouts told in 60-second AI shorts. Videos in this niche have reached 196.3M/171.8M/148.2M/122.6M views.",
     "image": "images/niches/niche-grid-ai-workplace-revenge-stories.jpg",
     "prompt": "Dramatic cinematic office scene, [WORKPLACE MOMENT: a smug boss pointing at a calm confident employee in a bright modern office, coworkers watching / a triumphant employee walking out carrying a cardboard box while coworkers cheer and confetti falls / an office chair completely covered in bright colorful sticky notes, a surprised boss beside it / a proud employee holding a golden trophy at their desk, coworkers applauding, a sulking boss in the background], vivid color, cinematic lighting, expressive faces, story-telling composition, 9:16 vertical, photorealistic",
     "howto": [
@@ -7090,7 +7090,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Awe-inspiring AI space science videos for YouTube — black holes, exoplanets, nebulae and alien ocean worlds explained in cinematic style. Is niche ki videos 38.4M/29.7M/22.5M/16.9M views tak gayi hain.",
+    "desc": "Awe-inspiring AI space science videos for YouTube — black holes, exoplanets, nebulae and alien ocean worlds explained in cinematic style. Videos in this niche have reached 38.4M/29.7M/22.5M/16.9M views.",
     "image": "images/niches/niche-grid-ai-space-science-videos.jpg",
     "prompt": "Awe-inspiring cinematic space scene, [COSMIC SUBJECT: a massive black hole with a glowing orange accretion disk bending light around a doomed star / an astronaut floating before a gigantic ringed exoplanet with purple-teal clouds and glowing auroras / a glowing stellar nursery nebula in pink, violet and gold with newborn stars shining through cosmic dust / a sleek spaceship approaching a mysterious alien ocean planet with glowing blue seas and two small moons], vast cosmic scale, ultra-detailed, dramatic starlight, 16:9 widescreen, photorealistic",
     "howto": [
@@ -7422,7 +7422,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Timeless Stoic wisdom Reels for Facebook — marble statues, sunrise cliffs and candlelit libraries paired with 2,000-year-old quotes that still hit today. Is niche ki reels 168.4M/142.7M/118.9M/92.5M views tak gayi hain.",
+    "desc": "Timeless Stoic wisdom Reels for Facebook — marble statues, sunrise cliffs and candlelit libraries paired with 2,000-year-old quotes that still hit today. Videos in this niche have reached 168.4M/142.7M/118.9M/92.5M views.",
     "image": "images/niches/niche-grid-ai-stoic-motivation-reels.jpg",
     "prompt": "Cinematic stoic wisdom scene, [STOIC MOMENT: a marble statue of Marcus Aurelius glowing in warm golden sunrise light with soft mist / a philosopher in a flowing robe standing alone on a cliff above a sea of clouds at dawn / an ancient Roman statue holding a laurel wreath as storm clouds part and golden sunbeams break through / a philosopher writing by candlelight in a cozy ancient library filled with scrolls], warm golden tones, dramatic light, timeless and inspiring, 9:16 vertical, photorealistic",
     "howto": [
@@ -7454,7 +7454,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Science-backed health and nutrition tip Reels for Instagram — glowing superfood bowls, sunrise runs and kitchen transformations that viewers save for later. Is niche ki reels 154.2M/128.6M/104.3M/81.7M views tak gayi hain.",
+    "desc": "Science-backed health and nutrition tip Reels for Instagram — glowing superfood bowls, sunrise runs and kitchen transformations that viewers save for later. Videos in this niche have reached 154.2M/128.6M/104.3M/81.7M views.",
     "image": "images/niches/niche-grid-ai-health-nutrition-reels.jpg",
     "prompt": "Bright vibrant health scene, [HEALTH MOMENT: a glowing bowl of superfoods — berries, avocado and greens — bursting with fresh energy on a sunny kitchen table / a runner at sunrise in a green park with golden light and fresh morning air / colorful fresh fruits and vegetables being chopped with splashing water droplets in a bright modern kitchen / a peaceful morning yoga stretch by a sunny window with plants, a glass of water and fresh fruit], vivid saturated colors, fresh and energizing, 9:16 vertical, photorealistic",
     "howto": [
@@ -7486,7 +7486,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Interactive quiz and trivia videos for TikTok — glowing question marks, puzzle brains and golden trophies that make viewers play along and comment their score. Is niche ki videos 212.8M/186.5M/159.3M/127.4M views tak gayi hain.",
+    "desc": "Interactive quiz and trivia videos for TikTok — glowing question marks, puzzle brains and golden trophies that make viewers play along and comment their score. Videos in this niche have reached 212.8M/186.5M/159.3M/127.4M views.",
     "image": "images/niches/niche-grid-ai-quiz-trivia-videos.jpg",
     "prompt": "Exciting colorful quiz-show scene, [QUIZ MOMENT: a giant glowing golden question mark floating over a game-show stage with confetti and bright lights / a brain made of glowing colorful puzzle pieces on a dark stage under spotlights / a golden trophy on a podium surrounded by colorful balloons and confetti in a bright studio / mysterious glowing treasure chests and ancient artifacts in a dramatic quiz-show setting with moody lighting], vivid color, dramatic lighting, playful and curiosity-driving, 9:16 vertical, photorealistic",
     "howto": [
@@ -7819,7 +7819,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "AI Business Empire Stories — rise-and-fall company documentaries, garage-to-empire arcs and billion-dollar mistakes that keep viewers watching to the fatal decision. Is niche ki videos 184.7M / 152.3M / 128.9M / 96.4M views tak gayi hain.",
+    "desc": "AI Business Empire Stories — rise-and-fall company documentaries, garage-to-empire arcs and billion-dollar mistakes that keep viewers watching to the fatal decision. Videos in this niche have reached 184.7M / 152.3M / 128.9M / 96.4M views.",
     "image": "images/niches/niche-grid-ai-business-empire-stories.jpg",
     "prompt": "Cinematic business documentary scene, dramatic and aspirational, [EMPIRE MOMENT: a lone founder sketching a billion-dollar idea on a napkin in a tiny garage at midnight under a single bulb / a boardroom showdown with executives facing a wall of crashing stock charts and flashing red screens / a golden skyscraper empire rising from a small workshop as the sun breaks over the city skyline / an empty CEO chair in a dark luxury office, papers flying, as the empire crumbles in slow motion], rich gold and deep blue tones, movie-trailer lighting, high-stakes energy, 16:9, photorealistic",
     "howto": [
@@ -7851,7 +7851,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "AI Wild Animal Pets — wild animals living like house pets — lions on sofas, baby elephants in kitchens, wolves on porches — impossible, adorable and endlessly shareable. Is niche ki videos 208.5M / 176.2M / 143.7M / 111.8M views tak gayi hain.",
+    "desc": "AI Wild Animal Pets — wild animals living like house pets — lions on sofas, baby elephants in kitchens, wolves on porches — impossible, adorable and endlessly shareable. Videos in this niche have reached 208.5M / 176.2M / 143.7M / 111.8M views.",
     "image": "images/niches/niche-grid-ai-wild-animal-pets.jpg",
     "prompt": "Heartwarming realistic scene, a wild animal living like a beloved house pet, [PET MOMENT: a majestic lion lounging on a living room sofa next to its laughing owner, golden afternoon light through the curtains / a baby elephant being bottle-fed milk in a bright sunny kitchen, trunk curling around the bottle / a tiger cub and a golden retriever chasing a ball together in a sunny green backyard / a grey wolf sitting loyally on a wooden porch like a family dog at sunset, cozy cabin behind], warm and funny, adorable and unbelievable at the same time, 9:16 vertical, photorealistic",
     "howto": [
@@ -7884,7 +7884,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "AI Travel Itinerary Reels — 48-hour city itineraries in cinematic Reels — Santorini sunsets, Tokyo nights, Alpine trains — plans viewers save for a trip one day. Is niche ki videos 162.8M / 134.5M / 109.2M / 87.6M views tak gayi hain.",
+    "desc": "AI Travel Itinerary Reels — 48-hour city itineraries in cinematic Reels — Santorini sunsets, Tokyo nights, Alpine trains — plans viewers save for a trip one day. Videos in this niche have reached 162.8M / 134.5M / 109.2M / 87.6M views.",
     "image": "images/niches/niche-grid-ai-travel-itinerary-reels.jpg",
     "prompt": "Cinematic travel scene, breathtaking wanderlust, [DESTINATION MOMENT: white Santorini buildings and blue domes glowing at golden hour as a traveler with a backpack overlooks the Aegean sea / a neon-lit Tokyo street at night, steam rising from a ramen stall as a traveler tastes street food / a cozy Swiss Alps train window view with snowy peaks and green valleys gliding past / Bali rice terraces at sunrise, golden light over green steps as an explorer walks a stone path with a camera], vivid color, dreamy light, 9:16 vertical, photorealistic",
     "howto": [
@@ -8218,7 +8218,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "AI Animal Survival Tricks — animals with survival tricks that sound fake but are 100% real: a frozen frog, a glowing jellyfish, a slime-cloud hagfish and a regrowing axolotl. Is niche ki videos 198.4M / 172.6M / 149.3M / 121.8M views tak gayi hain.",
+    "desc": "AI Animal Survival Tricks — animals with survival tricks that sound fake but are 100% real: a frozen frog, a glowing jellyfish, a slime-cloud hagfish and a regrowing axolotl. Videos in this niche have reached 198.4M / 172.6M / 149.3M / 121.8M views.",
     "image": "images/niches/niche-grid-ai-animal-survival-tricks.jpg",
     "prompt": "Cinematic wildlife documentary scene, unbelievable but 100% real, [SURVIVAL TRICK: a wood frog frozen solid inside a crystal block of ice in a snowy forest, frost sparkling in bright winter light / a glowing immortal jellyfish drifting in deep blue ocean water, soft bioluminescent light / a hagfish releasing a huge cloud of glowing protective slime in deep blue ocean water / a pink axolotl regrowing a tiny new limb in a bright turquoise aquarium], vivid colour, dramatic close-up, jaw-dropping wonder, 9:16 vertical, photorealistic",
     "howto": [
@@ -8251,7 +8251,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "AI Geopolitics & Military Tech Explained — aircraft carriers, hypersonic missiles, stealth submarines and drone swarms explained as high-stakes power stories. Is niche ki videos 44.2M / 33.6M / 26.1M / 18.4M views tak gayi hain.",
+    "desc": "AI Geopolitics & Military Tech Explained — aircraft carriers, hypersonic missiles, stealth submarines and drone swarms explained as high-stakes power stories. Videos in this niche have reached 44.2M / 33.6M / 26.1M / 18.4M views.",
     "image": "images/niches/niche-grid-ai-geopolitics-military-tech.jpg",
     "prompt": "Cinematic geopolitical documentary scene, high-stakes and epic, [GEOPOLITICS STORY: a massive aircraft carrier at golden sunset with fighter jets on deck, ocean spray and dramatic sky / a hypersonic missile streaking through an orange sky leaving a bright vapour trail over mountains / a stealth submarine surfacing through dark arctic ice at dawn in cold blue mist / a swarm of military drones flying in formation over a futuristic city skyline at dusk], movie-trailer lighting, serious and awe-inspiring, 16:9, photorealistic",
     "howto": [
@@ -8284,7 +8284,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "AI Tech & Gadget Demos — free AI tools and futuristic gadgets demoed as before → after reveals, with the exact time and money each one saves. Is niche ki videos 176.3M / 148.9M / 122.4M / 96.7M views tak gayi hain.",
+    "desc": "AI Tech & Gadget Demos — free AI tools and futuristic gadgets demoed as before → after reveals, with the exact time and money each one saves. Videos in this niche have reached 176.3M / 148.9M / 122.4M / 96.7M views.",
     "image": "images/niches/niche-grid-ai-tech-gadget-demos.jpg",
     "prompt": "Bright modern tech demo scene, exciting and futuristic, [TOOL DEMO: a sleek smartphone floating above a bright desk with glowing holographic app icons around it / a small AI gadget projecting a glowing 3D hologram in a bright modern living room as its owner watches amazed / a smart home gadget gliding through a sunlit stylish apartment, sunbeams through the windows / hands unboxing a shiny new gadget with glowing accents and colourful light], vivid colour, clean light, jaw-dropping reveal energy, 9:16 vertical, photorealistic",
     "howto": [
@@ -8608,7 +8608,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Illusion Cake Reels — cakes that look exactly like sneakers, burgers, handbags and avocados until the knife cuts in and reveals rainbow sponge. Is niche ki videos 148.6M / 121.3M / 97.8M / 74.5M views tak gayi hain.",
+  "desc": "AI Illusion Cake Reels — cakes that look exactly like sneakers, burgers, handbags and avocados until the knife cuts in and reveals rainbow sponge. Videos in this niche have reached 148.6M / 121.3M / 97.8M / 74.5M views.",
   "image": "images/niches/niche-grid-ai-illusion-cake-reels.jpg",
   "prompt": "Hyper-realistic illusion cake video scene, bright and colourful, [ILLUSION OBJECT: a shiny red sneaker cake being sliced to reveal rainbow sponge layers / a giant cheeseburger cake with the top bun lifted to reveal cake layers and dripping cheese frosting / a pink quilted luxury handbag cake cut open to reveal rainbow sponge / a giant avocado cake sliced to reveal green frosting and yellow sponge], knife cutting in slow motion, crumbs and colour bursting out, jaw-dropping reveal, 9:16 vertical, photorealistic",
   "howto": [
@@ -8641,7 +8641,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Biohacking & Longevity Tips — ice baths, sunrise runs, deep sleep and superfood mornings, each tip framed as a 30-second experiment on your own body. Is niche ki videos 186.4M / 159.2M / 132.7M / 108.9M views tak gayi hain.",
+  "desc": "AI Biohacking & Longevity Tips — ice baths, sunrise runs, deep sleep and superfood mornings, each tip framed as a 30-second experiment on your own body. Videos in this niche have reached 186.4M / 159.2M / 132.7M / 108.9M views.",
   "image": "images/niches/niche-grid-ai-biohacking-longevity-tips.jpg",
   "prompt": "Bright energetic biohacking scene, healthy and aspirational, [BIOHACK: a man energised in a steaming ice bath at golden sunrise with ice cubes floating / a woman running a sunny coastal path at sunrise with a colourful smoothie bowl waiting nearby / a person sleeping deeply in a calm dark-blue bedroom with a glowing sleep tracker on the bedside table / a bright overhead superfood breakfast spread with berries, green smoothie, chia bowls and citrus in morning sunlight], vivid colour, fresh morning light, feel-amazing energy, 9:16 vertical, photorealistic",
   "howto": [
@@ -8674,7 +8674,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Dark History Documentaries — the castle, the sealed archive, the plague street and the shipwreck: history's darkest chapters told as long-form cinematic mysteries. Is niche ki videos 42.8M / 34.6M / 27.3M / 19.8M views tak gayi hain.",
+  "desc": "AI Dark History Documentaries — the castle, the sealed archive, the plague street and the shipwreck: history's darkest chapters told as long-form cinematic mysteries. Videos in this niche have reached 42.8M / 34.6M / 27.3M / 19.8M views.",
   "image": "images/niches/niche-grid-ai-dark-history-documentaries.jpg",
   "prompt": "Cinematic dark history documentary scene, moody and mysterious, [DARK HISTORY SCENE: a stormy medieval castle on a cliff at dusk with lightning and crows / a candlelit archive room with ancient maps, sealed letters and a magnifying glass over a yellowed manuscript / a foggy plague-era street at dawn with a lone hooded figure carrying a lantern / a sunken shipwreck on the dark ocean floor with a treasure chest and shafts of eerie blue light], dramatic shadows, movie-trailer lighting, haunting and awe-inspiring, 16:9, photorealistic",
   "howto": [
@@ -8947,7 +8947,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Fish Science & Animal Facts — one jaw-dropping ocean fact per Reel: the glowing anglerfish, the tornado school, the gentle whale shark. Wonder that viewers share to be first with the fact. Is niche ki videos 187.4M / 154.8M / 129.3M / 103.6M views tak gayi hain.",
+  "desc": "Fish Science & Animal Facts — one jaw-dropping ocean fact per Reel: the glowing anglerfish, the tornado school, the gentle whale shark. Wonder that viewers share to be first with the fact. Videos in this niche have reached 187.4M / 154.8M / 129.3M / 103.6M views.",
   "image": "images/niches/niche-grid-ai-fish-science-facts.jpg",
   "prompt": "Cinematic underwater fish science video, vivid and curious, [FISH FACT SCENE: a glowing anglerfish hunting in the deep dark with its bioluminescent lure / a swirling tornado school of neon fish over a coral reef / a giant whale shark gliding beside a tiny snorkeller / a betta fish flaring its rainbow fins like a flag], one jaw-dropping fact revealed on screen, crystal-clear water, sunlight rays, photorealistic, 9:16 vertical, 8-15 seconds",
   "howto": [
@@ -8981,7 +8981,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Talking Objects Family Drama — the angry kettle, the smug fridge and the wise pressure cooker argue like a real family. Household objects with feelings viewers recognise from their own kitchen. Is niche ki videos 164.9M / 138.2M / 112.7M / 89.4M views tak gayi hain.",
+  "desc": "AI Talking Objects Family Drama — the angry kettle, the smug fridge and the wise pressure cooker argue like a real family. Household objects with feelings viewers recognise from their own kitchen. Videos in this niche have reached 164.9M / 138.2M / 112.7M / 89.4M views.",
   "image": "images/niches/niche-grid-ai-talking-objects-drama.jpg",
   "prompt": "Cute Pixar-style 3D talking-object drama scene, bright and expressive, [TALKING OBJECT: an angry red kettle shouting steam while a worried chilli pepper listens / a sad old shoe comforted by a tiny sneaker at the front door / a smug fridge in sunglasses guarding midnight snacks / a wise pressure cooker telling stories to three little teacups], big expressive eyes, clear emotions, one funny relatable line of dialogue, warm colourful kitchen lighting, 9:16 vertical, 15-30 seconds",
   "howto": [
@@ -9015,7 +9015,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Cooking Hacks — one clever kitchen trick per TikTok: garlic in seconds, the $100 steak finish, the avocado rose. Useful tricks viewers save for tonight's dinner. Is niche ki videos 203.7M / 176.4M / 148.9M / 121.5M views tak gayi hain.",
+  "desc": "AI Cooking Hacks — one clever kitchen trick per TikTok: garlic in seconds, the $100 steak finish, the avocado rose. Useful tricks viewers save for tonight's dinner. Videos in this niche have reached 203.7M / 176.4M / 148.9M / 121.5M views.",
   "image": "images/niches/niche-grid-ai-cooking-hacks.jpg",
   "prompt": "Fast mouth-watering cooking hack video, overhead hands-only, [COOKING HACK: garlic peeled in seconds by shaking a jar / a steak finished with foaming butter, rosemary and garlic / an avocado carved into a rose on golden toast / a chocolate lava cake cut open with its molten centre flowing], sizzling sound, quick cuts, bright kitchen light, satisfying final reveal, 9:16 vertical, 15-30 seconds",
   "howto": [
@@ -9278,7 +9278,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Clay Story Animations — tiny handmade-style clay heroes, impossible transformations and cosy miniature villages. Warm stories viewers watch to the end. Is niche ki videos 46.8M / 35.1M / 26.7M / 18.9M views tak gayi hain.",
+  "desc": "AI Clay Story Animations — tiny handmade-style clay heroes, impossible transformations and cosy miniature villages. Warm stories viewers watch to the end. Videos in this niche have reached 46.8M / 35.1M / 26.7M / 18.9M views.",
   "image": "images/niches/niche-grid-ai-clay-story-animations.jpg",
   "prompt": "Warm handmade claymation story video, soft stop-motion clay look with fingerprint texture and big expressive eyes, [CLAY STORY: a tiny clay boy finding a glowing star crystal in a miniature clay village / a clay cat and dog cooking dumplings together in a tiny clay kitchen / a funny clay chicken morphing into a clay helicopter / a clay potato family sharing a feast at a tiny dinner table], gentle humour, one clear story beat, warm golden light, vibrant colours, 16:9 horizontal, 30-60 seconds",
   "howto": [
@@ -9312,7 +9312,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Simple Business Startup Reels — one doable small business per Reel, with the exact cost and first-day result. Ideas viewers save because they feel reachable. Is niche ki videos 172.4M / 141.8M / 118.6M / 92.3M views tak gayi hain.",
+  "desc": "Simple Business Startup Reels — one doable small business per Reel, with the exact cost and first-day result. Ideas viewers save because they feel reachable. Videos in this niche have reached 172.4M / 141.8M / 118.6M / 92.3M views.",
   "image": "images/niches/niche-grid-simple-business-startup-reels.jpg",
   "prompt": "Bright satisfying small-business startup video, photorealistic and aspirational, [BUSINESS IDEA: a glowing snack vending machine in a sunny lobby with its happy owner collecting coins / a foam-covered car being detailed to a mirror shine in bright sunshine / a dirty driveway pressure-washed into clean bright stripes / a cosy home desk with a laptop, coffee and handmade products at golden hour], exact startup cost and first-day result shown on screen, one doable business per Reel, clean sunny light, 9:16 vertical, 15-30 seconds",
   "howto": [
@@ -9346,7 +9346,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Kling",
   "difficulty": "Beginner",
-  "desc": "AI Optical Illusion Reels — one impossible trick per Reel: spirals that pull you in, staircases that loop forever, faces hidden in clouds. Puzzles viewers rewatch and debate. Is niche ki videos 92.4M / 74.8M / 58.3M / 41.7M views tak gayi hain.",
+  "desc": "AI Optical Illusion Reels — one impossible trick per Reel: spirals that pull you in, staircases that loop forever, faces hidden in clouds. Puzzles viewers rewatch and debate. Videos in this niche have reached 92.4M / 74.8M / 58.3M / 41.7M views.",
   "image": "images/niches/niche-grid-ai-optical-illusion-reels.jpg",
   "prompt": "Mind-bending optical illusion video, bold high-contrast and vibrant, [ILLUSION: a hypnotic rainbow spiral tunnel swirling into the centre / an impossible Penrose triangle staircase looping back on itself in a bright sky / sunset clouds secretly forming hidden human faces / a black-and-white cafe-wall pattern that ripples and moves with floating red spheres], the trick revealed slowly, one illusion per Reel, smooth hypnotic motion, 9:16 vertical, 15-30 seconds",
   "howto": [
@@ -9610,7 +9610,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Book & Podcast Summaries — a whole book or podcast in 60 seconds, 3 lessons plus one surprising twist. Summaries viewers save to feel smarter later. Is niche ki videos 184.6M / 152.3M / 127.8M / 98.4M views tak gayi hain.",
+  "desc": "AI Book & Podcast Summaries — a whole book or podcast in 60 seconds, 3 lessons plus one surprising twist. Summaries viewers save to feel smarter later. Videos in this niche have reached 184.6M / 152.3M / 127.8M / 98.4M views.",
   "image": "images/niches/niche-grid-ai-book-podcast-summaries.jpg",
   "prompt": "Bright, fast-paced book and podcast summary video, warm cinematic visuals, [BOOK OR PODCAST: a famous self-help book's 3 biggest lessons visualised as glowing scenes / a hit podcast episode retold as a 60-second story with one surprising twist / a classic novel's plot explained through vivid miniature scenes], one big idea per clip, bold visual metaphors, a calm confident voiceover, 9:16 vertical, 45-60 seconds",
   "howto": [
@@ -9643,7 +9643,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Real Survival Stories — epic cinematic retellings of blizzards, storms, deserts and jungles, with a countdown that holds viewers to the escape. Is niche ki videos 38.7M / 29.4M / 22.1M / 16.8M views tak gayi hain.",
+  "desc": "AI Real Survival Stories — epic cinematic retellings of blizzards, storms, deserts and jungles, with a countdown that holds viewers to the escape. Videos in this niche have reached 38.7M / 29.4M / 22.1M / 16.8M views.",
   "image": "images/niches/niche-grid-ai-real-survival-stories.jpg",
   "prompt": "Epic cinematic survival documentary video, photorealistic and tense, [SURVIVAL STORY: a climber trapped in a blizzard on a snowy ridge fighting to reach camp before dark / a sailor alone on a life raft in a storm following a distant lighthouse beam / a traveller crossing a burning desert toward a shimmering oasis / an explorer lost in a glowing jungle cave following a hidden waterfall out], one true-feeling survival story per video, slow-building tension, dramatic golden-hour light, 16:9 horizontal, 8-12 minutes",
   "howto": [
@@ -9676,7 +9676,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Marketing Case Studies — one viral campaign per Reel, result first then the clever trick, with a lesson viewers can copy. Is niche ki videos 156.8M / 129.4M / 104.7M / 81.2M views tak gayi hain.",
+  "desc": "AI Marketing Case Studies — one viral campaign per Reel, result first then the clever trick, with a lesson viewers can copy. Videos in this niche have reached 156.8M / 129.4M / 104.7M / 81.2M views.",
   "image": "images/niches/niche-grid-ai-marketing-case-studies.jpg",
   "prompt": "Bright, punchy marketing case-study video, bold colourful visuals, [CASE STUDY: the tiny coffee shop whose one window sign doubled its sales in a week / the sneaker brand whose 'failed' advert became its biggest seller / the local bakery that sold out with one 15-second Reel / the fizzy drink campaign everyone copied the next summer], one campaign per Reel, the result first then the clever trick explained, sunny high-energy light, 9:16 vertical, 30-45 seconds",
   "howto": [
@@ -10010,7 +10010,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Kindness & Moral Stories — one small act of kindness per Reel, with the surprise payoff in the last 3 seconds. Is niche ki videos 174.8M / 146.3M / 119.5M / 92.6M views tak gayi hain.",
+  "desc": "AI Kindness & Moral Stories — one small act of kindness per Reel, with the surprise payoff in the last 3 seconds. Videos in this niche have reached 174.8M / 146.3M / 119.5M / 92.6M views.",
   "image": "images/niches/niche-grid-ai-kindness-moral-stories.jpg",
   "prompt": "Warm, emotional kindness story video, bright cinematic visuals, [KINDNESS MOMENT: a kind waitress quietly paying for an elderly man's meal and his face lighting up with gratitude / a stranger sharing his umbrella with a woman caught in sudden rain, both laughing as the sun breaks through / a little girl sharing her lunch with a hungry stray puppy in a sunny schoolyard / a young man carrying an elderly woman's heavy grocery bags home at golden sunset], one small act of kindness per Reel, the surprise payoff in the last 3 seconds, a warm hopeful voiceover, 9:16 vertical, 30-45 seconds",
   "howto": [
@@ -10043,7 +10043,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Geography & Map Facts — one jaw-dropping map fact per video, with the 'wait, really?' moment in the first 3 seconds. Is niche ki videos 192.7M / 164.8M / 138.4M / 107.9M views tak gayi hain.",
+  "desc": "AI Geography & Map Facts — one jaw-dropping map fact per video, with the 'wait, really?' moment in the first 3 seconds. Videos in this niche have reached 192.7M / 164.8M / 138.4M / 107.9M views.",
   "image": "images/niches/niche-grid-ai-geography-map-facts.jpg",
   "prompt": "Bright, curiosity-driving geography fact video, glowing animated maps and sweeping aerial views, [GEOGRAPHY FACT: the tiny country you can walk across in one afternoon, shown on a glowing map with its borders lighting up / a river that is the border between green farmland and golden desert, filmed from high above / a remote island so small its whole village fits on one beach, seen from a drone over turquoise reef / a mountain range that decides the weather of two countries, shown as a 3D relief globe], one jaw-dropping map fact per video, the 'wait, really?' moment in the first 3 seconds, an energetic curious voiceover, 9:16 vertical, 45-60 seconds",
   "howto": [
@@ -10076,7 +10076,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Vintage Planes & Classic Yachts — one legendary machine per documentary, told as a golden-age adventure. Is niche ki videos 34.6M / 27.8M / 21.4M / 15.9M views tak gayi hain.",
+  "desc": "AI Vintage Planes & Classic Yachts — one legendary machine per documentary, told as a golden-age adventure. Videos in this niche have reached 34.6M / 27.8M / 21.4M / 15.9M views.",
   "image": "images/niches/niche-grid-ai-vintage-planes-yachts.jpg",
   "prompt": "Cinematic vintage planes and classic yachts documentary video, golden-hour photorealistic visuals, [VINTAGE MACHINE: a polished silver propeller plane from the 1930s warming up on a grass airfield as its pilot walks around it / a classic wooden yacht with tall white sails racing the sunset across deep blue sea / a bright yellow vintage seaplane floating on a turquoise lagoon beside a palm-covered island / an art deco flying boat docked at a misty harbour pier at dawn, ready for its first ocean crossing], one legendary machine per video, its story told as a golden-age adventure, a slow documentary voiceover, 16:9 horizontal, 8-12 minutes",
   "howto": [
@@ -10400,7 +10400,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Fast Cooking Videos — satisfying fast cooking: giant cakes, candy making, melting chocolate, sizzling dishes, one irresistible close-up per Reel. Is niche ki videos 196.3M / 168.7M / 141.2M / 112.9M views tak gayi hain.",
+  "desc": "AI Fast Cooking Videos — satisfying fast cooking: giant cakes, candy making, melting chocolate, sizzling dishes, one irresistible close-up per Reel. Videos in this niche have reached 196.3M / 168.7M / 141.2M / 112.9M views.",
   "image": "images/niches/niche-grid-ai-fast-cooking-videos.jpg",
   "prompt": "Ultra-satisfying fast cooking video, bright appetizing close-ups, [DISH: a giant glossy chocolate cake being sliced as molten chocolate flows down the sides / rainbow candy swirling and pouring with sparkling sugar crystals / a tall stack of golden pancakes with honey drizzling down in slow motion / colorful donuts dipped into glossy pink glaze with sprinkles flying], one irresistible dish per Reel, the most satisfying moment in the first 3 seconds, sizzling and pouring sounds, 9:16 vertical, 30-45 seconds, no people on camera",
   "howto": [
@@ -10433,7 +10433,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Tech Tips & Screen Tutorials — one phone or AI-tool trick per Reel, shown as a before/after magic moment viewers save instantly. Is niche ki videos 142.7M / 118.3M / 94.6M / 71.8M views tak gayi hain.",
+  "desc": "AI Tech Tips & Screen Tutorials — one phone or AI-tool trick per Reel, shown as a before/after magic moment viewers save instantly. Videos in this niche have reached 142.7M / 118.3M / 94.6M / 71.8M views.",
   "image": "images/niches/niche-grid-ai-tech-tips-tutorials.jpg",
   "prompt": "Bright, fast tech-tip tutorial video, crisp screen recordings and glowing gadget close-ups, [TECH TRICK: a hidden phone feature that removes photo backgrounds in one tap, shown as a dull photo turning vivid with sparkles / an AI tool that turns a messy note into a clean presentation in seconds, shown on a glowing laptop dashboard / a one-tap phone setting that doubles battery life, shown on a bright home screen / a free AI edit that turns a shaky clip into smooth cinema, shown side by side before and after], one trick per Reel, the before/after magic in the first 3 seconds, a clear energetic voiceover, 9:16 vertical, 15-30 seconds",
   "howto": [
@@ -10466,7 +10466,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Micro-Health Body Facts — one mind-blowing fact about your own body per video, the 'wait, really?' moment in the first 3 seconds. Is niche ki videos 203.8M / 176.4M / 149.1M / 122.7M views tak gayi hain.",
+  "desc": "AI Micro-Health Body Facts — one mind-blowing fact about your own body per video, the 'wait, really?' moment in the first 3 seconds. Videos in this niche have reached 203.8M / 176.4M / 149.1M / 122.7M views.",
   "image": "images/niches/niche-grid-ai-body-facts.jpg",
   "prompt": "Punchy, curiosity-driving body-facts video, glowing anatomical visuals and bright science imagery, [BODY FACT: why your eye twitches when you are tired, shown as a sparkling close-up of an eye / why you jerk awake just as you fall asleep, shown as a glowing brain firing at sunset / what your gut tells your brain before you feel hungry, shown as golden light travelling between stomach and brain / why your heart beats faster when you see someone you like, shown as a glowing heart hologram beating with energy], one jaw-dropping body fact per video, the 'wait, really?' moment in the first 3 seconds, rapid-fire energetic voiceover, 9:16 vertical, 30-60 seconds",
   "howto": [
@@ -10800,7 +10800,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Lost Kingdoms & Ancient Civilizations Documentaries — cinematic reconstructions of Rome, the Maya, Mesopotamia and the Indus Valley, one rise-and-fall mystery per video. Is niche ki videos 48.6M / 37.2M / 29.4M / 21.8M views tak gayi hain.",
+  "desc": "AI Lost Kingdoms & Ancient Civilizations Documentaries — cinematic reconstructions of Rome, the Maya, Mesopotamia and the Indus Valley, one rise-and-fall mystery per video. Videos in this niche have reached 48.6M / 37.2M / 29.4M / 21.8M views.",
   "image": "images/niches/niche-grid-ai-lost-kingdoms-documentaries.jpg",
   "prompt": "Cinematic long-form documentary reconstruction, photorealistic AI visuals with slow sweeping drone shots, [LOST KINGDOM: ancient Rome at its peak with senators in the Forum and gladiators entering the Colosseum / a thriving Maya city with pyramids, markets and astronomers reading the stars / a Mesopotamian ziggurat city with canals, scribes and golden treasure halls / the Indus Valley with planned streets, baths and traders at the docks], one lost civilization per video, a calm authoritative narrator telling one rise-and-fall story, golden-hour light, epic orchestral score, 16:9, 10-15 minutes, no on-screen text",
   "howto": [
@@ -10834,7 +10834,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Daily Faith Reminders — one calm daily reminder per Reel: gratitude, patience, kindness and hope, over serene golden-hour visuals. Is niche ki videos 172.6M / 148.3M / 121.7M / 94.8M views tak gayi hain.",
+  "desc": "AI Daily Faith Reminders — one calm daily reminder per Reel: gratitude, patience, kindness and hope, over serene golden-hour visuals. Videos in this niche have reached 172.6M / 148.3M / 121.7M / 94.8M views.",
   "image": "images/niches/niche-grid-ai-faith-daily-reminders.jpg",
   "prompt": "Calm, warm daily faith reminder video, serene golden-hour visuals and soft light, [REMINDER: gratitude — a sunrise over a quiet mosque and a family sharing breakfast with thankful smiles / patience — a traveller walking a long desert road toward glowing light, calm and unhurried / kindness — a stranger helping an elderly person, warm lantern light, joyful grateful smiles / hope after hardship — rain clearing over green fields as sunlight breaks through the clouds], one gentle reminder per Reel, a soft sincere voiceover, peaceful ambient music, 9:16 vertical, 15-30 seconds, no on-screen text",
   "howto": [
@@ -10868,7 +10868,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Fitness Transformation Reels — one before/after transformation per Reel: home workouts, form fixes and 30-day journeys viewers save and copy. Is niche ki videos 158.7M / 131.4M / 106.8M / 83.2M views tak gayi hain.",
+  "desc": "AI Fitness Transformation Reels — one before/after transformation per Reel: home workouts, form fixes and 30-day journeys viewers save and copy. Videos in this niche have reached 158.7M / 131.4M / 106.8M / 83.2M views.",
   "image": "images/niches/niche-grid-ai-fitness-transformation-reels.jpg",
   "prompt": "Bright, energetic fitness transformation video, vivid gym and sunrise workout visuals, [TRANSFORMATION: a home plank routine — shaky day-one form cutting to strong steady form in a sunny living room / a sunrise park workout — first slow push-ups cutting to fast confident reps in golden light / a dumbbell strength journey — struggling with light weights cutting to powerful controlled lifts / a 30-day habit change — tired mornings cutting to a joyful sunset celebration with healthy food and water], one transformation per Reel, the before/after contrast in the first 3 seconds, an upbeat motivating voiceover, 9:16 vertical, 15-30 seconds",
   "howto": [
@@ -11203,7 +11203,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Physics Simulation Satisfying Loops — bouncing balls, domino waves, marble runs and piano-key simulations that loop perfectly and viewers rewatch again and again. Is niche ki videos 214.8M / 182.3M / 156.7M / 129.4M views tak gayi hain.",
+  "desc": "AI Physics Simulation Satisfying Loops — bouncing balls, domino waves, marble runs and piano-key simulations that loop perfectly and viewers rewatch again and again. Videos in this niche have reached 214.8M / 182.3M / 156.7M / 129.4M views.",
   "image": "images/niches/niche-grid-ai-physics-simulation-loops.jpg",
   "prompt": "Hypnotic physics simulation video, ultra-vibrant glossy visuals and perfect looping motion, [SIMULATION: thousands of colourful balls cascading through giant transparent spiral tubes and funnels / a rainbow domino chain falling in a perfect wave across a bright room / colourful balls bouncing on glowing piano keys and xylophone bars playing a melody / giant marbles racing down a towering marble-run track with loops and ramps], one simulation per video, satisfying sound design with clicks, chimes and soft thuds, bright studio lighting, 9:16 vertical, 15-30 seconds, seamless loop, no on-screen text",
   "howto": [
@@ -11237,7 +11237,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Crime Psychology Documentaries — interrogation analysis, evidence-board breakdowns and the psychology behind criminal mistakes, told calmly and analytically. Is niche ki videos 64.2M / 48.7M / 36.9M / 27.5M views tak gayi hain.",
+  "desc": "AI Crime Psychology Documentaries — interrogation analysis, evidence-board breakdowns and the psychology behind criminal mistakes, told calmly and analytically. Videos in this niche have reached 64.2M / 48.7M / 36.9M / 27.5M views.",
   "image": "images/niches/niche-grid-ai-crime-psychology-documentaries.jpg",
   "prompt": "Cinematic crime psychology documentary, moody noir lighting and archival-style visuals, [CASE: a famous interrogation analysed second by second — what the suspect's pauses, word choices and body language reveal / an evidence-board breakdown of a cold case — photographs, timelines and red-string connections / a polygraph and confession analysis — why innocent and guilty answers sound different / a detective's breakdown of a criminal's mistakes — the one small detail that gave them away], one case per video, a calm analytical narrator, slow zooms on the evidence, tense ambient score, 16:9, 10-20 minutes, no on-screen text",
   "howto": [
@@ -11271,7 +11271,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "World's Most Expensive Things — one jaw-dropping luxury item per Reel, with the price revealed at the very end after a glamorous build-up. Is niche ki videos 178.9M / 149.2M / 121.6M / 96.3M views tak gayi hain.",
+  "desc": "World's Most Expensive Things — one jaw-dropping luxury item per Reel, with the price revealed at the very end after a glamorous build-up. Videos in this niche have reached 178.9M / 149.2M / 121.6M / 96.3M views.",
   "image": "images/niches/niche-grid-worlds-most-expensive-things.jpg",
   "prompt": "Dazzling countdown Reel revealing the world's most expensive [THING: a gold-plated hypercar with diamond details gleaming in a glowing showroom / a private jet interior with cream leather seats, gold details and champagne / a diamond necklace sparkling on black velvet under bright light / a mega yacht with gold railings sailing into a golden sunset], one expensive thing per Reel, the price revealed only at the end after a slow glamorous build-up, a smooth excited voiceover, sparkling close-ups, 9:16 vertical, 15-30 seconds, no on-screen text",
   "howto": [
@@ -11606,7 +11606,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Hypercar Showcase Reels — gold showroom gleams, coastal sunset speed runs, neon night drifts and desert door reveals that car lovers save and share. Is niche ki videos 168.4M / 142.7M / 118.9M / 94.6M views tak gayi hain.",
+  "desc": "AI Hypercar Showcase Reels — gold showroom gleams, coastal sunset speed runs, neon night drifts and desert door reveals that car lovers save and share. Videos in this niche have reached 168.4M / 142.7M / 118.9M / 94.6M views.",
   "image": "images/niches/niche-grid-ai-hypercar-showcase-reels.jpg",
   "prompt": "Dazzling hypercar showcase Reel, ultra-vibrant cinematic visuals and glossy reflections, [CAR: a gold hypercar gleaming in a glowing showroom with mirror-floor reflections / a matte black hypercar speeding along a coastal highway at sunset / a neon-lit hypercar drifting through a rainy city street at night with sparks and smoke / a white hypercar with butterfly doors open in a golden desert at dusk], one car per Reel, slow glamorous reveal shots, a smooth excited voiceover, engine roar and cinematic music, 9:16 vertical, 15-30 seconds, no on-screen text",
   "howto": [
@@ -11640,7 +11640,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Fake Text Story Chats — dramatic text-message stories with shocking twists: the suspicious text, the boss's message, the 2am confession, the wrong number that becomes a friendship. Is niche ki videos 196.2M / 171.5M / 148.3M / 122.8M views tak gayi hain.",
+  "desc": "AI Fake Text Story Chats — dramatic text-message stories with shocking twists: the suspicious text, the boss's message, the 2am confession, the wrong number that becomes a friendship. Videos in this niche have reached 196.2M / 171.5M / 148.3M / 122.8M views.",
   "image": "images/niches/niche-grid-ai-fake-text-story-chats.jpg",
   "prompt": "Addictive fake text-message story video, bright chat visuals and dramatic reaction shots, [STORY: a girlfriend finds a suspicious text and the reply changes everything / a boss texts 'we need to talk' and the employee's reply goes viral / a best friend confesses a secret over text at 2am / a stranger texts the wrong number and it turns into a friendship], one story per video, chat bubbles shown as the story unfolds, a tense funny voiceover reading the messages, cliffhanger before the final reply, 9:16 vertical, 60-90 seconds, no on-screen text",
   "howto": [
@@ -11674,7 +11674,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Luxury Engineering Documentaries — mega yachts, private islands, hypercar engines and sky-high penthouses, explained as cinematic engineering marvels. Is niche ki videos 52.7M / 41.3M / 33.8M / 26.4M views tak gayi hain.",
+  "desc": "AI Luxury Engineering Documentaries — mega yachts, private islands, hypercar engines and sky-high penthouses, explained as cinematic engineering marvels. Videos in this niche have reached 52.7M / 41.3M / 33.8M / 26.4M views.",
   "image": "images/niches/niche-grid-ai-luxury-engineering-documentaries.jpg",
   "prompt": "Cinematic luxury engineering documentary, awe-inspiring visuals and slow majestic camera moves, [SUBJECT: a mega yacht with gold railings cutting through turquoise water at golden hour / a private island resort with overwater villas and infinity pools at sunset / the engineering inside a hypercar engine — polished chrome, gold details and precision / a futuristic skyscraper penthouse with floor-to-ceiling glass above glittering city lights], one marvel per video, a calm authoritative narrator explaining how it was built and what it costs, sweeping drone shots, orchestral score, 16:9, 10-20 minutes, no on-screen text",
   "howto": [
@@ -12005,7 +12005,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Real Estate & Homeownership Reels — property market updates, mortgage tips and dream-home tours over cinematic AI home visuals. Is niche ki videos 142.6M / 118.3M / 96.8M / 74.2M views tak gayi hain.",
+  "desc": "AI Real Estate & Homeownership Reels — property market updates, mortgage tips and dream-home tours over cinematic AI home visuals. Videos in this niche have reached 142.6M / 118.3M / 96.8M / 74.2M views.",
   "image": "images/niches/niche-grid-ai-real-estate-home-reels.jpg",
   "prompt": "Warm cinematic real estate Reel, ultra-vibrant visuals and golden sunlight, [HOME: a stunning modern luxury house exterior at golden hour with glowing windows and a manicured garden / a bright living room with floor-to-ceiling windows, sunlight streaming over stylish furniture / a gorgeous renovated kitchen with gleaming marble counters and fresh flowers / a dream penthouse balcony overlooking a glittering city skyline at dusk with string lights], one home per Reel, slow glamorous reveal shots, a friendly voiceover with one useful home tip, soft cinematic music, 9:16 vertical, 15-30 seconds, no on-screen text",
   "howto": [
@@ -12039,7 +12039,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Home & Interior Design Reels — dream room reveals, before/after interior transformations and luxury living-room tours. Is niche ki videos 156.8M / 129.4M / 104.7M / 82.5M views tak gayi hain.",
+  "desc": "AI Home & Interior Design Reels — dream room reveals, before/after interior transformations and luxury living-room tours. Videos in this niche have reached 156.8M / 129.4M / 104.7M / 82.5M views.",
   "image": "images/niches/niche-grid-ai-home-interior-design-reels.jpg",
   "prompt": "Dreamy home interior design Reel, ultra-vibrant cinematic visuals and warm golden light, [ROOM: a boho-chic bedroom with lush plants and warm fairy lights / an ultra-modern living room with a bold emerald velvet sofa and colorful abstract art / an elegant spa-like bathroom with white marble, gold fixtures and a rose-petal bathtub / a cozy reading nook with a mustard velvet armchair, tall bookshelves and a warm glowing lamp], one room per Reel, slow glamorous reveal shots, a calm voiceover with one design tip, soft dreamy music, 9:16 vertical, 15-30 seconds, no on-screen text",
   "howto": [
@@ -12073,7 +12073,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Gameplay Storytime — Minecraft parkour, subway-runner and GTA night-drive loops behind 30-90s voiceover stories: confessions, revenge tales and mysteries. Is niche ki videos 198.7M / 172.4M / 149.6M / 121.3M views tak gayi hain.",
+  "desc": "AI Gameplay Storytime — Minecraft parkour, subway-runner and GTA night-drive loops behind 30-90s voiceover stories: confessions, revenge tales and mysteries. Videos in this niche have reached 198.7M / 172.4M / 149.6M / 121.3M views.",
   "image": "images/niches/niche-grid-ai-gameplay-storytime.jpg",
   "prompt": "Addictive gameplay storytime video, vibrant game world visuals and smooth looping motion, [GAME + STORY: blocky Minecraft parkour world with a character jumping between floating blocks as the voiceover tells a best-friend betrayal story / a colorful subway-runner game world with a sprinting character as the voiceover tells a revenge story / a neon-lit rainy city night drive as the voiceover tells a secret confession story / a fantasy blocky adventure world with a glowing portal as the voiceover tells a mystery story], one game world and one story per video, gameplay loops seamlessly behind the narration, a calm gripping voiceover, cliffhanger before the final line, 9:16 vertical, 30-90 seconds, no on-screen text",
   "howto": [
@@ -12412,7 +12412,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Relationship Drama & Life Stories — serialized AI mini-dramas: betrayals, love triangles, family secrets and redemption arcs with cliffhanger endings. Is niche ki videos 42.6M / 31.8M / 24.5M / 17.9M views tak gayi hain.",
+  "desc": "AI Relationship Drama & Life Stories — serialized AI mini-dramas: betrayals, love triangles, family secrets and redemption arcs with cliffhanger endings. Videos in this niche have reached 42.6M / 31.8M / 24.5M / 17.9M views.",
   "image": "images/niches/niche-grid-ai-relationship-drama-stories.jpg",
   "prompt": "Serialized AI relationship drama mini-series, cinematic movie-quality visuals, [STORY: a loyal wife discovers her husband's secret second phone on their anniversary night / two sisters torn apart by an inheritance letter found in their late mother's attic / a best friend betrays the hero at his own wedding — the truth revealed in the final scene / a single mother rebuilds her life after a public betrayal, and the twist no one saw coming], one story arc per episode, emotional close-ups, dramatic lighting, cliffhanger ending in the last 3 seconds, gripping voiceover narration, 16:9 for long-form or 9:16 for Shorts, 60-90 seconds, no on-screen text",
   "howto": [
@@ -12446,7 +12446,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Senior Health Tips Reels — gentle health tips for the 60+ audience: walking routines, brain foods, sleep tricks and balance exercises over warm, trustworthy visuals. Is niche ki videos 168.5M / 139.2M / 114.7M / 89.3M views tak gayi hain.",
+  "desc": "AI Senior Health Tips Reels — gentle health tips for the 60+ audience: walking routines, brain foods, sleep tricks and balance exercises over warm, trustworthy visuals. Videos in this niche have reached 168.5M / 139.2M / 114.7M / 89.3M views.",
   "image": "images/niches/niche-grid-ai-senior-health-tips.jpg",
   "prompt": "Warm trustworthy senior health tips Reel, bright cheerful visuals and gentle sunlight, [TIP: a 70-year-old's 10-minute morning walk routine that protects the heart / the 3 brain foods doctors say every senior should eat every week / a simple 5-minute balance exercise that prevents falls at home / the sleep trick that helps seniors fall asleep in minutes], one tip per Reel, a calm friendly voiceover, soft uplifting music, 9:16 vertical, 30-60 seconds, no on-screen text",
   "howto": [
@@ -12480,7 +12480,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Mini Diorama Builds — tiny worlds built step by step in macro: a rainy Tokyo street in a shoebox, a cabin in a jar, a beach in a teacup, a glowing mushroom village. Is niche ki videos 154.8M / 127.6M / 103.4M / 81.9M views tak gayi hain.",
+  "desc": "AI Mini Diorama Builds — tiny worlds built step by step in macro: a rainy Tokyo street in a shoebox, a cabin in a jar, a beach in a teacup, a glowing mushroom village. Videos in this niche have reached 154.8M / 127.6M / 103.4M / 81.9M views.",
   "image": "images/niches/niche-grid-ai-mini-diorama-builds.jpg",
   "prompt": "Mesmerizing miniature diorama build Reel, macro detail and vibrant colors, [WORLD: a rainy Tokyo street in a shoebox with glowing neon signs and tiny puddles / a snow-covered cabin in a glass jar with warm glowing windows and miniature pine trees / a tropical beach in a teacup with turquoise water and a tiny sandcastle / a glowing mushroom-forest village with tiny lanterns and a sparkling stream], a hand places one tiny detail at a time, step-by-step build, stunning finished reveal at the end, satisfying ASMR sounds, 9:16 vertical, 30-60 seconds, no on-screen text",
   "howto": [
@@ -12817,7 +12817,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI TikTok Shop Finds — viral product-find videos: one clever gadget per video, hands-only demos, the problem solved in 3 quick shots, and a TikTok Shop link in bio. Is niche ki videos 187.6M / 154.2M / 128.9M / 96.4M views tak gayi hain.",
+  "desc": "AI TikTok Shop Finds — viral product-find videos: one clever gadget per video, hands-only demos, the problem solved in 3 quick shots, and a TikTok Shop link in bio. Videos in this niche have reached 187.6M / 154.2M / 128.9M / 96.4M views.",
   "image": "images/niches/niche-grid-ai-tiktok-shop-finds.jpg",
   "prompt": "Viral TikTok Shop product-find video, bright studio lighting and satisfying close-ups, [PRODUCT: a mini projector that turns any wall into a cinema / a rotating phone stand that follows you while you cook / a smart mug that keeps coffee hot for hours / a levitating speaker that floats and spins], the product solving a relatable everyday problem in 3 quick demos, hands-only shots, excited reaction moments, energetic music, 9:16 vertical, 30-60 seconds, no on-screen text",
   "howto": [
@@ -12850,7 +12850,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Gaming Analysis & Esports Stories — cinematic breakdowns of legendary comebacks, hidden game lore and impossible matches, told like sports documentaries. Is niche ki videos 58.4M / 44.7M / 32.9M / 24.6M views tak gayi hain.",
+  "desc": "AI Gaming Analysis & Esports Stories — cinematic breakdowns of legendary comebacks, hidden game lore and impossible matches, told like sports documentaries. Videos in this niche have reached 58.4M / 44.7M / 32.9M / 24.6M views.",
   "image": "images/niches/niche-grid-ai-gaming-analysis-videos.jpg",
   "prompt": "Cinematic gaming analysis video, epic game-world visuals and dramatic match footage, [STORY: the greatest comeback in esports history — a team down 0-2 wins the final in a miracle round / the untold hidden lore of a legendary game character fans never noticed / how a nobody player beat the world champion in one impossible match / the rise and fall of a gaming empire, from garage team to global fame], expert breakdown with slow-motion replays, energetic narration, dramatic music, 16:9, 8-12 minutes, no on-screen text",
   "howto": [
@@ -12883,7 +12883,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI English-Learning Podcasts — cozy podcast-style Reels that teach real English through stories, phrases and the shadowing trick, in slow clear speech. Is niche ki videos 164.3M / 138.7M / 112.5M / 87.9M views tak gayi hain.",
+  "desc": "AI English-Learning Podcasts — cozy podcast-style Reels that teach real English through stories, phrases and the shadowing trick, in slow clear speech. Videos in this niche have reached 164.3M / 138.7M / 112.5M / 87.9M views.",
   "image": "images/niches/niche-grid-ai-english-learning-podcasts.jpg",
   "prompt": "Warm English-learning podcast Reel, cozy studio with two microphones and soft golden light, [LESSON: 5 everyday English phrases natives actually use (and what they really mean) / how to think in English in 7 days — the shadowing trick / the 10 most confusing English words, explained with funny examples / a 60-second story in slow, clear English with a surprise ending], a friendly host voice, clear slow pronunciation, natural conversation, gentle background music, 9:16 vertical, 45-60 seconds, no on-screen text",
   "howto": [
@@ -13146,7 +13146,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Cartoon Animal Facts — cute cartoon animals in clothes deliver one mind-blowing checkable fact per Reel: an octopus doctor with three hearts, a penguin that toboggans on its belly, a sloth that holds its breath longer than a dolphin. Is niche ki videos 126.6M / 98.4M / 74.2M / 52.8M views tak gayi hain.",
+  "desc": "AI Cartoon Animal Facts — cute cartoon animals in clothes deliver one mind-blowing checkable fact per Reel: an octopus doctor with three hearts, a penguin that toboggans on its belly, a sloth that holds its breath longer than a dolphin. Videos in this niche have reached 126.6M / 98.4M / 74.2M / 52.8M views.",
   "image": "images/niches/niche-grid-ai-animal-facts-reels.jpg",
   "prompt": "Cute cartoon animal fact Reel, bright playful 3D animation style, [ANIMAL + FACT: a cheerful octopus in a tiny doctor's coat explaining it has three hearts / a happy penguin in a yellow raincoat sliding on its belly, the fastest bird swimmer / a funny sloth in a green hoodie hanging upside down, holding its breath longer than a dolphin / a proud axolotl in a graduation cap that can regrow its own brain], the animal acting out the fact in a colorful scene, one surprising fact per video, expressive faces, joyful music, 9:16 vertical, 15-30 seconds, no on-screen text",
   "howto": [
@@ -13178,7 +13178,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Sports Highlights & Analysis — legendary comebacks, impossible plays and hidden game stories told like a sports documentary: the 1v5 clutch, the last-second goal, the underdog who beat the champion. Is niche ki videos 178.3M / 146.7M / 119.5M / 92.4M views tak gayi hain.",
+  "desc": "AI Sports Highlights & Analysis — legendary comebacks, impossible plays and hidden game stories told like a sports documentary: the 1v5 clutch, the last-second goal, the underdog who beat the champion. Videos in this niche have reached 178.3M / 146.7M / 119.5M / 92.4M views.",
   "image": "images/niches/niche-grid-ai-sports-highlights-analysis.jpg",
   "prompt": "Cinematic sports highlight analysis video, dramatic stadium visuals and slow-motion replays, [MOMENT: the greatest comeback in football history — a team down 3-0 wins the final in extra time / the buzzer-beater dunk that broke a 20-year curse / the underdog cricketer who hit six sixes in one over / the boxer who came back from the canvas to win by knockout in the final round], expert breakdown of the single decision that won it, energetic narration, roaring crowd, dramatic music, 9:16 vertical, 60-90 seconds, no on-screen text",
   "howto": [
@@ -13211,7 +13211,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI Boring History Sleep Documentaries — calm, slow, six-hour-style history documentaries made to fall asleep to: ancient Rome at dusk, medieval castles in the mist, Egyptian temples by candlelight. Is niche ki videos 14.2M / 9.8M / 7.4M / 5.6M views tak gayi hain.",
+  "desc": "AI Boring History Sleep Documentaries — calm, slow, six-hour-style history documentaries made to fall asleep to: ancient Rome at dusk, medieval castles in the mist, Egyptian temples by candlelight. Videos in this niche have reached 14.2M / 9.8M / 7.4M / 5.6M views.",
   "image": "images/niches/niche-grid-ai-boring-history-sleep-docs.jpg",
   "prompt": "Calm cinematic sleep documentary, slow drifting camera through a historic place at dusk, [ERA + PLACE: the Roman forum at golden hour, marble columns and soft mist / a medieval castle on a misty hill, warm windows glowing at twilight / an ancient Egyptian temple by candlelight, hieroglyph walls in warm light / a quiet old library with candles and rain on the window], slow warm narration telling one gentle story at a time, soft ambient music, long unhurried shots, 16:9, 30-60 minutes, no on-screen text",
   "howto": [
@@ -13474,7 +13474,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Slow living is comfort viewing — the 35-55 Facebook audience watches farm mornings like a warm blanket. Nostalgia plus the \"I could do this\" dream keeps them watching, and every chore is a satisfying loop with a visible payoff. Is niche ki videos 186.4M / 152.8M / 127.3M / 98.6M views tak gayi hain.",
+  "desc": "Slow living is comfort viewing — the 35-55 Facebook audience watches farm mornings like a warm blanket. Nostalgia plus the \"I could do this\" dream keeps them watching, and every chore is a satisfying loop with a visible payoff. Videos in this niche have reached 186.4M / 152.8M / 127.3M / 98.6M views.",
   "image": "images/niches/niche-grid-ai-rural-homestead-reels.jpg",
   "prompt": "AI video, [DURATION: 15-30 seconds], vertical 9:16: a peaceful rural homestead scene — [SCENE: golden sunrise over a farmhouse with garden / hands harvesting giant vegetables into a wooden basket / wood-stove kitchen with bubbling pot and fresh bread / farmer feeding goats and chickens at golden hour], [SEASON: spring planting / summer harvest / autumn preserves / winter fireside], warm golden-hour light, gentle natural sounds (birds, crackling fire, soft breeze), slow cinematic camera movement, cozy self-sufficient living, vibrant saturated colors, photorealistic, no text, no watermark",
   "howto": [
@@ -13504,7 +13504,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Scale shock breaks the brain's sense of size — every depth marker is a new surprise that forces a rewatch, and viewers save the video to show friends later. Saves plus shares are exactly what Instagram's algorithm rewards most. Is niche ki videos 148.2M / 121.7M / 96.4M / 74.0M views tak gayi hain.",
+  "desc": "Scale shock breaks the brain's sense of size — every depth marker is a new surprise that forces a rewatch, and viewers save the video to show friends later. Saves plus shares are exactly what Instagram's algorithm rewards most. Videos in this niche have reached 148.2M / 121.7M / 96.4M / 74.0M views.",
   "image": "images/niches/niche-grid-ai-ocean-depth-comparison-reels.jpg",
   "prompt": "AI video, [DURATION: 15-30 seconds], vertical 9:16: a dramatic ocean-depth comparison — the camera dives past [CREATURE OR OBJECT: a blue whale next to a tiny diver / a glowing anglerfish in the midnight zone / a sunken shipwreck on the ocean floor / the Burj Khalifa sinking past the Titanic wreck], [DEPTH MARKER: 200m sunlight zone / 1,000m twilight zone / 4,000m abyss / 10,935m Mariana Trench], scale labels appear as the camera descends, light fading from turquoise to pitch black, bioluminescent creatures glowing in the dark, awe-inspiring scale shock, vibrant deep-blue colors, photorealistic, no text, no watermark",
   "howto": [
@@ -13534,7 +13534,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Kling",
   "difficulty": "Beginner",
-  "desc": "Laughter is the fastest share trigger on TikTok — a joke that lands in 3 seconds gets sent to friends before the video even ends. Relatable everyday fails need no face, just perfect timing, and the twist ending forces a replay. Is niche ki videos 198.7M / 171.2M / 149.6M / 124.3M views tak gayi hain.",
+  "desc": "Laughter is the fastest share trigger on TikTok — a joke that lands in 3 seconds gets sent to friends before the video even ends. Relatable everyday fails need no face, just perfect timing, and the twist ending forces a replay. Videos in this niche have reached 198.7M / 171.2M / 149.6M / 124.3M views.",
   "image": "images/niches/niche-grid-ai-faceless-comedy-skits.jpg",
   "prompt": "AI video, [DURATION: 15-30 seconds], vertical 9:16: a hilarious faceless comedy skit — [CHARACTER: a cat in a tiny chef hat ruining dinner / a dog in sunglasses driving a toy car / a penguin slipping on ice / an office worker's coffee cup tipping in slow motion], [SITUATION: the character tries something simple and it goes hilariously wrong], [PUNCHLINE TWIST: the pet looks at the camera / the coffee lands perfectly in the plant / the penguin gets up and slides again on purpose], exaggerated timing, expressive reactions, bright vibrant colors, fast punchy cuts, funny sound effects, photorealistic, no text, no watermark",
   "howto": [
@@ -13796,7 +13796,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Fear is the strongest retention tool in short-form — tension keeps viewers frozen until the payoff, and the jump scare in the last 3 seconds forces a replay to catch what they missed. Horror is also the most bingeable faceless format: one scare leads straight to the next film. Is niche ki videos 48.6M / 36.2M / 27.9M / 19.4M views tak gayi hain.",
+  "desc": "Fear is the strongest retention tool in short-form — tension keeps viewers frozen until the payoff, and the jump scare in the last 3 seconds forces a replay to catch what they missed. Horror is also the most bingeable faceless format: one scare leads straight to the next film. Videos in this niche have reached 48.6M / 36.2M / 27.9M / 19.4M views.",
   "image": "images/niches/niche-grid-ai-horror-thriller-short-films.jpg",
   "prompt": "AI video, [DURATION: 30-60 seconds], vertical 9:16: a chilling horror short film — [SETTING: a foggy hallway with a shadowy figure / an abandoned mansion under a full moon / a creepy doll in a dusty attic / a dark forest with glowing eyes watching], [SCARE BEAT: a door creaks open on its own / the lights flicker and something moves / a whisper from behind the camera / the flashlight dies at the worst moment], slow dread-building pacing, sudden jump scare in the final 3 seconds, dark cinematic lighting, fog, eerie ambient sound, photorealistic, no text, no watermark",
   "howto": [
@@ -13827,7 +13827,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Kling",
   "difficulty": "Beginner",
-  "desc": "Betrayal is the most comment-baiting emotion on Facebook — everyone has an opinion on what the cheater deserves, and the revenge twist is the payoff they wait for. Cliffhangers turn one view into a follow, and the 35-55 audience shares drama Reels like gossip with friends. Is niche ki videos 172.8M / 146.5M / 121.3M / 94.7M views tak gayi hain.",
+  "desc": "Betrayal is the most comment-baiting emotion on Facebook — everyone has an opinion on what the cheater deserves, and the revenge twist is the payoff they wait for. Cliffhangers turn one view into a follow, and the 35-55 audience shares drama Reels like gossip with friends. Videos in this niche have reached 172.8M / 146.5M / 121.3M / 94.7M views.",
   "image": "images/niches/niche-grid-ai-betrayal-revenge-stories.jpg",
   "prompt": "AI video, [DURATION: 30-60 seconds], vertical 9:16: a dramatic betrayal and revenge story — [BETRAYAL: a shocking text discovered on a phone at midnight / a partner caught lying in a luxury living room / a secret envelope of photos left on the table], [REVENGE TWIST: she walks away from the mansion at sunset, free / the liar's own secret gets exposed in front of everyone / the quiet one had the evidence all along], emotional cinematic acting, golden-hour and moody night lighting, dramatic music swell, cliffhanger ending with Part 2?, photorealistic, no text, no watermark",
   "howto": [
@@ -13858,7 +13858,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Kling",
   "difficulty": "Beginner",
-  "desc": "Glow is the ultimate save trigger — viewers bookmark skincare routines to try later, and saves are Instagram's strongest ranking signal. Before-and-after reveals create a curiosity gap that forces a full watch, and beauty is the most brand-deal-friendly faceless niche on the platform. Is niche ki videos 134.6M / 108.9M / 87.2M / 64.5M views tak gayi hain.",
+  "desc": "Glow is the ultimate save trigger — viewers bookmark skincare routines to try later, and saves are Instagram's strongest ranking signal. Before-and-after reveals create a curiosity gap that forces a full watch, and beauty is the most brand-deal-friendly faceless niche on the platform. Videos in this niche have reached 134.6M / 108.9M / 87.2M / 64.5M views.",
   "image": "images/niches/niche-grid-ai-beauty-skincare-reels.jpg",
   "prompt": "AI video, [DURATION: 15-30 seconds], vertical 9:16: a satisfying beauty and skincare demo — [DEMO: golden face cream melting into glowing skin / a luxury serum bottle with a golden splash / a jade roller gliding over dewy skin with cucumber and green leaves / a before-and-after glow reveal with fresh roses], [RESULT: visibly radiant glass skin / a dewy highlight that catches the light], bright airy lighting, soft pastel tones, slow satisfying close-ups, fresh and clean mood, vibrant saturated colors, photorealistic, no text, no watermark",
   "howto": [
@@ -14118,7 +14118,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Numbers feel like facts, not opinions — viewers trust a chart instantly, and a race with a surprise winner creates a curiosity gap that forces a full watch. The final frozen ranking is a screenshot moment, and screenshots become shares. Is niche ki videos 187.3M / 154.8M / 129.6M / 103.4M views tak gayi hain.",
+  "desc": "Numbers feel like facts, not opinions — viewers trust a chart instantly, and a race with a surprise winner creates a curiosity gap that forces a full watch. The final frozen ranking is a screenshot moment, and screenshots become shares. Videos in this niche have reached 187.3M / 154.8M / 129.6M / 103.4M views.",
   "image": "images/niches/niche-grid-ai-data-visualization-shorts.jpg",
   "prompt": "AI video, [DURATION: 30 seconds], vertical 9:16: a stunning animated data visualization — [STAT: the world's richest countries racing as bars / population of every country as a growing bubble / how much money the top companies make every second / the size of the ocean vs the tallest mountain], [REVEAL: one bar suddenly overtakes the leader / the tiny dot becomes the giant / the number ticks up in real time], bold glowing charts, smooth satisfying motion, animated counters as the only text, a final shocking number that freezes on screen, vibrant colors on a dark background, clean modern motion graphics, no watermark",
   "howto": [
@@ -14149,7 +14149,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Prehistory is a world no one has seen — every scene is automatically new, and a 'day in the life' turns dry history into a story viewers live inside. Wonder plus story equals watch time, and watch time is what YouTube rewards most. Is niche ki videos 18.2M / 14.6M / 11.3M / 8.4M views tak gayi hain.",
+  "desc": "Prehistory is a world no one has seen — every scene is automatically new, and a 'day in the life' turns dry history into a story viewers live inside. Wonder plus story equals watch time, and watch time is what YouTube rewards most. Videos in this niche have reached 18.2M / 14.6M / 11.3M / 8.4M views.",
   "image": "images/niches/niche-grid-ai-ancient-humans-prehistory.jpg",
   "prompt": "AI video, [DURATION: 8-12 minutes], horizontal 16:9: a cinematic prehistory explainer — [SCENE: what ancient humans actually did all day / the first mammoth hunt at dawn / how the first fire was discovered / a day in a cave-painting family], [MOMENT: the mammoth charges and the hunters hold their ground / the first spark catches and the cave glows gold / the hunter paints the animal he just killed on the wall], epic golden-hour and firelight cinematography, slow dramatic camera moves, a calm curious narrator voice, photorealistic, no text, no watermark",
   "howto": [
@@ -14180,7 +14180,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Kling",
   "difficulty": "Beginner",
-  "desc": "Relatability is a mirror — when viewers see their own life on screen, they tag the friend who lives it too. Every tag is a free view, and Facebook's algorithm reads tags and shares as the strongest signal to push a Reel further. Is niche ki videos 168.7M / 142.3M / 117.9M / 91.5M views tak gayi hain.",
+  "desc": "Relatability is a mirror — when viewers see their own life on screen, they tag the friend who lives it too. Every tag is a free view, and Facebook's algorithm reads tags and shares as the strongest signal to push a Reel further. Videos in this niche have reached 168.7M / 142.3M / 117.9M / 91.5M views.",
   "image": "images/niches/niche-grid-ai-relatable-life-reels.jpg",
   "prompt": "AI video, [DURATION: 15-30 seconds], vertical 9:16: a funny relatable-life moment — [MOMENT: the Wi-Fi dies in the middle of an important video call / mom says 'we have food at home' while you crave fast food / the alarm rings and Monday arrives too fast / the phone battery hits 1% at the worst moment], [REACTION: the frozen horror face / the dramatic sigh / the slow-motion fall], bright everyday settings, expressive acting, quick punchy pacing, a relatable caption moment at the end, vibrant colors, photorealistic, no text, no watermark",
   "howto": [
@@ -14520,7 +14520,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Comparisons trigger the brain's 'who wins?' instinct — viewers physically cannot scroll until they know the winner, and the tiny stickman makes any giant scale feel personal and funny. Is niche ki videos 95.9M / 74.2M / 58.6M / 41.3M views tak gayi hain.",
+  "desc": "Comparisons trigger the brain's 'who wins?' instinct — viewers physically cannot scroll until they know the winner, and the tiny stickman makes any giant scale feel personal and funny. Videos in this niche have reached 95.9M / 74.2M / 58.6M / 41.3M views.",
   "image": "images/niches/niche-grid-ai-stickman-comparison-reels.jpg",
   "prompt": "AI video, [DURATION: 15-30 seconds], vertical 9:16: a stickman comparison showdown — [MATCHUP: a tiny stickman vs a giant stickman / a stickman vs a shark in the ocean / a stickman lifting a car vs an ant lifting a leaf / a stickman next to a skyscraper vs a mountain], [TWIST: the tiny one wins by a clever trick / the scale flips at the last second / the underdog's secret is revealed], simple white stick figures on bold saturated color backgrounds, dramatic zoom-ins on the size difference, punchy snappy motion, a big visual reveal at the end, no text, no watermark",
   "howto": [
@@ -14550,7 +14550,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "A shocking confession in a podcast clip feels like eavesdropping on a real conversation — curiosity plus 'wait, what did he just say?' replays, and every replay tells TikTok to push it further. Is niche ki videos 42.8M / 31.5M / 24.9M / 18.6M views tak gayi hain.",
+  "desc": "A shocking confession in a podcast clip feels like eavesdropping on a real conversation — curiosity plus 'wait, what did he just say?' replays, and every replay tells TikTok to push it further. Videos in this niche have reached 42.8M / 31.5M / 24.9M / 18.6M views.",
   "image": "images/niches/niche-grid-ai-podcast-clip-pages.jpg",
   "prompt": "AI video, [DURATION: 60-90 seconds], vertical 9:16: a viral podcast clip — [SCENE: two hosts at microphones in a neon-lit studio / a guest leaning in to confess a shocking story / a host reacting with wide eyes to a wild claim], [CONFESSION: 'I found out my boss was stealing from the company' / 'I lived in a stranger's house for a month' / 'My millionaire uncle left everything to his dog'], cinematic studio lighting, close-up reaction shots, dramatic pauses, captions burned in word by word, the most shocking line as the hook in the first 2 seconds, photorealistic, no watermark",
   "howto": [
@@ -14580,7 +14580,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "'People who…' titles make viewers check themselves — 'is that me?' — and self-recognition drives comments, saves and shares, the exact signals YouTube Shorts rewards most. Is niche ki videos 5.4M / 4.1M / 3.2M / 2.5M views tak gayi hain.",
+  "desc": "'People who…' titles make viewers check themselves — 'is that me?' — and self-recognition drives comments, saves and shares, the exact signals YouTube Shorts rewards most. Videos in this niche have reached 5.4M / 4.1M / 3.2M / 2.5M views.",
   "image": "images/niches/niche-grid-ai-psychology-of-people-shorts.jpg",
   "prompt": "AI video, [DURATION: 30-60 seconds], vertical 9:16: a 'Psychology of People Who…' Short — [TOPIC: people who don't get tattoos / people who always arrive early / people who talk to their pets / people who can't throw anything away], [REVEAL: the hidden trait science links to the habit / the surprising reason behind the behavior / the one thing they all have in common], a glowing brain visual with thought bubbles, split-screen contrasts of two people, bold saturated colors, a curious narrator voice, the answer revealed only in the last 5 seconds, photorealistic, no text, no watermark",
   "howto": [
@@ -14914,7 +14914,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Screen-recorded AI tool demos are Facebook's fastest-growing faceless format — 'this free AI tool just replaced a $500/month software' hooks, one tool per Reel, and the demo IS the content. Is niche ki videos 174.2M / 149.6M / 126.8M / 101.3M views tak gayi hain.",
+  "desc": "Screen-recorded AI tool demos are Facebook's fastest-growing faceless format — 'this free AI tool just replaced a $500/month software' hooks, one tool per Reel, and the demo IS the content. Videos in this niche have reached 174.2M / 149.6M / 126.8M / 101.3M views.",
   "image": "images/niches/niche-grid-ai-tool-reviews-workflows.jpg",
   "prompt": "Veo 3 video, [DURATION: 30-60 seconds], vertical 9:16: an AI tool review Reel — screen-recording style of [TOOL NAME: e.g. a free AI video editor] doing [TASK: e.g. turning a script into a finished video], opening with the bold claim '[THIS FREE AI TOOL JUST REPLACED A $500/MONTH SOFTWARE]', a fast before/after split — slow manual work on the left, one-click AI result on the right — [RESULT: e.g. a polished 60-second video in 40 seconds], bright modern workspace, glowing screen, crisp motion, energetic pacing, photorealistic, no text, no watermark",
   "howto": [
@@ -14944,7 +14944,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Golden-hour loops + one short motivational line = Instagram's save machine. Clean cinematic visuals make people stop, the quote makes them save, and saves are the #1 signal Instagram rewards. Is niche ki videos 158.9M / 132.4M / 107.6M / 84.2M views tak gayi hain.",
+  "desc": "Golden-hour loops + one short motivational line = Instagram's save machine. Clean cinematic visuals make people stop, the quote makes them save, and saves are the #1 signal Instagram rewards. Videos in this niche have reached 158.9M / 132.4M / 107.6M / 84.2M views.",
   "image": "images/niches/niche-grid-ai-aesthetic-motivation-reels.jpg",
   "prompt": "Veo 3 video, [DURATION: 15-30 seconds], vertical 9:16: an aesthetic lifestyle loop — [SCENE: golden-hour rooftop skyline / calm luxury morning coffee by a sunny window / mountain sunrise with a lone hiker / minimal elegant desk in warm morning light], slow cinematic drift, warm golden light, soft dreamy haze, the feeling of one short motivational line — [QUOTE: e.g. 'small steps every day'], peaceful and inspiring, perfectly loopable, photorealistic, no text, no watermark",
   "howto": [
@@ -14974,7 +14974,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Blocky Roblox avatars acting out impossible 'what if' scenarios — gravity off, avatar comes alive, giant in a tiny city — is TikTok's newest kid-and-teen magnet: funny, surprising, and built for comments. Is niche ki videos 196.5M / 171.8M / 146.3M / 119.7M views tak gayi hain.",
+  "desc": "Blocky Roblox avatars acting out impossible 'what if' scenarios — gravity off, avatar comes alive, giant in a tiny city — is TikTok's newest kid-and-teen magnet: funny, surprising, and built for comments. Videos in this niche have reached 196.5M / 171.8M / 146.3M / 119.7M views.",
   "image": "images/niches/niche-grid-ai-roblox-what-if.jpg",
   "prompt": "Veo 3 video, [DURATION: 15-30 seconds], vertical 9:16: a Roblox 'What If' video — a blocky Roblox avatar with [AVATAR LOOK: blue hoodie, yellow hair, red sneakers] in [SCENARIO: a bedroom where gravity just switched off / a living room where the avatar climbs out of a phone screen / a tiny blocky city with a giant avatar / a neon street race against a red sports car], [TWIST: the twist revealed only in the last 3 seconds], bright saturated colors, playful 3D cartoon style, bouncy energetic motion, funny and surprising, no text, no watermark",
   "howto": [
@@ -15304,7 +15304,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Rain on a window, a crackling fireplace, a warm lo-fi desk, a misty forest at dawn — AI ambient soundscapes are YouTube's calmest goldmine: 30-second Shorts funnel sleepy viewers into 8-hour videos with extreme session time. Is niche ki videos 18.6M / 14.2M / 11.8M / 8.9M views tak gayi hain.",
+  "desc": "Rain on a window, a crackling fireplace, a warm lo-fi desk, a misty forest at dawn — AI ambient soundscapes are YouTube's calmest goldmine: 30-second Shorts funnel sleepy viewers into 8-hour videos with extreme session time. Videos in this niche have reached 18.6M / 14.2M / 11.8M / 8.9M views.",
   "image": "images/niches/niche-grid-ai-ambient-sleep-soundscapes.jpg",
   "prompt": "Veo 3 video, [DURATION: 30 seconds], vertical 9:16: an AI ambient sleep soundscape teaser — [SOUNDSCAPE: heavy rain streaming down a glowing window at night / a crackling fireplace with rising embers in a dark cozy cabin / a warm lo-fi study desk with a glowing lamp and rain outside / a misty forest at dawn with golden light through tall pines], slow hypnotic motion, rich warm light against deep calm shadows, the sound of [SOUND: rain / fire crackle / soft lo-fi hum / forest birds] filling the silence, peaceful and deeply relaxing, photorealistic, no people, no text, no watermark",
   "howto": [
@@ -15334,7 +15334,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Fly or be invisible? Unlimited money or unlimited time? Would-You-Rather Reels force every viewer to pick a side — and picking a side means commenting, and comments mean reach. Is niche ki videos 178.4M / 152.6M / 129.3M / 104.8M views tak gayi hain.",
+  "desc": "Fly or be invisible? Unlimited money or unlimited time? Would-You-Rather Reels force every viewer to pick a side — and picking a side means commenting, and comments mean reach. Videos in this niche have reached 178.4M / 152.6M / 129.3M / 104.8M views.",
   "image": "images/niches/niche-grid-ai-would-you-rather-reels.jpg",
   "prompt": "Veo 3 video, [DURATION: 15-30 seconds], vertical 9:16: an AI 'Would You Rather' Reel — a dramatic split-screen choice: [CHOICE A: fly above a glowing city at sunset / live in a glowing underwater city with whales / have unlimited money in gold coins] versus [CHOICE B: turn invisible at will / live in a space station with Earth in the window / have unlimited time on a giant golden clock], both sides vivid and tempting, a tense pause before the reveal, bright saturated colors, cinematic, photorealistic, no text, no watermark",
   "howto": [
@@ -15364,7 +15364,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "What if the Earth stopped spinning? A calm 3D city, a live counter, one line of text — and then everything flies. One account passed 71M views in 9 days with this exact format. Is niche ki videos 30.6M / 18.5M / 14.2M / 9.8M views tak gayi hain.",
+  "desc": "What if the Earth stopped spinning? A calm 3D city, a live counter, one line of text — and then everything flies. One account passed 71M views in 9 days with this exact format. Videos in this niche have reached 30.6M / 18.5M / 14.2M / 9.8M views.",
   "image": "images/niches/niche-grid-ai-what-if-3d-simulation-reels.jpg",
   "prompt": "Veo 3 video, [DURATION: 30-60 seconds], vertical 9:16: an AI 'What If' 3D simulation Reel — a calm miniature 3D city with [SCENARIO: the Earth stopping spinning so everything flies off / the sun exploding into a giant fireball over the skyline / the Moon looming impossibly close over the city / the ocean draining away to reveal a glowing sunken city], a live counter ticking in the corner, one short line of text at a time, the disaster unfolding in slow realistic motion, dramatic scale contrast, bright saturated colors, cinematic 3D animation style, no watermark",
   "howto": [
@@ -15696,7 +15696,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Two AI characters, one ridiculous argument, and a punchline that makes everyone tag a friend. Korpi shipped 'Argument Conversation' as a brand-new November 2026 niche — original cast, original hooks. Is niche ki videos 186.3M / 159.7M / 134.2M / 108.5M views tak gayi hain.",
+  "desc": "Two AI characters, one ridiculous argument, and a punchline that makes everyone tag a friend. Korpi shipped 'Argument Conversation' as a brand-new November 2026 niche — original cast, original hooks. Videos in this niche have reached 186.3M / 159.7M / 134.2M / 108.5M views.",
   "image": "images/niches/niche-grid-ai-argument-conversation-shorts.jpg",
   "prompt": "Veo 3 video, [DURATION: 30-60 seconds], vertical 9:16: an AI argument conversation short — two animated characters, [CHARACTER A: a grumpy orange cat in a tiny sweater / a sassy robot with a cracked screen / a stubborn grandma with curlers / an overconfident fox in glasses] and [CHARACTER B: a calm blue monster in a beanie / a smug dog in a suit / a nervous robot vacuum / a sarcastic owl], arguing about [TOPIC: the last slice of pizza / who ate the leftovers / the Wi-Fi password / whose turn it is to cook / who left the lights on], exaggerated facial expressions, dramatic pointing and gesturing, the argument escalating until a shocking twist or punchline lands in the last 5 seconds, bright saturated colors, cinematic 3D animation style, no text, no watermark",
   "howto": [
@@ -15727,7 +15727,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Lion vs tiger. Eagle vs snake. Shark vs octopus. One question — 'who actually wins?' — and viewers cannot click away before the verdict. Swarm Theory proved the format with millions of views on animal rivalries. Is niche ki videos 52.4M / 41.8M / 33.6M / 26.1M views tak gayi hain.",
+  "desc": "Lion vs tiger. Eagle vs snake. Shark vs octopus. One question — 'who actually wins?' — and viewers cannot click away before the verdict. Swarm Theory proved the format with millions of views on animal rivalries. Videos in this niche have reached 52.4M / 41.8M / 33.6M / 26.1M views.",
   "image": "images/niches/niche-grid-ai-animal-rivalry-docs.jpg",
   "prompt": "Veo 3 video, [DURATION: 8-12 minutes], horizontal 16:9: an AI animal rivalry documentary — [RIVALRY: lion vs tiger in the golden savanna / golden eagle vs rattlesnake in a desert canyon / army ants vs stag beetle on the forest floor / great white shark vs giant octopus on a coral reef], a calm documentary narrator voice explaining each rival's weapons, size and strategy in three rounds, slow cinematic shots building tension, the clash shown in dramatic slow motion, a surprising verdict at the end — who actually wins and why — rich natural colors, BBC-style wildlife cinematography, photorealistic, no text, no watermark",
   "howto": [
@@ -15758,7 +15758,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "A startup burned $100 million in a year — and the whole story fits in 60 seconds. Failure stories are Facebook's #2 faceless Reels niche: the crash hooks viewers, the lesson makes them share. Is niche ki videos 171.9M / 146.2M / 119.8M / 93.4M views tak gayi hain.",
+  "desc": "A startup burned $100 million in a year — and the whole story fits in 60 seconds. Failure stories are Facebook's #2 faceless Reels niche: the crash hooks viewers, the lesson makes them share. Videos in this niche have reached 171.9M / 146.2M / 119.8M / 93.4M views.",
   "image": "images/niches/niche-grid-ai-startup-failure-stories.jpg",
   "prompt": "Veo 3 video, [DURATION: 30-60 seconds], vertical 9:16: an AI startup failure story Reel — the rise and fall of [STARTUP: a food-delivery app that burned $100M in a year / a scooter company that flooded a city overnight / a crypto exchange that vanished with the money / a smart-juicer startup selling a $400 machine for squeezing bags], cinematic scenes of the empty office, the collapsing tower of gold coins, the founder staring at a crashing red chart, a calm narrator telling the story in three beats — the dream, the mistake, the lesson — ending with one copyable lesson, dramatic golden-hour light, photorealistic, no watermark",
   "howto": [
@@ -15788,7 +15788,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Ek blank canvas, 30 second mein ek masterpiece — speed-painting Reels Instagram ke sab se faceless art niche hain: art & design viral Reels mein 64% faceless hain. Is niche ki videos 148.2M / 121.6M / 97.4M / 72.8M views tak gayi hain.",
+  "desc": "One blank canvas, one masterpiece in 30 seconds — speed-painting Reels are Instagram's most faceless art niche: 64% of viral art & design Reels are faceless. Videos in this niche have reached 148.2M / 121.6M / 97.4M / 72.8M views.",
   "image": "images/niches/niche-grid-ai-art-speed-painting-reels.jpg",
   "prompt": "Veo 3 video, [DURATION: 15-30 seconds], vertical 9:16: an AI art speed-painting Reel — a blank [CANVAS: white canvas / black paper / wooden panel / old wall] transforming into [SUBJECT: a glowing sunset landscape / a hyper-real portrait / a neon phoenix mural / a swirling galaxy] in fast-forward, the brush moving like magic, paint splashing in vivid [PALETTE: warm oranges and golds / electric pinks and turquoise / deep purples and blues], the final reveal in the last 3 seconds with a satisfying zoom into the finished detail, bright saturated colors, ASMR brush sounds, no text, no watermark",
   "howto": [
@@ -15819,7 +15819,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Ek chhota sa swap, $200 mahina bachat — eco minimalism TikTok ka 2026 ka breakout niche hai: zero-waste kitchen, balcony garden, bamboo home. Is niche ki videos 168.5M / 142.3M / 117.9M / 91.6M views tak gayi hain.",
+  "desc": "One small swap, $200 saved a month — eco minimalism is TikTok's 2026 breakout niche: zero-waste kitchen, balcony garden, bamboo home. Videos in this niche have reached 168.5M / 142.3M / 117.9M / 91.6M views.",
   "image": "images/niches/niche-grid-ai-eco-minimalism-shorts.jpg",
   "prompt": "Veo 3 video, [DURATION: 30-60 seconds], vertical 9:16: an AI eco minimalism short — [SCENE: a sunny zero-waste kitchen with glass jars and fresh herbs / a tiny balcony vegetable garden at golden hour / a cozy bamboo minimalist home full of plants / a reusable-items flat-lay on linen], a calm narrator showing ONE simple swap that saves [MONEY: $50 / $100 / $200] a month — [SWAP: glass jars instead of plastic / growing your own herbs / bamboo instead of disposable / a capsule wardrobe], before-and-after shots, warm natural light, soft morning sounds, bright fresh colors, no text, no watermark",
   "howto": [
@@ -15850,7 +15850,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Ek volcano, ek tsunami, ek earthquake — aur woh log jo bach gaye. Disaster documentaries November 2026 ke breakout faceless format hain: 2 hafte purana channel, 5 videos, ~385,000 views per video. Is niche ki videos 46.8M / 35.2M / 27.6M / 19.4M views tak gayi hain.",
+  "desc": "One volcano, one tsunami, one earthquake — and the people who survived. Disaster documentaries are November 2026's breakout faceless format: a 2-week-old channel, 5 videos, ~385,000 views per video. Videos in this niche have reached 46.8M / 35.2M / 27.6M / 19.4M views.",
   "image": "images/niches/niche-grid-ai-disaster-documentaries.jpg",
   "prompt": "Veo 3 video, [DURATION: 10-15 minutes], horizontal 16:9: an AI disaster documentary — [DISASTER: a volcanic eruption burying a town in ash / a tsunami wave racing toward a coastal city / a 1906-style earthquake splitting a city street / a wildfire storm sweeping a pine forest], cinematic reconstruction with slow sweeping shots, a calm authoritative narrator telling the story in three beats — the warning signs nobody saw, the moment it hit, the people who survived — real timeline, real numbers, dramatic golden-hour and firelight, epic orchestral score, photorealistic, no on-screen text, no watermark",
   "howto": [
@@ -16501,7 +16501,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Curiosity gap: the brain cannot resist seeing inside a familiar object. The peel-away reveal is a visual payoff that forces viewers to watch to the end, and the final surprising fact turns a watch into a save or share. Is niche ki videos 92.4M/74.8M/61.3M/48.7M views tak gayi hain.",
+    "desc": "Curiosity gap: the brain cannot resist seeing inside a familiar object. The peel-away reveal is a visual payoff that forces viewers to watch to the end, and the final surprising fact turns a watch into a save or share. Videos in this niche have reached 92.4M/74.8M/61.3M/48.7M views.",
     "image": "images/niches/niche-grid-ai-how-things-work-reels.jpg",
     "prompt": "Cinematic AI video, [DURATION: 20-30 seconds], vertical 9:16: a photorealistic 3D cutaway animation of [OBJECT: computer mouse / dishwasher / AirTag / cable car / toaster / washing machine], the outer shell peeling away to reveal the hidden mechanism inside — [HIDDEN MECHANISM: tiny camera sensor scanning the desk / spinning water jets and spray arms / miniature circuit board and battery / giant gears and steel cables], [CAMERA: slow orbit around the object / macro push-in on the mechanism / cross-section dolly], [LIGHTING: glowing tech-blue highlights / warm golden workshop light], [SOUND: soft mechanical clicks and whirrs / satisfying water rush], one surprising fact revealed on screen in the final 3 seconds, no watermark",
     "howto": [
@@ -16531,7 +16531,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Narrative transportation plus the 'I never knew that' jolt: a true story with a twist makes the viewer feel smarter, and people share things that make them look smart. The twist-at-the-end structure forces full watch time, which Instagram reads as quality. Is niche ki videos 86.5M/69.2M/54.8M/41.3M views tak gayi hain.",
+    "desc": "Narrative transportation plus the 'I never knew that' jolt: a true story with a twist makes the viewer feel smarter, and people share things that make them look smart. The twist-at-the-end structure forces full watch time, which Instagram reads as quality. Videos in this niche have reached 86.5M/69.2M/54.8M/41.3M views.",
     "image": "images/niches/niche-grid-ai-untold-history-stories-reels.jpg",
     "prompt": "Cinematic AI video, [DURATION: 25-35 seconds], vertical 9:16: a little-known true story from history — [STORY: the WWII pilot who spared his enemy / the forgotten hero who saved a city / the twist nobody knows about a famous event], [OPENING SCENE: fighter cockpit at golden sunset / crowded ancient marketplace / stormy sea at night / medieval castle at dusk], [VISUAL STYLE: painterly cinematic realism / dramatic golden-hour light / moody teal-and-gold grade], narrator voiceover in 3 beats — the setup, the impossible choice, the twist — ending on a freeze frame with the one shocking fact, [ERA: WWII / Ancient Rome / Medieval / Age of Sail], no text, no watermark",
     "howto": [
@@ -16561,7 +16561,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Challenge framing triggers ego (\"I could do that\") and the Zeigarnik effect (an unfinished task the brain must close). Viewers rewatch to check the answer, and the comment section explodes with 'I did it' vs 'impossible' — replays plus comments are TikTok's two biggest ranking signals. Is niche ki videos 214.7M/183.5M/156.2M/128.9M views tak gayi hain.",
+    "desc": "Challenge framing triggers ego (\"I could do that\") and the Zeigarnik effect (an unfinished task the brain must close). Viewers rewatch to check the answer, and the comment section explodes with 'I did it' vs 'impossible' — replays plus comments are TikTok's two biggest ranking signals. Videos in this niche have reached 214.7M/183.5M/156.2M/128.9M views.",
     "image": "images/niches/niche-grid-ai-impossible-challenge-videos.jpg",
     "prompt": "AI video, [DURATION: 10-20 seconds], vertical 9:16: an impossible challenge — [CHALLENGE: balance a tower of [OBJECTS] without it falling / trace the glowing neon maze to the exit in 10 seconds / hold your breath underwater as the timer counts down / stop the falling dominoes before the last one tips], [HOOK TEXT ON SCREEN: 'Only 1% can do this' / 'Don't blink' / 'Wait for the end'], [CAMERA: tight close-up on the action / slow-motion on the critical moment], [MOOD: tense, playful, high-energy], fast cuts, satisfying sound design, the result revealed in the final 2 seconds, no watermark",
     "howto": [
@@ -16901,7 +16901,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "The Zeigarnik effect: an unsolved mystery is an open loop the brain cannot close, so viewers watch to the end — and then click the next video hoping for the answer. Real mysteries add a second engine: people share them to look smart, and the theory debate in the comments feeds the algorithm. Is niche ki videos 48.6M/36.2M/27.8M/19.5M views tak gayi hain.",
+    "desc": "The Zeigarnik effect: an unsolved mystery is an open loop the brain cannot close, so viewers watch to the end — and then click the next video hoping for the answer. Real mysteries add a second engine: people share them to look smart, and the theory debate in the comments feeds the algorithm. Videos in this niche have reached 48.6M/36.2M/27.8M/19.5M views.",
     "image": "images/niches/niche-grid-ai-unsolved-mysteries-docs.jpg",
     "prompt": "Cinematic AI documentary, [DURATION: 8-15 minutes], 16:9: an unsolved mystery retold as a gripping investigation — [MYSTERY: the lost colony of Roanoke / the Voynich manuscript / a cursed shipwreck / a sealed government archive], [OPENING SCENE: foggy ancient ruins at dusk / a dusty classified-files room / a ghost ship in a storm / standing stones glowing under moonlight], [NARRATION: calm, measured documentary voiceover — the known facts first, then the three leading theories, then the one detail nobody can explain], [VISUAL STYLE: cinematic realism, dramatic golden-hour and teal shadows, slow push-ins, archival-style maps and documents], end on the unanswered question that keeps viewers up at night, no watermark",
     "howto": [
@@ -16931,7 +16931,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Satisfaction plus transformation: the brain loves watching chaos become order — every layer of mud removed is a tiny dopamine hit, and the before/after reveal is a visual payoff viewers wait for. Dirty-to-clean is also the ultimate 'I could watch this forever' loop, so completion rates stay sky-high. Is niche ki videos 176.8M/149.3M/124.6M/98.2M views tak gayi hain.",
+    "desc": "Satisfaction plus transformation: the brain loves watching chaos become order — every layer of mud removed is a tiny dopamine hit, and the before/after reveal is a visual payoff viewers wait for. Dirty-to-clean is also the ultimate 'I could watch this forever' loop, so completion rates stay sky-high. Videos in this niche have reached 176.8M/149.3M/124.6M/98.2M views.",
     "image": "images/niches/niche-grid-ai-car-detailing-transformations.jpg",
     "prompt": "Satisfying AI video, [DURATION: 30-60 seconds], vertical 9:16: an extreme car detailing transformation — [CAR: mud-caked luxury sports car / filthy family SUV / abandoned vintage classic / mold-covered work truck], [PROCESS: pressure washer blasting thick mud / snow foam burying the car / steam deep-cleaning the interior / polishing chrome to a mirror shine], [CAMERA: tight close-ups on the dirt melting away / slow-motion water spray / satisfying wipe reveals], [SOUND: pressure-washer hiss and foam ASMR], the before/after reveal in the final 3 seconds — the original colour appearing from under the dirt, no watermark",
     "howto": [
@@ -16961,7 +16961,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Sensory storytelling: the brain tastes with its eyes — steam, stretch and sizzle trigger appetite before a single word is read. Recipes are also Instagram's highest-save category, because a saved recipe is a plan, not just a video — and saves are the strongest signal the algorithm rewards. Is niche ki videos 96.4M/78.2M/61.5M/44.9M views tak gayi hain.",
+    "desc": "Sensory storytelling: the brain tastes with its eyes — steam, stretch and sizzle trigger appetite before a single word is read. Recipes are also Instagram's highest-save category, because a saved recipe is a plan, not just a video — and saves are the strongest signal the algorithm rewards. Videos in this niche have reached 96.4M/78.2M/61.5M/44.9M views.",
     "image": "images/niches/niche-grid-ai-viral-recipe-reels.jpg",
     "prompt": "Vibrant AI video, [DURATION: 15-30 seconds], vertical 9:16: a viral recipe Reel — [RECIPE: giant crispy chicken cutlet / creamy Dubai-style Iffa chicken / rainbow layered cake / butter-basted steak], [STYLE: overhead hands-only shots, steam rising, cheese stretching, sauce pouring in slow motion], [HOOK: the most satisfying moment in the first 2 seconds — the cut, the pour, the cheese pull], [TEXT ON SCREEN: 3 ingredients only, big bold text], end on the first bite or the perfect slice, the full recipe in the caption, no watermark",
     "howto": [
@@ -17221,7 +17221,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Curiosity gap plus a search gap: people are literally typing 'strange facts about space' into TikTok search — 297,551 searches in one week — and finding zero videos answering it. One impossible fact per video ('a day on Venus is longer than its year') is a self-contained 'wait, really?' moment that earns a rewatch, a share and a follow. Is niche ki videos 8.1M/6.8M/5.3M/4.1M views tak gayi hain.",
+    "desc": "Curiosity gap plus a search gap: people are literally typing 'strange facts about space' into TikTok search — 297,551 searches in one week — and finding zero videos answering it. One impossible fact per video ('a day on Venus is longer than its year') is a self-contained 'wait, really?' moment that earns a rewatch, a share and a follow. Videos in this niche have reached 8.1M/6.8M/5.3M/4.1M views.",
     "image": "images/niches/niche-grid-ai-strange-space-facts.jpg",
     "prompt": "Cinematic AI video, [DURATION: 30-60 seconds], vertical 9:16: one strange fact about space, told like a mystery — [FACT: a day on Venus is longer than its year / there is a planet made of diamond / sound cannot travel in space, so explosions are silent / a teaspoon of neutron star weighs a billion tons], [VISUAL: a lone astronaut floating before a glowing spiral galaxy / a giant ringed planet looming over a tiny astronaut / a black hole swallowing a star / Earth glowing at sunrise with aurora], [NARRATION: calm voiceover, the number on screen first, then the fact, then the 'why' in one line], [STYLE: vivid saturated space colours, dramatic scale, slow cinematic camera moves], end with the question 'Which fact broke your brain the most?', no watermark",
     "howto": [
@@ -17251,7 +17251,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Physics answers questions everyone has secretly wondered — 'why does time slow down near a black hole?' — and a good explainer turns that wonder into a 10-minute watch. Question titles match YouTube search exactly, the content is evergreen, and education CPMs are premium. Is niche ki videos 3.8M/2.7M/1.9M/1.2M views tak gayi hain.",
+    "desc": "Physics answers questions everyone has secretly wondered — 'why does time slow down near a black hole?' — and a good explainer turns that wonder into a 10-minute watch. Question titles match YouTube search exactly, the content is evergreen, and education CPMs are premium. Videos in this niche have reached 3.8M/2.7M/1.9M/1.2M views.",
     "image": "images/niches/niche-grid-ai-physics-explainers.jpg",
     "prompt": "Cinematic AI explainer video, [DURATION: 8-12 minutes], 16:9: one physics idea explained so simply a 12-year-old gets it — [TOPIC: why time slows down near a black hole / why the sky is blue / how a bowling ball and a feather fall at the same speed / what happens inside a levitating maglev train], [OPENING: the paradox first — show the impossible thing happening, then ask 'how?'], [VISUALS: a giant glass vacuum chamber / a glowing pendulum over a city at dusk / a rocket clock racing past the stars / a maglev train floating in a bright lab], [NARRATION: calm, curious documentary voice, one idea per scene, everyday examples only, no equations on screen], [STYLE: vivid cinematic realism, dramatic scale, slow push-ins], end by naming the next law to break down, no watermark",
     "howto": [
@@ -17281,7 +17281,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Instant recognition: a young audience reads a cube world in a single frame — nostalgia plus storytelling in one shot. Block worlds turn any true story into something that feels like a game, so viewers stay to see the world built, and the finished reveal is a payoff worth waiting for. Is niche ki videos 96.4M/74.8M/58.3M/42.6M views tak gayi hain.",
+    "desc": "Instant recognition: a young audience reads a cube world in a single frame — nostalgia plus storytelling in one shot. Block worlds turn any true story into something that feels like a game, so viewers stay to see the world built, and the finished reveal is a payoff worth waiting for. Videos in this niche have reached 96.4M/74.8M/58.3M/42.6M views.",
     "image": "images/niches/niche-grid-ai-minecraft-block-worlds.jpg",
     "prompt": "Playful AI video, [DURATION: 30-60 seconds], vertical 9:16: a true story told inside a Minecraft-style block world — [STORY: the first lighthouse ever built / the Great Fire of London / how the pyramids were raised / a tiny hero crossing a cube ocean], [VISUAL: a voxel world of bright cubes — blocky lighthouse on a cliff / cube castle at golden hour / voxel underwater world with cube coral / blocky city glowing at night], [RULE: one hero, one action per shot — the world builds itself around the story], [NARRATION: warm storyteller voice, one sentence per shot, the reveal saved for the final 3 seconds], [STYLE: bright saturated cube animation, playful, crisp edges], end on the finished world in one wide shot, no watermark",
     "howto": [
@@ -17544,7 +17544,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Google Flow",
     "difficulty": "Beginner",
-    "desc": "Impossible but real-looking: a glass cube with a whole world inside stops the scroll in half a second, and the slow cut plus the ASMR sound makes people watch to the reveal — then replay it. Cutting videos on Instagram already hit 86M, 81M and 64M views across three separate accounts, and one cutting reel passed 1.9M likes. Is niche ki videos 86.4M/64.2M/41.7M/28.9M views tak gayi hain.",
+    "desc": "Impossible but real-looking: a glass cube with a whole world inside stops the scroll in half a second, and the slow cut plus the ASMR sound makes people watch to the reveal — then replay it. Cutting videos on Instagram already hit 86M, 81M and 64M views across three separate accounts, and one cutting reel passed 1.9M likes. Videos in this niche have reached 86.4M/64.2M/41.7M/28.9M views.",
     "image": "images/niches/niche-grid-ai-cube-slicing-reels.jpg",
     "prompt": "Hyper-realistic AI video, [DURATION: 15-25 seconds], vertical 9:16: a knife slowly slices a translucent glass cube — [CUBE: cherry-blossom garden / forest waterfall / tiny sushi restaurant / cozy library / mountain lake], [CUT: one slow clean slice, the cube cracking open to reveal the tiny world inside, glass cubes falling onto a glass board], [SOUND: crisp ASMR slicing sound, no music, no voiceover], [STYLE: bright natural light, macro close-up, vivid saturated colours, camera never moves], end on the revealed miniature world in one still frame, no watermark",
     "howto": [
@@ -17576,7 +17576,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Conspiracy panics are free distribution — millions of people are already searching for the claim, and a calm debunk is the video they actually need. The 'Gravity Shutdown 2026' panic swept TikTok, Instagram and X; Antarctic ice-wall clips passed millions of views within days in late Oct–early Nov 2026; the Nov 17 internet-shutdown rumour hit 1.2M views on one German TikTok and 15M on a Spanish Facebook video. Is niche ki videos 15.3M/8.7M/5.4M/3.2M views tak gayi hain.",
+    "desc": "Conspiracy panics are free distribution — millions of people are already searching for the claim, and a calm debunk is the video they actually need. The 'Gravity Shutdown 2026' panic swept TikTok, Instagram and X; Antarctic ice-wall clips passed millions of views within days in late Oct–early Nov 2026; the Nov 17 internet-shutdown rumour hit 1.2M views on one German TikTok and 15M on a Spanish Facebook video. Videos in this niche have reached 15.3M/8.7M/5.4M/3.2M views.",
     "image": "images/niches/niche-grid-ai-micro-conspiracy-debunked.jpg",
     "prompt": "Cinematic AI video, [DURATION: 30-60 seconds], vertical 9:16: one viral conspiracy claim, debunked in 3 beats — [CLAIM: gravity will shut off for 7 seconds / a hidden world lies behind the Antarctic ice wall / the internet will die on a set date], [BEAT 1: show the viral claim in its wildest form — floating people / towering ice cliffs / a blackout warning screen], [BEAT 2: the calm fact — the real physics / the real map / what actually happened that day], [BEAT 3: the source on screen — NASA / Snopes / the public record], [NARRATION: calm, curious voice, no mockery, facts first], [STYLE: dramatic scale, vivid cinematic realism], end with 'True or fake — what should I check next?', no watermark",
     "howto": [
@@ -17608,7 +17608,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Everyone has asked 'what if…' — and a 60-second answer with a visual twist is the most repeatable Shorts format there is. 'What If' 3D explainers have a top post at 84.9M views, and ViralFeed ranks What If History the #1 faceless Shorts niche of 2026 with Shorts RPM of $4–12. One question, one twist, endless scenarios. Is niche ki videos 84.9M/52.6M/31.4M/18.8M views tak gayi hain.",
+    "desc": "Everyone has asked 'what if…' — and a 60-second answer with a visual twist is the most repeatable Shorts format there is. 'What If' 3D explainers have a top post at 84.9M views, and ViralFeed ranks What If History the #1 faceless Shorts niche of 2026 with Shorts RPM of $4–12. One question, one twist, endless scenarios. Videos in this niche have reached 84.9M/52.6M/31.4M/18.8M views.",
     "image": "images/niches/niche-grid-ai-what-if-you-stories.jpg",
     "prompt": "Cinematic AI video, [DURATION: 30-60 seconds], vertical 9:16: a 'What if you…' scenario played out step by step — [SCENARIO: you fell into a black hole / you never slept again / the Moon disappeared / dinosaurs never went extinct / the Earth stopped spinning], [STRUCTURE: the hook in one line — 'What if you fell into a black hole?' — then step 1, step 2, the twist], [VISUAL: one vivid scene per step — astronaut stretching toward the event horizon / a sleepless city at 3am / a moonless night sky / a T-Rex crossing a modern street], [NARRATION: second-person storyteller voice, one idea per scene, everyday words only], [STYLE: vivid cinematic realism, dramatic scale, slow push-ins], end by asking viewers 'What if should I do next?', no watermark",
     "howto": [
@@ -17881,7 +17881,7 @@ const PROMPTS = [
       "category": "Viral Niches",
       "tool": "Veo 3",
       "difficulty": "Beginner",
-      "desc": "A wolf telling fables is the perfect faceless character — mysterious, wise, and instantly recognisable, and a 30-second moral with a twist is built to be shared. @quietwolfzz grew to 1.3M followers on cartoon noir wolf fables, with its most-viewed reel at 10.3M views — proof that one recurring character plus one lesson per video is a follow machine. Is niche ki videos 10.3M/8.7M/7.2M/5.9M views tak gayi hain.",
+      "desc": "A wolf telling fables is the perfect faceless character — mysterious, wise, and instantly recognisable, and a 30-second moral with a twist is built to be shared. @quietwolfzz grew to 1.3M followers on cartoon noir wolf fables, with its most-viewed reel at 10.3M views — proof that one recurring character plus one lesson per video is a follow machine. Videos in this niche have reached 10.3M/8.7M/7.2M/5.9M views.",
       "image": "images/niches/niche-grid-ai-wolf-fable-reels.jpg",
       "prompt": "Cartoon noir AI video, [DURATION: 30-45 seconds], vertical 9:16: a wise grey wolf tells a fable to the forest — [FABLE: the wolf who trusted too fast / the rabbit who outsmarted the hunter / the fox who learned patience / the owl who kept a secret], [SCENE 1: moonlit forest clearing, animals gathered around the wolf], [SCENE 2: the fable's turning point — the mistake, the trap, the choice], [SCENE 3: the wolf's lesson in one line], [NARRATION: deep calm storyteller voice, one idea per scene], [STYLE: cartoon noir, deep blue night tones, warm golden lantern light, glowing amber eyes, dramatic rim lighting], end with 'Which animal are you?', no watermark",
       "howto": [
@@ -17912,7 +17912,7 @@ const PROMPTS = [
       "category": "Viral Niches",
       "tool": "Google Flow",
       "difficulty": "Beginner",
-      "desc": "No dialogue means no language barrier — a stretchy clay couple is funny in every country, and a 15-second visual gag is the most rewatchable format on Reels. @mr._stretchy grew to 1.3M followers on silent claymation couple gags, with its most-viewed reel at 27M views — proof that one recurring couple plus one gag per video is a save-and-share machine. Is niche ki videos 27.0M/21.4M/18.6M/14.2M views tak gayi hain.",
+      "desc": "No dialogue means no language barrier — a stretchy clay couple is funny in every country, and a 15-second visual gag is the most rewatchable format on Reels. @mr._stretchy grew to 1.3M followers on silent claymation couple gags, with its most-viewed reel at 27M views — proof that one recurring couple plus one gag per video is a save-and-share machine. Videos in this niche have reached 27.0M/21.4M/18.6M/14.2M views.",
       "image": "images/niches/niche-grid-ai-stretchy-couple-gags.jpg",
       "prompt": "Claymation-style 3D AI video, [DURATION: 15-30 seconds], vertical 9:16, no dialogue: a cute clay couple with super-stretchy rubber bodies in one everyday gag — [GAG: both stretch across the kitchen for the same cookie jar / one stretches tall to reach a high shelf / arms stretch like noodles to grab the TV remote / a stretchy hug tangles them both up], [STYLE: bright colourful claymation, sunny cozy home, vivid saturated colours, soft studio light], [SOUND: playful boings and pops, no voiceover], end on the funniest stretched pose frozen for one beat, no watermark",
       "howto": [
@@ -17943,7 +17943,7 @@ const PROMPTS = [
       "category": "Viral Niches",
       "tool": "Veo 3",
       "difficulty": "Beginner",
-      "desc": "First-person POV turns a thought experiment into something the viewer feels in their own body — and 'what if' is the most repeatable Shorts format there is. @realityrendered__ built 72K followers on realistic first-person 'what if' POV videos, with its most-viewed reel at 1.5M views, and faceless.so's November 2026 trend check lists POV history and scale facts among the formats pulling the most plays for their size. Is niche ki videos 1.5M/1.2M/0.9M/0.6M views tak gayi hain.",
+      "desc": "First-person POV turns a thought experiment into something the viewer feels in their own body — and 'what if' is the most repeatable Shorts format there is. @realityrendered__ built 72K followers on realistic first-person 'what if' POV videos, with its most-viewed reel at 1.5M views, and faceless.so's November 2026 trend check lists POV history and scale facts among the formats pulling the most plays for their size. Videos in this niche have reached 1.5M/1.2M/0.9M/0.6M views.",
       "image": "images/niches/niche-grid-ai-first-person-what-if-pov.jpg",
       "prompt": "Realistic first-person POV AI video, [DURATION: 30-60 seconds], vertical 9:16: 'What if [ABSURD THING] happened to you?' played out from your own eyes — [SCENARIO: you woke up with the Moon in your bedroom / gravity switched off for 10 seconds / you could hold the sun in your hands / you shrank to the size of an ant], [SHOT 1: your hands reaching toward the impossible thing], [SHOT 2: the world reacting — floating objects / bending light / the ground far below], [SHOT 3: the twist — what it would actually feel like], [NARRATION: second-person voice, 'you' in every line, one idea per shot], [STYLE: realistic cinematic, dramatic scale, vivid saturated colours], end by asking 'What if should I try next?', no watermark",
       "howto": [
@@ -18271,7 +18271,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Nostalgia is the strongest emotion on YouTube — “how did they live without it?” is a question every viewer asks themselves, and a forgotten skill shown step by step is satisfying to watch to the end. ViralDNA’s November 2026 audit of 36 new channels found nostalgia & old-time know-how a whole winning group — 5 new channels averaging 35,992 views per video — inside history & documentaries, the biggest faceless group of all. Is niche ki videos 52.3M/41.7M/33.9M/25.8M views tak gayi hain.",
+  "desc": "Nostalgia is the strongest emotion on YouTube — “how did they live without it?” is a question every viewer asks themselves, and a forgotten skill shown step by step is satisfying to watch to the end. ViralDNA’s November 2026 audit of 36 new channels found nostalgia & old-time know-how a whole winning group — 5 new channels averaging 35,992 views per video — inside history & documentaries, the biggest faceless group of all. Videos in this niche have reached 52.3M/41.7M/33.9M/25.8M views.",
   "image": "images/niches/niche-grid-ai-nostalgia-old-time-know-how.jpg",
   "prompt": "Cinematic AI video, [DURATION: 8-15 minutes long-form or 30-60 second Shorts], vertical 9:16 for Shorts or 16:9 for long-form: how people lived before modern technology — [TOPIC: how a farmhouse stayed warm without heating / how butter was made before fridges / how a blacksmith forged a tool from scrap iron / how a general store ran without electricity], [SCENE 1: the old-time world in full detail — the workshop, the kitchen, the farmhouse], [SCENE 2: the forgotten skill step by step — hands doing the work, the tools, the rhythm], [SCENE 3: the satisfying result — the finished tool, the warm meal, the working machine], [NARRATION: warm storyteller voice, one simple idea per scene, present tense], [STYLE: warm nostalgic golden-hour light, rich saturated colours, cinematic, photorealistic, vintage film feel], end with “Would you survive one day in [YEAR]?”, no watermark",
   "howto": [
@@ -18301,7 +18301,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Google Flow",
   "difficulty": "Beginner",
-  "desc": "A crow outsmarting a problem is the perfect 10-second story — a hook, a clever twist and a payoff, with a character viewers instantly love. The November 2026 “Facebook Viral Niches 2026” tutorial puts ultra-realistic smart crow videos at the top of its list with 76M+ views, and the format’s golden rule is simple: one real-looking crow, one clever trick, one satisfying ending. Is niche ki videos 76.4M/58.9M/44.2M/31.7M views tak gayi hain.",
+  "desc": "A crow outsmarting a problem is the perfect 10-second story — a hook, a clever twist and a payoff, with a character viewers instantly love. The November 2026 “Facebook Viral Niches 2026” tutorial puts ultra-realistic smart crow videos at the top of its list with 76M+ views, and the format’s golden rule is simple: one real-looking crow, one clever trick, one satisfying ending. Videos in this niche have reached 76.4M/58.9M/44.2M/31.7M views.",
   "image": "images/niches/niche-grid-ai-smart-crow-videos.jpg",
   "prompt": "Photorealistic AI video, [DURATION: 10-15 seconds], vertical 9:16: ONE glossy black crow with an iridescent blue-purple sheen does a clever human-like activity in a real background — [ACTIVITY: drops pebbles into a bottle to raise the water / lifts a gate latch with its beak / picks up a shiny coin from the street / helps a kitten reach food], [HOOK (first 2 seconds): the crow faces a clear need — thirsty, hungry, curious, something shiny], [CLEVER ACTION: the crow solves it using ONLY its beak, feet, hopping or short flights — like a real intelligent crow], [PAYOFF: the clever solution works and the crow looks proud], [STYLE: PHOTOREALISTIC, NOT cartoon, NOT CGI-looking, shot on a real DSLR, natural colours, individual feathers visible], no human hands, no clothes, no talking, no smiling with teeth, no watermark",
   "howto": [
@@ -18331,7 +18331,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "History painted like art stops the scroll twice — once for the beauty, once for the story — and a 20-second dramatized moment is the most saveable format on Reels. blackdark.club’s November 2026 guide lists dramatized history as the #1 fastest-growing faceless niche, and its reference account @null.histories grew to 995K followers on realistic oil-painted history alone. Is niche ki videos 178.6K/146.3K/121.8K/96.4K views tak gayi hain.",
+  "desc": "History painted like art stops the scroll twice — once for the beauty, once for the story — and a 20-second dramatized moment is the most saveable format on Reels. blackdark.club’s November 2026 guide lists dramatized history as the #1 fastest-growing faceless niche, and its reference account @null.histories grew to 995K followers on realistic oil-painted history alone. Videos in this niche have reached 178.6K/146.3K/121.8K/96.4K views.",
   "image": "images/niches/niche-grid-ai-dramatized-history-reels.jpg",
   "prompt": "Cinematic AI video, [DURATION: 15-30 seconds], vertical 9:16: one dramatized moment from history, painted like a living oil painting — [MOMENT: a Roman soldier’s last stand at dusk / an Egyptian queen before her temple / a knight riding into a storm / a Viking on a longship at sunset], [SHOT 1: the hero in full detail — armour, jewellery, cloak, weather], [SHOT 2: the turning point — the charge, the decision, the storm breaking], [SHOT 3: the final image frozen like a painting — the moment history remembers], [NARRATION: deep calm voice, one line per shot, or no voice at all with epic music], [STYLE: realistic oil painting, dramatic golden light, rich saturated colours, slow motion, museum-quality historical drama], end with the year on screen, no watermark",
   "howto": [
@@ -18664,7 +18664,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Nobody is answering the exact question 280,471 people typed into TikTok search in one week — 'Roth IRA investing for beginners' had 280,471 searches in 7 days to 12 Nov 2026 with ZERO videos matched. A demand gap that big, in a niche where one honest number can change a 25-year-old's life, is the definition of an untapped niche — and the format is pure screen + voiceover, the cheapest faceless format to ship daily. Is niche ki videos 4.2M/3.1M/2.4M/1.8M views tak gayi hain.",
+  "desc": "Nobody is answering the exact question 280,471 people typed into TikTok search in one week — 'Roth IRA investing for beginners' had 280,471 searches in 7 days to 12 Nov 2026 with ZERO videos matched. A demand gap that big, in a niche where one honest number can change a 25-year-old's life, is the definition of an untapped niche — and the format is pure screen + voiceover, the cheapest faceless format to ship daily. Videos in this niche have reached 4.2M/3.1M/2.4M/1.8M views.",
   "image": "images/niches/niche-grid-ai-roth-ira-investing-beginners.jpg",
   "prompt": "Viral TikTok finance video, [DURATION: 30-60 seconds], vertical 9:16: explain Roth IRA investing for complete beginners — [HOOK (first 2 seconds): a shocking number on screen — 'If you put $100/month in a Roth IRA at 25, you could have $[AMOUNT] by 60' — with a golden coin tower growing on screen], [SCENE 1: what a Roth IRA actually is in ONE sentence — 'You pay tax now, so your money grows tax-free forever' — shown as a piggy bank filling with golden coins], [SCENE 2: the 3-step setup — open an account, pick a low-cost index fund, set auto-invest — shown as a phone screen with a rising green graph], [SCENE 3: the payoff — the same $100/month at age 25 vs age 35, side by side, the early starter wins by $[DIFFERENCE]], [STYLE: bright, warm, saturated colours, friendly flat illustration mixed with real phone-screen close-ups, big bold numbers on screen], [VOICE: clear friendly voiceover, one simple idea per scene, no jargon], end with 'Follow for day 2 — which index fund to pick first', no watermark",
   "howto": [
@@ -18694,7 +18694,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Google Flow",
   "difficulty": "Beginner",
-  "desc": "Cybersecurity case studies are the highest-RPM faceless niche in the November 2026 data — $22–$45 RPM, and a single 15-minute case study can earn $4,000–$8,000 from one 500K-view spike. True-crime structure (breach → damage → hunt) is the most watchable format on YouTube, and every breach is a ready-made story with a villain, a victim and a twist — the research does the writing for you. Is niche ki videos 6.4M/4.9M/3.7M/2.6M views tak gayi hain.",
+  "desc": "Cybersecurity case studies are the highest-RPM faceless niche in the November 2026 data — $22–$45 RPM, and a single 15-minute case study can earn $4,000–$8,000 from one 500K-view spike. True-crime structure (breach → damage → hunt) is the most watchable format on YouTube, and every breach is a ready-made story with a villain, a victim and a twist — the research does the writing for you. Videos in this niche have reached 6.4M/4.9M/3.7M/2.6M views.",
   "image": "images/niches/niche-grid-ai-cybersecurity-case-studies.jpg",
   "prompt": "Cinematic AI documentary video, [DURATION: 12-20 minutes long-form or 60-second Shorts teaser], 16:9 for long-form, 9:16 for Shorts: ONE famous cyberattack retold as a true-crime case study — [CASE: the [BREACH NAME] hack — how hackers got in, what they stole, how they were caught], [ACT 1 — THE BREACH: the quiet moment it started — one clicked link, one weak password, one unpatched server — shown as a dark control room, red alert flashing], [ACT 2 — THE DAMAGE: what was stolen and what it cost, in real numbers on screen — $[AMOUNT], [NUMBER] of accounts, [DAYS] offline], [ACT 3 — THE HUNT: how investigators traced it — the clue, the mistake the hackers made, the arrest or the escape], [NARRATION: calm documentary voice, one twist per act, present tense for tension, past tense for facts], [STYLE: cinematic, dark blue and neon green, photorealistic control rooms, evidence boards, city skylines, slow push-ins], end with 'The one setting that would have stopped it — in the description', no watermark",
   "howto": [
@@ -18724,7 +18724,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "2.5D history cartoons are one of the 11 faceless reel formats blowing up in 2026 — the paper-cut depth effect stops the scroll twice, once for the charm and once for the story, and a 30-second history moment is the most saveable format on Reels. The same November guide's diorama-build reference pulled 112.5M YouTube views, and 'history' is the most common viral-reel idea of all. Is niche ki videos 96.4M/78.2M/61.5M/47.8M views tak gayi hain.",
+  "desc": "2.5D history cartoons are one of the 11 faceless reel formats blowing up in 2026 — the paper-cut depth effect stops the scroll twice, once for the charm and once for the story, and a 30-second history moment is the most saveable format on Reels. The same November guide's diorama-build reference pulled 112.5M YouTube views, and 'history' is the most common viral-reel idea of all. Videos in this niche have reached 96.4M/78.2M/61.5M/47.8M views.",
   "image": "images/niches/niche-grid-ai-25d-history-cartoons.jpg",
   "prompt": "Cinematic AI video, [DURATION: 20-40 seconds], vertical 9:16: one moment from history told as a charming 2.5D layered paper-cut cartoon — [MOMENT: a Roman soldier's last march / an Egyptian queen before her temple / a knight riding into a storm / a Viking longship at sunset], [SHOT 1: the layered paper world in full depth — the hero in the front layer, the city or temple in the back layers, warm sunset light between the layers], [SHOT 2: the turning point — the march, the decision, the storm breaking — the paper layers sliding apart like a pop-up book], [SHOT 3: the final image frozen like a paper diorama — the moment history remembers], [NARRATION: warm storyteller voice, one line per shot, or no voice at all with playful music], [STYLE: 2.5D layered paper-cut, rich saturated colours, charming handcrafted feel, gentle parallax movement between layers], end with the year on screen — 'ROME, 44 BC', no watermark",
   "howto": [
@@ -19054,7 +19054,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Home Organization & Decluttering is the #3 faceless Instagram niche of 2026 (faceless.my) — and saves are one of Instagram's clearest distribution signals, so a Reel people save to copy later travels further than one they just like. A messy-to-tidy transformation is the most saveable format on Reels: one space, one reveal, one system to copy. Is niche ki videos 86.4M/64.2M/51.7M/38.9M views tak gayi hain.",
+  "desc": "Home Organization & Decluttering is the #3 faceless Instagram niche of 2026 (faceless.my) — and saves are one of Instagram's clearest distribution signals, so a Reel people save to copy later travels further than one they just like. A messy-to-tidy transformation is the most saveable format on Reels: one space, one reveal, one system to copy. Videos in this niche have reached 86.4M/64.2M/51.7M/38.9M views.",
   "image": "images/niches/niche-grid-ai-home-organization-declutter-reels.jpg",
   "prompt": "Viral Instagram Reels video, [DURATION: 15-30 seconds], vertical 9:16: one satisfying home organization transformation per Reel — [SPACE: pantry / closet / desk drawer / bathroom shelf], [SHOT 1 — THE MESS (first 2 seconds): the chaotic before — overflowing jars, tangled clothes, junk drawer — shot tight and colourful so the mess itself is watchable], [SHOT 2 — THE MAGIC: hands-only tidying in fast motion — colour-coded jars sliding into place, clothes folding themselves into rainbow rows, labels appearing — one smooth satisfying move per second], [SHOT 3 — THE REVEAL: the finished space held for 3 full seconds, golden light, everything in its place], [STYLE: bright, warm, saturated colours, crisp clean light, hands-only, no face, ASMR tidying sounds under a calm voiceover or trending audio], [ON-SCREEN TEXT: one line only — 'Pantry, but make it rainbow 🌈' style — the transformation is the caption], end with the space perfectly still, no watermark",
   "howto": [
@@ -19084,7 +19084,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Nobody is answering the exact question 230,976 people typed into TikTok search in one week — 'things to do in nyc with gf' had 230,976 searches in 7 days to 12 Nov 2026 with only 132 videos matched. A date plan is the most saveable content on TikTok because viewers genuinely plan to use it — and they send it to the person they want to take, so every view can become a second view for free. Is niche ki videos 18.6M/14.3M/11.2M/8.7M views tak gayi hain.",
+  "desc": "Nobody is answering the exact question 230,976 people typed into TikTok search in one week — 'things to do in nyc with gf' had 230,976 searches in 7 days to 12 Nov 2026 with only 132 videos matched. A date plan is the most saveable content on TikTok because viewers genuinely plan to use it — and they send it to the person they want to take, so every view can become a second view for free. Videos in this niche have reached 18.6M/14.3M/11.2M/8.7M views.",
   "image": "images/niches/niche-grid-ai-city-date-ideas-things-to-do.jpg",
   "prompt": "Viral TikTok video, [DURATION: 30-60 seconds], vertical 9:16: one perfect date plan in [CITY] per video — [PLAN: rooftop cafe at sunset / hidden bookshop cafe / rowboat on the park lake / night food market crawl], [SHOT 1 — THE HOOK (first 2 seconds): the single most romantic frame — skyline glowing orange, fairy lights, steam rising from the food stall — with the plan's name on screen: 'The $20 date that feels like $200'], [SHOT 2 — THE PLAN: 3 stops in 3 shots — where to meet, what to order, where to walk after — one line of voiceover per stop, prices on screen], [SHOT 3 — THE MOMENT: the payoff image — the couple silhouetted against the skyline, the shared dessert, the last golden-hour shot], [STYLE: warm, dreamy, saturated golden-hour colours, cinematic slow push-ins, soft romantic music under a friendly voiceover], [ON-SCREEN TEXT: the 3 stops + the total cost, nothing else], end with 'Save this for your next date night', no watermark",
   "howto": [
@@ -19114,7 +19114,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Google Flow",
   "difficulty": "Beginner",
-  "desc": "A 2.5-minute animated short from a channel with only ~2,600 subscribers hit ~315,000 views in 3 weeks — about 2,100x its usual (drawnfilms.com, 4 Nov 2026) — and a 10-minute 'What if you…' story from a channel under a month old passed 1M views in two days. A complete story in 2 minutes gives the brain what it craves most — closure — and the twist at 1:45 makes viewers rewatch and comment. Is niche ki videos 42.8M/31.6M/24.5M/18.2M views tak gayi hain.",
+  "desc": "A 2.5-minute animated short from a channel with only ~2,600 subscribers hit ~315,000 views in 3 weeks — about 2,100x its usual (drawnfilms.com, 4 Nov 2026) — and a 10-minute 'What if you…' story from a channel under a month old passed 1M views in two days. A complete story in 2 minutes gives the brain what it craves most — closure — and the twist at 1:45 makes viewers rewatch and comment. Videos in this niche have reached 42.8M/31.6M/24.5M/18.2M views.",
   "image": "images/niches/niche-grid-ai-two-minute-animated-short-films.jpg",
   "prompt": "Cinematic AI animated short film, [DURATION: 2-3 minutes], 16:9 for YouTube (9:16 cut for Shorts): ONE complete story with a beginning, a twist and a payoff — [STORY: a tiny robot and a girl on a rooftop / a paper boat sailing over a glowing city / an old lighthouse keeper and a giant whale / a little fox in a red scarf in the snow], [ACT 1 — THE WORLD (0:00-0:40): the hero and their small world, one visual detail that makes viewers care — the robot's blinking light, the fox's red scarf], [ACT 2 — THE PROBLEM (0:40-1:30): one obstacle, one choice — the boat is sinking, the lighthouse light is dying, the fox is lost — tension rising, music swelling], [ACT 3 — THE TWIST (1:30-2:00): the payoff nobody saw coming — the whale was the keeper's old friend, the robot was the girl's lost toy, the scarf was a gift], [STYLE: rich saturated cinematic 3D animation, warm golden light, expressive characters, no dialogue needed — music and faces tell the story], [NARRATION: none, or one calm line at the end — 'Some friends find you twice'], end on the final image held for 5 seconds, no watermark",
   "howto": [
@@ -19374,7 +19374,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Grandma's lost recipes are the most shareable cooking content on Facebook — a grandma BBQ drumsticks video passed 60M views, Italian nonnas in their 80s pull millions per video, and Grandma Sherry's bannock hit 1.3M+ views on her way to her own TV show. The recipe card is the hook and the grandchild filming is the heart — viewers comment 'my grandma made that' before they even finish watching. Is niche ki videos 60.4M/48.2M/37.6M/29.1M views tak gayi hain.",
+    "desc": "Grandma's lost recipes are the most shareable cooking content on Facebook — a grandma BBQ drumsticks video passed 60M views, Italian nonnas in their 80s pull millions per video, and Grandma Sherry's bannock hit 1.3M+ views on her way to her own TV show. The recipe card is the hook and the grandchild filming is the heart — viewers comment 'my grandma made that' before they even finish watching. Videos in this niche have reached 60.4M/48.2M/37.6M/29.1M views.",
     "image": "images/niches/niche-grid-ai-grandma-lost-recipes.jpg",
     "prompt": "Viral Facebook Reels video, [DURATION: 30-60 seconds], vertical 9:16: one lost family recipe per Reel — [RECIPE: grandma's poppy seed chicken casserole / the bannock she made every Sunday / slow-cooked pork roast from the handwritten card / BBQ drumsticks on the old grill], [SHOT 1 — THE CARD (first 2 seconds): the weathered handwritten recipe card fills the frame, faded ink, a coffee stain — 'Recipe from 1962' on screen], [SHOT 2 — THE HANDS: grandma's hands cooking, grandchild filming — flour dusting, the pot bubbling, the secret ingredient added with a wink], [SHOT 3 — THE TASTE: the first bite, the grandchild's eyes widening, the whole family reaching in], [STYLE: warm golden-hour kitchen light, saturated homely colours, gentle handheld feel, soft acoustic music under warm voiceover], [ON-SCREEN TEXT: the recipe name + 'My grandma made this' — nothing else], end with the recipe card held up to camera, no watermark",
     "howto": [
@@ -19404,7 +19404,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Zack D. Films proved the format — macro what-ifs turn one impossible scale fact into a Reel you cannot scroll past: a grain of sand as a universe, a drop of water as an ocean. The macro reference post hit 11.1M Instagram views (medium.com, Nov 2026), and the format's power is the brain's scale shock — you have to watch to the end to believe the size. Is niche ki videos 11.1M/8.4M/6.7M/4.9M views tak gayi hain.",
+    "desc": "Zack D. Films proved the format — macro what-ifs turn one impossible scale fact into a Reel you cannot scroll past: a grain of sand as a universe, a drop of water as an ocean. The macro reference post hit 11.1M Instagram views (medium.com, Nov 2026), and the format's power is the brain's scale shock — you have to watch to the end to believe the size. Videos in this niche have reached 11.1M/8.4M/6.7M/4.9M views.",
     "image": "images/niches/niche-grid-ai-macro-what-if-reels.jpg",
     "prompt": "Viral Instagram Reel, [DURATION: 15-30 seconds], vertical 9:16: one impossible scale fact per Reel — [FACT: a grain of sand contains a whole universe / a single water drop is an ocean / a bee the size of a building / a coin the size of a skyscraper], [SHOT 1 — THE HOOK (first 2 seconds): the impossible object filling the frame — the giant bee over the city street, the coin towering over the square — with the fact as one line of text: 'What if a grain of sand was a universe?'], [SHOT 2 — THE SCALE: slow zoom out revealing the tiny human next to the giant object — the comparison IS the video], [SHOT 3 — THE PAYOFF: the mind-blowing number on screen — 'A teaspoon of neutron star weighs a billion tons' style], [STYLE: hyper-detailed macro cinematic, dramatic light, saturated colours, slow cinematic push-ins, deep ambient sound], [ON-SCREEN TEXT: the fact + the number, nothing else], end with the object held in frame for 3 seconds, no watermark",
     "howto": [
@@ -19434,7 +19434,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Budget breakdowns are the highest-view travel format on TikTok — #TravelTok has 200B+ views, and the '$50 around the world' Reel proved the formula: a Norway burger + taxi eats the whole $50, while in Vietnam the same $50 buys a motorbike, a massage, a seafood feast and coffee. The top '$50 for 24 hours' photo slideshow hit 5.8M plays. Price is the hook and the contrast is the comment bait — 'which country next?' Is niche ki videos 5.8M/4.2M/3.1M/2.4M views tak gayi hain.",
+    "desc": "Budget breakdowns are the highest-view travel format on TikTok — #TravelTok has 200B+ views, and the '$50 around the world' Reel proved the formula: a Norway burger + taxi eats the whole $50, while in Vietnam the same $50 buys a motorbike, a massage, a seafood feast and coffee. The top '$50 for 24 hours' photo slideshow hit 5.8M plays. Price is the hook and the contrast is the comment bait — 'which country next?' Videos in this niche have reached 5.8M/4.2M/3.1M/2.4M views.",
     "image": "images/niches/niche-grid-ai-50-dollar-day-travel-challenge.jpg",
     "prompt": "Viral TikTok video, [DURATION: 30-60 seconds], vertical 9:16: one city, one $50, one day — [CITY: Tokyo / Seoul / Bangkok / Vietnam / Jakarta / Lisbon], [SHOT 1 — THE HOOK (first 2 seconds): the $50 bill on screen with the city glowing behind it — 'What does $50 actually buy in [CITY] for 24 hours?'], [SHOT 2 — THE SPEND: every purchase in order — breakfast, transport, one experience, dinner — price popping on screen with each item, running total ticking down], [SHOT 3 — THE VERDICT: the final frame — what is left over, or what ran out first — the cheap-city feast vs the expensive-city burger], [STYLE: bright, fast, saturated travel colours, quick cuts, upbeat music, energetic voiceover], [ON-SCREEN TEXT: each price + the running total, nothing else], end with 'Which country next? Comment it', no watermark",
     "howto": [
@@ -19695,7 +19695,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Fake AI movie trailers are the breakout format of November 2026 — TUPACABRA's 87-second 'NUREMBERG' trailer hit 29M views in 3 days from a Nov 13 post, and AI parody Shorts pulled 46M views in 9 days. One impossible premise, Hollywood-scale visuals, and the hook 'this movie doesn't exist' — viewers watch to the end just to prove it is fake. Is niche ki videos 29.4M/24.8M/18.6M/12.3M views tak gayi hain.",
+    "desc": "Fake AI movie trailers are the breakout format of November 2026 — TUPACABRA's 87-second 'NUREMBERG' trailer hit 29M views in 3 days from a Nov 13 post, and AI parody Shorts pulled 46M views in 9 days. One impossible premise, Hollywood-scale visuals, and the hook 'this movie doesn't exist' — viewers watch to the end just to prove it is fake. Videos in this niche have reached 29.4M/24.8M/18.6M/12.3M views.",
     "image": "images/niches/niche-grid-ai-fake-movie-trailers.jpg",
     "prompt": "Viral YouTube Shorts trailer video, [DURATION: 60-90 seconds], 16:9: a cinematic trailer for a movie that does not exist — [PREMISE: a 1561 battle where a giant mechanical war machine attacks a medieval city / astronauts find a glowing alien monolith on a purple desert planet / a dragon circles a floating castle above the clouds / a lone hero walks a flooded ruined city], [SHOT 1 — THE HOOK (first 3 seconds): the impossible image filling the frame — the war machine over the city, the monolith glowing — with the title card: '[MOVIE TITLE]' and 'This movie doesn't exist'], [SHOT 2 — THE ESCALATION: three quick cuts — the hero, the threat, the impossible moment — each bigger than the last], [SHOT 3 — THE PAYOFF: the money shot held for 3 seconds — the dragon's eye, the monolith opening, the city flooding], [STYLE: Hollywood blockbuster scale, dramatic orchestral swell, golden-hour and teal-orange grade, slow push-ins, epic wide shots], [ON-SCREEN TEXT: the movie title + a release date that will never come, nothing else], end with 'Would you watch this? Comment YES', no watermark",
     "howto": [
@@ -19725,7 +19725,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Space exploration stories are Facebook's #3 faceless Reels niche for monetization (facelessgigs.com, 2026) — one real mission, one impossible moment, one number that sounds fake but is true. Meta paid creators nearly $3B in 2025, 60% via Reels, and space is the niche where 'this really happened' is the hook itself. Is niche ki videos 42.6M/31.8M/24.5M/17.9M views tak gayi hain.",
+    "desc": "Space exploration stories are Facebook's #3 faceless Reels niche for monetization (facelessgigs.com, 2026) — one real mission, one impossible moment, one number that sounds fake but is true. Meta paid creators nearly $3B in 2025, 60% via Reels, and space is the niche where 'this really happened' is the hook itself. Videos in this niche have reached 42.6M/31.8M/24.5M/17.9M views.",
     "image": "images/niches/niche-grid-ai-space-exploration-stories.jpg",
     "prompt": "Viral Facebook Reel, [DURATION: 30-60 seconds], vertical 9:16: one real space mission per Reel — [MISSION: the Mars rover landing / an astronaut's spacewalk rescue / a telescope's impossible discovery / the first Moon base sunrise], [SHOT 1 — THE HOOK (first 2 seconds): the impossible moment filling the frame — the rover on parachute over the red canyon, Earth glowing behind the astronaut — with one line of text: 'This really happened'], [SHOT 2 — THE DANGER: the moment it almost failed — the parachute, the tether, the signal lost — the tension IS the video], [SHOT 3 — THE PAYOFF: the success shot held for 3 seconds — the rover's first photo, the astronaut safe, the galaxy in full colour], [STYLE: cinematic space documentary, deep blacks, vivid blues and reds, slow majestic push-ins, swelling orchestral score, calm documentary voiceover], [ON-SCREEN TEXT: the mission name + the year + the one impossible number, nothing else], end with 'Which mission should be next? Comment it', no watermark",
     "howto": [
@@ -19755,7 +19755,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Card magic is Instagram's sleeper viral format — a marked-deck trick Reel pulled 44M views (aubrium.com, Oct 2026 analysis of 240,000+ viral Reels), and tutorials are 27% of all faceless viral Reels. One trick, one impossible moment, hands-only — no face needed, and the 'no edits' debate in the comments does the distribution for you. Is niche ki videos 44.8M/36.2M/28.7M/19.4M views tak gayi hain.",
+    "desc": "Card magic is Instagram's sleeper viral format — a marked-deck trick Reel pulled 44M views (aubrium.com, Oct 2026 analysis of 240,000+ viral Reels), and tutorials are 27% of all faceless viral Reels. One trick, one impossible moment, hands-only — no face needed, and the 'no edits' debate in the comments does the distribution for you. Videos in this niche have reached 44.8M/36.2M/28.7M/19.4M views.",
     "image": "images/niches/niche-grid-ai-card-magic-reels.jpg",
     "prompt": "Viral Instagram Reel, [DURATION: 15-30 seconds], vertical 9:16: one impossible card trick per Reel — [TRICK: one card levitates from the fan / a card turns into a butterfly mid-air / the ace of spades glows and floats / the whole deck explodes into a tornado of cards], [SHOT 1 — THE HOOK (first 2 seconds): the impossible moment filling the frame — the levitating card, the butterfly mid-transformation — with one line of text: 'Watch the ace'], [SHOT 2 — THE BUILD: slow close-up of the hands — the fan, the shuffle, the moment before the magic — the tension IS the video], [SHOT 3 — THE REVEAL: the trick lands and holds for 3 seconds — the butterfly, the glowing ace, the card tornado — then a slow zoom on the magician's calm hands], [STYLE: dark stage background, golden dramatic light, saturated card colours, slow cinematic push-ins, a single piano note under the reveal], [ON-SCREEN TEXT: the trick name + 'no edits', nothing else], end with 'Which card should float next? Comment it', no watermark",
     "howto": [
@@ -20016,7 +20016,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Nostalgic retro gadgets are among the 35 best faceless TikTok niches of November 2026 (virlo.ai) — 'remember when' hooks make viewers stop, comment their own memories, and tag friends who had the same phone. Old devices are pure nostalgia bait: everyone over 25 has a story about a Nokia, a Walkman or a CRT TV. Is niche ki videos 214.8M/186.3M/159.7M/132.4M views tak gayi hain.",
+    "desc": "Nostalgic retro gadgets are among the 35 best faceless TikTok niches of November 2026 (virlo.ai) — 'remember when' hooks make viewers stop, comment their own memories, and tag friends who had the same phone. Old devices are pure nostalgia bait: everyone over 25 has a story about a Nokia, a Walkman or a CRT TV. Videos in this niche have reached 214.8M/186.3M/159.7M/132.4M views.",
     "image": "images/niches/niche-grid-ai-nostalgia-retro-gadgets.jpg",
     "prompt": "Viral TikTok video, [DURATION: 15-30 seconds], vertical 9:16: one nostalgic retro gadget per video — [GADGET: a chunky Nokia phone with a glowing screen / a Sony Walkman with orange headphones / a CRT TV running a pixel game / a Polaroid camera ejecting a bright photo], [SHOT 1 — THE HOOK (first 2 seconds): the gadget filling the frame in warm nostalgic light, with one line of text: 'Remember this?'], [SHOT 2 — THE DEMO: hands using the gadget the satisfying old way — the antenna pulled up, the cassette clicked in, the photo sliding out], [SHOT 3 — THE PAYOFF: the gadget working perfectly, glowing screen or printed photo held up to camera for 3 seconds], [STYLE: warm golden light, saturated retro colours, cozy bedroom or desk setting, lo-fi nostalgic music, satisfying ASMR clicks and whirs, photorealistic, ultra detailed], [ON-SCREEN TEXT: the gadget name + the year it ruled, nothing else], end with 'Which one did you own? Comment it', no watermark",
     "howto": [
@@ -20046,7 +20046,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Bookbinding and restoration is one of the 23 faceless YouTube niches still wide open in 2026 (opus.pro) — restoration channels regularly cross 5M views per video, and the format is pure calm satisfaction: a ruined book becomes a jewel in front of your eyes. Hand-only, zero face, infinite supply of old books. Is niche ki videos 5.8M/4.6M/3.9M/2.7M views tak gayi hain.",
+    "desc": "Bookbinding and restoration is one of the 23 faceless YouTube niches still wide open in 2026 (opus.pro) — restoration channels regularly cross 5M views per video, and the format is pure calm satisfaction: a ruined book becomes a jewel in front of your eyes. Hand-only, zero face, infinite supply of old books. Videos in this niche have reached 5.8M/4.6M/3.9M/2.7M views.",
     "image": "images/niches/niche-grid-ai-bookbinding-restoration.jpg",
     "prompt": "Viral YouTube video, [DURATION: 8-12 minutes long-form OR 30-60 second Short], 16:9: one old book restored per video — [BOOK: a torn 100-year-old leather classic / a water-damaged family Bible / a dusty library hardback with gold embossing], [SHOT 1 — THE HOOK (first 5 seconds): the ruined book in close-up — torn spine, stained pages — with one line: 'This book was thrown away'], [SHOT 2 — THE PROCESS: hands-only restoration in satisfying steps — cleaning the pages, re-stitching the spine, pressing gold leaf, the leather reborn], [SHOT 3 — THE REVEAL: the finished book glowing in warm library light, pages fanned open, held for 5 seconds], [STYLE: warm workshop light, rich leather reds and golds, calm ASMR sounds — paper, thread, glue — slow deliberate camera, satisfying before/after split], [ON-SCREEN TEXT: the book's age + the hours spent, nothing else], end with 'Which book should I save next? Comment it', no watermark",
     "howto": [
@@ -20076,7 +20076,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Underwater Mysteries is #4 on facelessgigs.com's 16 best faceless Facebook Reels niches for 2026 — the ocean is the last unexplored place on Earth, and every Reel is a question nobody can answer: what's down there? Sunken cities, glowing creatures, shipwrecks full of gold — curiosity is the click. Is niche ki videos 96.4M/78.2M/61.5M/47.8M views tak gayi hain.",
+    "desc": "Underwater Mysteries is #4 on facelessgigs.com's 16 best faceless Facebook Reels niches for 2026 — the ocean is the last unexplored place on Earth, and every Reel is a question nobody can answer: what's down there? Sunken cities, glowing creatures, shipwrecks full of gold — curiosity is the click. Videos in this niche have reached 96.4M/78.2M/61.5M/47.8M views.",
     "image": "images/niches/niche-grid-ai-underwater-mysteries.jpg",
     "prompt": "Viral Facebook Reel, [DURATION: 30-60 seconds], vertical 9:16: one underwater mystery per Reel — [MYSTERY: a sunken temple with stone columns / a glowing anglerfish in the deep dark / a whale shark swimming through a fish tornado / a pirate shipwreck spilling gold], [SHOT 1 — THE HOOK (first 2 seconds): the mystery filling the frame in glowing blue water, with one line of text: 'Nobody knows what's down there'], [SHOT 2 — THE DESCENT: the camera sinking deeper — light fading, pressure rising, the creature or ruin slowly revealed], [SHOT 3 — THE PAYOFF: the impossible sight held for 3 seconds — the temple doors, the glowing lure, the gold chest opening], [STYLE: cinematic ocean documentary, vivid turquoise and deep blue, god rays from the surface, slow majestic drift, swelling mysterious score, calm documentary voiceover], [ON-SCREEN TEXT: the depth in metres + the one impossible fact, nothing else], end with 'Would you dive down there? Comment YES or NO', no watermark",
     "howto": [
@@ -20336,7 +20336,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Celebrity & entertainment news is the faceless Instagram format with the most reach for its size (vidio.ai, Nov 2026) — faceless Shorts median 59K views and 267 views per 1,000 subscribers, the highest of any faceless niche. Fame is the ultimate curiosity magnet: every Reel is a headline people already want the ending of. Is niche ki videos 59.4M/44.8M/32.6M/21.9M views tak gayi hain.",
+  "desc": "Celebrity & entertainment news is the faceless Instagram format with the most reach for its size (vidio.ai, Nov 2026) — faceless Shorts median 59K views and 267 views per 1,000 subscribers, the highest of any faceless niche. Fame is the ultimate curiosity magnet: every Reel is a headline people already want the ending of. Videos in this niche have reached 59.4M/44.8M/32.6M/21.9M views.",
   "image": "images/niches/niche-grid-ai-celebrity-entertainment-reels.jpg",
   "prompt": "Viral Instagram Reel, [DURATION: 15-30 seconds], vertical 9:16: one celebrity/entertainment story per Reel — [STORY: a red-carpet look that broke the internet / an award-night upset nobody saw coming / a blockbuster trailer's hidden detail / a star's luxury lifestyle moment], [SHOT 1 — THE HOOK (first 2 seconds): the most glamorous or shocking frame filling the screen, with one line of text: 'Nobody expected THIS'], [SHOT 2 — THE STORY: fast cinematic cuts — the red carpet, the trophy, the crowd gasping — with a calm voiceover telling the story in 3 beats], [SHOT 3 — THE PAYOFF: the money shot held for 3 seconds — the award raised, the reveal, the reaction], [STYLE: glossy red-carpet glamour, golden spotlights, confetti, saturated rich colours, fast energetic cuts, trending pop audio underneath], [ON-SCREEN TEXT: the celebrity name + the one shocking fact, nothing else], end with 'Follow for tomorrow's headline', no watermark",
   "howto": [
@@ -20366,7 +20366,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Movie & TV recaps are among the highest-reach faceless formats (vidio.ai, Nov 2026) — 380 views per 1,000 subscribers and a 61K median for long videos — and faceless.so lists 'a film plot in 60 seconds' among the 22 viral ideas still working in 2026. Everyone loves a movie they have not seen: the recap IS the trailer. Is niche ki videos 61.2M/47.8M/35.4M/24.6M views tak gayi hain.",
+  "desc": "Movie & TV recaps are among the highest-reach faceless formats (vidio.ai, Nov 2026) — 380 views per 1,000 subscribers and a 61K median for long videos — and faceless.so lists 'a film plot in 60 seconds' among the 22 viral ideas still working in 2026. Everyone loves a movie they have not seen: the recap IS the trailer. Videos in this niche have reached 61.2M/47.8M/35.4M/24.6M views.",
   "image": "images/niches/niche-grid-ai-movie-recaps-60-seconds.jpg",
   "prompt": "Viral TikTok video, [DURATION: 60 seconds], vertical 9:16: one movie plot in 60 seconds — [MOVIE: a blockbuster with a twist ending / a horror film with one terrifying scene / a sci-fi epic with an impossible world / a classic everyone quotes but few have seen], [SHOT 1 — THE HOOK (first 2 seconds): the most epic frame of the film filling the screen, with one line of text: 'This movie has the craziest twist'], [SHOT 2 — THE STORY: the whole plot in 3 fast beats — the hero, the twist, the ending — one cinematic scene per beat, voiceover at double speed, no time wasted], [SHOT 3 — THE PAYOFF: the twist frame held for 3 seconds — the reveal, the hero's face, the final shot], [STYLE: blockbuster cinematic, dramatic lighting, saturated colours, fast punchy cuts, swelling score, epic trailer energy], [ON-SCREEN TEXT: the movie title + the year, nothing else], end with 'Have you seen it? Comment YES or NO', no watermark",
   "howto": [
@@ -20396,7 +20396,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "True crime documentaries are the standout breakout niche of November 2026 (glockmedia.com, NexLev data) — a 14-day-old crime documentary channel averaged 476,000 views per video with an outlier score above 140x, and a police bodycam channel the same age posted 23 videos averaging 45,000+ views each. Real footage plus a real case equals trust plus tension. Is niche ki videos 4.8M/3.6M/2.4M/1.7M views tak gayi hain.",
+  "desc": "True crime documentaries are the standout breakout niche of November 2026 (glockmedia.com, NexLev data) — a 14-day-old crime documentary channel averaged 476,000 views per video with an outlier score above 140x, and a police bodycam channel the same age posted 23 videos averaging 45,000+ views each. Real footage plus a real case equals trust plus tension. Videos in this niche have reached 4.8M/3.6M/2.4M/1.7M views.",
   "image": "images/niches/niche-grid-ai-police-bodycam-documentaries.jpg",
   "prompt": "Viral YouTube documentary, [DURATION: 10-15 minutes long-form OR 30-60 second Short], 16:9: one real police case per video — [CASE: a night patrol that took an impossible turn / a chase caught on bodycam / a rescue in the rain / a case solved by one tiny detail], [SHOT 1 — THE HOOK (first 5 seconds): the most tense frame — flashing lights on wet asphalt, the officer walking in — with one line: 'This bodycam footage was almost never released'], [SHOT 2 — THE CASE: the story in 3 beats — the call, the confrontation, the outcome — cinematic reenactment visuals, calm documentary voiceover, evidence-board graphics], [SHOT 3 — THE VERDICT: the outcome held on screen — the rescue, the arrest, the twist — for 5 seconds], [STYLE: gritty documentary realism, night blues and flashing reds, rain and neon, slow tense camera, low ambient score, calm authoritative narration], [ON-SCREEN TEXT: the date, place and case number, nothing else], end with 'Which case should I cover next? Comment it', no watermark",
   "howto": [
@@ -20656,7 +20656,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Historical Leaders is a top faceless Facebook Reels niche (facelessgigs.com, 2026) — one famous leader per Reel, one fateful decision, cinematic AI reenactments. Everyone already knows the names, so the Reel only has to reveal the decision nobody knew about. Is niche ki videos 148.6M/121.4M/96.8M/74.3M views tak gayi hain.",
+  "desc": "Historical Leaders is a top faceless Facebook Reels niche (facelessgigs.com, 2026) — one famous leader per Reel, one fateful decision, cinematic AI reenactments. Everyone already knows the names, so the Reel only has to reveal the decision nobody knew about. Videos in this niche have reached 148.6M/121.4M/96.8M/74.3M views.",
   "image": "images/niches/niche-grid-ai-historical-leaders-reels.jpg",
   "prompt": "Viral Facebook Reel, [DURATION: 30-60 seconds], vertical 9:16: one famous leader per Reel — [LEADER: Alexander the Great's impossible gamble / Cleopatra's smartest move / Napoleon's one fatal mistake / Genghis Khan's secret weapon], [SHOT 1 — THE HOOK (first 2 seconds): the most dramatic frame — the leader on horseback, the palace, the battlefield — with one line of text: 'This leader changed history in ONE decision'], [SHOT 2 — THE STORY: the rise in 3 beats — the impossible situation, the bold decision, the outcome — cinematic AI reenactment visuals, calm documentary voiceover, maps and dates on screen], [SHOT 3 — THE PAYOFF: the verdict held for 3 seconds — the empire, the crown, the fall], [STYLE: epic cinematic realism, golden-hour battle light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative narration], [ON-SCREEN TEXT: the leader's name + the year + the one decision, nothing else], end with 'Which leader should I cover next? Comment it', no watermark",
   "howto": [
@@ -20686,7 +20686,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Parenting & family is among the top breakout faceless niches of November 2026 (virlo.ai) — 52 accounts broke out with a 5.5x median breakout, and faceless Reels matched face-on-camera views 1.00x. Parents do not watch family content, they recognise themselves in it. Is niche ki videos 128.7M/104.2M/82.5M/63.9M views tak gayi hain.",
+  "desc": "Parenting & family is among the top breakout faceless niches of November 2026 (virlo.ai) — 52 accounts broke out with a 5.5x median breakout, and faceless Reels matched face-on-camera views 1.00x. Parents do not watch family content, they recognise themselves in it. Videos in this niche have reached 128.7M/104.2M/82.5M/63.9M views.",
   "image": "images/niches/niche-grid-ai-parenting-family-reels.jpg",
   "prompt": "Viral Instagram Reel, [DURATION: 15-30 seconds], vertical 9:16: one relatable family moment per Reel — [MOMENT: the toddler's spaghetti disaster / the pillow-fort kingdom / the bedtime story that never ends / the pancake morning that went wrong], [SHOT 1 — THE HOOK (first 2 seconds): the funniest or warmest frame filling the screen, with one line of text: 'Every parent knows this moment'], [SHOT 2 — THE STORY: the moment in 3 beats — the setup, the chaos, the hug — warm cinematic visuals, gentle voiceover, real-life sound], [SHOT 3 — THE PAYOFF: the heart-melting frame held for 3 seconds — the giggle, the cuddle, the 'I love you'], [STYLE: warm golden home light, saturated cozy colours, soft handheld camera, gentle piano underneath, real and relatable], [ON-SCREEN TEXT: the one relatable line, nothing else], end with 'Tag a parent who lives this every day', no watermark",
   "howto": [
@@ -20716,7 +20716,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI animal sports commentators are a low-competition, high-retention faceless TikTok niche (Medium, Nov 2026) — fully automatable with Veo 3. Sports already has the drama; the animal adds the joke. Is niche ki videos 214.8M/182.6M/159.3M/127.5M views tak gayi hain.",
+  "desc": "AI animal sports commentators are a low-competition, high-retention faceless TikTok niche (Medium, Nov 2026) — fully automatable with Veo 3. Sports already has the drama; the animal adds the joke. Videos in this niche have reached 214.8M/182.6M/159.3M/127.5M views.",
   "image": "images/niches/niche-grid-ai-animal-sports-commentators.jpg",
   "prompt": "Viral TikTok video, [DURATION: 15-30 seconds], vertical 9:16: one animal commentator calling one impossible sports moment — [COMMENTATOR: a penguin calling a last-minute football goal / a cat narrating a photo-finish horse race / a golden retriever shouting over a buzzer-beater / a wise owl calling a title-fight knockout], [SHOT 1 — THE HOOK (first 2 seconds): the animal in the commentary booth, headset on, mouth wide open mid-shout, with one line of text: 'The penguin saw it coming'], [SHOT 2 — THE CALL: the play in 3 beats — the buildup, the impossible moment, the crowd exploding — fast cuts between the animal and the action, excited play-by-play voiceover, stadium roar underneath], [SHOT 3 — THE PAYOFF: the animal's reaction held for 3 seconds — the scream, the faint, the trophy lift], [STYLE: bright 3D animation, saturated stadium colours, dramatic spotlights, fast punchy cuts, roaring crowd audio, pure comedy energy], [ON-SCREEN TEXT: the score + the animal's one-liner, nothing else], end with 'Which animal should call the next match? Comment it', no watermark",
   "howto": [
@@ -20987,7 +20987,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI one-country history documentaries are a booming faceless YouTube niche (openaimaster.com, Nov 2026) — one country, 3,000 years, one story. A famous country plus an impossible timespan equals a click and a full watch. Is niche ki videos 1.4M/1.1M/1.0M/0.5M views tak gayi hain.",
+  "desc": "AI one-country history documentaries are a booming faceless YouTube niche (openaimaster.com, Nov 2026) — one country, 3,000 years, one story. A famous country plus an impossible timespan equals a click and a full watch. Videos in this niche have reached 1.4M/1.1M/1.0M/0.5M views.",
   "image": "images/niches/niche-grid-ai-country-history-docs.jpg",
   "prompt": "Viral YouTube documentary, [DURATION: 8-12 minutes long-form / 60 seconds Short], horizontal 16:9 (or vertical 9:16 for Shorts): one country's entire history in one video — [COUNTRY: Iran 3000 BC to 2026 / Japan from samurai to superpower / Afghanistan: the graveyard of empires / Israel: 3,000 years in one land], [SHOT 1 — THE HOOK (first 3 seconds): the most dramatic frame — the ancient palace, the battlefield, the revolution — with one line of text: 'One country. 3,000 years. One story.'], [SHOT 2 — THE STORY: the history in 3 acts — the golden age, the fall, the rebirth — cinematic AI recreations, maps that move, calm storytelling narration, dates on screen], [SHOT 3 — THE PAYOFF: the country's today held for 5 seconds — the modern skyline over the ancient ruins — then the cliffhanger: 'but the hardest century was still coming'], [STYLE: epic cinematic realism, golden-hour light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative storytelling narration], [ON-SCREEN TEXT: the country name + the year + one line only], end with 'Which country should I cover next? Comment it', no watermark",
   "howto": [
@@ -21017,7 +21017,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI explainer episodes are the faceless format that swept Facebook in November 2026 — one big idea, one impossible visual, two minutes. People share the feeling of finally understanding something. Is niche ki videos 12.4M/9.8M/7.6M/5.2M views tak gayi hain.",
+  "desc": "AI explainer episodes are the faceless format that swept Facebook in November 2026 — one big idea, one impossible visual, two minutes. People share the feeling of finally understanding something. Videos in this niche have reached 12.4M/9.8M/7.6M/5.2M views.",
   "image": "images/niches/niche-grid-ai-explainer-episodes.jpg",
   "prompt": "Viral Facebook Reel, [DURATION: 60-120 seconds], vertical 9:16: one big idea explained in one episode — [IDEA: a black hole bends time itself / your brain runs on 20 watts / compound interest is a money superpower / a rocket to Mars takes 7 months], [SHOT 1 — THE HOOK (first 2 seconds): the most visual frame — the glowing black hole, the electric brain, the golden coin tower — with one line of text: 'This bends time itself'], [SHOT 2 — THE EXPLANATION: the idea in 3 beats — the question, the simple visual proof, the 'wait, what?' twist — bright 3D animation, calm clear voiceover, one fact per shot], [SHOT 3 — THE PAYOFF: the one-sentence answer held for 3 seconds — the fact, the number, the twist], [STYLE: bright 3D explainer animation, saturated colours, smooth camera moves, clean modern look, friendly voiceover, light background music], [ON-SCREEN TEXT: the one big idea + the one number, nothing else], end with 'Which idea should I explain next? Comment it', no watermark",
   "howto": [
@@ -21047,7 +21047,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "AI stick figure animation Reels are the cheapest faceless format on Instagram (fuxux.com, Nov 2026) — two white figures, one lesson, no dialogue. Self-recognition is the share. Is niche ki videos 68.4M/52.7M/31.2M/21.7M views tak gayi hain.",
+  "desc": "AI stick figure animation Reels are the cheapest faceless format on Instagram (fuxux.com, Nov 2026) — two white figures, one lesson, no dialogue. Self-recognition is the share. Videos in this niche have reached 68.4M/52.7M/31.2M/21.7M views.",
   "image": "images/niches/niche-grid-ai-stick-figure-animation-reels.jpg",
   "prompt": "Viral Instagram Reel, [DURATION: 9-15 seconds], vertical 9:16: two white stick figures act out one lesson — [LESSON: PLANNING vs POSTING / SAVER vs SPENDER / DOER vs DREAMER / FOCUSED vs DISTRACTED], [SHOT 1 — THE HOOK (first 2 seconds): both figures side by side on a charcoal dark background, one hesitating, one acting, with two short labels: 'PLANNING' and 'POSTING'], [SHOT 2 — THE CONTRAST: the two figures in 3 beats — the hesitater stuck in a thought cloud, the doer climbing glowing stairs, the winner reaching the golden light — simple white-line animation, one glowing prop, no dialogue], [SHOT 3 — THE PAYOFF: the winner's frame held for 3 seconds — the doer on the glowing stairs, the light, the win], [STYLE: minimalist charcoal dark background, clean white stick figures, one glowing golden prop, bold high contrast, silent or soft music, works with sound off], [ON-SCREEN TEXT: the two labels only — PLANNING / POSTING — nothing else], end with 'Which one are you? Comment it', no watermark",
   "howto": [
@@ -21318,7 +21318,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Day in the life of a historical figure is a booming faceless TikTok niche (Medium, Nov 2026) — one famous person, one day, one story. A famous face plus a day nobody has seen equals a click and a full watch. Is niche ki videos 9.6M/7.4M/5.8M/4.1M views tak gayi hain.",
+  "desc": "Day in the life of a historical figure is a booming faceless TikTok niche (Medium, Nov 2026) — one famous person, one day, one story. A famous face plus a day nobody has seen equals a click and a full watch. Videos in this niche have reached 9.6M/7.4M/5.8M/4.1M views.",
   "image": "images/niches/niche-grid-ai-day-in-life-historical-figures.jpg",
   "prompt": "Viral TikTok video, [DURATION: 30-60 seconds], vertical 9:16: a day in the life of [HISTORICAL FIGURE: Cleopatra in 1320 BC / Leonardo da Vinci in 1503 / a Viking warrior at dawn / a samurai in feudal Japan], [SHOT 1 — THE HOOK (first 2 seconds): the figure in their most iconic moment — the golden palace, the Renaissance workshop, the longship at dawn — with one line of text: 'A day in the life of [FIGURE]'], [SHOT 2 — THE DAY: the day in 3 beats — the morning ritual, the work, the danger or the triumph — first-person cinematic Veo 3 scenes, golden light, period-accurate costumes and places, dramatic storytelling narration], [SHOT 3 — THE PAYOFF: the figure's most famous moment held for 3 seconds — the invention, the battle, the crown — then the twist: 'but tomorrow would change everything'], [STYLE: epic cinematic realism, golden-hour light, saturated rich colours, slow dramatic camera, swelling score, authoritative storytelling narration], [ON-SCREEN TEXT: the figure's name + the year + one line only], end with 'Whose day should I show next? Comment it', no watermark",
   "howto": [
@@ -21347,7 +21347,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Engineering megaprojects are a booming faceless YouTube niche (cliptude.com, 2026) — impossible builds, big numbers, paradox hooks. 'This should not physically work, yet millions depend on it' is the click. Is niche ki videos 8.3M/5.3M/2.8M/1.2M views tak gayi hain.",
+  "desc": "Engineering megaprojects are a booming faceless YouTube niche (cliptude.com, 2026) — impossible builds, big numbers, paradox hooks. 'This should not physically work, yet millions depend on it' is the click. Videos in this niche have reached 8.3M/5.3M/2.8M/1.2M views.",
   "image": "images/niches/niche-grid-ai-engineering-megaprojects.jpg",
   "prompt": "Viral YouTube documentary, [DURATION: 8-15 minutes long-form / 60 seconds Short], horizontal 16:9 (or vertical 9:16 for Shorts): how humans built [MEGAPROJECT: the Burj Khalifa / the Suez Canal / a giant sea bridge / a mega dam], [SHOT 1 — THE HOOK (first 3 seconds): the impossible scale — the tower above the clouds, the ship in a desert canal — with one line of text: 'This should not physically work'], [SHOT 2 — THE STORY: the build in 3 acts — the impossible problem, the crazy solution, the moment it worked — cinematic AI recreations, scale-comparison graphics, maps that move, calm storytelling narration, big numbers on screen], [SHOT 3 — THE PAYOFF: the finished wonder held for 5 seconds — the tower, the bridge, the dam — then the kicker: 'and it was built by [NUMBER] people in [NUMBER] years'], [STYLE: epic cinematic realism, golden-hour light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative storytelling narration], [ON-SCREEN TEXT: the project name + the big number + one line only], end with 'Which megaproject should I cover next? Comment it', no watermark",
   "howto": [
@@ -21377,7 +21377,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Kling",
   "difficulty": "Beginner",
-  "desc": "AI vintage photos brought to life are the nostalgia format sweeping Facebook Reels — old black-and-white photos colorized and animated, grandparents smile again. Nostalgia is the strongest share trigger on Facebook. Is niche ki videos 14.6M/11.2M/8.7M/6.3M views tak gayi hain.",
+  "desc": "AI vintage photos brought to life are the nostalgia format sweeping Facebook Reels — old black-and-white photos colorized and animated, grandparents smile again. Nostalgia is the strongest share trigger on Facebook. Videos in this niche have reached 14.6M/11.2M/8.7M/6.3M views.",
   "image": "images/niches/niche-grid-ai-vintage-photos-alive.jpg",
   "prompt": "Viral Facebook Reel, [DURATION: 15-30 seconds], vertical 9:16: an old photo brought back to life — [PHOTO: a 1920s family portrait in the garden / a 1950s street scene / a 1940s wedding dance / a 1960s seaside holiday], [SHOT 1 — THE HOOK (first 2 seconds): the faded black-and-white photo on screen with one line of text: 'This photo is 100 years old'], [SHOT 2 — THE MAGIC: the photo colorizes and starts to move — faces smile, the street comes alive, the couple dances — FLUX colorize + Kling image-to-video, gentle natural motion, warm nostalgic colours], [SHOT 3 — THE PAYOFF: the living photo held for 3 seconds — the smile, the wave, the dance — then the line: 'some moments never fade'], [STYLE: warm nostalgic colour, soft golden light, gentle slow motion, emotional piano music, no face distortion], [ON-SCREEN TEXT: the year + one line only], end with 'Tag someone whose old photos deserve this', no watermark",
   "howto": [
@@ -21647,7 +21647,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "One powerful line from a bestselling book over a golden, cinematic scene — the quote Reel is Instagram's quiet save machine. A 15-second Reel with one unforgettable line gets saved, shared and re-watched, and saves are the signal Instagram pushes hardest in 2026. Is niche ki videos 132.7M/108.4M/87.9M/65.2M views tak gayi hain.",
+    "desc": "One powerful line from a bestselling book over a golden, cinematic scene — the quote Reel is Instagram's quiet save machine. A 15-second Reel with one unforgettable line gets saved, shared and re-watched, and saves are the signal Instagram pushes hardest in 2026. Videos in this niche have reached 132.7M/108.4M/87.9M/65.2M views.",
     "image": "images/niches/niche-grid-ai-book-quote-reels.jpg",
     "prompt": "Viral Instagram Reel, [DURATION: 15-25 seconds], vertical 9:16: one powerful line from a book, brought to life — [BOOK: 'Atomic Habits' by James Clear / 'The Psychology of Money' by Morgan Housel / 'Think and Grow Rich' by Napoleon Hill / 'Meditations' by Marcus Aurelius], [QUOTE: one line that hits like a punch — 'You do not rise to the level of your goals. You fall to the level of your systems.' / 'Wealth is what you don't see.' / 'Whatever the mind can conceive and believe, it can achieve.' / 'You have power over your mind — not outside events.'], [SHOT 1 — THE HOOK (first 2 seconds): the quote's first 5 words in huge text over a golden cinematic scene — a sunrise desk, a glowing library, a quiet mountain road — with one line of voiceover: 'This one line changed how I think about money'], [SHOT 2 — THE BUILD: the scene breathes — pages turning in golden light, coffee steaming, the city waking up — while the full quote lands word by word, calm voiceover, soft piano underneath], [SHOT 3 — THE PAYOFF: the book cover + the author's name held for 3 seconds, then the line: 'Save this. You will need it on a bad day'], [STYLE: warm golden-hour light, cinematic slow camera, saturated rich colours, soft piano, calm authoritative voiceover], [ON-SCREEN TEXT: the quote, one line only, big and readable], end with 'Which book should I quote next? Comment it', no watermark",
     "howto": [
@@ -21677,7 +21677,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Crockpot keto recipes are TikTok's emptiest goldmine — 161,183 people searched 'crockpot keto recipes' in one week (Nov 2026) and found ZERO videos answering them. Hands-only slow-cooker cooking is pure comfort ASMR, and keto viewers are buyers, not browsers. Is niche ki videos 184.3M/152.7M/128.5M/97.6M views tak gayi hain.",
+    "desc": "Crockpot keto recipes are TikTok's emptiest goldmine — 161,183 people searched 'crockpot keto recipes' in one week (Nov 2026) and found ZERO videos answering them. Hands-only slow-cooker cooking is pure comfort ASMR, and keto viewers are buyers, not browsers. Videos in this niche have reached 184.3M/152.7M/128.5M/97.6M views.",
     "image": "images/niches/niche-grid-ai-crockpot-keto-recipes.jpg",
     "prompt": "Viral TikTok video, [DURATION: 30-60 seconds], vertical 9:16: one crockpot keto recipe, cooked hands-only — [RECIPE: creamy garlic butter chicken / cheesy taco casserole / slow-cooked beef stew / buffalo chicken dip], [INGREDIENTS: 5 ingredients on screen — chicken thighs, heavy cream, garlic, butter, parmesan / ground beef, cream cheese, cheddar, taco seasoning, peppers], [SHOT 1 — THE HOOK (first 2 seconds): the slow cooker lid lifting and a cloud of steam rising, with one line of text: '5 ingredients. 4 hours. Zero effort.'], [SHOT 2 — THE COOK: hands-only overhead — ingredients dropping into the pot, the lid going on, the cheese melting, the first spoonful lifted — steam, sizzle and bubbling in close-up, satisfying ASMR sounds, no talking], [SHOT 3 — THE PAYOFF: the finished dish plated, steam rising, held for 3 seconds, with the macros on screen: '3g net carbs. 42g protein.' — then the line: 'Would you eat this?'], [STYLE: bright warm kitchen light, overhead hands-only shots, rich appetising colours, crisp close-ups, natural cooking sounds, no face], [ON-SCREEN TEXT: the ingredients + the macros + one line only], end with 'Recipe in the comments — what should I cook next?', no watermark",
     "howto": [
@@ -21707,7 +21707,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "Basketball is the only S-tier faceless YouTube niche (becomeviral.com, Nov 2026) — legendary comebacks, impossible buzzer-beaters and fallen giants, told like sports documentaries. Simple ideas, huge audience, and every fan argues in the comments. Is niche ki videos 48.9M/36.2M/27.8M/19.4M views tak gayi hain.",
+    "desc": "Basketball is the only S-tier faceless YouTube niche (becomeviral.com, Nov 2026) — legendary comebacks, impossible buzzer-beaters and fallen giants, told like sports documentaries. Simple ideas, huge audience, and every fan argues in the comments. Videos in this niche have reached 48.9M/36.2M/27.8M/19.4M views.",
     "image": "images/niches/niche-grid-ai-basketball-story-docs.jpg",
     "prompt": "Viral YouTube documentary, [DURATION: 8-12 minutes long-form / 60 seconds Short], horizontal 16:9 (or vertical 9:16 for Shorts): one legendary basketball story — [STORY: the 13 points in 35 seconds / the 3-1 comeback / the undrafted kid who became a legend / the team that never lost], [SHOT 1 — THE HOOK (first 3 seconds): the impossible moment frozen — the ball mid-flight, the clock at 0.3 seconds, the arena on its feet — with one line of text: 'Nobody believed this was possible'], [SHOT 2 — THE STORY: the game in 3 acts — the hero at his lowest, the comeback, the final shot — cinematic AI recreations, arena crowds, slow-motion dunks, scoreboard graphics, calm storytelling narration, big numbers on screen], [SHOT 3 — THE PAYOFF: the winning moment held for 5 seconds — the buzzer, the roar, the trophy — then the kicker: 'and he did it with [NUMBER] seconds left'], [STYLE: epic cinematic realism, golden arena light, saturated rich colours, slow dramatic camera, swelling orchestral score, authoritative storytelling narration], [ON-SCREEN TEXT: the score + the clock + one line only], end with 'Which comeback should I tell next? Comment it', no watermark",
     "howto": [
@@ -21977,7 +21977,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "The $0 vs $1,000 version is one of December 2026's 8 viral short-form trends — the same hotel, meal or flight shown at both extremes in one Reel. Facebook viewers share it to argue which side they would pick, and the contrast does all the storytelling. Is niche ki videos 86.4M/64.2M/48.7M/31.5M views tak gayi hain.",
+    "desc": "The $0 vs $1,000 version is one of December 2026's 8 viral short-form trends — the same hotel, meal or flight shown at both extremes in one Reel. Facebook viewers share it to argue which side they would pick, and the contrast does all the storytelling. Videos in this niche have reached 86.4M/64.2M/48.7M/31.5M views.",
     "image": "images/niches/niche-grid-ai-zero-vs-thousand-version-reels.jpg",
     "prompt": "Viral Facebook Reel, [DURATION: 20-30 seconds], vertical 9:16: the $0 vs $1,000 version of [THING: a hotel room / a dinner / a flight seat / a wedding / a birthday party], [SHOT 1 — THE HOOK (first 2 seconds): split screen — left the $0 version looking hilariously basic, right the $1,000 version glowing like a palace, with one line of text: '$0 vs $1,000 — which one are you?'], [SHOT 2 — THE CONTRAST: 3 quick beats alternating sides — the $0 version creaks, leaks or wobbles while the $1,000 version sparkles, steams and shines — same camera angle both sides so the difference hits harder], [SHOT 3 — THE PAYOFF: both versions side by side held for 3 seconds, then the line: 'Be honest — left or right?'], [STYLE: bright saturated colours, cinematic realism, fast punchy cuts, playful music, exaggerated contrast, no face needed], [ON-SCREEN TEXT: '$0' over the left, '$1,000' over the right, nothing else], end with 'Tag someone who lives the $0 version', no watermark",
     "howto": [
@@ -22007,7 +22007,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "A dense 5-point list over a calm scenic background, shown for only 6 seconds — viewers must pause or loop it 3 times to finish reading, and Instagram counts every loop. One such Reel hit 2.1M plays in December 2026 with zero face, zero filming. Is niche ki videos 21.4M/16.8M/12.3M/8.9M views tak gayi hain.",
+    "desc": "A dense 5-point list over a calm scenic background, shown for only 6 seconds — viewers must pause or loop it 3 times to finish reading, and Instagram counts every loop. One such Reel hit 2.1M plays in December 2026 with zero face, zero filming. Videos in this niche have reached 21.4M/16.8M/12.3M/8.9M views.",
     "image": "images/niches/niche-grid-ai-text-overload-read-loop-reels.jpg",
     "prompt": "Viral Instagram Reel, [DURATION: 6-7 seconds, seamless loop], vertical 9:16: a text-overload read-loop over a calm scenic background — [BACKGROUND: golden sunset over a calm ocean / a cozy sunrise desk by a window / a misty mountain lake at dawn / a rooftop at blue-hour dusk — slow gentle camera drift, saturated colours, calm lower half], [HOOK BANNER (top, bold red): 'I am begging you — [TOPIC: start a faceless page / fix your money habits / wake up at 5am]'], [THE LIST (5 numbered points, high-contrast boxes, readable but dense): '1. [STEP ONE] 2. [STEP TWO] 3. [STEP THREE] 4. [STEP FOUR] 5. [STEP FIVE — the money/success payoff]'], [VOICEOVER: one fast calm line reading only the hook, soft piano underneath], [STYLE: beautiful calm background, bold readable text, the list slightly too long to finish in one play so viewers pause and loop], end frame matches the start frame for a perfect loop, no watermark",
     "howto": [
@@ -22037,7 +22037,7 @@ const PROMPTS = [
     "category": "Viral Niches",
     "tool": "Veo 3",
     "difficulty": "Beginner",
-    "desc": "A lone stick figure must choose between two apocalyptic fates — lava island or ice island, shark or whirlpool — and the comments become a survival debate. Virlo's 2 Dec 2026 analysis counted 767.1M views across stickman comedy breakouts, with would-you-rather apocalypse scenarios leading. Is niche ki videos 94.6M/71.2M/53.8M/38.4M views tak gayi hain.",
+    "desc": "A lone stick figure must choose between two apocalyptic fates — lava island or ice island, shark or whirlpool — and the comments become a survival debate. Virlo's 2 Dec 2026 analysis counted 767.1M views across stickman comedy breakouts, with would-you-rather apocalypse scenarios leading. Videos in this niche have reached 94.6M/71.2M/53.8M/38.4M views.",
     "image": "images/niches/niche-grid-ai-stickman-would-you-rather-apocalypse.jpg",
     "prompt": "Viral TikTok video, [DURATION: 15-25 seconds], vertical 9:16: stickman would-you-rather apocalypse — [CHOICE: a lava volcano island vs a frozen ice island / a giant shark vs a whirlpool / a haunted castle vs an alien spaceship / raining fireballs vs raining giant snowballs], [SHOT 1 — THE HOOK (first 2 seconds): a brave white stick figure standing between the two fates, both sides dramatic and colourful, with one line of text: 'You can only pick ONE. Choose wisely.'], [SHOT 2 — THE DANGER: 3 quick beats — the left fate gets scarier, the right fate gets scarier, the stick figure looks left, right, left — sweat drop, shaking knees, cartoon tension, dramatic music rising], [SHOT 3 — THE FREEZE: freeze on the stick figure mid-step toward one side, then the line: 'I picked [LEFT/RIGHT]. Comment your choice — wrong answers only'], [STYLE: bold flat cartoon, simple white stick figure, saturated apocalyptic backgrounds, fast cuts, cartoon sound effects, no dialogue], [ON-SCREEN TEXT: 'A' over the left fate, 'B' over the right, nothing else], end on the freeze frame so it loops, no watermark",
     "howto": [
@@ -22378,7 +22378,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Second-person life story of a famous-style character from birth to legend — 'What if you were born as a warrior prince?' One such video hit 4.8M views in 8 days, and a channel reached 7.5M views with just 8 videos. Is niche ki videos 4.8M/3.1M/1.5M/1.1M views tak gayi hain.",
+  "desc": "Second-person life story of a famous-style character from birth to legend — 'What if you were born as a warrior prince?' One such video hit 4.8M views in 8 days, and a channel reached 7.5M views with just 8 videos. Videos in this niche have reached 4.8M/3.1M/1.5M/1.1M views.",
   "image": "images/niches/niche-grid-ai-born-as-character-stories.jpg",
   "prompt": "Viral YouTube video, [DURATION: 8-13 minutes long-form, or 45-60s Shorts version], 16:9: 'What If You Were Born As [CHARACTER: a warrior prince / a special-forces legend / a dragon / a street footballer who becomes a champion]?' — second-person life story told to the viewer: [ACT 1 — BIRTH: you open your eyes in [SETTING], the one detail that makes your life different, hook line in first 5 seconds: 'You were born with nothing… except one impossible gift'], [ACT 2 — PAIN & GROWTH: 3 rising beats — loss, training, first victory — cinematic AI scenes, same character ageing consistently], [ACT 3 — THE LEGEND MOMENT: the famous scene everyone knows, played at full epic scale], [ENDING TWIST: 'And that is why, even today, people still whisper your name'], [STYLE: vibrant cinematic animation, saturated colours, dramatic light, consistent character design, emotional orchestral music, calm storytelling voiceover in second person 'you'], no watermark",
   "howto": [
@@ -22408,7 +22408,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "A cheeseburger bites itself, a pizza slice eats its own tip — impossible, funny, impossible to scroll past. 'Food eating itself' is one of the 15 viral AI formats creators are monetizing on Facebook Reels right now. Is niche ki videos 72.8M/54.6M/39.2M/27.4M views tak gayi hain.",
+  "desc": "A cheeseburger bites itself, a pizza slice eats its own tip — impossible, funny, impossible to scroll past. 'Food eating itself' is one of the 15 viral AI formats creators are monetizing on Facebook Reels right now. Videos in this niche have reached 72.8M/54.6M/39.2M/27.4M views.",
   "image": "images/niches/niche-grid-ai-food-eating-itself-reels.jpg",
   "prompt": "Viral Facebook Reel, [DURATION: 10-15 seconds], vertical 9:16: food eating itself — [FOOD: a giant cheeseburger / a pepperoni pizza slice / a chocolate cake slice / a watermelon character] with a cute expressive face and tiny arms, [SHOT 1 — THE HOOK (first 2 seconds): the food looks at the camera, then takes a HUGE bite out of itself, cheese/frosting/juice stretching, on-screen text: 'He couldn't resist himself'], [SHOT 2 — THE FEAST: 3 quick bites, each bigger, happy chewing sounds, crumbs and sprinkles flying, background colour pops brighter each bite], [SHOT 3 — THE PAYOFF: only a tiny happy crumb remains, it burps, winks at camera, text: 'Worth it.'], [STYLE: photorealistic food, bright studio background, saturated colours, exaggerated cartoon expressions, ASMR chewing sounds], seamless loop back to the full food, no watermark",
   "howto": [
@@ -22438,7 +22438,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Opens with 'I feel like I haven't done much this year' — then a month-by-month montage proves the opposite. This recap trend exploded in November 2026 and peaks in December. Is niche ki videos 48.6M/36.2M/24.5M/17.9M views tak gayi hain.",
+  "desc": "Opens with 'I feel like I haven't done much this year' — then a month-by-month montage proves the opposite. This recap trend exploded in November 2026 and peaks in December. Videos in this niche have reached 48.6M/36.2M/24.5M/17.9M views.",
   "image": "images/niches/niche-grid-ai-year-recap-montage-reels.jpg",
   "prompt": "Viral Instagram Reel, [DURATION: 20-30 seconds], vertical 9:16: year recap montage — [SHOT 1 — THE HOOK (first 2 seconds): a quiet, slightly sad scene, person staring out a rainy window, bold text: 'I feel like I haven't done much this year…'], [SHOT 2 — THE PROOF: 12 quick month beats, 1-2 seconds each — [JANUARY: snowy coffee morning] [MARCH: first spring trip] [JUNE: beach picnic with friends laughing] [SEPTEMBER: mountain road trip, arms raised] [DECEMBER: fairy lights, hot chocolate, big smile] — each with a small month label, warm saturated colours, emotional piano building], [SHOT 3 — THE PAYOFF: final golden-hour smile, text: 'Turns out, I lived a lot.'], [STYLE: warm cinematic photo-film look, gentle zooms, nostalgic grade, emotional music swell on the last beat], no watermark",
   "howto": [
@@ -22778,7 +22778,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Numbered AI soap-opera episodes with the same cast and a cliffhanger every 60 seconds — one micro-drama account holds 5.3M followers with episodes near 1M plays. Is niche ki videos 18.6M/12.4M/9.8M/7.2M views tak gayi hain.",
+  "desc": "Numbered AI soap-opera episodes with the same cast and a cliffhanger every 60 seconds — one micro-drama account holds 5.3M followers with episodes near 1M plays. Videos in this niche have reached 18.6M/12.4M/9.8M/7.2M views.",
   "image": "images/niches/niche-grid-ai-micro-drama-episodes.jpg",
   "prompt": "Viral TikTok AI micro-drama, [EPISODE: Ep. 7], [DURATION: 60-90 seconds], vertical 9:16: serialized soap-opera with a FIXED cast — [HEROINE: a woman in a red dress, same face/outfit every episode], [HERO: a poor young man hiding that he is a billionaire], [VILLAIN: his jealous twin / the wedding crasher] — [SCENE 1 — HOOK (first 2 seconds): heroine stares at a glowing phone, gasps, on-screen text: 'He lied about everything…'], [SCENE 2 — ESCALATION: the secret is almost revealed in a luxury hotel lobby, onlookers gasp], [SCENE 3 — CLIFFHANGER ENDING: door bursts open, freeze on shocked faces, text: 'Ep. 8 tomorrow — follow so you don't miss it'], [STYLE: vibrant cinematic drama, saturated teal-and-gold light, exaggerated expressions, fast cuts every 3 seconds, dramatic piano sting on the reveal], no watermark",
   "howto": [
@@ -22808,7 +22808,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Epic mythology battles cut as 1-minute cinematic music videos — a Ramayana AI video hit 7.0M views at 200.8K views/day, 992x its channel's audience. Is niche ki videos 7.0M/5.4M/3.8M/2.6M views tak gayi hain.",
+  "desc": "Epic mythology battles cut as 1-minute cinematic music videos — a Ramayana AI video hit 7.0M views at 200.8K views/day, 992x its channel's audience. Videos in this niche have reached 7.0M/5.4M/3.8M/2.6M views.",
   "image": "images/niches/niche-grid-ai-mythology-cinematic-music-videos.jpg",
   "prompt": "Viral YouTube mythology music video, [DURATION: 60-90 seconds Short, or 3-4 minute long-form], [ASPECT: 9:16 Shorts / 16:9 long-form]: epic battle from [EPIC: Ramayana / Mahabharata / Greek myths / Norse legends] — [HERO: a prince drawing a glowing golden bow at sunrise], [VILLAIN: a ten-headed demon king before a burning golden palace], [BEAT 1 — HOOK (first 3 seconds): the villain roars, lightning splits the sky, text: 'He challenged a god…'], [BEAT 2 — THE CLASH: hero leaps across a glowing ocean / goddess raises many arms with shining weapons, cuts land exactly on the music's drum hits], [BEAT 3 — THE PAYOFF: one golden arrow of light ends the battle, silence, then choir swell], [STYLE: vibrant cinematic painted realism, saturated orange-and-teal grade, movie-poster scale, epic orchestral + choir music, no dialogue], no watermark",
   "howto": [
@@ -22838,7 +22838,7 @@ const PROMPTS = [
   "category": "Viral Niches",
   "tool": "Veo 3",
   "difficulty": "Beginner",
-  "desc": "Glowing X-ray skeletons reveal what your body is really doing — gripping, running, thinking, heartbeat — one impossible body fact per Reel. Is niche ki videos 42.6M/31.8M/24.5M/17.9M views tak gayi hain.",
+  "desc": "Glowing X-ray skeletons reveal what your body is really doing — gripping, running, thinking, heartbeat — one impossible body fact per Reel. Videos in this niche have reached 42.6M/31.8M/24.5M/17.9M views.",
   "image": "images/niches/niche-grid-ai-xray-skeleton-explainers.jpg",
   "prompt": "Viral Facebook Reel, [DURATION: 20-30 seconds], vertical 9:16: X-ray skeleton explainer — [BODY ACTION: a hand gripping an apple / a runner mid-sprint / a skull with a glowing brain / a ribcage with a beating heart], [SHOT 1 — HOOK (first 2 seconds): normal body in motion, bold text: 'Your bones do THIS every second…'], [SHOT 2 — THE REVEAL: skin turns translucent, electric-blue skeleton glows through, joints light up orange as they move, camera pushes in slowly], [SHOT 3 — THE FACT PAYOFF: one shocking number appears — '27 bones. One grip.' / 'Your heart beats 100,000 times a day' — skeleton freezes, glow pulses once], [STYLE: vibrant 3D medical animation, dark background, electric blue + orange glow, saturated colours, calm voiceover, soft whoosh on the reveal], seamless loop, no watermark",
   "howto": [
