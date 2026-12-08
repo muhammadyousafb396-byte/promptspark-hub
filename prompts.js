@@ -23261,6 +23261,316 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 94
+},
+{
+  "id": "penguin-bakery-opens-at-dawn-veo3",
+  "title": "A Penguin Bakery Opens at Dawn — Veo 3 Prompt for Viral YouTube Shorts",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A tiny penguin bakery in the snow flips its sign at dawn and a queue of baby animals appears — cozy winter charm built for Shorts replays.",
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: dawn light spills over a snowy Antarctic village as a round penguin baker in a striped apron waddles out of a tiny igloo bakery, flips a wooden sign to OPEN, and pulls a tray of steaming golden croissants from a glowing oven window. Instantly a queue forms in the snow: a baby seal, two fluffy chicks and a tiny polar bear cub, all bouncing with excitement, breath puffing in the cold air. The penguin hands the first croissant to the seal, who takes a bite and does a happy wiggle. Camera pushes in slowly on the warm bakery glow against blue snow. Vibrant saturated colours, soft painted 3D animation, cheerful morning music, no text, no watermark.",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the sign-flip opening exactly as written.",
+    "Generate 3 takes and pick the one where the queue appears fastest.",
+    "Trim so the first bite lands around second 6 — the wiggle is the replay moment.",
+    "Post as a YouTube Short titled 'The Bakery Opens at Dawn' and ask viewers what should be baked tomorrow."
+  ],
+  "tips": [
+    "The queue appearing instantly is the joke — never slow it down with a long empty street.",
+    "Series it by pastry: croissant day, cinnamon roll day, berry tart day.",
+    "Warm oven glow against blue snow is the thumbnail contrast that stops thumbs."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "penguin",
+    "winter",
+    "veo3"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "reindeer-school-first-flight-veo3",
+  "title": "Reindeer School: The First Flight Lesson — Veo 3 Prompt for Viral TikTok Niches",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A baby reindeer fails its first flight lesson, then soars over the Christmas village — a tiny underdog arc in eight seconds.",
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: on a snowy rooftop runway at dusk, a tiny baby reindeer with oversized ears and a red scarf stands at the edge, knees wobbling, while a kind old reindeer teacher with round glasses nods encouragement. The baby takes three brave running steps, leaps, flaps its little legs in panic and drops out of frame — then swoops back up into view, flying in a joyful loop over a glowing Christmas village, scarf streaming, bells jingling, snow sparkling in golden window light. Camera follows the loop and ends on the baby's huge proud grin. Vibrant saturated colours, soft painted 3D animation, uplifting orchestral swell, no text, no watermark.",
+  "howto": [
+    "Open Veo 3 in 9:16 vertical and paste the full prompt.",
+    "Keep the drop-out-of-frame beat — the fake fail makes the soar feel earned.",
+    "Generate 3 takes; choose the clearest wobble-to-soar arc.",
+    "Add a caption like 'First flight lesson' and post to TikTok in the evening.",
+    "Pin a comment asking which baby animal should learn to fly next."
+  ],
+  "tips": [
+    "Underdog arcs in under 10 seconds are TikTok's most shared winter format.",
+    "The teacher's nod sells the emotion — keep the old reindeer in frame.",
+    "Series it: first landing, first snowstorm flight, first delivery run."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "reindeer",
+    "christmas",
+    "veo3"
+  ],
+  "trending": true,
+  "popularity": 91
+},
+{
+  "id": "robot-santa-wraps-presents-kling",
+  "title": "The Robot Santa Who Wraps Presents Too Perfectly — Kling Prompt for Viral TikTok Comedy Niches",
+  "category": "Video Prompts",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "A robot Santa wraps gifts with machine precision until one wobbly teddy bear breaks his system — repeatable holiday comedy.",
+  "prompt": "Funny vertical 9:16 animation, 8 seconds: a shiny red robot Santa with a white metal beard sits at a wrapping station in a cozy workshop, wrapping presents at impossible speed — paper folds itself, ribbons tie in perfect bows, finished gifts stack into a neat tower. Then a small child places a lopsided teddy bear on the table. The robot freezes, head tilting left, then right, steam puffing from its ears, wrapping paper slowly sliding off the bear. Finally the robot gently puts a tiny Santa hat on the bear instead and gives a proud thumbs-up. Warm workshop light, expressive cartoon-realistic faces, punchy comic timing, no text, no watermark.",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16 vertical.",
+    "Paste the prompt, keeping the speed-then-freeze contrast intact.",
+    "Generate 3 takes and pick the funniest head-tilt freeze.",
+    "Add a caption like 'He met his match' and post as episode one.",
+    "Ask viewers what impossible gift he should wrap next."
+  ],
+  "tips": [
+    "Speed versus one impossible object is a comedy engine you can rerun all December.",
+    "The hat solution is the heart — never end on the robot failing.",
+    "Keep the same robot design every episode so viewers follow the character."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "robot",
+    "christmas",
+    "kling"
+  ],
+  "trending": false,
+  "popularity": 90
+},
+{
+  "id": "ice-sculptor-carves-memories-sora",
+  "title": "The Ice Sculptor Who Carves Memories — Sora Prompt for Faceless YouTube Story Niches",
+  "category": "Video Prompts",
+  "tool": "Sora",
+  "difficulty": "Intermediate",
+  "desc": "An old sculptor carves a family's happiest memory out of ice, and it glows from inside — a faceless story Short with a lump-in-the-throat ending.",
+  "prompt": "Cinematic vertical 9:16 video, 10 seconds: in a quiet snowy square at blue hour, an elderly ice sculptor in a long coat works on a huge clear block of ice while a young family watches, holding a faded photograph. His chisel moves fast in gentle time-lapse, ice chips sparkling like diamonds, and slowly the block becomes the family themselves — parents lifting a laughing child toward falling snow, carved in crystal detail. As the last chip falls, warm golden light glows from inside the sculpture and the real child reaches out to touch her ice double's hand. Slow push-in camera, emotional piano, photorealistic with storybook warmth, no text, no watermark.",
+  "howto": [
+    "Open Sora and paste the full prompt in 9:16 vertical.",
+    "Keep the photograph detail — it tells viewers this is a memory, not a statue.",
+    "Generate 3 takes; choose the clearest reveal of the carved family.",
+    "Add a soft piano track and a title like 'He Carves Memories'.",
+    "End your caption with a question about the memory viewers would carve."
+  ],
+  "tips": [
+    "Memory plus craft is faceless storytelling at its strongest — no faces need dialogue.",
+    "The inner glow is your thumbnail frame; export it as the cover.",
+    "Series it by memory: first dance, grandmother's kitchen, childhood dog."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "story",
+    "winter",
+    "sora"
+  ],
+  "trending": false,
+  "popularity": 89
+},
+{
+  "id": "glass-horse-carousel-snow-runway",
+  "title": "A Carousel of Glass Horses Turns in the Snow — Runway Prompt for Viral Instagram Reels",
+  "category": "Video Prompts",
+  "tool": "Runway",
+  "difficulty": "Intermediate",
+  "desc": "Transparent glass carousel horses gallop through falling snow, lit from within — pure save-and-share Instagram beauty.",
+  "prompt": "Elegant vertical 9:16 video, 8 seconds: a vintage carousel stands in a snowy park at dusk, its horses made of clear blown glass, each lit from inside with warm amber, rose and teal light. The carousel begins to turn slowly, glass hooves rising and falling in a gentle gallop, snowflakes drifting through the coloured glow and sparkling as they pass each horse. Tiny string lights blur into golden bokeh behind, and one glass horse seems to look straight at the camera as it passes. Slow orbiting camera movement, dreamy cinematic grade, rich saturated colour against deep blue snow, no people, no text, no watermark.",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16.",
+    "Paste the prompt, keeping one colour of light per horse.",
+    "Generate 3 takes and pick the smoothest orbit.",
+    "Add a gentle music-box track and post as an Instagram Reel.",
+    "Caption it with a save-worthy line like 'For your winter mood board'."
+  ],
+  "tips": [
+    "Glass plus inner light photographs like jewellery — saves beat likes on Instagram.",
+    "Slow motion is the luxury signal; never speed the carousel up.",
+    "Series it by season: glass horses in blossom, in autumn leaves, at the beach."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "carousel",
+    "winter",
+    "runway"
+  ],
+  "trending": false,
+  "popularity": 88
+},
+{
+  "id": "caramel-ribbon-pour-flow",
+  "title": "Liquid Caramel Ribbons Pour in Slow Motion — Google Flow Prompt for Satisfying Facebook Reels",
+  "category": "Video Prompts",
+  "tool": "Google Flow",
+  "difficulty": "Beginner",
+  "desc": "Glossy caramel ribbons fold over themselves in endless slow motion — a hypnotic satisfying loop for Facebook Reels.",
+  "prompt": "Vertical 9:16 macro video, 8 seconds, seamless loop: thick glossy liquid caramel pours from above in slow motion, folding into smooth ribbons that stack and melt into each other on a dark slate surface, steam curling gently, tiny golden bubbles rising and popping. The pour shifts from deep amber to bright honey-gold as warm side light catches every fold, and a final ribbon spirals into a perfect glossy swirl before the loop restarts invisibly. Extreme close-up, shallow depth of field, rich saturated colour, no hands, no text, no watermark, pure satisfying motion.",
+  "howto": [
+    "Open Google Flow and start a video generation in 9:16 vertical.",
+    "Paste the prompt, keeping the seamless-loop instruction.",
+    "Generate 3 takes and pick the glossiest, slowest pour.",
+    "Check the loop point — the swirl must melt back into the pour.",
+    "Post to Facebook Reels with a caption asking caramel or chocolate next."
+  ],
+  "tips": [
+    "Macro pours are Facebook's most replayed satisfying format — keep hands out of frame.",
+    "Dark slate makes amber glow; bright backgrounds kill the contrast.",
+    "Series it by sauce: caramel, chocolate, honey, berry glaze."
+  ],
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "tiktok",
+    "satisfying",
+    "caramel",
+    "google-flow"
+  ],
+  "trending": false,
+  "popularity": 90
+},
+{
+  "id": "vintage-winter-carnival-poster-midjourney",
+  "title": "Vintage Winter Carnival Poster Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "category": "Image Prompts",
+  "tool": "Midjourney",
+  "difficulty": "Beginner",
+  "desc": "Retro travel-poster art of a snowy winter carnival — ferris wheel, ice rink and cocoa stalls in bold flat colour.",
+  "prompt": "Vintage travel poster illustration of a magical winter carnival at dusk, giant ferris wheel with glowing cabins, ice rink with tiny skaters in red scarves, striped cocoa stalls, string lights, snow-covered pine trees, deep teal night sky with a huge cream moon, flat screen-print style, bold limited colour palette of teal, cream, cranberry red and gold, subtle paper grain texture, retro typography space left empty at the top, nostalgic and joyful, ultra detailed --ar 4:5 --style raw",
+  "howto": [
+    "Open Midjourney and paste the prompt as written.",
+    "Generate a grid and upscale the version with the clearest ferris wheel.",
+    "Swap 'winter carnival' for 'Christmas market' or 'ice festival' for a matching set.",
+    "Add your own title text in Canva using the empty space at the top.",
+    "Post the set as an Instagram carousel and a Facebook album."
+  ],
+  "tips": [
+    "Empty typography space makes the poster reusable for quotes and announcements.",
+    "A fixed 4-colour palette is what makes a pack look like a collection.",
+    "Retro posters sell as prints — test the best one on a print-on-demand store."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "poster",
+    "winter",
+    "midjourney"
+  ],
+  "trending": false,
+  "popularity": 87
+},
+{
+  "id": "silent-expertise-niche-finder-chatgpt",
+  "title": "Silent Expertise Niche Finder — ChatGPT Prompt to Find Niches Where Showing Beats Talking",
+  "category": "Text Prompts",
+  "tool": "ChatGPT",
+  "difficulty": "Intermediate",
+  "desc": "Find faceless niches where the skill speaks for itself — no voice, no face, just satisfying proof on camera.",
+  "prompt": "Act as a faceless-channel strategist. I want creator niches where SHOWING beats talking: no face, no voice-over, just skill or transformation on camera for YouTube Shorts, TikTok, Facebook and Instagram. My skills and resources are: [YOUR SKILLS / TOOLS / SPACE / BUDGET]. Give me 12 silent-expertise niches that fit me, and for each: (1) the exact 5-second visual hook that proves the skill; (2) 10 repeatable video ideas that need no talking; (3) filming setup with just a phone; (4) how it makes money beyond ad revenue; (5) saturation level and how to stand out; (6) which platform to start on and why. Then rank the 12 by fastest path to 10,000 followers for a beginner, and build me a 14-day posting plan for the winner, one video per day, with titles.",
+  "howto": [
+    "Open ChatGPT and honestly list your skills, tools, space and budget.",
+    "Paste the prompt and read the ranking before choosing.",
+    "Film the winner's first 3 hooks and compare retention, not likes.",
+    "Post the 14-day plan without skipping — silent niches compound by consistency.",
+    "Return with your view counts and ask for the next 14 days."
+  ],
+  "tips": [
+    "Silent niches travel across languages — your audience becomes the whole world.",
+    "Proof in 5 seconds beats explanation in 50; design every hook as a demonstration.",
+    "Hands-only filming means you can batch a week in one afternoon."
+  ],
+  "tags": [
+    "creator-niche",
+    "chatgpt",
+    "youtube",
+    "tiktok",
+    "faceless",
+    "niche-finder"
+  ],
+  "trending": true,
+  "popularity": 91
+},
+{
+  "id": "title-thumbnail-promise-lab-gemini",
+  "title": "Title & Thumbnail Promise Lab — Gemini Prompt to Make Clicks Match the Video",
+  "category": "Text Prompts",
+  "tool": "Gemini",
+  "difficulty": "Intermediate",
+  "desc": "Fix the gap between what your title promises and what your video delivers — the silent killer of watch time.",
+  "prompt": "Act as a YouTube and TikTok packaging coach. Here is my video: topic [TOPIC], my current title [TITLE], my thumbnail description [THUMBNAIL TEXT + IMAGE], and the first 15 seconds of my video [DESCRIBE OR PASTE SCRIPT]. Diagnose the promise gap: what a viewer expects after clicking versus what the opening actually delivers, and where they would click away. Then give me: (1) 10 new titles under 50 characters, keyword first, each making one clear promise; (2) 5 thumbnail concepts with max 3 words of text, described so I can make them in Canva; (3) a rewritten first-15-seconds hook that pays off the strongest title immediately; (4) which title + thumbnail + hook combination to test first and what click-through rate to aim for. Be blunt about what is confusing or overpromising.",
+  "howto": [
+    "Open Gemini and fill in your real title, thumbnail and opening honestly.",
+    "Paste the prompt and note the promise gap it finds first.",
+    "Remake only the winning combination — change one video at a time.",
+    "Compare click-through rate after 7 days against the old packaging.",
+    "Repeat for your 5 most-viewed videos; packaging lifts old videos too."
+  ],
+  "tips": [
+    "A title that overpromises buys clicks and sells trust — retention pays the bill.",
+    "Three words maximum on a thumbnail; if it needs more, the idea is unclear.",
+    "Your first 15 seconds must show the promise, not introduce yourself."
+  ],
+  "tags": [
+    "creator-niche",
+    "gemini",
+    "youtube",
+    "instagram",
+    "packaging",
+    "strategy"
+  ],
+  "trending": false,
+  "popularity": 89
+},
+{
+  "id": "thirty-day-niche-validation-claude",
+  "title": "30-Day Niche Validation Sprint — Claude Prompt to Test a Niche Before You Commit",
+  "category": "Text Prompts",
+  "tool": "Claude",
+  "difficulty": "Advanced",
+  "desc": "Test a niche for 30 days with clear pass/fail numbers before you build a whole channel on hope.",
+  "prompt": "Act as a creator-business analyst. I am considering this niche: [NICHE IDEA], for [YOUTUBE / TIKTOK / FACEBOOK / INSTAGRAM], and I can post [NUMBER] videos per week for 30 days. Design my validation sprint: (1) competitor scan — what to look for in the top 10 channels and the red flags that mean the niche is closed; (2) 12 test videos across 4 angles (beginner, myth-busting, transformation, controversy) with titles; (3) the exact metrics to record after each video and the pass/fail thresholds at day 30 for views, retention, comments and followers; (4) how to tell a slow niche from a dead one; (5) the pivot options if it fails — adjacent niches my test videos still fit; (6) a simple daily tracker I can keep in a notes app. End with a decision rule: the one sentence that tells me commit, pivot or quit.",
+  "howto": [
+    "Open Claude and describe your niche idea and posting capacity.",
+    "Paste the prompt and set up the daily tracker before video one.",
+    "Post all 12 test videos before judging — early numbers lie.",
+    "Record metrics at the same hour each day for fair comparison.",
+    "Apply the decision rule at day 30 without negotiating with yourself."
+  ],
+  "tips": [
+    "Most creators quit niches at video 4; a 30-day rule protects you from both quitting early and sinking months.",
+    "Four angles tested beats twelve copies of one angle.",
+    "A failed sprint that finds an adjacent winner is a success, not a loss."
+  ],
+  "tags": [
+    "creator-niche",
+    "claude",
+    "youtube",
+    "tiktok",
+    "validation",
+    "strategy"
+  ],
+  "trending": false,
+  "popularity": 90
 }
 ];
 
