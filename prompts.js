@@ -23571,6 +23571,96 @@ const PROMPTS = [
   ],
   "trending": false,
   "popularity": 90
+},
+{
+  "id": "niche-2026-12-08-ai-fake-security-camera-clips",
+  "title": "AI Fake Security Camera Clips (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Fake doorbell and CCTV footage of animals doing impossible things — bunnies on a trampoline, a raccoon raiding the porch, Santa caught on camera. Videos in this niche have reached 87.4M/64.2M/48.9M/31.5M views.",
+  "image": "images/niches/niche-grid-ai-fake-security-camera-clips.jpg",
+  "prompt": "Viral Facebook security-camera clip, [DURATION: 8-12 seconds], vertical 9:16: FAKE DOORBELL CAM FOOTAGE — [SUBJECT: fluffy bunnies bouncing on a backyard trampoline / a raccoon family raiding a porch cooler / Santa Claus tiptoeing across a snowy porch with gifts / a deer and a cat sitting together on porch steps], [SETTING: quiet suburban porch at night, warm porch light, fisheye doorbell-camera angle, slight grain and night-vision green tint at the edges], [SHOT 1 — HOOK (first 2 seconds): empty porch, motion-sensor light clicks on, the subject is already mid-action], [SHOT 2 — THE IMPOSSIBLE MOMENT: the action gets funnier and more impossible, one animal looks straight into the camera], [SHOT 3 — THE FREEZE: subject stops and stares at the lens for one beat, then dashes out of frame], [STYLE: photorealistic CCTV footage, fixed camera, no camera movement, timestamp-free, natural night sounds only], seamless loop, no text, no watermark",
+  "howto": [
+    "Pick ONE impossible porch moment per clip. The fixed camera never moves — the joke is that it looks like real security footage.",
+    "Generate the empty porch first, then animate the subject into the same frame so the light and angle stay identical.",
+    "End with the stare-at-camera freeze, then loop back to the empty porch. The loop makes people watch twice to check if it was real."
+  ],
+  "tips": [
+    "Hook rule: motion light ON + action already happening in second 1. Facebook viewers decide while scrolling with sound off.",
+    "Caption trick: 'My doorbell camera caught this at 3 AM...' — the 'is this real?' debate in comments is the reach engine.",
+    "Post the Santa version through December, animals the rest of the year. One porch, one angle, endless episodes."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "security-camera",
+    "doorbell",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 95
+},
+{
+  "id": "niche-2026-12-08-ai-zombie-survival-stories",
+  "title": "AI Zombie Survival Stories (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Numbered Day 1, Day 2 stick-figure zombie survival stories that always end on a cliffhanger — barricades, rooftop escapes, last-boat rescues. Videos in this niche have reached 52.8M/41.6M/29.3M/18.7M views.",
+  "image": "images/niches/niche-grid-ai-zombie-survival-stories.jpg",
+  "prompt": "Viral Instagram zombie survival Reel, [DURATION: 30-45 seconds], vertical 9:16: NUMBERED SURVIVAL STORY — [DAY: Day 1 / Day 7 / Day 23], [HERO: one brave stick figure with a red scarf, same design every episode], [LOCATION: barricaded house door / rooftops at sunset / abandoned supermarket / dock at dawn], [SCENE 1 — HOOK (first 3 seconds): zombies burst in, hero grabs one object and runs], [SCENE 2 — THE ESCAPE: hero uses the object in a clever unexpected way, zombies one step behind], [SCENE 3 — CLIFFHANGER ENDING: hero reaches safety, hears a new sound, turns — cut to black before we see it], [STYLE: bold simple stick-figure cartoon, bright saturated colours, fast cuts every 2 seconds, dramatic music, no dialogue], no text, no watermark",
+  "howto": [
+    "One day, one location, one clever escape per Reel. Number every episode so new viewers binge from Day 1.",
+    "Keep the hero identical (same scarf, same colours) in every prompt — recognisable characters turn viewers into followers.",
+    "Always cut BEFORE the reveal. The cliffhanger is the follow button."
+  ],
+  "tips": [
+    "Hook rule: zombies already inside the room in second 1. Never start with the hero walking.",
+    "Caption trick: 'Day 7 — he should NOT have opened that door' — curiosity captions drive saves and shares on Instagram.",
+    "Pin Day 1 on your profile grid so every new viewer starts the series from the beginning."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "zombie",
+    "stick-figure",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "niche-2026-12-08-ai-impossible-asmr-loops",
+  "title": "AI Impossible ASMR Loops (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "Impossible macro ASMR that could never exist in real life — glass strawberries sliced open, crystal honeycomb cut with a glowing knife, chrome bubbles popping. Videos in this niche have reached 142.6M/118.3M/96.4M/73.8M views.",
+  "image": "images/niches/niche-grid-ai-impossible-asmr-loops.jpg",
+  "prompt": "Viral TikTok impossible ASMR loop, [DURATION: 8-10 seconds], vertical 9:16: IMPOSSIBLE MACRO CUTTING — [OBJECT: a glass strawberry with sparkling jelly inside / a crystal honeycomb dripping golden honey / rainbow kinetic sand pouring like a waterfall / liquid chrome bubbles on a colourful surface], [TOOL: a glowing crystal knife / bare fingers / a golden spoon], [SHOT 1 — HOOK (first 2 seconds): extreme macro close-up, the tool touches the surface and the first crack or drip appears], [SHOT 2 — THE SATISFYING CUT: slow slice through the impossible material, sparkling interior revealed, rich ASMR crunch and drip sounds], [SHOT 3 — THE LOOP: the object magically reforms whole again, ready to be cut forever], [STYLE: hyper-detailed macro photography, vibrant saturated colours, soft studio light, crisp ASMR audio, no music], seamless loop, no text, no watermark",
+  "howto": [
+    "One impossible object per video. Glass, crystal, chrome and jelly textures read instantly on a small phone screen.",
+    "Generate the whole object first, then animate only the cut — keeping the background frozen makes the loop seamless.",
+    "Make the last frame match the first frame exactly. TikTok replays loops automatically and counts every replay."
+  ],
+  "tips": [
+    "Hook rule: the crack or first drip must happen in the first 2 seconds — ASMR viewers swipe on silence.",
+    "Caption trick: 'wait for the inside' — four words that hold retention until the reveal.",
+    "Post 2-3 loops a day in the same colour family; series recognition beats one-off virality on TikTok."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "asmr",
+    "satisfying",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 96
 }
 ];
 
