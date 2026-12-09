@@ -23971,7 +23971,98 @@ const PROMPTS = [
   "title": "The Loyal First 100 — Claude Prompt to Find the True Fans Who Build Your Channel",
   "tool": "Claude",
   "trending": false
+},
+{
+  "id": "niche-2026-12-09-ai-pov-another-century",
+  "title": "POV You Wake Up in Another Century (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "First-person AI walks through a real place in another century — wake up in Victorian London, ancient Rome or neon 1985 Tokyo. Videos in this niche have reached 38.4M/29.7M/21.3M/14.8M views.",
+  "image": "images/niches/niche-grid-ai-pov-another-century.jpg",
+  "prompt": "Viral YouTube POV time-travel Short, [DURATION: 30-45 seconds], vertical 9:16: POV YOU WAKE UP IN [PLACE + YEAR: Manchester 1850 / Ancient Rome year 100 / Tokyo 1985 / a sailing ship in 1700] — [SHOT 1 — HOOK (first 3 seconds): your eyes open, your hands in period clothing reach out, the famous street is already alive around you], [SHOT 2 — THE WALK: first-person walk through the crowd, horse carriages / market stalls / neon signs / ship ropes passing close to camera, natural era sounds only], [SHOT 3 — THE DETAIL: one small human moment — a vendor hands you food, a child stares at you, a sailor nods], [STYLE: photorealistic first-person camera, slight handheld sway, rich saturated colour, no modern objects], no text, no watermark",
+  "howto": [
+    "Pick ONE real place and ONE exact year per video — specificity ('Manchester, 1850') is what makes viewers believe and comment.",
+    "Generate the opening wake-up frame first, then animate the walk from that same frame so clothes and light stay consistent.",
+    "End on a small human detail, not a landmark. The detail is what people screenshot and share."
+  ],
+  "tips": [
+    "Hook rule: eyes open + era already moving in second 1. Put place and year in the title, never burned into the video.",
+    "Title trick: 'POV: You Wake Up in [Place], [Year]' — searchable, instantly understood, endlessly repeatable.",
+    "Series it by century: one city, ten decades. Viewers binge the timeline."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "pov",
+    "history",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "niche-2026-12-09-ai-job-interview-skits",
+  "title": "AI Job Interview Comedy Skits (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Absurd AI job interviews — a cat facing a bulldog boss, a penguin with a briefcase, a grandma stunning a CEO. Videos in this niche have reached 64.8M/51.2M/37.6M/24.9M views.",
+  "image": "images/niches/niche-grid-ai-job-interview-skits.jpg",
+  "prompt": "Viral Facebook job-interview comedy skit, [DURATION: 20-35 seconds], vertical 9:16: THE ABSURD INTERVIEW — [APPLICANT: a nervous cat in a tiny suit / a penguin with a briefcase / a robot in a tie / a confident grandma], [INTERVIEWER: a stern bulldog boss with glasses / a shocked young CEO / a tired HR manager], [SCENE 1 — HOOK (first 3 seconds): applicant sits down, interviewer asks one impossible question, applicant's face reacts], [SCENE 2 — THE ANSWER: applicant gives a hilariously confident wrong answer with perfect body language], [SCENE 3 — THE PUNCHLINE: interviewer is stunned, then slowly nods — 'you start Monday'], [STYLE: photorealistic office, bright daylight, expressive faces, natural office sounds, comedic timing pauses], no text, no watermark",
+  "howto": [
+    "One applicant, one impossible question, one punchline per skit. Workplace humour needs zero setup — everyone has sat in that chair.",
+    "Keep the same interviewer character across episodes so viewers recognise the series in the feed.",
+    "Hold the stunned pause a full second before the punchline — the pause is where shares happen."
+  ],
+  "tips": [
+    "Hook rule: absurd applicant already seated in frame 1. Facebook viewers decide sound-off, so the visual joke must land silent.",
+    "Caption trick: 'He had ONE job interview...' or tag-a-friend bait — 'this is you in every interview'.",
+    "Post weekday lunch hours when office workers scroll — relatability peaks mid-workday."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "comedy",
+    "job interview",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "niche-2026-12-09-ai-fell-off-truck-gift-box",
+  "title": "AI Fell Off the Truck Gift Box (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "A box falls off a truck at night and opens to reveal a tiny glowing Christmas room with a dancing puppy inside. Videos in this niche have reached 92.5M/71.4M/53.8M/36.2M views.",
+  "image": "images/niches/niche-grid-ai-fell-off-truck-gift-box.jpg",
+  "prompt": "Viral Instagram 'fell off the truck' gift-box Reel, [DURATION: 10-13 seconds], vertical 9:16: THE MYSTERY BOX — [SHOT 1 — HOOK (first 3 seconds): a delivery truck drives past on a snowy street at night, one cardboard box tumbles off the back and lands on the road], [SHOT 2 — THE OPENING: a hand reaches in and slowly lifts the box flap, warm golden light spills out], [SHOT 3 — THE REVEAL: inside is a tiny glowing Christmas room — miniature tree, fairy lights, fireplace — with [TINY STAR: a puppy in a Santa hat dancing / a kitten and puppy waving at camera / a tiny version of your pet] looking straight at the lens], [STYLE: photorealistic phone footage, slight handheld grain, street night sounds, magical warm glow against cold blue snow], no text, no watermark",
+  "howto": [
+    "Shoot it as three beats only: box falls, flap opens, tiny room revealed. The reveal must land by second 8.",
+    "Use your own pet (or a cute puppy/kitten) as the tiny star — personalisation is why thousands remake this template.",
+    "Keep the outside cold and dark so the warm miniature room pops like a lantern on a phone screen."
+  ],
+  "tips": [
+    "Hook rule: box already falling in second 1 — mystery object plus motion stops the scroll instantly.",
+    "Caption trick: 'It fell off the truck... please don't return us' — the pet version's plea drives saves and shares.",
+    "Post through December evenings; Christmas-season timing is the multiplier for this format."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "christmas",
+    "gift box",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 96
 }
+
 ];
 
 if (typeof module !== "undefined") {
