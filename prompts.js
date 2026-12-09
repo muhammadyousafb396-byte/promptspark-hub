@@ -23661,6 +23661,316 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 96
+},
+{
+  "category": "Video Prompts",
+  "desc": "A glowing ice cream truck rolls silently through a snowy sleeping village at midnight, serving scoops of starlight to pajama-clad animals — pure cozy wonder for Shorts.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the single bell-ring as the trigger moment.",
+    "Generate 3 takes and pick the one where the animals emerge fastest after the bell.",
+    "Trim so the floating hedgehog lands around second 7 — that is the replay frame.",
+    "Post as a YouTube Short and ask viewers: 'What flavour should the moon truck serve tomorrow?'"
+  ],
+  "id": "moonlight-ice-cream-truck-veo3",
+  "popularity": 93,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: midnight in a snow-covered village, every window dark, when a tiny pastel ice cream truck with a glowing moon-shaped sign rolls silently down the street leaving sparkling tracks in the snow. A cheerful fox driver in a scarf rings a soft silver bell once. Instantly, doors crack open: a sleepy hedgehog in pajamas, two baby rabbits sharing one slipper each, and an old owl in a nightcap shuffle out, eyes wide. The fox scoops glowing blue 'starlight' ice cream that twinkles with tiny stars, hands the first cone to the hedgehog, who licks it and floats one inch off the ground with happiness. Warm truck light against deep blue snow, vibrant saturated colours, soft painted 3D animation, gentle music-box melody, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "cozy",
+    "winter",
+    "veo3"
+  ],
+  "tips": [
+    "Dark blue village versus warm truck glow is the thumbnail contrast that stops thumbs.",
+    "Series it by flavour: starlight tonight, aurora swirl tomorrow, comet crunch next.",
+    "Keep the bell to ONE ring — silence before it builds the curiosity gap."
+  ],
+  "title": "The Moonlight Ice Cream Truck That Visits Sleeping Villages — Veo 3 Prompt for Viral YouTube Shorts",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Hundreds of fireflies carrying tiny paper lanterns parade between snow-heavy pines while forest animals watch in silence — a magical winter loop viewers replay.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and choose 9:16 vertical text-to-video.",
+    "Paste the full prompt, keeping the deer sneeze as the payoff beat.",
+    "Generate 3 takes; choose the one with the clearest S-curve river of light.",
+    "Loop the last second back to the first frame for seamless TikTok replays.",
+    "Caption it 'the forest's smallest parade' and pin a comment asking where they are going."
+  ],
+  "id": "firefly-lantern-parade-snow-veo3",
+  "popularity": 91,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a silent snowy pine forest at blue-hour dusk, snowflakes drifting slowly. From behind a giant frosted pine, a parade of hundreds of fireflies emerges, each carrying a tiny glowing paper lantern in warm gold, pink and mint green. They weave in a gentle S-curve between the trees, their reflections shimmering on the snow. A baby deer steps out from the shadows, breath puffing, and one firefly breaks formation to circle its nose, making the deer cross its eyes and sneeze a puff of snow. The parade continues into the distance like a river of light. Vibrant saturated colours, soft painted 3D animation, dreamy orchestral music, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "instagram",
+    "cozy",
+    "winter",
+    "veo3"
+  ],
+  "tips": [
+    "The sneeze is the share moment — never cut it for a prettier parade shot.",
+    "Gold, pink and mint lanterns read beautifully on small phone screens.",
+    "Post at night in your audience's timezone; cozy content saves spike after 9pm."
+  ],
+  "title": "A Firefly Lantern Parade Through a Snowy Pine Forest — Veo 3 Prompt for Cozy TikTok Niches",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A scowling gingerbread coach forces marshmallow clients through candy-cane pull-ups and gumdrop deadlifts — December comedy gold for TikTok.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Kling and start a 9:16 text-to-video generation.",
+    "Paste the full prompt, keeping the coach's deadpan stare at camera.",
+    "Generate 3 takes and pick the funniest treadmill launch.",
+    "Add a caption like 'Day 1 of the marshmallow fitness journey' before posting.",
+    "Series it daily through December: leg day, cardio day, cheat day rebellion."
+  ],
+  "id": "grumpy-gingerbread-gym-kling",
+  "popularity": 94,
+  "prompt": "Vertical 9:16 comedy animation, 8 seconds: inside a tiny gingerbread gym with candy-cane pillars, a grumpy gingerbread man coach with icing eyebrows and a whistle around his neck folds his arms and glares at the camera. Behind him, three chubby marshmallow clients struggle hilariously: one does pull-ups on a candy cane and gets stuck halfway, one deadlifts a giant gumdrop and wobbles like jelly, one runs on a liquorice treadmill and flies off backwards into a pile of sprinkles. The coach blows his whistle, shakes his head slowly, and mutters with perfect deadpan timing while the marshmallows collapse in a heap. Bright candy colours, exaggerated squash-and-stretch cartoon motion, funny gym sound effects, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "comedy",
+    "christmas",
+    "kling"
+  ],
+  "tips": [
+    "The coach must look at the CAMERA — eye contact is what makes viewers feel judged and share it.",
+    "One gag per client keeps the frame readable; never add a fourth marshmallow.",
+    "December fitness humour rides both Christmas and New Year resolution searches."
+  ],
+  "title": "The Grumpy Gingerbread Man Runs a Tiny Gym — Kling Prompt for Viral TikTok Comedy Niches",
+  "tool": "Kling",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A lone traveller walks a grand station where each clock shows a different decade and each platform holds a train from that era — a story hook in one shot.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Sora and choose 16:9 landscape for a cinematic story feel.",
+    "Paste the full prompt, keeping the four era clocks in order.",
+    "Generate 2-3 takes; pick the one where each train clearly matches its decade.",
+    "Add a soft voiceover hook: 'Every platform leaves in a different year. Which one is yours?'",
+    "End on the handless clock — ask viewers in the comments which year they would board."
+  ],
+  "id": "station-of-different-years-sora",
+  "popularity": 89,
+  "prompt": "Cinematic 16:9 slow tracking shot, 10 seconds: a lone traveller with a leather suitcase walks through a vast, beautiful old train station with arched glass ceilings and golden evening light. Above each platform hangs a huge clock, and every clock shows a different year: 1890, 1925, 1960, 2026. Under each clock waits a train from that exact era — a steam locomotive breathing white clouds, a chrome art-deco express, a rounded 1960s diesel, a silent modern bullet train. Passengers in period clothing board each one, unaware of each other. The traveller stops beneath a fifth clock with no hands at all, looks up, and smiles as a train made of warm light pulls in for him alone. Rich film grain, painterly realism, emotional orchestral score, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "story",
+    "time-travel",
+    "sora"
+  ],
+  "tips": [
+    "The handless clock is the mystery viewers comment about — never explain it in the video.",
+    "Period costumes must stay era-accurate; one wrong outfit breaks the spell.",
+    "This format series beautifully: airport of decades, harbour of centuries, library of lifetimes."
+  ],
+  "title": "The Train Station Where Every Clock Shows a Different Year — Sora Prompt for Faceless YouTube Story Niches",
+  "tool": "Sora",
+  "trending": false
+},
+{
+  "category": "Video Prompts",
+  "desc": "Ice crystals fern across a window and grow into castles, bridges and a tiny skating pond — macro magic that begs to be saved and shared.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Runway and start a 9:16 text-to-video generation.",
+    "Paste the full prompt, keeping the fingertip heart as the emotional beat.",
+    "Generate 3 takes; choose the clearest castle-and-bridge growth.",
+    "Make the final frame match the first frosty corner for a seamless loop.",
+    "Post as an Instagram Reel with a 'wait for the heart' caption to hold retention."
+  ],
+  "id": "frost-fern-winter-kingdom-runway",
+  "popularity": 90,
+  "prompt": "Vertical 9:16 macro timelapse animation, 8 seconds: extreme close-up of a frosty windowpane at dawn, warm golden room light glowing behind the glass. Delicate ice ferns bloom outward from one corner, branching and sparkling, and as they spread they grow into a tiny winter kingdom: crystal castle towers with needle spires, arched ice bridges over a frozen pond, miniature pine trees made of frost feathers. Tiny silhouettes of ice skaters glide across the pond leaving sparkling trails. A child's fingertip touches the glass from inside and a warm heart-shaped clear patch melts open, framing the kingdom perfectly. The frost gently regrows over the heart as the loop resets. Hyper-detailed macro, icy blue and warm gold contrast, soft piano, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "tiktok",
+    "satisfying",
+    "winter",
+    "runway"
+  ],
+  "tips": [
+    "Blue ice against warm gold room light is peak save-worthy colour contrast.",
+    "The heart melt is the share trigger — it must happen after second 5, not before.",
+    "Macro frost content performs all winter; build a 10-part windowpane series."
+  ],
+  "title": "Frost Ferns Grow Into a Tiny Winter Kingdom on a Windowpane — Runway Prompt for Viral Instagram Reels",
+  "tool": "Runway",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Sparkling shards of coloured candy glass melt and flow together into a glossy rainbow river — pure satisfying macro for Facebook Reels.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Google Flow and start a 9:16 video generation.",
+    "Paste the full prompt, keeping the four candy colours separate until they flow.",
+    "Generate 3 takes; pick the one where colours swirl without turning brown.",
+    "Trim so the spoon lift lands around second 6 — that stretch is the replay moment.",
+    "Post to Facebook Reels with a one-line caption: 'which colour wins?'"
+  ],
+  "id": "candy-glass-rainbow-river-flow",
+  "popularity": 88,
+  "prompt": "Vertical 9:16 macro satisfying video, 8 seconds: extreme close-up of sparkling crushed candy-glass shards in ruby red, emerald, sapphire and amber piled on a white marble surface. A warm golden light sweeps across and the shards begin to melt from the edges, colours bleeding into glossy liquid ribbons. The ribbons flow downhill together, swirling but never muddying, forming a shining rainbow river with tiny bubbles rising through it. A small glass spoon dips in and lifts a perfect translucent rainbow strand that stretches, sparkles and folds back into the flow. The river settles into a smooth marbled sheet as the loop resets. Hyper-detailed macro photography, vibrant saturated colours, crisp melting and dripping ASMR sounds, no music, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "instagram",
+    "satisfying",
+    "asmr",
+    "google-flow"
+  ],
+  "tips": [
+    "Colours must swirl, never mix — muddy brown kills satisfying content instantly.",
+    "ASMR melt sounds outperform music in this niche; keep audio crisp and close.",
+    "Film a matching 'reverse freeze' sequel where the river hardens back into shards."
+  ],
+  "title": "Crushed Candy Glass Melts Into a Rainbow River — Google Flow Prompt for Satisfying Facebook Reels",
+  "tool": "Google Flow",
+  "trending": false
+},
+{
+  "category": "Image Prompts",
+  "desc": "A storybook Christmas market run entirely by woodland animals — hedgehog bakers, owl booksellers, fox scarf stalls — ready-made December art posts.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Midjourney and paste the full prompt including the --ar 4:5 flag.",
+    "Generate a grid and upscale the version with the clearest animal faces.",
+    "Re-run with one stall swapped each time (badger toy shop, mouse candle stall) to build a series.",
+    "Crop a square version for Facebook and keep 4:5 for Instagram feed posts.",
+    "Caption each post as a market stall story and ask followers which stall they would visit first."
+  ],
+  "id": "woodland-animal-christmas-market-midjourney",
+  "popularity": 92,
+  "prompt": "Cozy storybook illustration, a tiny Christmas market in a snowy pine clearing run entirely by woodland animals: a hedgehog baker selling steaming gingerbread from a hollow-log stall, an owl with round spectacles running a miniature bookshop cart, a fox draping knitted scarves over a branch rack, baby rabbits queuing for carrot cocoa, string lights and paper stars hanging between the pines, soft falling snow, warm golden lantern glow against deep teal evening sky, rich detail, painterly children's-book style, vibrant saturated colours, charming and whimsical --ar 4:5 --style raw",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "christmas",
+    "illustration",
+    "midjourney"
+  ],
+  "tips": [
+    "One hero stall per image reads better than a crowded market on phone screens.",
+    "Warm lantern gold against teal dusk is the colour pairing that earns saves.",
+    "Post one stall a day as an advent series through December 25th."
+  ],
+  "title": "Tiny Woodland Animal Christmas Market Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "tool": "Midjourney",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Find creator niches you can run in two weekend sessions a week — batchable formats, low filming time, real monetization paths for YouTube, TikTok, Facebook and Instagram.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open ChatGPT and paste the full prompt.",
+    "Fill in your interests, skills and on-camera comfort honestly — vague inputs give generic niches.",
+    "Ask a follow-up: 'Now write my first 4 weekend scripts for the top niche.'",
+    "Score the top 3 niches against your real energy after a work week, not your motivation today.",
+    "Commit to one niche for 90 days before judging it — weekend channels grow slower but steadier."
+  ],
+  "id": "weekend-only-niche-finder-chatgpt",
+  "popularity": 91,
+  "prompt": "Act as a creator-niche strategist. I have a full-time job and can only create on weekends: two sessions of 3 hours each. Find me 12 creator niches I can realistically run on that schedule across YouTube, TikTok, Facebook and Instagram. Rules: (1) Every niche must be batchable — I can produce a full week of content in one weekend. (2) No niche that needs daily trend-chasing, live streaming, or filming outside my home. (3) For each niche give me: the niche name, best platform, exact batch workflow for my two sessions, 5 starter video ideas, how it makes money, and a realistic 90-day growth expectation. (4) Rank them by income potential per hour of my time. (5) Flag any niche that looks easy but secretly eats weekdays. My interests are: [YOUR INTERESTS]. My skills are: [YOUR SKILLS]. I am comfortable on camera: [YES/NO]. End with your single top recommendation and my first weekend plan, hour by hour.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "chatgpt"
+  ],
+  "tips": [
+    "Batchability is the whole game: if it cannot be made 7-at-a-time, it will die by week three.",
+    "Faceless formats (voiceover, screen, AI visuals) survive busy seasons better than on-camera ones.",
+    "Schedule posts for weekday evenings even though you film on weekends — audiences never need to know."
+  ],
+  "title": "Weekend-Only Creator Niche Finder — ChatGPT Prompt for Niches That Fit a Busy Life",
+  "tool": "ChatGPT",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Engineer seamless loops for Shorts, TikTok and Reels: endings that restart the video invisibly and multiply watch time without viewers noticing.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Gemini and paste the full prompt with your niche and next topic filled in.",
+    "Pick the loop structure that matches your format — sentence loops suit voiceover, match-cuts suit visuals.",
+    "Write your last line FIRST, then write an opening that completes it.",
+    "Export and watch your video on loop three times; if you notice the seam, fix the frame match.",
+    "Compare average view duration before and after looping across 5 videos to prove the lift."
+  ],
+  "id": "watch-time-loop-lab-gemini",
+  "popularity": 93,
+  "prompt": "Act as a short-form retention engineer. I make [YOUR NICHE] videos for YouTube Shorts, TikTok and Instagram Reels, each 20-40 seconds. Teach me to build seamless loops where the ending flows invisibly back into the opening, so viewers watch 2-3 times before realising. For my next video about [YOUR TOPIC], give me: (1) 5 loop structures that fit my niche (sentence loop, visual match-cut loop, question-answer loop, transformation loop, countdown loop), each with a worked example using my topic. (2) The exact first line and last line for each, written so they connect grammatically. (3) The visual frame-matching trick for each structure. (4) Where to place the loop seam so the platform's replay feels natural. (5) A checklist to test my loop before posting. Rules: no clickbait that the video does not pay off, no begging for replays, loops must feel like storytelling, not a trick. End by rewriting my current opening line [PASTE YOUR OPENING] into a loop-ready version.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "retention",
+    "gemini"
+  ],
+  "tips": [
+    "A loop that pushes average view duration past 100% is the strongest signal short-form algorithms reward.",
+    "Sentence loops work best when the join hides inside a natural breath.",
+    "Never announce the loop ('watch again!') — invisible loops outperform begged replays every time."
+  ],
+  "title": "Watch-Time Loop Lab — Gemini Prompt to Make Video Endings Flow Back to the Start",
+  "tool": "Gemini",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Skip chasing millions: a step-by-step system to find, serve and keep your first 100 true fans — the audience that comments, shares and buys.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Claude and paste the full prompt with your niche, platform and follower count.",
+    "Be honest about your current numbers — the plan changes completely below and above 1,000 followers.",
+    "Do the 10 gathering places first; showing up helpfully beats posting into silence.",
+    "Reply to every comment using the system for 30 days straight — consistency is the mechanism.",
+    "Review the 5 metrics weekly and ignore view counts until your 100 regulars exist."
+  ],
+  "id": "loyal-first-100-fans-claude",
+  "popularity": 90,
+  "prompt": "Act as an audience-building strategist for small creators. My channel is about [YOUR NICHE] on [PLATFORM] and I currently have [NUMBER] followers. I do not want viral-chasing advice. Build me a 'Loyal First 100' plan: (1) Define exactly who my true fan is — what they struggle with, what they comment, what they would pay for. (2) Give me 10 specific places online where these people already gather, and a non-spammy way to be genuinely useful in each. (3) Write me a 30-day content plan designed for depth over reach: videos that make 100 people feel seen, not 100,000 people scroll past. (4) Give me a reply system: how to answer every comment so commenters become regulars, with 8 example replies in my voice. (5) Design one small ritual (weekly series, community question, shout-out format) that gives fans a reason to return. (6) Tell me the 5 metrics that actually matter at my size and what good looks like. Rules: no bought followers, no engagement bait, no copying bigger channels. End with my first 7 days, day by day.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "claude"
+  ],
+  "tips": [
+    "100 true fans who comment on everything will carry a channel further than 10,000 silent scrollers.",
+    "Name your regulars in videos — being recognised is the strongest loyalty drug there is.",
+    "Small channels win on intimacy; do the things big channels cannot, like answering everyone."
+  ],
+  "title": "The Loyal First 100 — Claude Prompt to Find the True Fans Who Build Your Channel",
+  "tool": "Claude",
+  "trending": false
 }
 ];
 
