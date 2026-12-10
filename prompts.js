@@ -24375,6 +24375,99 @@ const PROMPTS = [
   "trending": true,
   "popularity": 93
 }
+,
+{
+  "id": "niche-2026-12-10-ai-language-phrase-culture-clips",
+  "title": "AI Language Phrase & Culture Clips (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "One local phrase, one city, one delicious payoff — Tokyo, Paris, Seoul and Mexico City culture clips. Videos in this niche have reached 18.6M/14.2M/11.7M/8.9M views.",
+  "image": "images/niches/niche-grid-ai-language-phrase-culture-clips.jpg",
+  "prompt": "Viral TikTok language-phrase culture clip, [DURATION: 25-40 seconds], vertical 9:16: ONE PHRASE, ONE CITY — [CITY + LANGUAGE: Tokyo Japanese / Paris French / Seoul Korean / Mexico City Spanish], [SCENE 1 — HOOK (first 3 seconds): a local vendor says the phrase with a big smile and hands the traveler something delicious], [SCENE 2 — THE MEANING: traveler repeats it badly, everyone laughs, vendor teaches it slowly with gestures], [SCENE 3 — THE PAYOFF: traveler says it perfectly and gets a free extra treat / a round of applause], [STYLE: photorealistic, vibrant market colours, natural street sounds, expressive faces, fast cuts], no burned-in text, no watermark",
+  "howto": [
+    "Pick ONE phrase people actually need — ordering food, saying thanks, asking the price — and one city per video.",
+    "Let the local say it first at natural speed, then slow; viewers replay to practise along.",
+    "End with a small reward moment so the phrase feels like a key that unlocks kindness."
+  ],
+  "tips": [
+    "Hook rule: the phrase is spoken in second 1, meaning revealed after — curiosity holds the watch.",
+    "Caption trick: 'Say THIS in [city] and watch what happens' — searchable and endlessly repeatable.",
+    "Pin a comment asking 'which city next?' to farm the next episode from comments."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "language",
+    "travel",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
+}
+,
+{
+  "id": "niche-2026-12-10-ai-sci-fi-story-narrations",
+  "title": "AI Sci-Fi Story Narrations (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Google Flow",
+  "difficulty": "Beginner",
+  "desc": "Narrated sci-fi short stories over cinematic AI visuals — first contact, generation ships, the last robot. Videos in this niche have reached 9.6M/7.4M/5.8M/4.2M views.",
+  "image": "images/niches/niche-grid-ai-sci-fi-story-narrations.jpg",
+  "prompt": "Faceless YouTube sci-fi story episode, [DURATION: 12-16 minutes], 16:9: [STORY HOOK: The last human on a generation ship receives a message from Earth sent 400 years ago / An astronaut befriends the alien everyone said to fear / A robot wakes after 1,000 years holding one flower] — [ACT 1: the impossible situation in the first 30 seconds, one question the whole video answers], [ACT 2: three escalating discoveries, each scene a cinematic AI image with slow push-in], [ACT 3: the emotional twist that reframes the opening], [STYLE: cinematic AI visuals, calm deep narration, ambient synth score, captions], no text overlays, no watermark",
+  "howto": [
+    "Write the twist first, then build the story backwards so every scene points at it.",
+    "One new visual every 6-8 seconds — stills with slow motion beat cheap animation here.",
+    "Open on the impossible moment, not backstory; explain only after viewers are hooked."
+  ],
+  "tips": [
+    "Hook rule: title is a question or impossible claim — 'Earth Answered 400 Years Too Late'.",
+    "Thumbnail trick: one face (human or alien), one glowing object, three words maximum.",
+    "Series the universe: same ship, new crew member each episode, so binge sessions stack."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "sci-fi",
+    "story",
+    "google flow"
+  ],
+  "trending": true,
+  "popularity": 94
+}
+,
+{
+  "id": "niche-2026-12-10-ai-bible-stories-animation",
+  "title": "AI Bible Stories Animation (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "Warm oil-painted Bible stories in 60 seconds — Noah, Moses, David and the loaves and fish. Videos in this niche have reached 36.4M/28.7M/21.3M/16.9M views.",
+  "image": "images/niches/niche-grid-ai-bible-stories-animation.jpg",
+  "prompt": "Viral Facebook Bible-story Reel, [DURATION: 45-60 seconds], vertical 9:16: ONE PASSAGE, ONE MIRACLE — [STORY: Noah and the ark / Moses parts the sea / David under the stars / the loaves and fish], [SCENE 1 — HOOK (first 3 seconds): the impossible moment already happening — sea walls rising, animals arriving two by two], [SCENE 2 — THE JOURNEY: 6-8 warm oil-painted scenes, slow camera moves, calm narrator tells the story simply], [SCENE 3 — THE LESSON: one gentle closing line viewers can share], [STYLE: warm oil-painted animation, golden light, saturated colours, soft choir ambience], no burned-in text, no watermark",
+  "howto": [
+    "One passage per Reel, told in plain words a child and a grandparent both follow.",
+    "Generate 8-11 painted scenes in one locked style so the series looks like one book.",
+    "Close with a single shareable lesson line — that line is what gets forwarded."
+  ],
+  "tips": [
+    "Hook rule: miracle already on screen in second 1; Facebook decides sound-off, so the visual must preach alone.",
+    "Caption trick: 'Share this with someone who needs hope today' — faith content spreads by forwarding.",
+    "Post Sunday mornings and weekday evenings when the 35+ audience scrolls longest."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "bible",
+    "animation",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 93
+}
 
 ];
 
