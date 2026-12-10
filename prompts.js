@@ -24061,6 +24061,319 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 96
+},
+{
+  "id": "gingerbread-city-windows-veo3",
+  "title": "The Gingerbread City Lights Its Windows One by One at Dusk \u2014 Veo 3 Prompt for Viral YouTube Shorts",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A whole gingerbread city wakes up at dusk as hundreds of candy windows glow on one by one, ending with a gumdrop tower lighting up like a Christmas tree.",
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a miniature gingerbread city at blue dusk, cookie rooftops dusted with powdered-sugar snow, candy-cane street lamps unlit. A tiny gingerbread mayor in a red scarf pulls a golden lever on the town square. One by one, hundreds of warm amber windows flicker on across the city in a wave, street lamps bloom pink and mint, and icing smoke curls from chimneys. The wave races to the tall gumdrop tower in the centre, which lights up floor by floor until its peppermint star bursts into sparkles. Tiny gingerbread families wave from balconies. Vibrant saturated colours, soft painted 3D animation, cozy orchestral music with soft chimes, no text, no watermark.",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the lever pull as the trigger moment.",
+    "Generate 3 takes and pick the one where the window wave reads clearly.",
+    "Trim so the peppermint star burst lands around second 7 \u2014 that is the replay frame.",
+    "Post as a YouTube Short and ask viewers: 'Which window would you live behind?'"
+  ],
+  "tips": [
+    "The dark-to-glowing transformation is the whole hook \u2014 never start with windows already lit.",
+    "Series it by city: gingerbread tonight, candy village tomorrow, chocolate castle next.",
+    "Post in the evening; cozy light-up content saves spike after 8pm."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "cozy",
+    "christmas",
+    "veo3"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "penguin-hot-chocolate-stand-veo3",
+  "title": "A Baby Penguin Opens a Hot Chocolate Stand for Polar Bears \u2014 Veo 3 Prompt for Viral TikTok Niches",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A tiny penguin in a knitted hat serves steaming hot chocolate to a queue of giant gentle polar bears, and the last bear pays with a hug.",
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy Arctic morning under a pink and gold sky. A baby penguin wearing a tiny red knitted hat flips a hand-painted 'OPEN' sign on a wooden hot chocolate stand built from driftwood. A queue of huge gentle polar bears shuffles forward, breath puffing in the cold. The penguin ladles steaming cocoa into mugs, adds a marshmallow with tongs, and slides each mug across the counter with both flippers. The last, smallest bear cub has no coin, so it leans over and gives the penguin a warm hug; the penguin's eyes close happily as snow sparkles around them. Vibrant saturated colours, soft painted 3D animation, gentle ukulele music, no text except the OPEN sign, no watermark.",
+  "howto": [
+    "Open Veo 3 and choose 9:16 vertical text-to-video.",
+    "Paste the full prompt, keeping the hug as the final payoff beat.",
+    "Generate 3 takes; choose the one with the clearest size contrast between penguin and bears.",
+    "Hold the hug for the last full second so viewers screenshot it.",
+    "Caption it 'payment accepted: one hug' and pin a comment asking what the penguin should sell tomorrow."
+  ],
+  "tips": [
+    "Tiny seller, giant customers \u2014 size contrast is an instant scroll-stopper.",
+    "The hug ending is the share moment; never cut it for a prettier queue shot.",
+    "Series it by menu: hot chocolate today, snow-cone stand tomorrow, soup kitchen next."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "cute",
+    "winter",
+    "veo3"
+  ],
+  "trending": true,
+  "popularity": 95
+},
+{
+  "id": "elf-wrapped-himself-kling",
+  "title": "The Elf Who Wrapped Himself as a Present \u2014 Kling Prompt for Viral TikTok Comedy Niches",
+  "category": "Video Prompts",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "An overworked toy-shop elf accidentally gift-wraps himself, then has to hop across the workshop to deliver himself before the sleigh leaves.",
+  "prompt": "Vertical 9:16 comedy animation, 10 seconds: inside a bright, colourful Santa's workshop, a cheerful elf in green overalls wraps presents at lightning speed on a conveyor belt \u2014 box, paper, ribbon, bow, box, paper, ribbon, bow. The belt jolts, he tumbles onto it, and in three seconds flat he is wrapped head to toe in red paper with a giant gold bow on his head, only his eyes and pointy ears poking out. He blinks at the camera, sighs, then hops stiffly across the workshop floor like a parcel, dodging toy trains, and launches himself into Santa's sleigh with a triumphant muffled cheer. Bright saturated colours, expressive cartoon faces, playful pizzicato music, no text, no watermark.",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the three-second self-wrap as the centre gag.",
+    "Generate 3 takes and pick the one where his eyes stay visible through the paper.",
+    "Cut on the hop \u2014 each hop should land on a music beat.",
+    "Post on TikTok with the caption 'he really gave himself to the job'."
+  ],
+  "tips": [
+    "The blink at camera after wrapping is the meme frame \u2014 hold it half a second longer.",
+    "Comedy works sound-off: the visual gag must read with zero dialogue.",
+    "Series it: wrapped elf today, elf in the toy sack tomorrow, elf as tree topper next."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "comedy",
+    "christmas",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "violinist-northern-lights-sora",
+  "title": "The Violinist Who Plays the Northern Lights \u2014 Sora Prompt for Faceless YouTube Story Niches",
+  "category": "Video Prompts",
+  "tool": "Sora",
+  "difficulty": "Intermediate",
+  "desc": "On a frozen lake under a dark sky, an old violinist draws his bow and the northern lights ripple in time with every note he plays.",
+  "prompt": "Vertical 9:16 cinematic film, 10 seconds: a vast frozen lake at night, mirror-smooth ice reflecting a star-filled sky. An elderly violinist in a long wool coat stands alone in the centre, breath fogging, and raises his violin. As his bow draws the first long note, a ribbon of green aurora light ripples across the sky in perfect time with the music. Each higher note sends violet and pink waves dancing faster; each low note slows them to a gentle sway. His reflection on the ice plays along beneath him. On the final note he lowers the bow, looks up, and smiles as the lights settle into a glowing heart shape above the lake. Photorealistic, vibrant aurora colours against deep blue night, solo violin audio, no text, no watermark.",
+  "howto": [
+    "Open Sora and start a new generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the bow-to-aurora sync as the core idea.",
+    "Generate 3 takes and choose the one where light movement matches the music best.",
+    "Let the heart shape hold for the final second before fading.",
+    "Post as a YouTube Short titled with a question: 'What song is he playing?'"
+  ],
+  "tips": [
+    "Music you can SEE is endlessly rewatchable \u2014 sync is everything, so test takes with sound on.",
+    "The ice reflection doubles the beauty for free; keep the camera low.",
+    "Series it by instrument: violin tonight, cello tomorrow, flute under the aurora next."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "story",
+    "winter",
+    "sora"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "paper-snowflake-ballerinas-runway",
+  "title": "Paper Snowflakes Unfold Into Tiny Ballerinas \u2014 Runway Prompt for Viral Instagram Reels",
+  "category": "Video Prompts",
+  "tool": "Runway",
+  "difficulty": "Beginner",
+  "desc": "Hand-cut paper snowflakes drift down and unfold mid-air into tiny ballerinas who pirouette across a windowsill before settling as decorations.",
+  "prompt": "Vertical 9:16 dreamy animation, 8 seconds: soft morning light through a frosted window. Hand-cut white paper snowflakes drift down slowly, each one different. Mid-air, the largest snowflake unfolds like origami \u2014 its points become a tutu, its centre becomes a tiny ballerina with a paper bun and ribbon shoes. One by one the other snowflakes unfold into dancers, and they pirouette in a gentle spiral down to a wooden windowsill, landing in a perfect line beside a steaming mug of cocoa. The last ballerina curtsies to camera as golden light flares through the frost. Vibrant warm-and-cool contrast, delicate paper textures, soft piano music, no text, no watermark.",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the unfold moment slow and clear.",
+    "Generate 3 takes; pick the one where the first unfold is easiest to follow.",
+    "Loop the final curtsy back to the falling snowflakes for seamless replays.",
+    "Post as an Instagram Reel and ask followers to tag someone who loves ballet."
+  ],
+  "tips": [
+    "Transformation videos earn saves \u2014 viewers rewatch to catch how it happened.",
+    "Warm cocoa steam against cool window light gives the frame its glow.",
+    "Series it by paper craft: snowflake ballerinas today, paper crane dancers tomorrow."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "tiktok",
+    "art",
+    "winter",
+    "runway"
+  ],
+  "trending": true,
+  "popularity": 90
+},
+{
+  "id": "glass-beads-seashell-spiral-flow",
+  "title": "Turquoise Glass Beads Pour Into a Spiral Seashell \u2014 Google Flow Prompt for Satisfying Facebook Reels",
+  "category": "Video Prompts",
+  "tool": "Google Flow",
+  "difficulty": "Beginner",
+  "desc": "Thousands of glossy turquoise glass beads cascade in slow motion, spiralling perfectly into the chambers of a giant pearlescent seashell.",
+  "prompt": "Vertical 9:16 satisfying macro video, 8 seconds: extreme close-up of a giant pearlescent spiral seashell resting on wet golden sand, ocean blurred turquoise behind it. From above, a slow-motion cascade of glossy glass beads in turquoise, aqua and sea-green pours down in a shimmering ribbon. The beads spiral along the shell's natural curve, filling each chamber one by one with a soft glassy clinking, catching sunlight in tiny starbursts. The final beads settle into the centre of the spiral, and one perfect pearl drops in last with a gentle bounce. Hyper-detailed macro textures, vibrant saturated colours, soft ocean ambience with glass chimes, no text, no watermark.",
+  "howto": [
+    "Open Google Flow and start a new video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the slow-motion cascade and pearl finale.",
+    "Generate 3 takes and pick the one with the cleanest spiral fill.",
+    "Loop the pour seamlessly so the beads never stop falling.",
+    "Post as a Facebook Reel with the caption 'wait for the pearl'."
+  ],
+  "tips": [
+    "Satisfying loops live or die on the loop point \u2014 match first and last frames.",
+    "One hero object at the end (the pearl) gives viewers a reason to finish.",
+    "Series it by colour: turquoise beads today, amber beads in a conch tomorrow."
+  ],
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "tiktok",
+    "satisfying",
+    "asmr",
+    "google-flow"
+  ],
+  "trending": true,
+  "popularity": 91
+},
+{
+  "id": "victorian-greenhouse-christmas-midjourney",
+  "title": "Victorian Greenhouse Christmas Illustration Pack \u2014 Midjourney Prompt for Instagram & Facebook Art Pages",
+  "category": "Image Prompts",
+  "tool": "Midjourney",
+  "difficulty": "Beginner",
+  "desc": "A ready-to-post pack of lush Victorian greenhouse illustrations dressed for Christmas \u2014 poinsettias, fairy lights, glass domes and a cat asleep among the ferns.",
+  "prompt": "Victorian glass greenhouse interior at golden hour dressed for Christmas, lush poinsettias and holly garlands winding up ornate iron arches, strings of warm fairy lights reflected in glass panes, a decorated Christmas tree among giant ferns, a ginger cat asleep on a wicker chair, gentle snow visible outside the glass, rich emerald green and ruby red palette with gold accents, detailed storybook illustration, cozy and magical atmosphere --ar 4:5 --style raw --v 6.1",
+  "howto": [
+    "Open Midjourney and paste the full prompt including the parameters.",
+    "Generate a grid and upscale the version with the clearest cat and tree.",
+    "Run variations changing one detail at a time \u2014 dawn light, candlelight, snowfall \u2014 to build a 7-image pack.",
+    "Export at the highest resolution and post one image per day as a countdown series.",
+    "Ask followers in the caption: 'Which corner would you read in?'"
+  ],
+  "tips": [
+    "Green-and-gold Christmas palettes outperform red-only posts for saves.",
+    "The sleeping cat is the emotional anchor \u2014 never generate a version without it.",
+    "Post the full pack as a carousel on Sunday; carousels earn the deepest saves."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "art",
+    "christmas",
+    "midjourney"
+  ],
+  "trending": true,
+  "popularity": 89
+},
+{
+  "id": "boredom-proof-niche-finder-chatgpt",
+  "title": "Boredom-Proof Niche Finder \u2014 ChatGPT Prompt to Find Niches You Will Still Love at Video 100",
+  "category": "Text Prompts",
+  "tool": "ChatGPT",
+  "difficulty": "Beginner",
+  "desc": "Most channels die from boredom, not algorithms. This prompt finds creator niches matched to your obsessions, skills and schedule \u2014 ones you can happily post for a year.",
+  "prompt": "Act as a creator-niche strategist who believes boredom kills more channels than algorithms. Ask me 7 short questions about: topics I can talk about for an hour without notes, skills I already have, how many hours a week I can create, whether I will show my face or voice, my budget, platforms I enjoy (YouTube, TikTok, Facebook, Instagram), and topics I never want to touch. Then give me 10 niche ideas scored out of 10 on four things: my personal obsession level, competition gap in 2026, how easily I can make 100 videos without repeating myself, and monetisation paths. For the top 3, give me 5 starter video titles each, the exact first video to post, and a warning sign that the niche is wrong for me. Be honest \u2014 if a niche will bore me by video 20, say so and cut it.",
+  "howto": [
+    "Open ChatGPT and paste the full prompt.",
+    "Answer all 7 questions honestly \u2014 especially the hours and face/voice ones.",
+    "Ask it to defend the top pick against your biggest doubt before you commit.",
+    "Take the 5 starter titles for your favourite niche and film the first one this week.",
+    "Re-run the prompt in 30 days with your real view data to refine the direction."
+  ],
+  "tips": [
+    "The '100 videos without repeating' score is the filter most creators skip \u2014 and regret.",
+    "Answer the obsession question with what you watch at 1am, not what sounds profitable.",
+    "A niche you love at video 100 beats a trending niche you abandon at video 12."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "niche-finder",
+    "chatgpt"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "share-trigger-lab-gemini",
+  "title": "Share Trigger Lab \u2014 Gemini Prompt to Engineer the Moment Viewers Send Your Video to a Friend",
+  "category": "Text Prompts",
+  "tool": "Gemini",
+  "difficulty": "Intermediate",
+  "desc": "Shares are the strongest growth signal on every platform. This prompt reverse-engineers the exact second, line and caption that make viewers forward your video.",
+  "prompt": "Act as a viral-content analyst who specialises in shares, not views. I will describe my niche and my next video idea. First, identify the 5 strongest share triggers for my audience: identity ('this is so me'), usefulness ('you need this'), emotion ('this made me feel something'), social currency ('I found this first'), and tag-bait ('this is literally you'). Then rewrite my video idea 5 ways, one per trigger, each with: the exact hook line for the first 3 seconds, the single moment designed to be sent to a friend, the on-screen text at that moment, and a caption that invites tagging without begging. Rank the 5 versions by share potential for YouTube Shorts, TikTok, Facebook Reels and Instagram Reels separately, and tell me which platform to post first and why. End with one rule I should apply to every video from now on.",
+  "howto": [
+    "Open Gemini and paste the full prompt.",
+    "Describe your niche and paste your next video idea when asked.",
+    "Pick the top-ranked version for your main platform and film that one first.",
+    "Post the runner-up version on a second platform a day later to compare shares.",
+    "Track shares-per-1,000-views, not raw views, for the first 48 hours."
+  ],
+  "tips": [
+    "A video people send to ONE specific friend outperforms a video everyone merely likes.",
+    "Tag-bait captions work best when the joke is affectionate, never mocking.",
+    "Shares on Facebook and WhatsApp often matter more than likes \u2014 design for the forward."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "viral",
+    "gemini"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "ninety-day-channel-roadmap-claude",
+  "title": "The 90-Day Channel Roadmap \u2014 Claude Prompt to Go From Zero to Your First 1,000 Subscribers",
+  "category": "Text Prompts",
+  "tool": "Claude",
+  "difficulty": "Intermediate",
+  "desc": "A week-by-week 90-day plan for a brand-new channel: what to post, what to measure, when to pivot, and how to survive the silent first month.",
+  "prompt": "Act as a patient channel coach who has launched faceless and on-camera channels on YouTube, TikTok, Facebook and Instagram. I will tell you my niche, platform, weekly hours and whether I show my face. Build me a 90-day roadmap in three 30-day phases: Phase 1 (find the signal) \u2014 how many videos to post, how to test 3 content angles without confusing the algorithm, and the only 3 metrics that matter; Phase 2 (double down) \u2014 how to read my data, when to kill an angle, and how to turn one winning video into a series; Phase 3 (build the base) \u2014 posting rhythm, community posts, and converting viewers into subscribers and followers. For each week give me one clear mission and one thing to STOP doing. Include a realistic expectations table: what views, watch time and subscriber counts are actually normal at day 30, 60 and 90, so I do not quit during the silent month. End with the single decision I must make before day 1.",
+  "howto": [
+    "Open Claude and paste the full prompt.",
+    "Share your niche, platform, weekly hours and face/voice preference.",
+    "Print or save the week-by-week missions where you will see them daily.",
+    "At day 30, paste your real analytics back into the chat and ask for the Phase 2 adjustment.",
+    "Repeat the data check at day 60 before starting Phase 3."
+  ],
+  "tips": [
+    "The silent first month is normal \u2014 the roadmap's expectations table is your anti-quit tool.",
+    "Testing 3 angles in Phase 1 beats committing to one untested idea for 90 days.",
+    "One mission per week keeps a busy creator moving without burnout."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "growth",
+    "claude"
+  ],
+  "trending": true,
+  "popularity": 93
 }
 
 ];
