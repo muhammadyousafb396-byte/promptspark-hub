@@ -24779,6 +24779,97 @@ const PROMPTS = [
  "trending": false,
  "popularity": 86
 }
+,
+{
+  "id": "niche-2026-12-11-ai-animated-food-origin-stories",
+  "title": "Animated Food Origin Stories (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "How your favourite food was invented, told as an absurd animated mini-history — chips, croissants, cola and pizza. Videos in this niche have reached 24.6M/18.2M/14.7M/11.3M views.",
+  "image": "images/niches/niche-grid-ai-animated-food-origin-stories.jpg",
+  "prompt": "Viral Instagram animated food-origin Reel, [DURATION: 35-50 seconds], vertical 9:16: HOW [FOOD: potato chips / croissant / cola / pizza] WAS INVENTED — [SCENE 1 — HOOK (first 3 seconds): the finished food explodes into frame while the narrator says 'This food was a mistake'], [SCENE 2 — THE PROBLEM: the inventor in [ERA + PLACE] faces an angry customer / a ban / a business failure, bright 3D animation], [SCENE 3 — THE ACCIDENT: the happy accident happens in slow motion, steam and golden light], [SCENE 4 — THE PAYOFF: the same food today, millions enjoying it, inventor smiling from a portrait], [STYLE: vibrant saturated 3D animation, expressive faces, fast cuts, warm narrator], no burned-in text, no watermark",
+  "howto": [
+    "Open with the ban, complaint or accident — never with a date or a definition.",
+    "Keep one food, one inventor, one twist per Reel so the story fits 40 seconds.",
+    "Generate every scene in one locked animation style so the series looks like one show."
+  ],
+  "tips": [
+    "Hook rule: 'This snack was invented by accident' in second 1 — the reveal is the retention.",
+    "Caption trick: 'Wait for how [food] was really invented' drives saves and shares.",
+    "End with 'Which food next?' and pin the best comment as tomorrow's episode."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "food",
+    "animation",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "niche-2026-12-11-ai-giant-food-slides",
+  "title": "AI Giant Food Slides (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Tiny characters sliding down giant burgers, sundaes, watermelons and donuts — pure satisfying laughter. Videos in this niche have reached 42.8M/36.4M/29.7M/21.5M views.",
+  "image": "images/niches/niche-grid-ai-giant-food-slides.jpg",
+  "prompt": "Viral TikTok giant-food-slide video, [DURATION: 15-25 seconds], vertical 9:16: TINY [CHARACTER: kids / a cat / a penguin] SLIDES DOWN A GIANT [FOOD: cheeseburger / ice-cream sundae / watermelon slice / rainbow donut] — [SCENE 1 — HOOK (first 2 seconds): character already mid-slide, screaming with joy, cheese/chocolate waterfall beside them], [SCENE 2 — THE RIDE: loops, splashes and near-misses in glossy macro detail, camera chasing the slide], [SCENE 3 — THE SPLASH LANDING: lands in sprinkles/juice/cream, pops up laughing, perfect loop back to the top], [STYLE: vibrant saturated 3D animation, juicy textures, laughter and slide sound effects], no burned-in text, no watermark",
+  "howto": [
+    "Start mid-slide — the first frame must already be the funniest frame.",
+    "Swap only the food and character each day; keep the same slide physics and camera chase.",
+    "Make the landing loop perfectly into the start so rewatches stack silently."
+  ],
+  "tips": [
+    "Hook rule: giant food fills the whole frame in second 1 — scale contrast stops the scroll.",
+    "Caption trick: 'Which food slide next?' turns comments into your content calendar.",
+    "Post compilations of your best 4 slides weekly — longer watch time, same clips."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "food",
+    "satisfying",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "niche-2026-12-11-ai-war-military-history-stories",
+  "title": "AI War & Military History Stories (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Google Flow",
+  "difficulty": "Beginner",
+  "desc": "One impossible military story per video — the fighter with its engine behind the pilot, castle sieges, submarines and legions. Videos in this niche have reached 9.6M/7.4M/5.8M/4.2M views.",
+  "image": "images/niches/niche-grid-ai-war-military-history-stories.jpg",
+  "prompt": "Faceless YouTube war-history documentary, [DURATION: 10-16 minutes], 16:9: [STORY HOOK: What it was like to fly a fighter with its engine behind your back / The castle that held out for 7 years / The submarine that vanished for 30 days] — [ACT 1: the impossible situation in the first 30 seconds, one question the whole video answers], [ACT 2: three escalating moments, each a cinematic painted AI scene with slow push-in, maps and dates kept accurate], [ACT 3: the human cost and the twist history books skip], [STYLE: rich saturated painted documentary visuals, calm deep narration, ambient score, no gore], no text overlays, no watermark",
+  "howto": [
+    "Pick one person, one machine or one siege per video — never a whole war.",
+    "Verify every date and number before scripting; history viewers fact-check in comments.",
+    "Open on the impossible moment, explain the background only after the hook lands."
+  ],
+  "tips": [
+    "Hook rule: title is a paradox — 'The Plane With Its Engine Behind the Pilot'.",
+    "Thumbnail trick: one machine, one face, three words maximum, huge contrast.",
+    "Series by era (WWII, medieval, ancient) so the algorithm learns your audience fast."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "history",
+    "documentary",
+    "google flow"
+  ],
+  "trending": true,
+  "popularity": 93
+}
 
 ];
 
