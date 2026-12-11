@@ -24468,6 +24468,317 @@ const PROMPTS = [
   "trending": true,
   "popularity": 93
 }
+,
+{
+ "id": "lighthouse-guides-santa-sleigh-veo3",
+ "title": "The Lighthouse Keeper Who Guides Santa's Sleigh Through Fog — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A tiny lighthouse keeper swings his great lamp through Christmas Eve fog until Santa's sleigh appears, circles once in thanks, and vanishes into the stars.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a red-and-white striped lighthouse on snowy rocks above a dark teal sea on Christmas Eve, thick silver fog rolling in. A tiny keeper in a yellow raincoat climbs to the lamp room and swings the great golden beam slowly across the sky. On the third sweep the beam catches Santa's sleigh and reindeer silhouetted in the fog; the reindeer bells sparkle, Santa waves, and the sleigh circles the lighthouse once, leaving a trail of golden sparkles, before soaring up through a gap in the clouds toward a huge bright star. Waves glow where the light touches them. Vibrant saturated colours, painted 3D animation, warm orchestral music with soft bells, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the third beam sweep as the reveal moment.",
+  "Generate 3 takes and pick the one where the sleigh reads clearly in the fog.",
+  "Trim so the sleigh circles the lighthouse around second 6 — that is the replay frame.",
+  "Post as a YouTube Short and ask: 'What would you guide home with one light?'"
+ ],
+ "tips": [
+  "The fog-to-reveal transformation is the hook — never show the sleigh in the first second.",
+  "Series it by weather: fog tonight, snowstorm tomorrow, northern lights next.",
+  "Post on Christmas Eve week evenings when festive saves spike."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "christmas",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "hedgehog-soup-delivery-veo3",
+ "title": "A Tiny Hedgehog Delivers Warm Soup to Snowed-In Neighbours — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A hedgehog in a green scarf pulls a sled of steaming soup bowls through deep snow, delivering one warm bowl to every burrow door.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy forest lane at golden dusk, tiny burrow doors glowing warm in the snowbanks. A baby hedgehog wearing a green knitted scarf pulls a little wooden sled loaded with steaming soup bowls covered in checkered cloths. It stops at each door — a rabbit, a mole, an old mouse — and slides a bowl forward with both paws; each neighbour's eyes light up and steam curls into heart shapes. At the last door, all the neighbours come out together carrying one giant bowl for the hedgehog, and everyone shares soup under falling snow. Vibrant saturated colours, soft painted 3D animation, gentle piano and soft chimes, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the three door deliveries in order.",
+  "Generate 3 takes and pick the clearest steam-heart moment.",
+  "Trim so the giant shared bowl lands around second 7.",
+  "Post on TikTok and ask viewers who they would deliver soup to first."
+ ],
+ "tips": [
+  "Kindness loops outperform jokes in cozy niches — the shared ending earns the save.",
+  "Series it by dish: soup tonight, hot bread tomorrow, berry pie next.",
+  "Keep the scarf colour identical across episodes so viewers recognise the character."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "cozy",
+  "animals",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "snowman-carrot-nose-rabbit-kling",
+ "title": "The Snowman Who Keeps Losing His Carrot Nose to a Rabbit — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Every time the snowman proudly puts on a new carrot nose, the same cheeky rabbit pops up and nibbles it — until he outsmarts it with a candy cane.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a cheerful snowman with a top hat stands in a snowy garden at bright midday. He proudly pushes a big orange carrot into his face as a nose — a tiny white rabbit pops out of the snow, nibbles it in three fast bites, and vanishes. The snowman sighs, produces a second carrot; the rabbit pops up on the other side and eats that too, even faster. On the third try the snowman smugly uses a red-and-white candy cane as his nose; the rabbit licks it, makes a dizzy happy face, and falls backward into the snow with swirly eyes while the snowman strikes a proud pose. Vibrant saturated colours, expressive cartoon faces, playful pizzicato music, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the three-nose gag structure exact.",
+  "Generate 3 takes and pick the one with the fastest, clearest nibbles.",
+  "Trim so the candy-cane payoff lands around second 7.",
+  "Post on TikTok with the caption: 'Third time lucky?'"
+ ],
+ "tips": [
+  "The rule of three is the whole joke — never cut to two attempts.",
+  "Series it: carrot nose, button eyes, scarf — one stolen item per video.",
+  "Exaggerated facial reactions in the prompt get more shares than dialogue."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "comedy",
+  "christmas",
+  "animals",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grandmother-knits-scarves-statues-sora",
+ "title": "The Grandmother Who Knits Scarves for Cold Statues — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Every winter evening, a kind grandmother walks the snowy park wrapping hand-knitted scarves around its statues — and one morning, the statues have left her a gift.",
+ "prompt": "Cinematic 16:9 story animation, 12 seconds: a snowy city park at blue dusk, old stone statues dusted with snow. A small grandmother in a purple coat carries a basket of colourful hand-knitted scarves and gently wraps one around each statue's neck — a soldier, a poet, a little stone dog — patting each cheek kindly. Snow falls softly, park lamps glow amber, her breath puffs in the cold. Final shot, next morning: she returns to find every statue wearing its scarf, and on the bench sits a basket of golden yarn with a single red rose, while fresh footprints in the snow lead from each statue to the bench and back. Vibrant yet tender colours, painted cinematic style, soft strings, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 16:9.",
+  "Paste the full prompt, keeping the morning gift as the final shot.",
+  "Generate 2-3 takes and pick the clearest footprints reveal.",
+  "Add a calm voiceover telling the story in simple, warm words.",
+  "Post on YouTube and ask viewers what kindness they noticed this winter."
+ ],
+ "tips": [
+  "The mystery footprints ending drives comments — never explain who left the gift.",
+  "Series it by season: scarves in winter, flower crowns in spring.",
+  "Faceless story channels grow on endings viewers must discuss."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "cozy",
+  "sora"
+ ],
+ "trending": false,
+ "popularity": 90
+},
+{
+ "id": "aurora-silk-frozen-lake-runway",
+ "title": "Northern Lights Pour Like Silk Over a Frozen Lake — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Green and violet aurora ribbons pour slowly over a mirror-frozen lake, doubling in the ice until sky and water become one glowing curtain.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: a vast frozen lake at night under a star-filled sky, smooth black ice like polished glass. Ribbons of green, teal and violet northern lights begin to pour slowly across the sky like silk fabric in water, rippling and folding. The aurora reflects perfectly in the frozen lake below, so the ribbons appear to flow both above and beneath the viewer, meeting at the horizon in a glowing seam. A tiny red cabin with one warm window sits at the far shore for scale. Snow sparkles at the lake's edge. Ultra-vibrant saturated colours, slow graceful motion, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the perfect ice reflection.",
+  "Generate 3 takes and pick the smoothest silk-like ripple.",
+  "Loop the clip so the last frame flows back into the first.",
+  "Post as an Instagram Reel with a calm trending audio."
+ ],
+ "tips": [
+  "Reflection symmetry doubles watch time — centre the horizon exactly.",
+  "Series it by colour: emerald tonight, violet tomorrow, gold at dawn.",
+  "A tiny warm window gives the vast scene a story viewers remember."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "aurora",
+  "satisfying",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "amethyst-crystal-violet-waterfall-flow",
+ "title": "Crushed Amethyst Crystals Melt Into a Violet Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "A mound of sparkling amethyst crystals slowly melts into a glossy violet waterfall that pours over black stone into a glowing pool.",
+ "prompt": "Vertical 9:16 macro satisfying video, 8 seconds: a mound of crushed amethyst crystals in deep violet and lavender sparkles under bright studio light on smooth black stone. The crystals begin to melt from the top, turning into thick glossy violet liquid that pours slowly over the stone edge in a smooth waterfall, stretching into shining ribbons. The violet stream lands in a dark pool below, swirling into marbled purple and silver patterns that keep folding into themselves. Tiny crystal sparkles drift in the air like glitter dust. Hyper-detailed macro texture, vibrant saturated colours, slow graceful motion, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the melt-to-waterfall transformation.",
+  "Generate 3 takes and pick the glossiest, slowest pour.",
+  "Loop the final swirl back into the opening crystal mound.",
+  "Post as a Facebook Reel and ask viewers which crystal to melt next."
+ ],
+ "tips": [
+  "Solid-to-liquid transformations hold attention better than plain pours.",
+  "Series it by gemstone: amethyst, emerald, sapphire, ruby.",
+  "Asking 'which next?' in the caption turns viewers into the series planner."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "asmr",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 89
+},
+{
+ "id": "alpine-cable-car-christmas-midjourney",
+ "title": "Alpine Cable Car Christmas Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A matching pack of cozy alpine cable cars gliding over snowy villages at dusk — one prompt, a week of festive art posts.",
+ "prompt": "Cozy storybook illustration pack, alpine cable cars in red, teal and mustard gliding on cables over a snowy mountain village at dusk, tiny chalets with glowing amber windows below, pine forests dusted with snow, a huge golden moon rising behind purple peaks, soft falling snowflakes, warm light trails from the cable car windows, rich saturated colours, flat illustration with subtle paper texture, charming children's book style, ultra detailed, vertical composition --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the prompt into a new generation.",
+  "Generate a grid and upscale the four strongest cable car scenes.",
+  "Keep the same colour words in every prompt so the pack matches.",
+  "Crop to 4:5 for Instagram and Facebook feed posts.",
+  "Post one image daily and ask followers to pick their favourite cabin colour."
+ ],
+ "tips": [
+  "Lock the palette words — red, teal, mustard — so the series looks branded.",
+  "Swap 'dusk' for 'sunrise' or 'northern lights' for instant new sets.",
+  "Art pages grow fastest with a recognisable recurring subject."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "christmas",
+  "midjourney"
+ ],
+ "trending": false,
+ "popularity": 87
+},
+{
+ "id": "comment-section-goldmine-niche-finder-chatgpt",
+ "title": "Comment-Section Goldmine — ChatGPT Prompt to Find Creator Niches Hidden in Viewer Comments",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Mine the comments under big channels in any topic to find the questions nobody is answering — then turn each gap into a channel niche.",
+ "prompt": "Act as a creator-niche researcher. I will paste 30-50 comments from popular videos in this topic: [TOPIC]. Step 1: group the comments into repeated questions, complaints, and requests. Step 2: for each group, tell me whether existing channels already answer it well or whether it is an underserved gap. Step 3: turn the top 5 gaps into channel niche ideas, each with: a one-line niche promise, 5 starter video titles, the platform it fits best (YouTube, TikTok, Facebook, or Instagram), and why the audience is already proven. Step 4: rank the 5 niches by how fast a beginner could get the first 1,000 subscribers, and explain the ranking in plain words. Never invent comment data — work only from what I paste.",
+ "howto": [
+  "Pick a topic you enjoy and open 3 big channels in it.",
+  "Copy 30-50 real comments, especially questions and complaints.",
+  "Paste the prompt into ChatGPT, fill in your topic, then paste the comments.",
+  "Read the 5 gap niches and pick the one you could film weekly.",
+  "Film the first starter title within 7 days to test real demand."
+ ],
+ "tips": [
+  "Questions starting with 'but what about...' are usually unserved niches.",
+  "Complaints about length, language, or difficulty signal a format gap.",
+  "Real comments beat keyword tools — they are proven demand in viewers' own words."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "facebook",
+  "instagram",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "comment-reply-video-lab-gemini",
+ "title": "Comment Reply Video Lab — Gemini Prompt to Turn Viewer Comments Into Your Next 10 Videos",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Beginner",
+ "desc": "Paste your best comments and get 10 ready-to-film reply videos, each with a hook, a 30-second outline, and a pinned-comment question.",
+ "prompt": "Act as a short-form content coach. Here are comments from my recent videos: [PASTE COMMENTS]. My channel niche is [NICHE] and I post on [PLATFORM: YouTube Shorts / TikTok / Facebook Reels / Instagram Reels]. Turn these comments into my next 10 videos. For each video give me: 1) the exact comment it answers, 2) a scroll-stopping first-3-seconds hook that quotes or paraphrases the comment, 3) a simple 30-second outline in 3 beats, 4) the on-screen text for the first frame, and 5) a pinned-comment question that invites the next round of replies. Prioritise comments with disagreement, curiosity, or a personal story — those reply videos travel furthest. Keep every idea filmable with just a phone.",
+ "howto": [
+  "Collect 15-20 interesting comments from your last few videos.",
+  "Paste the prompt into Gemini and fill in your niche and platform.",
+  "Pick the 3 reply videos with the strongest disagreement or curiosity.",
+  "Film each reply showing the original comment on screen first.",
+  "Pin the suggested question to start the next comment cycle."
+ ],
+ "tips": [
+  "Reply videos borrow the original commenter's audience — tag the moment, not the person, if they are private.",
+  "Disagreement comments outperform praise for reach; answer kindly and clearly.",
+  "One good comment can fuel a whole series — note recurring names."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "facebook",
+  "instagram",
+  "gemini"
+ ],
+ "trending": false,
+ "popularity": 88
+},
+{
+ "id": "peer-collaboration-without-cold-dms-claude",
+ "title": "Grow Together, Not Alone — Claude Prompt to Plan Peer Collaborations Without Awkward Cold DMs",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "A warm, practical plan to find creators your own size, propose collaborations that help them first, and turn one video together into a series.",
+ "prompt": "Act as a creator-growth strategist. My channel: niche [NICHE], platform [PLATFORM], current size [SUBSCRIBERS/FOLLOWERS], posting [FREQUENCY]. Build me a peer-collaboration plan: 1) Where to find 20 creators at my size in adjacent niches, and what signals show they are active and friendly. 2) A value-first outreach message under 80 words that offers something useful before asking for anything, with 3 tone variations. 3) Five collaboration formats that work even with tiny audiences (duets, stitch chains, shared series, guest voiceovers, challenge swaps), ranked by effort. 4) A simple 4-week calendar: who to contact, when to follow up once, and when to politely move on. 5) How to turn one good collaboration into a recurring series both audiences expect. Keep it honest — no spam, no fake engagement, no buying followers.",
+ "howto": [
+  "Fill in your niche, platform, size, and posting frequency.",
+  "Paste the prompt into Claude and read the full plan.",
+  "List 20 peer creators using the signals Claude describes.",
+  "Send the value-first message to 5 of them this week.",
+  "Film the first collaboration and propose the series while energy is high."
+ ],
+ "tips": [
+  "Creators your own size reply far more often than big channels — start there.",
+  "Offer a finished asset (a clip, a thumbnail, a translation) instead of an idea.",
+  "One recurring series with a peer beats ten one-off shoutouts."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "facebook",
+  "instagram",
+  "claude"
+ ],
+ "trending": false,
+ "popularity": 86
+}
 
 ];
 
