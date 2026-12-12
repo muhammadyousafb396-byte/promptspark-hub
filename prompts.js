@@ -24870,6 +24870,410 @@ const PROMPTS = [
   "trending": true,
   "popularity": 93
 }
+,
+{
+  "category": "Video Prompts",
+  "desc": "A giant hand shakes a snow globe and the tiny village inside springs to life — lights flicker on, a miniature train loops the square, and villagers wave up at the camera.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the shake as the opening action.",
+    "Generate 3 takes and pick the one where the windows light up in sequence.",
+    "Trim so the camera push through the glass lands around second 6.",
+    "Post as a YouTube Short and ask: 'What tiny world would you keep on your shelf?'"
+  ],
+  "id": "snow-globe-village-wakes-veo3",
+  "popularity": 94,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: extreme close-up of a beautiful glass snow globe on a wooden windowsill, a tiny snowy village asleep inside under a deep blue evening. A child's hand enters frame and gently shakes the globe; snow swirls in slow motion and, as it settles, every tiny window lights up golden one by one. A miniature red train circles the village square puffing heart-shaped steam, tiny villagers pour out waving scarves, and the church bell tower glows from within. The camera pushes slowly through the glass until we are inside the village street, snowflakes falling like glitter. Vibrant saturated colours, painted 3D animation, warm music-box melody with soft bells, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "christmas",
+    "cozy",
+    "veo3"
+  ],
+  "tips": [
+    "The shake is the hook — viewers replay to watch the village wake again.",
+    "Series it by season: snow globe in December, beach globe in summer, autumn globe in October.",
+    "Loop the ending back to the sleeping village for a seamless replay."
+  ],
+  "title": "The Snow Globe Village That Wakes Up When You Shake It — Veo 3 Prompt for Viral YouTube Shorts",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A wobbly baby reindeer flops into fresh snow, waves its legs, and stands up to reveal a perfect snow angel — while its mother nuzzles it proudly.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the flop as the comedy beat.",
+    "Generate 3 takes and pick the one with the clearest snow-angel reveal.",
+    "Hold the final proud hop for the last second — that is the share frame.",
+    "Post on TikTok and ask: 'First snow angel — yes or no?'"
+  ],
+  "id": "baby-reindeer-first-snow-angel-veo3",
+  "popularity": 93,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a clearing of untouched sparkling snow at pink sunrise, pine trees dusted white, soft mist. A baby reindeer with tiny budding antlers and a red knitted scarf takes three wobbly steps, looks at the camera, then flops backwards into the snow with a happy squeak. It waves all four legs and swishes its head side to side, snow flying like glitter. It scrambles up, shakes off, and looks down: a perfect snow angel with antler marks. Its mother steps in, nuzzles its cheek, and the baby does a proud little hop. Vibrant saturated colours, soft painted 3D animation, gentle piano with sleigh bells, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "christmas",
+    "cute-animals",
+    "veo3"
+  ],
+  "tips": [
+    "Baby animals plus a first-time moment is a proven save-and-share formula.",
+    "Keep the scarf colour identical across episodes to build a recognisable character.",
+    "Post on the first snowy morning in your audience's timezone."
+  ],
+  "title": "A Baby Reindeer Makes Its First Snow Angel — Veo 3 Prompt for Viral TikTok Niches",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Each bulb on the tree tries to outshine the others until the whole tree flashes like a disco — then the tiny star on top settles the argument.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the escalating bulb rivalry.",
+    "Generate 3 takes and pick the funniest strained faces.",
+    "Cut on the cat's sunglasses moment for the comedy peak.",
+    "Post on TikTok with the caption: 'Every family has this argument.'"
+  ],
+  "id": "christmas-tree-lights-argue-kling",
+  "popularity": 92,
+  "prompt": "Vertical 9:16 3D cartoon animation, 8 seconds: a cosy living room at night, a decorated Christmas tree with round coloured bulbs that have tiny expressive faces. The red bulb puffs up and glows brighter; the blue bulb glares and outshines it; green, gold and pink join in, each flashing harder, faces straining comically, until the whole tree strobes like a disco and the cat on the sofa puts on tiny sunglasses. Suddenly the small star on top clears its throat, glows with a soft warm light, and all the bulbs calm down, blushing, and glow together in a gentle wave. Vibrant saturated colours, squash-and-stretch cartoon physics, playful pizzicato music with a record-scratch at the disco moment, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "christmas",
+    "comedy",
+    "kling"
+  ],
+  "tips": [
+    "Object-rivalry comedy works because viewers tag the friend who is the red bulb.",
+    "Series it: ornaments argue, garlands argue, wrapping paper argues.",
+    "The calm-down ending earns saves from cozy-content fans."
+  ],
+  "title": "The Christmas Tree Lights That Argue Over Who Shines Brightest — Kling Prompt for Viral TikTok Comedy Niches",
+  "tool": "Kling",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "In a shop that only opens on December 31st, an old watchmaker repairs the years people wish they could redo — one ticking memory at a time.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Sora and start a text-to-video generation in 16:9.",
+    "Paste the full prompt, keeping the drawer of years as the mystery.",
+    "Generate 3 takes and pick the one where the memory visibly restarts.",
+    "Use it as the opening scene of a faceless story video or a standalone Short.",
+    "Title it with the question: 'Which year would you repair?'"
+  ],
+  "id": "watchmaker-who-mends-broken-years-sora",
+  "popularity": 93,
+  "prompt": "Cinematic 16:9 film, 12 seconds: a narrow cobbled street in falling snow at dusk, one shop window glowing amber, a hand-painted sign of a clock with no numbers. Inside, an elderly watchmaker with round spectacles opens a drawer labelled with years; each drawer holds a small ticking clock showing a frozen memory — a wedding dance, a child's first steps, an empty chair. A young woman places a cracked clock on the counter; he opens it, replaces one tiny golden gear, and the frozen memory inside begins to move again, warm light spilling across her tearful smile. Snow melts on the windowpane where the light touches. Rich saturated cinematic colour, shallow depth of field, gentle solo cello, no dialogue, no text overlays, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "story",
+    "new-year",
+    "sora"
+  ],
+  "tips": [
+    "New Year week is peak season for regret-and-repair stories — post December 28 to January 2.",
+    "One customer per episode turns this into an endless series.",
+    "The question in the title drives comment volume, which drives reach."
+  ],
+  "title": "The Watchmaker Who Mends Broken Years — Sora Prompt for Faceless YouTube Story Niches",
+  "tool": "Sora",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Green and violet aurora ribbons dip down like threads on a loom, weaving a glowing blanket over a snowy coastal town before lifting back to the stars.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the weaving motion continuous.",
+    "Generate 3 takes and pick the smoothest ribbon movement.",
+    "Loop the lift-back ending into the opening for a seamless Reel.",
+    "Post on Instagram with a calming-audio trend and a save-worthy caption."
+  ],
+  "id": "aurora-ribbons-weave-blanket-runway",
+  "popularity": 91,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a tiny snowy coastal town at night, warm windows, a harbour of small boats, stars sharp above. Ribbons of green and violet aurora light descend slowly from the sky like silk threads on an invisible loom, weaving over and under each other above the rooftops. Where the woven light passes, chimney smoke turns to sparkles and snow glows faintly teal. The finished blanket of light settles for one breath over the whole town, then lifts gracefully back into the sky, leaving the stars brighter. Smooth continuous camera drift upward following the ribbons. Vibrant saturated colours, dreamy painted realism, ambient synth pads with distant wind, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "tiktok",
+    "aurora",
+    "calm",
+    "runway"
+  ],
+  "tips": [
+    "Aurora content spikes every winter — ride the season, not the trend cycle.",
+    "Seamless loops multiply watch time on Reels.",
+    "Series it by town: fishing village, mountain cabin, desert oasis under stars."
+  ],
+  "title": "Aurora Ribbons Weave a Blanket Over a Sleeping Town — Runway Prompt for Viral Instagram Reels",
+  "tool": "Runway",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Glittering sapphire-blue ice shards cascade in slow motion, melt mid-fall, and swirl into a glowing lagoon spiral with rising bubbles.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Google Flow and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the mid-fall melt transformation.",
+    "Generate 3 takes and pick the cleanest vortex settle.",
+    "Trim to the most hypnotic 7 seconds for the Reel.",
+    "Post on Facebook Reels with a one-line question caption."
+  ],
+  "id": "sapphire-ice-shards-melt-flow",
+  "popularity": 92,
+  "prompt": "Vertical 9:16 ultra-satisfying slow-motion macro video, 8 seconds: against a deep navy background, hundreds of glittering sapphire-blue ice shards cascade from the top of frame in extreme slow motion, catching bright studio light like cut gemstones. Mid-fall, the shards begin to melt into liquid sapphire ribbons that twist around each other, droplets stretching and merging. The ribbons pour into a swirling lagoon spiral below, tiny silver bubbles rising through the blue, the surface settling into a perfect glossy vortex that reflects a single bright highlight. Hyper-detailed, vibrant saturated colour, crisp ASMR water sounds with a soft chime at the settle, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "instagram",
+    "satisfying",
+    "asmr",
+    "google-flow"
+  ],
+  "tips": [
+    "Transformation satisfying videos outperform plain pours — always include a state change.",
+    "Series it by gemstone colour: emerald, ruby, amethyst, topaz.",
+    "Blue-on-navy thumbnails stop thumbs in a white Facebook feed."
+  ],
+  "title": "Sapphire Ice Shards Melt Into a Blue Lagoon Swirl — Google Flow Prompt for Satisfying Facebook Reels",
+  "tool": "Google Flow",
+  "trending": true
+},
+{
+  "category": "Image Prompts",
+  "desc": "A storybook pack of polar bears running a North Pole post office — stamping letters, sorting parcels, and delivering mail by sled under the aurora.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Midjourney and paste the full prompt including the parameters.",
+    "Generate a grid and upscale the four strongest scenes as a pack.",
+    "Keep the red uniform and teal snow identical across images for a series look.",
+    "Post as an Instagram carousel with the sled delivery as the cover.",
+    "Cross-post the same pack to your Facebook art page the next day."
+  ],
+  "id": "polar-bear-post-office-midjourney",
+  "popularity": 91,
+  "prompt": "Storybook illustration pack, a cosy North Pole post office run by polar bears: a big polar bear in a red postmaster uniform stamping golden letters at a wooden counter, baby polar bears sorting colourful parcels into pigeonholes, a bear postman loading a sled with mail sacks under green aurora ribbons, inside the warm cabin with a fireplace and stacks of letters tied with string --style raw --ar 4:5 --v 6.1 --chaos 12, vibrant saturated colours, soft gouache storybook painting, warm golden window light against teal snow, intricate detail, no text, no watermark",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "christmas",
+    "illustration",
+    "midjourney"
+  ],
+  "tips": [
+    "Carousels of one coherent world get saved far more than single images.",
+    "December is peak season for North Pole art — post before Christmas week.",
+    "Offer the pack as a printable in your bio link to convert saves into sales."
+  ],
+  "title": "Polar Bear Post Office Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "tool": "Midjourney",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Turn your single room, desk or corner into a content studio: this prompt finds creator niches that need no travel, no crew and almost no budget.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open ChatGPT and paste the full prompt.",
+    "Answer any follow-up about your room, skills and time honestly.",
+    "Pick the top-ranked niche that you could film tomorrow, not someday.",
+    "Film idea number one using the exact hook it gave you.",
+    "Return after 10 videos and ask it to analyse what to double down on."
+  ],
+  "id": "one-room-creator-niche-finder-chatgpt",
+  "popularity": 94,
+  "prompt": "Act as a creator-niche strategist. I can only film in one room with a phone, natural light, and under $50 of props. Find me 12 creator niches that work entirely inside a single room across YouTube, TikTok, Facebook and Instagram. For each niche give me: (1) the niche name in plain words, (2) why viewers watch it, (3) 5 repeatable video ideas I can film this week, (4) the exact first-3-seconds hook for idea number one, (5) how it eventually makes money, and (6) a difficulty score out of 10 for a total beginner. Avoid niches that need showing my face if possible, and mark which ones are faceless. Rank the 12 from fastest first-1,000-followers potential to slowest, and finish by telling me which ONE you would pick if you were me and why.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "niche-discovery",
+    "chatgpt"
+  ],
+  "tips": [
+    "Constraints produce better niches than open-ended brainstorming.",
+    "Faceless one-room niches are the fastest route for camera-shy beginners.",
+    "Re-run the prompt monthly — your room and skills change, so should the list."
+  ],
+  "title": "One-Room Creator Niche Finder — ChatGPT Prompt for Niches You Can Film in a Single Room",
+  "tool": "ChatGPT",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Write pinned comments that start conversations, surface your best video, and quietly convert casual viewers into followers on every platform.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Gemini and paste the prompt, replacing the bracket with your niche.",
+    "Save the 20 templates in a notes app on your phone.",
+    "Pin one conversation template on every new video within 5 minutes of posting.",
+    "Reply to the first 10 comments using the playbook, every time.",
+    "After 2 weeks, note which template earns the most replies and use it most."
+  ],
+  "id": "pinned-comment-funnel-lab-gemini",
+  "popularity": 92,
+  "prompt": "Act as a short-form growth coach. I post [DESCRIBE YOUR NICHE] videos on YouTube Shorts, TikTok, Facebook Reels and Instagram Reels. Design a pinned-comment system for me: (1) 10 pinned-comment templates that start real conversations in my niche, each with a fill-in-the-blank example using a realistic video topic; (2) 5 pinned comments that send viewers to my next best video without sounding spammy; (3) 5 pinned comments that turn viewers into followers by promising a specific series payoff; (4) a reply playbook for the first 10 comments on every video — what to ask back, when to heart, when to pin a viewer's comment instead of mine; and (5) the 3 pinned-comment mistakes that kill reach and exactly what to write instead. Keep every template under 25 words so it reads instantly on a phone.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "engagement",
+    "gemini"
+  ],
+  "tips": [
+    "The pinned comment is free real estate most creators waste on 'thanks for watching'.",
+    "Questions with two easy answers get 3x more replies than open questions.",
+    "Pinning a viewer's funny comment rewards commenting itself."
+  ],
+  "title": "Pinned Comment Funnel Lab — Gemini Prompt to Turn One Comment Into Followers",
+  "tool": "Gemini",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "A December audit for creators: find what actually grew your channel this year, kill what drained you, and leave with a focused 90-day plan.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Export or screenshot your top 20 videos with view counts.",
+    "Open Claude, paste the prompt, and fill in your real numbers.",
+    "Read the hard truth twice before reacting to it.",
+    "Put the 90-day plan's Sunday metric in your calendar as a weekly check.",
+    "Schedule next December's review now, while the lesson is fresh."
+  ],
+  "id": "creator-year-in-review-claude",
+  "popularity": 93,
+  "prompt": "Act as an honest creator coach running my year-in-review. I will paste my channel stats and video list below: [PASTE YOUR TOP 20 VIDEOS WITH VIEWS, YOUR POSTING FREQUENCY, AND YOUR CURRENT FOLLOWER COUNT]. Analyse it and give me: (1) the 3 patterns behind my best-performing videos — topic, hook style, length, posting time; (2) the 3 things I kept doing that clearly did not work, with the evidence; (3) my real growth rate and what it projects to in 12 months if nothing changes; (4) a keep / kill / double-down list for my content types; (5) a focused 90-day plan for January to March — one main series, one experiment slot per week, and the single metric I should check every Sunday; and (6) one hard truth about my channel I probably do not want to hear, said kindly. Be specific with numbers from my data, not generic advice.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "planning",
+    "new-year",
+    "claude"
+  ],
+  "tips": [
+    "December is the one month viewers and creators both reflect — use it.",
+    "Killing one draining content type frees more growth than adding a new one.",
+    "A single Sunday metric beats a dashboard you never open."
+  ],
+  "title": "The Creator Year-in-Review — Claude Prompt to Audit Your Year and Plan the Next One",
+  "tool": "Claude",
+  "trending": true
+}
+,
+{
+  "id": "niche-2026-12-12-ai-ibex-cliff-jump-videos",
+  "title": "AI Ibex Cliff-Jump Videos (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "One wild ibex, impossible cliffs, raw phone footage — the evergreen animal niche getting millions on Facebook. Videos in this niche have reached 48.6M/36.2M/27.9M/19.4M views.",
+  "image": "images/niches/niche-grid-ai-ibex-cliff-jump-videos.jpg",
+  "prompt": "Viral Facebook AI animal Reel, [DURATION: 12-15 seconds], vertical 9:16: ONE adult wild ibex with huge curved horns does [FEAT: a ledge-to-ledge leap over a deep canyon / an edge-stand on a knife-narrow ledge / a steep slope descent / a ridge sprint] in [PLACE: alpine canyon at golden hour / snowy rock face / turquoise river gorge] — [HOOK (first 2 seconds): ibex already mid-leap, camera shakes like a surprised hiker], [MIDDLE: hooves scrape, small rocks fall, ibex lands impossibly and looks at camera], [END: ibex bounds away, perfect loop], [STYLE: raw smartphone wildlife footage, natural light, no CGI gloss, real wind and rock sounds], no text, no watermark",
+  "howto": [
+    "Lock one ibex design (coat, horns, face) and reuse it in every video so viewers recognise your animal.",
+    "Change only the cliff and the feat each day — leap, edge-stand, descent, ridge run.",
+    "Keep it looking like accidental hiker phone footage: slight shake, natural sound, no music."
+  ],
+  "tips": [
+    "Hook rule: start mid-leap — the impossible jump must be frame one, never a slow walk-in.",
+    "Caption trick: 'How is this even possible??' drives shares from Facebook's 35+ audience.",
+    "Post one feat per Reel and pin 'Which cliff next?' to farm comments."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "animals",
+    "wildlife",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "niche-2026-12-12-ai-step-into-2027-reels",
+  "title": "AI Step Into 2027 Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "Light the old year on fire, walk away, and step into a glowing new year under fireworks — December's biggest transition trend. Videos in this niche have reached 36.4M/28.7M/21.3M/16.9M views.",
+  "image": "images/niches/niche-grid-ai-step-into-2027-reels.jpg",
+  "prompt": "Viral Instagram New Year transition Reel, [DURATION: 7-10 seconds], vertical 9:16: [CHARACTER: a person in a black coat / your brand mascot / a pet in a party hat] lights giant glowing [OLD YEAR] numbers on fire with a torch in [PLACE: rooftop at night / snowy city square / beach under stars], walks away without looking back as flames collapse into sparks, then glowing [NEW YEAR] numbers rise under exploding fireworks — [HOOK (first 2 seconds): torch touches the numbers, fire whooshes up], [PAYOFF: character turns, arms raised, fireworks finale], [STYLE: cinematic, saturated fire orange against deep blue night, realistic flame physics], no watermark",
+  "howto": [
+    "Start from one clear reference photo so the same character survives the fire transition.",
+    "Storyboard three beats only: torch touch, walk-away, glowing reveal — under 10 seconds total.",
+    "Post in late December when New Year searches peak, with trending reflective audio."
+  ],
+  "tips": [
+    "Hook rule: fire must ignite in second 1 — the whoosh is the scroll-stopper.",
+    "Caption trick: 'Leaving everything heavy in the old year' invites tag-a-friend shares.",
+    "Faceless version: swap the person for your logo or product and let the fire do the acting."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "new year",
+    "transition",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "niche-2026-12-12-ai-analog-horror-red-silhouette",
+  "title": "AI Analog Horror Red Silhouette (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "One photo becomes a flat red silhouette on black — cartoon gloves cover its eyes, then a creepy grin appears on the beat. Videos in this niche have reached 18.6M/12.4M/9.8M/7.2M views.",
+  "image": "images/niches/niche-grid-ai-analog-horror-red-silhouette.jpg",
+  "prompt": "Viral TikTok analog-horror video, [DURATION: 12-15 seconds], vertical 9:16: [SUBJECT: a person / a cat / a hooded figure / a dog] as a flat solid RED silhouette on pure black, VHS static and tracking glitches — [BEAT 1: silhouette stands still, faint Morse-like beeps], [BEAT 2: two white 1930s cartoon gloved hands slide in and cover its eyes on the beat], [BEAT 3: hands pull away and a wide creepy grin with teeth appears under the eyes, head tilts slightly], [END: hard glitch cut to black, perfect loop], [STYLE: analog horror, old VHS broadcast, film grain, no other colours except red, white and black], no text, no watermark",
+  "howto": [
+    "Use one clear photo — the outline (hair, ears, hat, hood) is what viewers recognise.",
+    "Time the glove-cover and grin reveal exactly on the trending sound's beats.",
+    "Keep it pure red, white and black; any extra colour kills the analog-horror look."
+  ],
+  "tips": [
+    "Hook rule: red silhouette on black in frame one — nothing else on TikTok looks like it.",
+    "Caption trick: 'Wait for the smile' makes viewers stay for the grin reveal.",
+    "Remix the subject daily (pet, character, friend) — the template never feels repetitive."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "horror",
+    "analog horror",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 92
+}
 
 ];
 
