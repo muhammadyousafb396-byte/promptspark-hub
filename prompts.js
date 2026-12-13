@@ -25584,7 +25584,98 @@ const PROMPTS = [
   "title": "The Channel Obituary & Rebirth Plan — Claude Prompt to Honestly Audit a Stuck Channel and Relaunch It",
   "tool": "Claude",
   "trending": true
+},
+{
+  "id": "niche-2026-12-13-ai-prehistoric-deep-sea-mysteries",
+  "title": "AI Prehistoric Deep-Sea Mysteries (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Giant extinct sea monsters in the black abyss, one impossible creature per video — primal fear plus unknown depths. Videos in this niche have reached 24.8M/19.6M/15.3M/11.8M views.",
+  "image": "images/niches/niche-grid-ai-prehistoric-deep-sea-mysteries.jpg",
+  "prompt": "Viral YouTube prehistoric deep-sea mystery video, [DURATION: 8-12 minutes, or 45-second Shorts cut], 16:9: ONE extinct giant — [CREATURE: megalodon / colossal squid ancestor / mosasaur / giant armored fish] — revealed slowly in [PLACE: pitch-black abyss trench / prehistoric sunset ocean / underwater crystal cave] — [HOOK (first 15 seconds): a tiny diver torch beam catches one huge eye opening in the dark], [BUILD: sonar pings, depth counter falling, size comparison against a submarine / blue whale / human], [PAYOFF: full creature passes the camera, jaws/tentacles fill the frame], [NARRATION: calm documentary voice, one mystery question every 60 seconds], [STYLE: cinematic teal-and-orange, volumetric light rays, realistic water particles], no text, no watermark",
+  "howto": [
+    "Pick ONE creature per video and open on its eye, tooth or tentacle — never the full body first.",
+    "Add a falling depth counter and a size comparison (submarine, whale, human) so scale is felt, not just seen.",
+    "End every chapter on an unanswered question: 'But what was hunting IT?'"
+  ],
+  "tips": [
+    "Hook rule: first 15 seconds = torch beam + giant eye. The mystery is the thumbnail, repeated in motion.",
+    "Title trick: 'The Giant That Ruled the Deep' beats naming the species — curiosity first, keyword in description.",
+    "Cut a 45-second Short from the payoff reveal and pin it to the long video."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "deep sea",
+    "documentary",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "niche-2026-12-13-ai-animal-nest-building-videos",
+  "title": "AI Animal Nest-Building Videos (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "One animal builds an impossible home from nothing — weaver nests, beaver dams, sand-circle art. Videos in this niche have reached 42.6M/36.8M/28.4M/21.9M views.",
+  "image": "images/niches/niche-grid-ai-animal-nest-building-videos.jpg",
+  "prompt": "Viral Facebook AI animal Reel, [DURATION: 20-30 seconds], vertical 9:16: ONE [ANIMAL: weaver bird / beaver / stork / pufferfish] builds its [HOME: hanging woven nest / river dam lodge / giant rooftop stick nest / perfect geometric sand circle] in [PLACE: golden savanna branch / sparkling river at sunset / turquoise ocean floor] — [HOOK (first 2 seconds): empty branch / bare riverbank, animal arrives with the first twig], [MIDDLE: fast satisfying time-lapse, structure grows bigger every cut], [PAYOFF: finished home revealed wide, babies/partner move in], [STYLE: warm wildlife-documentary light, saturated colours, natural sounds, gentle music], no text, no watermark",
+  "howto": [
+    "Start on the EMPTY spot — the before/after gap is what makes viewers stay for the build.",
+    "Use fast time-lapse cuts: first twig, half-built, finished home, family moves in.",
+    "One animal, one home, one Reel — change species daily, keep the same warm style."
+  ],
+  "tips": [
+    "Hook rule: empty branch in frame one with the animal flying in — the question 'will it finish?' holds the watch.",
+    "Caption trick: 'Nature's best architect?' invites shares from Facebook's family audience.",
+    "Pin 'Which animal builds next?' — nest requests become tomorrow's video ideas."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "animals",
+    "nature",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "niche-2026-12-13-ai-climb-giant-2027-reels",
+  "title": "AI Climb the Giant 2027 Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "Climb giant 2027 numbers on a mountain summit and open your arms over the new year — December's one-photo template craze. Videos in this niche have reached 58.4M/47.2M/39.6M/31.8M views.",
+  "image": "images/niches/niche-grid-ai-climb-giant-2027-reels.jpg",
+  "prompt": "Viral Instagram New Year Reel, [DURATION: 8-10 seconds], vertical 9:16, from ONE reference photo of [CHARACTER: you / your pet / your brand mascot]: the character climbs giant 3D [YEAR: 2027] numbers in [STYLE: white marble / solid gold / ice-blue glowing / red with Christmas garlands] planted on [PLACE: snowy mountain summit at sunset / tropical peaks over turquoise sea / above the clouds with fireworks] — [HOOK (first 2 seconds): already halfway up the first digit, camera rising], [PAYOFF: stands on top of the 7, arms open, camera flies back revealing all four digits], [LIGHT: golden sunset, saturated sky, lens flare], no words, no watermark",
+  "howto": [
+    "Use one clear full-body reference photo so the climber stays recognisably you.",
+    "Storyboard two beats only: the climb, then arms-open on top with the camera pull-back.",
+    "Post from mid-December to 1 January, when New Year template searches peak."
+  ],
+  "tips": [
+    "Hook rule: start mid-climb, never on the ground — the giant digits must fill frame one.",
+    "Caption trick: '2027, I'm coming for you' turns the Reel into a promise friends tag each other in.",
+    "Offer the same template for pets and logos — every remake is a new share."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "new year",
+    "template",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 95
 }
+
 ];
 
 if (typeof module !== "undefined") {
