@@ -25274,7 +25274,317 @@ const PROMPTS = [
   "trending": true,
   "popularity": 92
 }
-
+,
+{
+  "category": "Video Prompts",
+  "desc": "A cheerful postman in a striped hot-air balloon tosses glowing golden letters over a sleepy village, and every letter that lands turns into a burst of morning light.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the first tossed letter in the opening second.",
+    "Generate 3 takes and pick the one where windows light up in a clear wave.",
+    "Trim so the final village-wide glow lands around second 7.",
+    "Post as a YouTube Short and ask: 'Who would you send a sunrise letter to?'"
+  ],
+  "id": "hot-air-balloon-postman-sunrise-veo3",
+  "popularity": 94,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: dawn over a colourful hillside village, rooftops frosted silver, chimneys puffing soft smoke. A giant red-and-gold striped hot-air balloon drifts into frame carrying a cheerful postman in a blue uniform and scarf. He leans over the basket and tosses glowing golden envelopes one by one; each envelope spirals down like a leaf and, the moment it lands on a doorstep, bursts into warm sunrise light that melts the frost around it. Village windows flicker awake in a wave following the balloon. The camera tracks alongside the balloon, then tilts down as the last letter lands and the whole village glows. Vibrant saturated colours, painted 3D animation, joyful orchestral swell with soft chimes, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "cozy",
+    "sunrise",
+    "veo3"
+  ],
+  "tips": [
+    "The wave of waking windows is the replay hook — viewers watch it sweep again.",
+    "Series it by season: sunrise letters in winter, blossom letters in spring, firefly letters in summer.",
+    "End on the fully glowing village so the loop back to the frosty start feels magical."
+  ],
+  "title": "The Hot-Air Balloon Postman Who Delivers Sunrise Letters — Veo 3 Prompt for Viral YouTube Shorts",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A tiny otter in a knitted hat wobbles across a frozen pond holding its mother's paws, then glides alone in a perfect spin as snowflakes sparkle around it.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the four-leg splay as the opening comedy beat.",
+    "Generate 3 takes and pick the one with the cleanest spin.",
+    "Hold the triumphant paws-up moment for the final second — that is the share frame.",
+    "Post on TikTok and ask: 'First skating lesson — pass or fail?'"
+  ],
+  "id": "baby-otter-ice-skating-lesson-veo3",
+  "popularity": 93,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a mirror-smooth frozen pond at golden hour, pine trees and string lights reflected in the ice. A baby otter wearing a tiny teal knitted hat steps onto the ice, legs splaying in four directions, squeaking. Its mother glides in, holds both its front paws, and they skate backwards together in a slow circle. She lets go; the baby wobbles, windmills its arms, then suddenly glides in a perfect spin, snow spraying in a sparkling ring. It stops facing the camera, throws both paws up in triumph, and falls gently onto its back giggling. Vibrant warm colours, adorable 3D animation, playful pizzicato strings and soft ice sounds, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "animals",
+    "cute",
+    "veo3"
+  ],
+  "tips": [
+    "The wobble-to-spin arc is pure share bait for animal-comedy niches.",
+    "Swap the animal weekly (penguin, fox cub, duckling) to build a skating-school series.",
+    "Caption it as a question to pull comments from parents and skaters alike."
+  ],
+  "title": "A Baby Otter Takes Its First Ice-Skating Lesson — Veo 3 Prompt for Viral TikTok Niches",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A huge grumpy yeti scowls at every customer, but his cocoa is so good that a line of animals forms — and his scowl slowly melts with every happy sip.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the scowl visible in frame one.",
+    "Generate 2-3 takes and pick the one where the smile transition reads clearly.",
+    "Trim so the hidden smile lands in the final second.",
+    "Post on TikTok and ask: 'Grumpy outside, soft inside — who is this?'"
+  ],
+  "id": "grumpy-yeti-hot-cocoa-stand-kling",
+  "popularity": 92,
+  "prompt": "Vertical 9:16 comedy animation, 10 seconds: a snowy mountain pass with a tiny wooden hot-cocoa stand, string lights, steam curling from a big copper pot. Behind the counter stands a huge white yeti with crossed arms and a permanent scowl, wearing a tiny red apron. A shivering rabbit hops up; the yeti grunts, ladles cocoa into a mug, and slides it over without smiling. The rabbit sips, eyes widen, and does a happy spin. Cut wider: a line of animals now stretches down the mountain — fox, owl, baby bear. The yeti serves each one grumpily, but with every happy customer his scowl softens a little more, until the last sip makes him crack a tiny embarrassed smile and quickly hide it behind the pot. Vibrant colours, expressive 3D character animation, comedic timing, cozy winter ambience, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "comedy",
+    "yeti",
+    "kling"
+  ],
+  "tips": [
+    "The melting-scowl arc makes viewers tag their grumpiest friend.",
+    "Series it: yeti runs a soup stand, a scarf shop, a sled rental — same joke, new setting.",
+    "Keep the apron tiny; the size contrast is half the comedy."
+  ],
+  "title": "The Grumpy Yeti Who Runs a Hot Cocoa Stand — Kling Prompt for Viral TikTok Comedy Niches",
+  "tool": "Kling",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "An old ferryman rows a lantern-lit boat across a river of stars, carrying glowing dream-bubbles that whisper as they drift toward the people who forgot them.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Sora and start a new generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the star-river reveal in the first two seconds.",
+    "Generate 2 takes and pick the one where bubble scenes stay readable.",
+    "Add a soft voiceover hook: 'He returns the dreams you forgot.'",
+    "Post as a faceless YouTube story Short and pin a comment asking viewers' forgotten dream."
+  ],
+  "id": "ferryman-of-forgotten-dreams-sora",
+  "popularity": 91,
+  "prompt": "Vertical 9:16 cinematic film, 12 seconds: a vast still river under a violet night sky, the water reflecting so many stars it looks like rowing through space. An elderly ferryman in a long coat rows a wooden boat hung with warm paper lanterns. The boat is filled with glowing translucent bubbles, each containing a tiny scene — a childhood treehouse, a first bicycle, a grandmother's kitchen. As he rows, bubbles lift one by one and drift toward distant dark houses on the shore; each house window warms with light as its bubble arrives. The ferryman watches the last bubble go, smiles faintly, and dips his oar, sending a ripple of stars across the water. Photorealistic yet painterly, slow graceful camera drift alongside the boat, gentle piano and water sounds, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "story",
+    "emotional",
+    "sora"
+  ],
+  "tips": [
+    "Emotional faceless-story niches thrive on one strong visual metaphor — the dream bubbles are yours.",
+    "Series it: the ferryman carries lost songs, unsent apologies, childhood summers.",
+    "Slow pacing is the point; do not speed-ramp this one."
+  ],
+  "title": "The Ferryman Who Carries Forgotten Dreams Across a Starry River — Sora Prompt for Faceless YouTube Story Niches",
+  "tool": "Sora",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Thousands of stained-glass butterflies pour over a grey city street, and everywhere their coloured shadows land, the city blooms back into colour.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the grey-to-colour contrast as the core idea.",
+    "Generate 2-3 takes and pick the smoothest forward glide.",
+    "Use a trending dreamy audio track and sync the colour bloom to its swell.",
+    "Post as an Instagram Reel with a 'wait for the colour' caption."
+  ],
+  "id": "kaleidoscope-butterfly-storm-runway",
+  "popularity": 92,
+  "prompt": "Vertical 9:16 art film, 10 seconds: a muted grey city street under flat overcast light, everything desaturated. A single stained-glass butterfly — ruby, amber and teal panes edged in gold — flutters into frame. Then a hundred. Then thousands, pouring down the street like a living river of colour. Wherever their coloured light and shadows touch, the grey melts away: brick turns warm red, awnings bloom striped, trees burst into green and blossom, puddles become mirrors of blue sky. The camera glides forward through the butterfly storm as the whole street transforms behind it, ending on a fully saturated, sunlit avenue with butterflies settling on every railing. Dreamlike, ultra-vibrant, smooth continuous camera move, ethereal chime music, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "tiktok",
+    "art",
+    "transformation",
+    "runway"
+  ],
+  "tips": [
+    "Before/after transformation in one shot is the most saved format on Reels.",
+    "Series it by location: grey harbour, grey forest, grey desert — same butterflies.",
+    "The first grey second makes the colour payoff feel ten times stronger."
+  ],
+  "title": "A Kaleidoscope of Glass Butterflies Rebuilds a Grey City in Colour — Runway Prompt for Viral Instagram Reels",
+  "tool": "Runway",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Thousands of emerald glass beads cascade down a spiral glass slide in slow motion, chiming softly as they pool into a glowing green lagoon.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Google Flow and start a new video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the slow-motion cascade as the hero motion.",
+    "Generate 3 takes and pick the one with the cleanest final ripple.",
+    "Loop the ending back to the first pour for a seamless replay.",
+    "Post as a Facebook Reel in satisfying-content groups and pages."
+  ],
+  "id": "emerald-waterfall-glass-beads-flow",
+  "popularity": 90,
+  "prompt": "Vertical 9:16 satisfying macro video, 8 seconds: extreme close-up of thousands of translucent emerald-green glass beads pouring from a brass funnel onto a spiral glass slide. The beads cascade down the spiral in slow motion, catching bright studio light, each one glowing like a tiny jewel, soft chiming sounds as they collide. The spiral tightens toward the centre where the beads pool into a luminous green lagoon that ripples and settles into a perfect glossy disc. One single ruby-red bead drops last into the centre, sending a slow ripple through the green. Hyper-detailed, crisp macro focus, vibrant saturated colour, deeply satisfying motion, gentle glass chime audio, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "instagram",
+    "satisfying",
+    "asmr",
+    "google-flow"
+  ],
+  "tips": [
+    "One contrasting bead at the end gives viewers a reason to watch to the last frame.",
+    "Series it by colour: sapphire spiral, amber spiral, amethyst spiral.",
+    "Satisfying loops earn rewatches — make the loop point invisible."
+  ],
+  "title": "Emerald Glass Beads Pour Into a Spiral Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+  "tool": "Google Flow",
+  "trending": true
+},
+{
+  "category": "Image Prompts",
+  "desc": "A cozy bakery perched on a floating island with waterfalls of cream, croissant-shaped clouds and a tiny delivery dragon — a full illustration pack for art pages.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Midjourney and paste the full prompt including the parameters.",
+    "Generate a grid and upscale the version with the clearest bakery silhouette.",
+    "Vary the island (bookshop, tea house, flower shop) to build a matching pack.",
+    "Post as an Instagram carousel: full scene first, close-up crops after.",
+    "Ask followers which floating shop you should draw next."
+  ],
+  "id": "floating-island-bakery-midjourney",
+  "popularity": 91,
+  "prompt": "Whimsical storybook illustration, a cozy round bakery with a thatched roof and glowing windows perched on a small floating island in a pastel sky, waterfalls of white cream pouring off the island edges into clouds below, croissant-shaped clouds drifting past, a tiny friendly dragon with a delivery satchel flying toward the bakery door, floating smaller islands with wheat fields and a windmill connected by rope bridges, warm golden-hour light, rich saturated colours, detailed painterly children's-book style, ultra-detailed, no text --ar 4:5 --style raw --v 6.1",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "illustration",
+    "whimsical",
+    "midjourney"
+  ],
+  "tips": [
+    "Floating-island series perform as collectible sets — number each post.",
+    "Keep the same palette and lighting words so the pack looks like one world.",
+    "Carousel crops of details double your saves from art-page audiences."
+  ],
+  "title": "Floating Island Bakery Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "tool": "Midjourney",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Find untapped creator niches designed for the hours nobody else posts in — 2am study rooms, 5am routines, night-shift life — with formats, hooks and a 14-day test plan.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open ChatGPT and paste the full prompt.",
+    "Add your timezone and how many hours a week you can film.",
+    "Ask it to expand the winning niche into 30 ready-to-film titles.",
+    "Film the 14-day test exactly as planned before judging results.",
+    "Post at the quiet hour itself — timing is the niche."
+  ],
+  "id": "quiet-hours-niche-finder-chatgpt",
+  "popularity": 90,
+  "prompt": "Act as a creator-niche strategist. Find me 10 untapped content niches built around QUIET HOURS — the times most creators ignore: 2am-5am night owls, 5am early risers, night-shift workers, insomniac study sessions, dawn commuters. For each niche give me: (1) the exact audience and the hour they watch, (2) why big creators ignore this slot, (3) 3 repeatable video formats I can film with just a phone, (4) a scroll-stopping hook line for the first 3 seconds, (5) the best platform (YouTube, TikTok, Facebook or Instagram) and posting time in my timezone, (6) monetisation path beyond ad revenue. Then rank the 10 by lowest competition + highest loyalty, pick the top 3, and build me a 14-day test plan: one video per day, exact titles, and what result tells me to keep or kill each niche. Be specific and realistic — no generic 'morning routine' advice.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "niche-finder",
+    "strategy",
+    "chatgpt"
+  ],
+  "tips": [
+    "Quiet-hours audiences are smaller but far more loyal — loyalty beats reach early on.",
+    "Live formats (study-with-me, night-shift breaks) fit these slots perfectly.",
+    "Check comments for timezone clues; your audience will tell you when they watch."
+  ],
+  "title": "Quiet-Hours Niche Finder — ChatGPT Prompt to Find Creator Niches Built for Night Owls and Early Birds",
+  "tool": "ChatGPT",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Design videos deliberately built to be duetted, stitched and reacted to — open loops, unfinished challenges and empty-space framing that invite other creators in.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Gemini and paste the prompt, replacing the niche placeholder.",
+    "Pick the format that needs the least filming effort and shoot it first.",
+    "Leave real empty space in frame — duetters need room to exist.",
+    "Pin the invitation comment within the first minute of posting.",
+    "Duet the best response yourself to start the chain reaction."
+  ],
+  "id": "duet-and-stitch-bait-lab-gemini",
+  "popularity": 89,
+  "prompt": "Act as a viral-format designer for TikTok and Instagram Reels. Help me design 7 videos in my niche [INSERT YOUR NICHE] that are deliberately built to be DUETTED, STITCHED or REACTED to by other creators. For each video give me: (1) the exact on-screen setup — what I do, say and leave unfinished, (2) the open loop or challenge that makes another creator WANT to respond, (3) framing instructions (empty space left/right, pause length, on-screen question), (4) the caption and pinned comment that invite duets without begging, (5) how I reply to the best duets to keep the chain going. Rules: every video must still work for viewers who never duet; no fake outrage or rage-bait; each format must be repeatable weekly. End with a 7-day posting order and which single format to test first if I can only pick one.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "instagram",
+    "duet",
+    "engagement",
+    "gemini"
+  ],
+  "tips": [
+    "Unfinished beats polished: an open loop is an invitation, a finished video is a wall.",
+    "React to your duetters fast — the second video often outperforms the first.",
+    "Keep a folder of formats that earned duets; repeat them monthly."
+  ],
+  "title": "Duet & Stitch Bait Lab — Gemini Prompt to Design Videos Other Creators Want to React To",
+  "tool": "Gemini",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Write an honest obituary for what your stuck channel became, extract the assets worth keeping, and build a 30-day rebirth plan that keeps your best viewers.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Claude and paste the prompt with your real channel numbers filled in.",
+    "Read the obituary first and sit with it before jumping to the rebirth plan.",
+    "Check the asset list against your analytics — keep only what the data supports.",
+    "Film the relaunch video exactly as designed; honesty is the hook.",
+    "Judge at day 30 by the decision rule, not by mood."
+  ],
+  "id": "channel-obituary-and-rebirth-claude",
+  "popularity": 90,
+  "prompt": "Act as a brutally honest channel consultant. I will describe my stuck channel: [INSERT: niche, subscriber count, average views, what I post, how long I have posted, what I secretly want to make instead]. Do this in four parts. PART 1 — THE OBITUARY: write a short, honest obituary for the channel as it is now: what it promised, what it actually became, and the real cause of death (be specific, not cruel). PART 2 — THE ASSETS: list what is genuinely worth keeping — audience segments, video formats, skills, search rankings, community trust — and what must be buried. PART 3 — THE REBIRTH: design the relaunched channel: new promise in one sentence, 3 content pillars, what changes and what stays so loyal viewers are not betrayed, and the exact relaunch video concept. PART 4 — 30 DAYS: a week-by-week plan with video titles, what to measure each week, and the decision rule at day 30 (continue, pivot again, or close it with dignity). No motivational fluff — every claim must tie back to my numbers.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "strategy",
+    "relaunch",
+    "claude"
+  ],
+  "tips": [
+    "Naming what died frees you to build what is next — most stuck creators skip this step.",
+    "Loyal viewers forgive a pivot they are told about; they leave over silent drift.",
+    "Keep your best-performing old videos public; they still feed search traffic."
+  ],
+  "title": "The Channel Obituary & Rebirth Plan — Claude Prompt to Honestly Audit a Stuck Channel and Relaunch It",
+  "tool": "Claude",
+  "trending": true
+}
 ];
 
 if (typeof module !== "undefined") {
