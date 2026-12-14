@@ -25984,6 +25984,99 @@ const PROMPTS = [
   "title": "The Archive Miner — Claude Prompt to Turn Your Old Videos Into a Brand-New Series",
   "tool": "Claude",
   "trending": true
+},
+{
+  "id": "niche-2026-12-14-ai-cat-family-stories",
+  "title": "AI Cat Family Stories (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Cats living like a human family — dad serves pancakes, mom finds a kitten in a gift box. One heartwarming mini-story per video. Videos in this niche have reached 7.7M/4.1M/3.4M/2.5M views.",
+  "image": "images/niches/niche-grid-ai-cat-family-stories.jpg",
+  "prompt": "Viral TikTok AI cat family story, [DURATION: 45-75 seconds], vertical 9:16, warm 3D animated film style: the SAME recurring cat family — [DAD: orange tabby in a tiny blue apron], [MOM: white cat with a pink bow], [KITTENS: two small kittens, one grey one calico] — in [TODAY'S MOMENT: dad's first pancake breakfast / a kitten hidden in a gift box / grandpa's fireplace story / rescuing a kitten in the rain] — [HOOK (first 2 seconds): the emotional problem on screen, one kitten crying / an empty chair at the table], [MIDDLE: three quick beats, problem grows, family helps], [PAYOFF (last 3 seconds): hug, surprise gift, everyone laughing], [SOUND: soft piano, cute meows, no dialogue needed], saturated colours, cozy light, no text, no watermark",
+  "howto": [
+    "Lock ONE cat family (same colours, same tiny clothes) and reuse them in every video so viewers follow the characters.",
+    "Write each story in 3 beats only: small problem, family helps, warm payoff in the last 3 seconds.",
+    "Post 60-second episodes daily with Part numbers so new viewers binge the family saga."
+  ],
+  "tips": [
+    "Hook rule: first 2 seconds = a crying kitten or an empty chair. Emotion first, explanation never.",
+    "Caption trick: 'POV: your dad is a cat 🐱' style captions get shared to family group chats.",
+    "End on a hug and loop back to the opening frame — rewatches push TikTok distribution.",
+    "Why it works: Cats plus family emotions is double comfort: viewers project their own family onto the cats, so every payoff feels personal and shareable."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "cats",
+    "family stories",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "niche-2026-12-14-ai-zombie-survival-simulations",
+  "title": "AI Zombie Survival Simulations (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A whole city falls to zombies on an animated map in 24 hours — will the rooftop fortress survive the night? Videos in this niche have reached 12.4M/9.8M/7.6M/5.9M views.",
+  "image": "images/niches/niche-grid-ai-zombie-survival-simulations.jpg",
+  "prompt": "Viral YouTube zombie survival simulation, [DURATION: 8-12 minutes, plus a 45-second Shorts cut], 16:9, stylized 3D animated map: [CITY: a miniature island city / desert town / snow-covered capital] at [HOUR ZERO: dusk, first green fog rolls in] — [HOOK (first 15 seconds): the whole map from above, one street turns green, narrator: 'In 24 hours, this city falls'], [BUILD: hour-by-hour timeline, zombie wave spreads street by street, survivors barricade the mall / rooftop / lighthouse, supplies counter falling], [TWIST: the safe zone is breached at hour 18], [PAYOFF: helicopter rescue or last-stand dawn], [NARRATION: calm documentary voice, one survival question every 60 seconds], saturated colours, glowing green fog, no text, no watermark",
+  "howto": [
+    "Pick ONE city map per video and animate the infection spreading hour by hour — the map IS the story.",
+    "Add a falling supplies counter and an hour clock so viewers feel time running out.",
+    "End chapters on a breach or a choice: 'Open the gate, or let them die outside?'"
+  ],
+  "tips": [
+    "Hook rule: first 15 seconds = full city map + first green street. Scale plus dread in one shot.",
+    "Title trick: '24 Hours Until the City Falls' beats naming the city — deadline titles hold retention.",
+    "Cut the hour-18 breach as a Short and pin it to the long video.",
+    "Why it works: A visible countdown plus a spreading map turns passive watching into a strategy game — viewers stay to see if their own plan would have worked."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "zombie",
+    "simulation",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "niche-2026-12-14-ai-caveman-prehistoric-survival",
+  "title": "AI Caveman Prehistoric Survival (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Google Flow",
+  "difficulty": "Beginner",
+  "desc": "A funny caveman family survives the Stone Age — mammoths, first wheels, volcano barbecues. Zero dialogue, pure visual comedy. Videos in this niche have reached 18.6M/14.2M/11.7M/8.9M views.",
+  "image": "images/niches/niche-grid-ai-caveman-prehistoric-survival.jpg",
+  "prompt": "Viral Facebook AI caveman Reel, [DURATION: 20-35 seconds], vertical 9:16, cinematic 3D animated prehistoric style: the SAME caveman family — [DAD: big bearded caveman in leopard skin], [KIDS: two cave kids with bone hair clips], [PET: a friendly baby mammoth] — in [TODAY'S SURVIVAL JOB: inventing the first wheel / grilling a giant fish / riding a triceratops to the river / finding a giant burger in the valley] — [HOOK (first 2 seconds): the giant animal or impossible object fills the frame, caveman shocked], [MIDDLE: clumsy attempts, visual gags every 3 seconds], [PAYOFF: it works, family celebrates, mammoth steals the food], [SOUND: tribal drums, cartoon boings, NO dialogue], golden savanna light, saturated colours, no text, no watermark",
+  "howto": [
+    "Lock ONE caveman family and pet mammoth with a character sheet so they never drift between clips.",
+    "One survival job per Reel, told purely visually — no dialogue means it works in every country.",
+    "Change the animal or invention daily; keep the same golden prehistoric style."
+  ],
+  "tips": [
+    "Hook rule: giant mammoth or impossible object in frame one — scale shock stops the Facebook scroll.",
+    "Caption trick: 'Stone Age problems 😂' invites shares from Facebook's family audience.",
+    "Turn on the AI-generated label when uploading so the page stays monetization-safe.",
+    "Why it works: Prehistoric survival needs zero translation: big animals, clumsy inventions and family comedy are understood in one second, anywhere on Earth."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "caveman",
+    "prehistoric",
+    "google flow"
+  ],
+  "trending": true,
+  "popularity": 94
 }
 ];
 
