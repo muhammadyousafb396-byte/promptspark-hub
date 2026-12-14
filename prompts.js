@@ -25674,8 +25674,317 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 95
+},
+{
+  "category": "Video Prompts",
+  "desc": "A determined baby polar bear pats, stacks and carves a glowing snow castle so a shivering lost seal pup has a warm place to sleep under the aurora.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the shivering seal pup in the opening second.",
+    "Generate 3 takes and pick the one where the castle build reads clearly.",
+    "Trim so the curl-up cuddle lands in the final two seconds.",
+    "Post as a YouTube Short and ask: 'What would you build for a friend in the cold?'"
+  ],
+  "id": "baby-polar-bear-snow-castle-veo3",
+  "popularity": 94,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a sparkling arctic night under ribbons of green and violet aurora. A tiny lost seal pup shivers on the ice, big wet eyes looking up. A fluffy baby polar bear waddles in carrying a block of snow, then works fast in joyful time-lapse — patting walls, stacking turrets, carving a round doorway with one claw. Warm golden light glows from inside the finished snow castle. The bear gently nudges the seal pup through the doorway, curls around it like a blanket, and both look up as the aurora brightens. Vibrant saturated colours, adorable painted 3D animation, soft piano and gentle wind chimes, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "animals",
+    "cozy",
+    "veo3"
+  ],
+  "tips": [
+    "The before/after gap — shivering pup, then glowing castle — is what holds the watch.",
+    "Series it with a new rescue each week: penguin chick, arctic fox, baby walrus.",
+    "End on the aurora brightening so the loop back to the dark ice feels magical."
+  ],
+  "title": "A Baby Polar Bear Builds a Snow Castle for a Lost Seal Pup — Veo 3 Prompt for Viral YouTube Shorts",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A tiny orange fox pup spots its long blue shadow on glittering snow, pounces on it again and again, and finally befriends it with a nose boop.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the first crouch-and-wiggle in second one.",
+    "Generate 3 takes and pick the one with the funniest face-first landing.",
+    "Hold the nose-boop ending for the final second — that is the share frame.",
+    "Post on TikTok and ask: 'Did he catch it or make a friend?'"
+  ],
+  "id": "baby-fox-chases-shadow-snow-veo3",
+  "popularity": 93,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: low golden sunrise over a glittering fresh-snow meadow, pine trees dusted white. A tiny orange fox pup with oversized ears notices its own long blue shadow stretching across the snow. It crouches, wiggles, and pounces — landing face-first in a puff of powder while the shadow slips away. It chases in happy circles, pouncing three times, each landing sillier, snow flying like diamonds. Finally it stops, tilts its head, and gently boops noses with the shadow fox, tail wagging. Vibrant warm-and-blue colour contrast, adorable 3D animation, playful pizzicato strings and soft snow crunches, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "animals",
+    "cute",
+    "veo3"
+  ],
+  "tips": [
+    "The wiggle before each pounce is the comedy beat viewers replay.",
+    "Swap the animal weekly — kitten, puppy, baby goat — for a shadow-chase series.",
+    "Caption it as a question to pull comments from pet lovers."
+  ],
+  "title": "A Baby Fox Chases Its Own Shadow Across Fresh Snow — Veo 3 Prompt for Viral TikTok Niches",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A rusty old snowplow grumbles through every storm — until village kids decorate him with lights and he starts clearing paths just to hear them cheer.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the grumpy sigh in the opening second.",
+    "Generate 3 takes and pick the clearest grumpy-to-happy face change.",
+    "Trim so the sledding payoff lands around second 7.",
+    "Post on TikTok and ask: 'Grumpy or secret softie?'"
+  ],
+  "id": "grumpy-snowplow-village-kids-kling",
+  "popularity": 92,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village street at dusk, warm windows glowing. A rusty orange snowplow truck with droopy eyelid headlights grumbles and sighs as it shoves snow, clearly hating every second. Village kids in colourful scarves run out and wrap him in twinkling Christmas lights and a giant red bow. His headlights blink in surprise, then soften. He revs happily and carves a perfect sledding hill from the snow pile; kids slide down shrieking with joy while he wiggles his plow blade like a wagging tail. Vibrant saturated colours, expressive 3D animation, cheerful brass music and soft engine purrs, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "comedy",
+    "winter",
+    "kling"
+  ],
+  "tips": [
+    "The eyelid headlights sell the whole character — keep them droopy at the start.",
+    "Series it: grumpy snowplow, grumpy salt truck, grumpy ice-cream van in summer.",
+    "The blade-wag ending is the moment viewers send to a friend."
+  ],
+  "title": "The Grumpy Snowplow Who Hates Snow but Loves the Village Kids — Kling Prompt for Viral TikTok Comedy Niches",
+  "tool": "Kling",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Every dawn an old skater carves a new picture into the frozen lake with her blades — and the whole village wakes up to guess what she drew.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Sora and start a new generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the camera rise as the reveal.",
+    "Generate 3 takes and pick the one where the deer picture reads clearly from above.",
+    "Hold the golden sunrise wide shot for the final two seconds.",
+    "Post as a YouTube Short and ask: 'What should she draw tomorrow?'"
+  ],
+  "id": "ice-skater-paints-frozen-lake-sora",
+  "popularity": 93,
+  "prompt": "Cinematic vertical 9:16 animation, 10 seconds: pre-dawn blue light over a vast frozen lake ringed by snowy pines. An elderly woman in a crimson coat glides alone, her skate blades carving bright silver lines into the ice. The camera rises slowly as her loops and spirals resolve into a giant picture — a leaping deer beneath a crescent moon, drawn entirely in skate tracks. Village windows light up one by one as people step out with mugs to see today's drawing. She finishes with a gentle spin at the deer's eye, looks up, and smiles as sunrise turns the ice gold. Painterly 3D animation, emotional piano and soft blade sounds, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "story",
+    "winter",
+    "sora"
+  ],
+  "tips": [
+    "The mystery-picture reveal is a perfect comment magnet — let viewers guess first.",
+    "Series it daily: a new ice drawing each morning builds a guessing ritual.",
+    "Keep the skater small in frame; the picture is the star."
+  ],
+  "title": "The Ice Skater Who Paints Pictures on a Frozen Lake With Her Blades — Sora Prompt for Faceless YouTube Story Niches",
+  "tool": "Sora",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A glowing river of liquid stars pours between snow-covered canyon walls, lighting up ice crystals and tiny pine trees as it winds toward the horizon.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the low glide in the opening seconds.",
+    "Generate 3 takes and pick the smoothest, most liquid flow.",
+    "Trim so the rising ribbon reveal lands at the end.",
+    "Post as an Instagram Reel with a calming caption and a save-worthy hook."
+  ],
+  "id": "liquid-starlight-river-canyon-runway",
+  "popularity": 92,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a deep winter canyon at twilight, snow-blanketed red rock walls and frosted pine trees. A river of liquid starlight — molten gold and silver speckled with tiny twinkling stars — pours smoothly through the canyon floor, reflecting on ice crystals that light up in rainbow sparkles as it passes. Mist rises in soft curls where the warm light meets the cold air. The camera glides low alongside the river, then rises to reveal it winding like a glowing ribbon toward a violet horizon. Dreamy saturated colours, ultra-smooth motion, ambient synth pads, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "tiktok",
+    "satisfying",
+    "fantasy",
+    "runway"
+  ],
+  "tips": [
+    "Satisfying glow-flow content earns saves — post it in the evening wind-down hours.",
+    "Series it by landscape: starlight river, starlight waterfall, starlight desert stream.",
+    "Loop the ending back to the canyon entrance for seamless replays."
+  ],
+  "title": "A River of Liquid Starlight Flows Through a Winter Canyon — Runway Prompt for Viral Instagram Reels",
+  "tool": "Runway",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Thousands of glossy red cranberries pour, bounce and swirl into a sparkling ruby waterfall over smooth white stones in slow motion.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Google Flow and start a new video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the cascade filling frame one.",
+    "Generate 3 takes and pick the glossiest, slowest pour.",
+    "Trim to the waterfall pour as the final payoff.",
+    "Post as a Facebook Reel and ask viewers which fruit should cascade next."
+  ],
+  "id": "cranberry-cascade-ruby-flow",
+  "popularity": 91,
+  "prompt": "Vertical 9:16 photorealistic slow-motion video, 8 seconds: thousands of glossy ruby-red cranberries cascade from above in a thick sparkling stream, bouncing and rolling over smooth white river stones. Water droplets cling to each berry and catch the light like tiny diamonds. The stream swirls into a spiral pool of deep red juice and whole berries, then pours over a small ledge as a shining ruby waterfall. Macro detail, rich saturated reds against clean white stone, soft studio light, gentle splashing and rolling sounds, deeply satisfying motion, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "instagram",
+    "satisfying",
+    "food",
+    "google-flow"
+  ],
+  "tips": [
+    "Red-on-white contrast stops thumbs instantly in a busy feed.",
+    "Series it by fruit: cranberries, blueberries, pomegranate, golden berries.",
+    "Slow motion plus macro detail is the save-and-share combination."
+  ],
+  "title": "Glossy Cranberries Cascade Into a Ruby Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+  "tool": "Google Flow",
+  "trending": true
+},
+{
+  "category": "Image Prompts",
+  "desc": "A pack of storybook alpine village illustrations — glowing chalets, a tiny church, skiers with lanterns — all in deep blue hour light with warm windows.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Midjourney and paste the prompt with the 4:5 aspect ratio for feed posts.",
+    "Generate the base village scene first and pick the warmest composition.",
+    "Use variations for the market, pond, cable car and sledding scenes.",
+    "Upscale your favourites and post one per day as a December series.",
+    "Ask followers which chalet they would live in to drive comments."
+  ],
+  "id": "alpine-village-blue-hour-midjourney",
+  "popularity": 92,
+  "prompt": "Storybook illustration pack, cozy alpine village at blue hour: snow-covered wooden chalets with glowing amber windows, a tiny church with a clock tower, winding lantern-lit lanes, miniature skiers carrying lanterns, smoke curling from chimneys, pine forests and majestic snowy peaks behind, deep indigo and teal sky with early stars, warm golden window light, rich saturated colour, whimsical children's book style, ultra detailed, no text --ar 4:5 --style raw --v 6.1. Generate variations: village square with Christmas market stalls, frozen pond with ice skaters, cable car rising over rooftops, bakery window with gingerbread houses, children sledding past the church.",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "illustration",
+    "winter",
+    "midjourney"
+  ],
+  "tips": [
+    "Blue hour plus amber windows is the most saved winter colour palette.",
+    "Keep the same style flags across the pack so your grid looks like one series.",
+    "Turn the best image into a phone wallpaper post — wallpapers get saved and shared."
+  ],
+  "title": "Cozy Alpine Village at Blue Hour Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "tool": "Midjourney",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Stop chasing millions of views. This prompt finds small, loyal-audience niches where 1,000 true fans can earn more than a viral channel.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open ChatGPT and paste the prompt, filling in your skills and platform.",
+    "Read the 12 micro-niches and note which ones genuinely excite you.",
+    "Ask follow-ups on the top 3: pricing ideas, product outlines, posting rhythm.",
+    "Pick one niche and film the first 3 titles from its list this week.",
+    "Track comments and saves, not views — loyalty signals matter more here."
+  ],
+  "id": "thousand-true-fans-niche-finder-chatgpt",
+  "popularity": 93,
+  "prompt": "Act as a creator-economy strategist. I do not want a viral niche — I want a small niche where 1,000 true fans could support me. My skills and interests: [LIST 5-10]. My platform: [YouTube / TikTok / Facebook / Instagram]. First, generate 12 micro-niche ideas where the audience is small but passionate and underserved. For each, score 1-10: audience loyalty, willingness to pay, competition from big creators, and how often fans need new content. Then pick the top 3 and for each explain: who exactly the 1,000 fans are, what they would happily pay for (digital product, community, service, affiliate gear), and the first 10 video titles that would attract them. Finish with a 30-day plan to reach my first 100 true fans, and the 3 vanity metrics I should ignore.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "instagram",
+    "chatgpt"
+  ],
+  "tips": [
+    "Small loyal audiences beat big bored ones for income — this prompt proves it with numbers.",
+    "Re-run it with different skill lists; the overlap ideas are often the gold.",
+    "Ask ChatGPT to write the first product outline once a niche wins."
+  ],
+  "title": "1,000 True Fans Niche Finder — ChatGPT Prompt to Find Small Niches That Actually Pay",
+  "tool": "ChatGPT",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Paste your video idea and get a second layer of hidden details, callbacks and background jokes that reward a rewatch — the metric algorithms love.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Gemini and paste the prompt with your real script or idea.",
+    "Compare the original vs redesigned score to see what was missing.",
+    "Film the layered version, planting the hidden detail exactly as marked.",
+    "Use the suggested caption so viewers know there is something to spot.",
+    "Check your analytics for average view duration above 100% — that is the win."
+  ],
+  "id": "rewatch-value-lab-gemini",
+  "popularity": 92,
+  "prompt": "Act as a short-form video retention specialist. Here is my video idea or script: [PASTE YOUR IDEA/SCRIPT]. My platform: [YouTube Shorts / TikTok / Reels]. Your job: redesign it so viewers naturally watch it twice. Give me: (1) a hidden detail in the first 2 seconds that only makes sense after the ending, (2) two background elements viewers will spot on rewatch, (3) one line or sound that becomes funnier or more meaningful the second time, (4) an ending that loops perfectly back to the opening frame, and (5) a caption that hints 'watch again' without begging. Then rewrite my full script with these layers marked in brackets, keeping it under 45 seconds. Finally, score the original vs the new version on rewatch potential and explain the difference in 3 sentences.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "retention",
+    "gemini"
+  ],
+  "tips": [
+    "Rewatches are the strongest retention signal on every short-form platform.",
+    "Hidden details work in any niche: cooking, comedy, facts, satisfying loops.",
+    "Build a series where each video hides one detail for loyal viewers to find."
+  ],
+  "title": "Rewatch Value Lab — Gemini Prompt to Make Viewers Watch Your Video Twice",
+  "tool": "Gemini",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Your old videos are a goldmine. This prompt audits your archive and rebuilds the best ideas into a fresh series with new hooks for today's audience.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Claude and paste the prompt with your real titles and view counts.",
+    "Read the three-group audit — most creators are shocked by their sleeping ideas.",
+    "Film one proven-winner remake first; it is the lowest-risk video you can make.",
+    "Launch the new series with episode 1 in week two of the calendar.",
+    "Compare remake performance against the originals and report back to Claude for round two."
+  ],
+  "id": "archive-miner-old-videos-claude",
+  "popularity": 93,
+  "prompt": "Act as a channel strategist who specialises in reviving creator archives. Here are my past video titles with rough view counts: [PASTE 20-50 TITLES + VIEWS]. My platform and niche: [PLATFORM / NICHE]. First, sort my archive into three groups: proven winners (remake bigger), sleeping ideas (good topic, weak packaging), and dead ends (leave them). For the top 5 proven winners, give me a 2026 remake plan: new hook for the first 3 seconds, what to change so it is not a copy, and a stronger title. For the top 5 sleeping ideas, diagnose in one line why each underperformed and how to repackage it. Then design ONE new series that combines my best archive themes into a repeatable format, with a series name, the format rules, and the first 10 episode titles. Finish with a 4-week posting calendar mixing remakes, repackages and new series episodes.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "strategy",
+    "archive",
+    "claude"
+  ],
+  "tips": [
+    "Your archive already contains your audience's proven interests — mine it before brainstorming cold.",
+    "Remakes are not copies when the hook, format and payoff all level up.",
+    "Even 20 old videos are enough data for this prompt to work."
+  ],
+  "title": "The Archive Miner — Claude Prompt to Turn Your Old Videos Into a Brand-New Series",
+  "tool": "Claude",
+  "trending": true
 }
-
 ];
 
 if (typeof module !== "undefined") {
