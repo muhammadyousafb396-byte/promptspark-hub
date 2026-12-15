@@ -26387,6 +26387,99 @@ const PROMPTS = [
   "title": "The Creator Sabbatical Plan — Claude Prompt to Rest Without Your Channel Dying",
   "tool": "Claude",
   "trending": false
+},
+{
+  "id": "niche-2026-12-15-ai-ps2-game-cutscene-reels",
+  "title": "AI PS2-Game Cutscene Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "Your life, but rendered like a 2003 PlayStation 2 game cutscene — low-poly heroes, chunky polygons, yellow-subtitle energy. Videos in this niche have reached 18.6M/12.4M/9.8M/7.2M views.",
+  "image": "images/niches/niche-grid-ai-ps2-game-cutscene-reels.jpg",
+  "prompt": "Viral Instagram AI PS2-game cutscene Reel, [DURATION: 15-30 seconds], vertical 9:16, authentic 2003 PlayStation 2 graphics: low-poly 3D characters, chunky polygons, slightly blurry textures, stiff cutscene animation, saturated colours — the SAME recurring hero [HERO: young man in a red jacket and baggy jeans] in [TODAY'S SCENE: walking into a neon game-city street at dusk / facing a blocky dragon in a castle / drifting a low-poly car on a sunset track / meeting friends at a glowing arcade] — [HOOK (first 2 seconds): hero turns to camera like a game cutscene just started], [MIDDLE: one funny or dramatic mission beat, camera angles like an old game], [PAYOFF: hero does a victory pose, screen freezes like a save point], [SOUND: retro game music, chunky footsteps, no modern polish], no text, no watermark",
+  "howto": [
+    "Lock ONE low-poly hero (same jacket, same hair) so followers recognise your 'game' instantly.",
+    "Write each Reel like a game mission: cutscene start, one objective, victory pose at the end.",
+    "Keep the graphics deliberately retro — chunky polygons and stiff movement ARE the joke and the charm."
+  ],
+  "tips": [
+    "Hook rule: first 2 seconds = hero turns to camera like a cutscene triggered. Nostalgia stops the scroll.",
+    "Caption trick: 'POV: it's 2003 and you just unlocked this level 🎮' invites tag-a-friend comments.",
+    "Post as a series with Level numbers so viewers follow to unlock the next stage.",
+    "Why it works: PS2 graphics hit pure childhood nostalgia: viewers instantly feel 12 years old again, and the deliberately 'bad' graphics make every scene funnier and more shareable than polished AI."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "ps2",
+    "retro gaming",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "niche-2026-12-15-ai-family-injustice-drama-stories",
+  "title": "AI Family Injustice Drama Stories (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "One child gets the steak, the other gets boxed macaroni — unfair-family stories with a karma payoff. Videos in this niche have reached 16.2M/9.4M/6.8M/4.9M views.",
+  "image": "images/niches/niche-grid-ai-family-injustice-drama-stories.jpg",
+  "prompt": "Viral TikTok AI family injustice drama story, [DURATION: 60-90 seconds], vertical 9:16, emotional cinematic 3D animated film style, warm saturated colours: [THE UNFAIR MOMENT: mother serves a big steak to one son and plain boxed macaroni to the other / sister gets a shiny car while the other walks in the rain / grandpa sits alone at his birthday while the family celebrates without him] — [HOOK (first 2 seconds): the unfair contrast fills the frame, the hurt child's face in close-up], [MIDDLE: three beats, the ignored child quietly helps someone / works hard / keeps a secret kindness], [PAYOFF (last 5 seconds): karma flips it — the kind child is rewarded in front of everyone, the favourites are ashamed], [SOUND: soft piano, one emotional voiceover line at the payoff], expressive faces, no text, no watermark",
+  "howto": [
+    "Open on the unfair contrast in ONE frame — rich plate vs empty plate tells the whole story instantly.",
+    "Keep the same family cast across episodes so viewers follow 'the ignored one' like a serial.",
+    "Always pay off with karma in the last 5 seconds; injustice without payoff gets skipped, with payoff it gets shared."
+  ],
+  "tips": [
+    "Hook rule: first 2 seconds = the hurt face next to the favourite's reward. Outrage holds retention.",
+    "Caption trick: 'Wait for the ending 😭' plus a Part number turns one video into a binge series.",
+    "Pin a comment asking 'Has this happened in your family?' — personal stories flood the comments.",
+    "Why it works: Everyone has felt like the ignored child once. The unfair opening creates instant outrage, and the karma payoff delivers the justice viewers wish real life had given them."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "family drama",
+    "karma stories",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 95
+},
+{
+  "id": "niche-2026-12-15-ai-court-case-legal-stories",
+  "title": "AI Court Case & Legal Stories (YouTube Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Intermediate",
+  "desc": "One unbelievable court case per video — the witness who lied, the evidence nobody saw, the verdict that shocked everyone. Videos in this niche have reached 8.6M/6.2M/4.7M/3.5M views.",
+  "image": "images/niches/niche-grid-ai-court-case-legal-stories.jpg",
+  "prompt": "Viral YouTube AI court case story, [DURATION: 10-15 minutes, plus a 45-second Shorts cut of the verdict], 16:9, cinematic courtroom drama style, dramatic shafts of light, saturated colours: [THE CASE: a witness who lied under oath / a defendant framed by one photo / a lawyer who found the missing evidence at midnight] — [HOOK (first 15 seconds): gavel smashes, narrator: 'Everyone in this courtroom believed the wrong person'], [BUILD: the crime, the trial, evidence board with red strings, each witness contradicts the last], [TWIST: one small detail destroys the whole case], [PAYOFF: the verdict, courtroom gasps, final gavel], [NARRATION: calm documentary voice, one open question every 60 seconds], no text, no watermark",
+  "howto": [
+    "Pick ONE case per video and structure it like a trial: accusation, evidence, twist, verdict.",
+    "Show an evidence board that fills up as the story builds — viewers screenshot and debate it.",
+    "Never reveal the verdict in the title; sell the contradiction instead."
+  ],
+  "tips": [
+    "Hook rule: first 15 seconds = gavel + 'everyone believed the wrong person'. Doubt holds retention.",
+    "Title trick: 'The Witness Who Destroyed Her Own Case' beats naming the case — contradiction titles win clicks.",
+    "Cut the verdict gasp as a Short and pin it to the long video for funnel traffic.",
+    "Why it works: Courtrooms are built-in drama machines: two sides, hidden evidence and a final verdict. Viewers stay because they need to know who was lying — and argue their own verdict in the comments."
+  ],
+  "tags": [
+    "viral-niche",
+    "youtube",
+    "creator-niche",
+    "court cases",
+    "legal stories",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 92
 }
 ];
 
