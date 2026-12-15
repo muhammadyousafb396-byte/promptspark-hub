@@ -26077,6 +26077,316 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 94
+},
+{
+  "category": "Video Prompts",
+  "desc": "A determined baby penguin waddles up a ladder of stacked gift boxes to crown the village Christmas tree with a glowing star while everyone holds their breath.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the missing-star tree visible in second one.",
+    "Generate 3 takes and pick the one where the tiptoe stretch reads clearly.",
+    "Trim so the star lighting up lands around second six.",
+    "Post as a YouTube Short and ask: 'Who should place the star in your house?'"
+  ],
+  "id": "baby-penguin-christmas-tree-star-veo3",
+  "popularity": 94,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village square at blue dusk, one giant Christmas tree covered in warm golden lights but missing its star. A tiny baby penguin in a red scarf picks up the glowing star, waddles to a wobbling staircase of stacked gift boxes, and climbs step by step, flippers flailing for balance. The whole village of animals watches, breath held. At the top the penguin stretches on tiptoe, places the star, and the entire tree bursts into sparkling light as snow begins to fall. The penguin slides down a ribbon like a slide, landing in soft snow, cheering. Vibrant saturated colours, adorable painted 3D animation, joyful sleigh bells and choir hum, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "animals",
+    "christmas",
+    "veo3"
+  ],
+  "tips": [
+    "The held-breath climb creates suspense in a cute video — that tension is what stops the scroll.",
+    "Series it: a new tiny animal crowns a new tree every December day.",
+    "End on the ribbon slide so the loop back to the dark tree feels satisfying."
+  ],
+  "title": "A Baby Penguin Climbs to Place the Star on the Village Christmas Tree — Veo 3 Prompt for Viral YouTube Shorts",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A tiny rabbit in a knitted hat balances a carrot cake on a sled through swirling snow to reach a lonely neighbour's burrow before the candles melt.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the lit candles visible from the first frame.",
+    "Generate 3 takes and pick the one with the clearest mid-air cake catch.",
+    "Hold the door-opening reveal for the final two seconds.",
+    "Post on TikTok and ask: 'Who would you brave a snowstorm for?'"
+  ],
+  "id": "baby-rabbit-delivers-carrot-cake-veo3",
+  "popularity": 93,
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a swirling snowstorm at dusk in a pine forest. A tiny baby rabbit in a mustard knitted hat pulls a little wooden sled carrying a tall carrot cake with three lit candles, shielding the flames with one long ear. Snow piles on the cake, the sled tips, the rabbit dives and catches it mid-air. Finally a warm burrow door opens, an elderly mole in spectacles gasps with joy, and the rabbit presents the cake, candles still burning, as golden light spills onto the snow. Vibrant warm-versus-blue contrast, adorable painted 3D animation, soft piano and wind chimes, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "animals",
+    "cozy",
+    "veo3"
+  ],
+  "tips": [
+    "The candles are a built-in countdown — viewers stay to see if they survive.",
+    "The ear-as-umbrella detail is the screenshot moment people share.",
+    "Make it a delivery series: soup, letters, medicine, birthday cake."
+  ],
+  "title": "A Baby Rabbit Delivers a Carrot Cake Through a Snowstorm — Veo 3 Prompt for Cozy TikTok Niches",
+  "tool": "Veo 3",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A grumbling snowman taxi driver picks up a penguin, a fox and a hedgehog in a blizzard, complaining the whole way while secretly turning up the heater.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16.",
+    "Paste the full prompt, keeping the taxi skid-stop in the first second.",
+    "Generate 3 takes and pick the one where the secret heater moment is readable.",
+    "Cut on the hat-poke gag for a comedy beat in the middle.",
+    "Post on TikTok with the caption: 'He pretends to hate everyone 😂'"
+  ],
+  "id": "grumpy-snowman-taxi-driver-kling",
+  "popularity": 92,
+  "prompt": "Vertical 9:16, 10 seconds, Pixar-style 3D comedy animation: a blizzard at night, a tiny yellow taxi with snow-chain wheels skids to a stop. The driver is a grumpy snowman in a flat cap, carrot nose pointed down, muttering. A penguin with a suitcase hops in, then a fox in ski goggles, then a hedgehog carrying a tiny Christmas tree that pokes the snowman's hat off. The snowman grumbles, slams the meter, drives through flying snow — but quietly reaches back and turns the heater to maximum, and a small smile cracks his icy face as the passengers fall asleep warm. Vibrant colours, exaggerated facial expressions, cartoon engine sounds and muffled grumbles, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "comedy",
+    "christmas",
+    "snowman",
+    "kling"
+  ],
+  "tips": [
+    "Grumpy-but-kind is the most shareable character formula on TikTok right now.",
+    "Each passenger is a new gag — viewers rewatch to catch all three.",
+    "Series it with new passengers every night of December."
+  ],
+  "title": "The Grumpy Snowman Who Drives a Taxi for Stranded Snow Animals — Kling Prompt for Viral TikTok Comedy Niches",
+  "tool": "Kling",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "In a candlelit workshop, an old toymaker mends cracked glowing wishes brought in by children, stitching each one with golden thread before dawn.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Sora and start a 16:9 generation for a story-style video.",
+    "Paste the full prompt, keeping the cracked glowing orb in the opening frame.",
+    "Generate 2-3 takes and pick the one with the clearest golden stitch.",
+    "Add a soft voiceover telling one child's wish over the clip.",
+    "Post on YouTube and pin a comment: 'What wish would you bring him?'"
+  ],
+  "id": "toymaker-who-repairs-broken-wishes-sora",
+  "popularity": 91,
+  "prompt": "Cinematic 16:9, photorealistic storybook film look, 10 seconds: a candlelit toymaker's workshop on Christmas Eve, shelves of wooden toys, snow against the window. On the workbench, small glowing orbs — children's wishes — sit cracked and dimming. An old toymaker with round spectacles picks one up with tweezers, threads a needle with golden light, and stitches the crack closed; the orb brightens and floats up, joining dozens of repaired wishes drifting toward the chimney like slow fireflies. He smiles, wipes his brow, and reaches for the next broken wish as the clock nears midnight. Warm amber light, shallow depth of field, gentle orchestral strings, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "story",
+    "christmas",
+    "faceless",
+    "sora"
+  ],
+  "tips": [
+    "Faceless story channels grow on one emotional image — the stitched wish is yours.",
+    "Keep narration under 40 words; let the visuals carry the feeling.",
+    "Turn it into a December series: one repaired wish per night."
+  ],
+  "title": "The Toymaker Who Repairs Broken Wishes on Christmas Eve — Sora Prompt for Faceless YouTube Story Niches",
+  "tool": "Sora",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "A giant frozen waterfall cracks, glows from within, and melts upward into flowing ribbons of rainbow light that paint the winter sky.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16.",
+    "Paste the full prompt, keeping the first golden crack early.",
+    "Generate 2-3 takes and pick the smoothest upward melt.",
+    "Slow the final two seconds slightly for a dreamy ending.",
+    "Post as an Instagram Reel with a trending ambient audio."
+  ],
+  "id": "frozen-waterfall-unfreezes-into-rainbows-runway",
+  "popularity": 90,
+  "prompt": "Vertical 9:16, 10 seconds, ultra-detailed cinematic CGI: a colossal frozen waterfall in a silent winter canyon, blue ice columns glittering in pale morning light. A crack of golden light races up the ice, the whole falls begin to glow from inside, then melt in reverse — water flowing upward as ribbons of liquid rainbow light, red, gold, violet, turquoise, streaming into the sky and weaving between pine trees. Snow on the ground blooms into tiny glowing flowers where the light touches. Slow majestic camera tilt upward following the ribbons. Vibrant saturated colour, dreamlike and satisfying, ambient chime music, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "satisfying",
+    "winter",
+    "rainbow",
+    "runway"
+  ],
+  "tips": [
+    "Impossible physics (water flowing up) is the hook — brains cannot scroll past it.",
+    "The colour reveal against white snow maximises saves and shares.",
+    "Loop it: end on ribbons, restart on still ice, viewers watch twice."
+  ],
+  "title": "A Frozen Waterfall Unfreezes Into Ribbons of Rainbow Light — Runway Prompt for Viral Instagram Reels",
+  "tool": "Runway",
+  "trending": true
+},
+{
+  "category": "Video Prompts",
+  "desc": "Glossy red-and-white peppermint discs pour, spin and melt into a swirling candy waterfall that fills a heart-shaped pool of pink syrup.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Google Flow and start a new video generation in 9:16.",
+    "Paste the full prompt, keeping the pour starting in second one.",
+    "Generate 3 takes and pick the glossiest melt.",
+    "Trim to the cleanest loop point at the ripple rings.",
+    "Post as a Facebook Reel and ask: 'Team peppermint or team chocolate?'"
+  ],
+  "id": "peppermint-swirl-cascade-google-flow",
+  "popularity": 92,
+  "prompt": "Vertical 9:16, 8 seconds, hyper-satisfying macro CGI: hundreds of glossy red-and-white peppermint swirl discs pour from above in slow motion, spinning and clinking like glass coins. They land on a smooth white slope and begin to melt, red stripes swirling into white, flowing down as a thick glossy candy waterfall. The stream pours into a heart-shaped pool of pink syrup that ripples with perfect concentric rings, a few whole peppermints floating on top like lily pads. Bright studio lighting, candy colours saturated to maximum, soft ASMR clinks and liquid pour sounds, no text, no watermark.",
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "satisfying",
+    "candy",
+    "asmr",
+    "google flow"
+  ],
+  "tips": [
+    "Satisfying loops earn rewatches, and rewatches are Facebook's favourite signal.",
+    "Red-white contrast pops in the feed against winter-grey content.",
+    "Series it with new candies: caramel, blue raspberry, lemon drops."
+  ],
+  "title": "Peppermint Swirls Cascade Into a Candy Cane Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+  "tool": "Google Flow",
+  "trending": true
+},
+{
+  "category": "Image Prompts",
+  "desc": "A cosy storybook illustration of a wooden reindeer stable under swirling aurora, warm lanterns, sleeping reindeer and a sky full of stars.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Midjourney and paste the full prompt including the parameters.",
+    "Upscale the version with the clearest aurora ribbons.",
+    "Generate variations by swapping the animal: huskies, polar bears, owls.",
+    "Post as a 4:5 portrait on Instagram and Facebook art pages.",
+    "Sell or gift the set as December phone wallpapers to grow followers."
+  ],
+  "id": "northern-lights-reindeer-stable-midjourney",
+  "popularity": 88,
+  "prompt": "Cosy storybook illustration, a small wooden reindeer stable in deep snow under swirling green and violet northern lights, warm golden lanterns hanging from the eaves, three sleepy reindeer with red scarves curled in hay visible through the open door, a tiny elf carrying a bucket of carrots, pine trees heavy with snow, a crescent moon and dense stars, soft gouache texture, rich teal and amber palette, whimsical children's book style, ultra detailed --ar 4:5 --v 6 --style raw",
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "illustration",
+    "christmas",
+    "midjourney"
+  ],
+  "tips": [
+    "Aurora plus warm lanterns is the most-saved winter colour combination.",
+    "Keep one consistent style suffix so your page looks like a collection.",
+    "Ask followers which animal stable to draw next — comments boost reach."
+  ],
+  "title": "Northern Lights Reindeer Stable Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "tool": "Midjourney",
+  "trending": false
+},
+{
+  "category": "Text Prompts",
+  "desc": "Find faceless creator niches where small audiences already spend money, so your channel earns from sponsors and affiliates long before big views arrive.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open ChatGPT and paste the full prompt.",
+    "Add your skills, budget and hours per week in a follow-up message.",
+    "Ask it to expand the top niche into full scripts for week one.",
+    "Check the niche on YouTube/TikTok to confirm few creators serve it.",
+    "Post daily for 14 days before judging — small niches compound quietly."
+  ],
+  "id": "second-income-niche-finder-chatgpt",
+  "popularity": 91,
+  "prompt": "Act as a creator-economy strategist. I want a faceless channel that earns money with a SMALL audience, not a viral one. Find 10 creator niches for YouTube, TikTok, Facebook and Instagram where viewers already spend money (tools, courses, gear, subscriptions, local services) but few creators are serving them in 2026. For each niche give me: (1) the niche and platform, (2) exactly who pays and for what, (3) estimated income at just 5,000 loyal followers, (4) 5 video ideas I can make with AI tools this week, (5) competition level and why it is still open, (6) the first sponsor or affiliate I should approach. Rank them by fastest first dollar, not biggest views. End with a 14-day launch plan for the number-one niche, one video per day, with titles.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "monetization",
+    "niche-finder",
+    "chatgpt"
+  ],
+  "tips": [
+    "Money-first niches beat view-first niches for most small creators.",
+    "If a niche has products on Amazon/AliExpress, it has affiliate income.",
+    "Re-run the prompt monthly; payer behaviour shifts fast."
+  ],
+  "title": "Second-Income Niche Finder — ChatGPT Prompt to Find Creator Niches That Pay Before They Go Viral",
+  "tool": "ChatGPT",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Paste your video idea and get 10 scroll-stopping opening hooks, each built on a different curiosity trigger, plus the exact first frame to show.",
+  "difficulty": "Beginner",
+  "howto": [
+    "Open Gemini and paste the full prompt with your idea filled in.",
+    "Generate your video with the number-one ranked hook.",
+    "Post, then check audience retention at second 3 in analytics.",
+    "Test the second hook on the same idea next day and compare.",
+    "Keep a swipe file of hooks that held above 70% at second 3."
+  ],
+  "id": "first-three-seconds-lab-gemini",
+  "popularity": 90,
+  "prompt": "Act as a short-form video retention coach who has studied 10,000 viral openings. I will paste my video idea and my current opening line. Your job: rewrite my first 3 seconds 10 different ways, each using a different trigger: (1) impossible visual, (2) open question, (3) shocking number, (4) before/after tease, (5) mistake warning, (6) 'nobody talks about', (7) countdown, (8) emotional confession, (9) pattern interrupt, (10) loop-back ending tease. For each version give me: the exact words to say or show, the first frame I should display, and why it stops the scroll. Then rank the 10 for my platform (YouTube Shorts / TikTok / Facebook Reels / Instagram Reels) and tell me which one to test first and what metric proves it worked. My video idea is: [PASTE IDEA]. My current opening is: [PASTE OPENING].",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "hooks",
+    "retention",
+    "gemini"
+  ],
+  "tips": [
+    "Most videos die in 3 seconds — fixing openings beats fixing everything else.",
+    "The first FRAME matters as much as the first words; design both.",
+    "Test hooks, not whole videos: same idea, new opening, compare data."
+  ],
+  "title": "First Three Seconds Lab — Gemini Prompt to Rewrite Your Video Openings Until Nobody Scrolls Away",
+  "tool": "Gemini",
+  "trending": true
+},
+{
+  "category": "Text Prompts",
+  "desc": "Build a guilt-free rest plan: batch content, schedule posts, set audience expectations and return with a relaunch series that grows the channel.",
+  "difficulty": "Intermediate",
+  "howto": [
+    "Open Claude and paste the full prompt with your details filled in.",
+    "Follow the 7-day batch schedule before announcing anything.",
+    "Schedule every post, then log out of analytics apps.",
+    "Rest properly — the plan only works if you actually stop.",
+    "Film the relaunch series fresh; your energy is the content."
+  ],
+  "id": "creator-sabbatical-plan-claude",
+  "popularity": 87,
+  "prompt": "Act as a creator sustainability coach. I run a channel on [PLATFORM] in the [NICHE] niche, posting [FREQUENCY], and I am burning out. Build me a complete sabbatical plan for [NUMBER] weeks of real rest that keeps my channel alive. Include: (1) a batch-production schedule for the 7 days before I stop, with exactly how many videos to bank, (2) a posting calendar that stretches my banked content without looking automated, (3) the exact community post / pinned comment announcing my break so viewers stay loyal, (4) what NOT to check while resting and how to handle comments with 10 minutes a week, (5) a 3-video relaunch series for my return that turns the break into a story viewers want to watch, with titles and hooks, (6) warning signs my break needs to be longer. Be honest about what a break costs and what burnout costs more.",
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "burnout",
+    "planning",
+    "growth",
+    "claude"
+  ],
+  "tips": [
+    "Channels survive breaks; creators who never rest quit forever.",
+    "Announcing honestly builds more loyalty than silently disappearing.",
+    "The return video often outperforms normal uploads — plan it well."
+  ],
+  "title": "The Creator Sabbatical Plan — Claude Prompt to Rest Without Your Channel Dying",
+  "tool": "Claude",
+  "trending": false
 }
 ];
 
