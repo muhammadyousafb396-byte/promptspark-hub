@@ -26790,7 +26790,103 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 88
+},
+{
+  "id": "niche-2026-12-16-ai-billionaire-reversal-stories",
+  "title": "AI Billionaire Reversal Stories (Facebook Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A billionaire gets kicked out of his own airport, hotel or company — then the reversal nobody saw coming. Videos in this niche have reached 9.1M/7.4M/5.8M/4.2M views.",
+  "image": "images/niches/niche-grid-ai-billionaire-reversal-stories.jpg",
+  "prompt": "Viral Facebook AI billionaire reversal story, [DURATION: 60-90 seconds, Part 1 of a numbered series], vertical 9:16, emotional cinematic 3D animated film style, warm saturated colours: [THE INJUSTICE: an elderly billionaire is dragged out of his own airport by guards who don't recognise him / a plainly dressed old man is mocked at the luxury hotel he secretly owns / a kind street vendor gives her last umbrella to a soaked rich stranger] — [HOOK (first 2 seconds): the humiliation fills the frame, shocked faces all around], [MIDDLE: three beats, one person shows kindness while everyone else laughs], [CLIFFHANGER END: a phone rings, a name is whispered, everyone freezes — cut before the reveal], [SOUND: dramatic piano, one voiceover line: 'They had no idea who he really was'], expressive faces, no text, no watermark",
+  "howto": [
+    "Open on the injustice in ONE frame — the kick-out or the mockery tells the whole story instantly.",
+    "Keep the same cast across numbered Parts so viewers follow the old man like a serial.",
+    "End Part 1 BEFORE the reveal; the cliffhanger is what makes people follow for Part 2."
+  ],
+  "tips": [
+    "Hook rule: first 2 seconds = the humiliation. Outrage stops the Facebook scroll.",
+    "Caption trick: 'THE BILLIONAIRE WAS KICKED OUT OF HIS OWN AIRPORT — PART 1' in caps invites shares.",
+    "Pin a comment: 'Who do you think he really is?' — guesses flood the comments.",
+    "Why it works: Everyone loves watching the powerful get humbled and the kind get rewarded. The injustice creates instant outrage, and the delayed reversal makes viewers need the next part."
+  ],
+  "tags": [
+    "viral-niche",
+    "facebook",
+    "creator-niche",
+    "billionaire stories",
+    "reversal",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 94
 }
+,
+{
+  "id": "niche-2026-12-16-ai-mecha-transformation-reels",
+  "title": "AI Mecha Transformation Reels (Instagram Niche)",
+  "category": "Viral Niches",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "Ordinary people covered piece by piece in glowing robot armor until they become giant Gundam-style mechs. Videos in this niche have reached 12.6M/9.8M/7.1M/5.3M views.",
+  "image": "images/niches/niche-grid-ai-mecha-transformation-reels.jpg",
+  "prompt": "Viral Instagram AI mecha transformation Reel, [DURATION: 15-30 seconds], vertical 9:16, vibrant anime style, saturated neon colours: [THE PERSON: a teenage girl in a neon Tokyo street / a skateboarder mid-jump over the city / a delivery rider at a red light] — [HOOK (first 2 seconds): the first glowing armor plate flies in and locks onto their arm], [TRANSFORMATION: armor pieces snap on one by one in rhythm, energy wings unfold, camera orbits faster each beat], [PAYOFF: fully transformed giant mech towers over skyscrapers at sunset, hero pose, light burst], [SOUND: metallic clanks on the beat, rising synth, final boom], no text, no watermark",
+  "howto": [
+    "Start with an ordinary person in an ordinary place — the contrast IS the hook.",
+    "Lock armor pieces on in rhythm with the music, one piece per beat, speeding up.",
+    "End on the giant hero pose and loop back to the ordinary first frame."
+  ],
+  "tips": [
+    "Hook rule: first 2 seconds = first armor plate locking on. Movement + glow stops the scroll.",
+    "Caption trick: 'Wait for the wings 🤖' plus a Part number builds a transformation series.",
+    "Use trending anime/mecha audio so the Reel rides an existing sound wave.",
+    "Why it works: Transformation is pure visual payoff: viewers stay to see the finished mech, and each armor piece landing on the beat makes the wait satisfying instead of slow."
+  ],
+  "tags": [
+    "viral-niche",
+    "instagram",
+    "creator-niche",
+    "mecha",
+    "anime transformation",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 92
+}
+,
+{
+  "id": "niche-2026-12-16-ai-house-gains-rooms-what-if",
+  "title": "AI House That Gains Rooms What-If (TikTok Niche)",
+  "category": "Viral Niches",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "What if your house grew a brand new room every year for 36 years? A cozy what-if that keeps getting stranger. Videos in this niche have reached 2.7M/2.3M/1.9M/1.4M views.",
+  "image": "images/niches/niche-grid-ai-house-gains-rooms-what-if.jpg",
+  "prompt": "Viral TikTok AI what-if video, [DURATION: 45-60 seconds], vertical 9:16, cozy vibrant 3D animated style, warm saturated colours: [THE WHAT-IF: a house gains one impossible new room every year for 36 years] — [HOOK (first 2 seconds): a tiny cottage, a glowing new room pops onto the roof, family gasps], [ESCALATION: year counter beats — a jungle greenhouse room, a room of floating books, a tiny indoor waterfall, the house growing crooked and tall to the clouds], [PAYOFF: year 36, the family opens the newest door together, wonder on every face, cut before showing inside], [SOUND: soft magical chimes each new room, calm voiceover counting the years], no text, no watermark",
+  "howto": [
+    "State the what-if in the first 2 seconds with the first impossible room appearing.",
+    "Escalate every 5 seconds: each new room stranger and more beautiful than the last.",
+    "Cut BEFORE opening the final door — comments will demand a Part 2."
+  ],
+  "tips": [
+    "Hook rule: first 2 seconds = the room popping into existence. Impossible visuals stop the scroll.",
+    "Caption trick: 'Year 36 broke me 🏠' invites viewers to argue which year was best.",
+    "Pin a comment: 'What room would YOU want?' — imagination floods the comments.",
+    "Why it works: What-ifs turn one simple rule into endless curiosity: viewers stay to see how strange it gets, and everyone imagines their own dream room while watching."
+  ],
+  "tags": [
+    "viral-niche",
+    "tiktok",
+    "creator-niche",
+    "what if",
+    "cozy house",
+    "veo 3"
+  ],
+  "trending": true,
+  "popularity": 90
+}
+
 ];
 
 if (typeof module !== "undefined") {
