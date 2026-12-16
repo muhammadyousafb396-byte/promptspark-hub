@@ -26480,6 +26480,316 @@ const PROMPTS = [
   ],
   "trending": true,
   "popularity": 92
+},
+{
+  "id": "tiny-owl-delivers-letters-north-pole-veo3",
+  "title": "The Tiny Owl Who Delivers Letters to the North Pole — Veo 3 Prompt for Viral YouTube Shorts",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A round baby owl with a satchel of glowing letters flies through falling snow to a North Pole mailbox, dodging a gust that nearly scatters every wish.",
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a moonlit snowy pine forest, a tiny round baby owl in a teal knitted scarf launches from a branch carrying a leather satchel stuffed with glowing golden letters. It flaps over a frozen river, a sudden gust bursts the satchel open and letters spiral into the snow — the owl dives, catches each one mid-air with beak and talons, heart pounding. At last it reaches a red North Pole mailbox beside a candy-striped signpost, drops the final letter in, and the mailbox glows warm as aurora ribbons ripple overhead. The owl puffs its chest proudly. Vibrant saturated colours, adorable painted 3D animation, soft sleigh bells and wind chimes, no text, no watermark.",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the glowing letters visible from the first frame.",
+    "Generate 3 takes and pick the one where the mid-air letter catch reads clearly.",
+    "Trim so the mailbox glow lands around second six.",
+    "Post as a YouTube Short and ask: 'What would your letter ask for?'"
+  ],
+  "tips": [
+    "The bursting satchel is a built-in crisis — viewers stay to see if every letter survives.",
+    "Series it: a new tiny animal delivers a new kind of letter every December day.",
+    "End on the proud chest-puff so the loop back to take-off feels satisfying."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "animals",
+    "christmas",
+    "veo3"
+  ],
+  "trending": true,
+  "popularity": 94
+},
+{
+  "id": "baby-arctic-hare-builds-snow-igloo-veo3",
+  "title": "A Baby Arctic Hare Builds a Snow Igloo for a Shivering Fox Cub — Veo 3 Prompt for Cozy TikTok Niches",
+  "category": "Video Prompts",
+  "tool": "Veo 3",
+  "difficulty": "Beginner",
+  "desc": "A fluffy baby hare stacks snow blocks at comical speed to build a glowing igloo, then invites a shivering fox cub inside for hot berry tea.",
+  "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a pastel arctic dusk, pink and lavender snowdrifts under a huge low sun. A fluffy baby arctic hare spots a tiny fox cub shivering beside a bare bush, ears drooping. The hare springs into action, kicking and stacking snow blocks in a joyful blur, patting each one into a perfect dome, carving a round doorway with one spin. Warm golden light glows from inside. The hare beckons, the fox cub crawls in, and both sip steaming berry tea from acorn cups as snow sparkles outside. Vibrant pastel colours, adorable painted 3D animation, gentle marimba and soft wind, no text, no watermark.",
+  "howto": [
+    "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the shivering fox cub visible in second one.",
+    "Generate 3 takes and pick the one with the clearest speed-building blur.",
+    "Hold the warm doorway reveal for the final two seconds.",
+    "Post on TikTok and ask: 'Who would you build a shelter for?'"
+  ],
+  "tips": [
+    "Kindness plus speed-building gives viewers both a feeling and a spectacle.",
+    "The glowing doorway against blue snow is the screenshot moment people share.",
+    "Make it a shelter series: igloo, treehouse, burrow, lighthouse."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "youtube",
+    "animals",
+    "cozy",
+    "veo3"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "grumpy-wreath-sneezes-pine-needles-kling",
+  "title": "The Grumpy Christmas Wreath That Sneezes Pine Needles at Every Carol Singer — Kling Prompt for Viral TikTok Comedy Niches",
+  "category": "Video Prompts",
+  "tool": "Kling",
+  "difficulty": "Beginner",
+  "desc": "A grumpy-faced door wreath tries to sleep through carol night, sneezing pine needles and baubles at every singer until one tiny girl melts its heart.",
+  "prompt": "Vertical 9:16 comedy animation, 8 seconds: a cosy cottage door at night, a big Christmas wreath with a grumpy old-man face, pine-needle eyebrows and a red bow tie, snoring softly. Carol singers arrive with lanterns; the wreath's nose twitches, it sneezes a burst of pine needles and two baubles straight at them. They sing louder; it sneezes bigger, blowing a singer's hat clean off. Then a tiny girl steps forward and hangs a miniature scarf around the wreath. Its grumpy face melts, eyes water, and it hums along, baubles glowing warm. Vibrant saturated colours, expressive cartoon 3D animation, comical sneeze sound design and soft carol humming, no text, no watermark.",
+  "howto": [
+    "Open Kling and start a text-to-video generation in 9:16.",
+    "Paste the full prompt, keeping the snoring wreath in the first frame.",
+    "Generate 3 takes and pick the one where the hat-blowing sneeze lands best.",
+    "Cut on the face-melting moment for maximum shareability.",
+    "Post on TikTok and ask: 'Who is the grumpy wreath in your family?'"
+  ],
+  "tips": [
+    "A grumpy character who secretly melts is the most rewatchable comedy arc in 8 seconds.",
+    "Each sneeze must be bigger than the last — escalation is the joke engine.",
+    "Series it: grumpy stocking, grumpy garland, grumpy mistletoe."
+  ],
+  "tags": [
+    "creator-niche",
+    "tiktok",
+    "facebook",
+    "comedy",
+    "christmas",
+    "kling"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "baker-bakes-sunrise-into-bread-sora",
+  "title": "The Baker Who Bakes a Sunrise Into Every Loaf — Sora Prompt for Faceless YouTube Story Niches",
+  "category": "Video Prompts",
+  "tool": "Sora",
+  "difficulty": "Intermediate",
+  "desc": "In a village where winter nights last for weeks, an old baker kneads captured dawn light into her dough so every sliced loaf glows like morning.",
+  "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: a stone village bakery in deep blue winter darkness, snow against the windows. An elderly baker opens a small wooden box and golden dawn light pours out like liquid honey; she kneads it into pale dough with flour-dusted hands, the dough glowing brighter with every fold. She slides loaves into a brick oven. Cut to a dark cottage table: a child slices a loaf and warm sunrise light spills across the room, melting frost on the window, the family smiling in the glow. Slow push-in camera, volumetric light, rich amber-versus-blue contrast, gentle piano, no text, no watermark.",
+  "howto": [
+    "Open Sora and start a new generation in 16:9 for a story-style cut, or 9:16 for Shorts.",
+    "Paste the full prompt, keeping the box of light as the opening image.",
+    "Generate 3 takes and pick the one where the slice-of-light reveal is cleanest.",
+    "Add a calm voiceover line: 'She baked the morning back into the village.'",
+    "Post on YouTube and ask: 'What would you bake into a loaf?'"
+  ],
+  "tips": [
+    "One impossible ingredient, one emotional payoff — the perfect faceless story formula.",
+    "The slice reveal is a thumbnail frame: glowing bread in a dark room stops thumbs.",
+    "Series it: the baker, the lamplighter, the weatherman of impossible things."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "story",
+    "winter",
+    "sora"
+  ],
+  "trending": true,
+  "popularity": 91
+},
+{
+  "id": "frozen-lake-cracks-stained-glass-runway",
+  "title": "A Frozen Lake Cracks Into Stained-Glass Patterns of Light — Runway Prompt for Viral Instagram Reels",
+  "category": "Video Prompts",
+  "tool": "Runway",
+  "difficulty": "Beginner",
+  "desc": "From above, a frozen lake slowly cracks into glowing stained-glass panels of sapphire, ruby and gold as dawn light floods through the ice.",
+  "prompt": "Vertical 9:16 aerial cinematic video, 8 seconds: a vast frozen lake at dawn seen from directly above, pale blue ice dusted with snow. A single crack races across the surface with a crystalline chime, then branches into an intricate stained-glass pattern; each panel between the cracks fills with jewel colour — sapphire, ruby, amber, emerald — as sunrise light floods up through the ice from below. Snow dust sparkles along the glowing seams. The camera slowly rises to reveal the full radiant mosaic, then one panel gently pulses like a heartbeat. Hyper-detailed ice textures, vibrant saturated colour, ethereal ambient tones, no text, no watermark.",
+  "howto": [
+    "Open Runway and start a text-to-video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the single first crack in second one.",
+    "Generate 3 takes and pick the one with the most intricate branching pattern.",
+    "Slow the final rise slightly so viewers can screenshot the full mosaic.",
+    "Post as an Instagram Reel with a 'wait for the full pattern' caption."
+  ],
+  "tips": [
+    "Transformation videos hold attention because the final pattern is a reward.",
+    "The heartbeat pulse at the end invites replays and saves.",
+    "Series it: frozen river, frozen waterfall, frozen ocean — one mosaic a day."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "tiktok",
+    "satisfying",
+    "winter",
+    "runway"
+  ],
+  "trending": true,
+  "popularity": 90
+},
+{
+  "id": "glossy-blueberries-cascade-moonlit-waterfall-flow",
+  "title": "Glossy Blueberries Cascade Into a Moonlit Violet Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+  "category": "Video Prompts",
+  "tool": "Google Flow",
+  "difficulty": "Beginner",
+  "desc": "Thousands of glossy blueberries pour over a marble ledge, melting mid-fall into a silky violet waterfall that pools into a swirling galaxy.",
+  "prompt": "Vertical 9:16 ultra-satisfying macro video, 8 seconds: thousands of glossy deep-blue blueberries with silvery bloom pour over a polished white marble ledge in slow motion, bouncing and rolling with soft plinking sounds. Mid-fall the berries melt seamlessly into a silky violet waterfall, ribbons of indigo and lavender folding over each other. The stream pools into a dark marble basin, swirling into a spiral galaxy flecked with tiny white star-like sparkles. A few whole blueberries land on top and float like planets. Rich saturated colour, glossy reflections, ASMR pouring audio, seamless loop, no text, no watermark.",
+  "howto": [
+    "Open Google Flow and start a new video generation in 9:16 vertical.",
+    "Paste the full prompt, keeping the berry pour in the first second.",
+    "Generate 3 takes and pick the smoothest berry-to-waterfall melt.",
+    "Trim to a seamless loop so replays feel endless.",
+    "Post as a Facebook Reel and ask: 'What fruit should pour next?'"
+  ],
+  "tips": [
+    "Fruit-to-waterfall melts are endlessly rewatchable and comment-friendly.",
+    "Asking 'what next?' turns one Reel into a viewer-directed series.",
+    "The galaxy pool ending is the save-worthy frame."
+  ],
+  "tags": [
+    "creator-niche",
+    "facebook",
+    "instagram",
+    "satisfying",
+    "asmr",
+    "google-flow"
+  ],
+  "trending": true,
+  "popularity": 92
+},
+{
+  "id": "gingerbread-train-station-midjourney",
+  "title": "Gingerbread Train Station Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+  "category": "Image Prompts",
+  "tool": "Midjourney",
+  "difficulty": "Beginner",
+  "desc": "A storybook gingerbread train station with icing rooftops, candy-cane pillars and a marzipan train arriving through falling snow — a ready-made art-page series.",
+  "prompt": "Whimsical storybook illustration, a gingerbread train station at dusk: cookie-brick walls with white icing mortar, gumdrop roof tiles, candy-cane pillars, a marzipan steam train with peppermint wheels arriving through gentle snow, tiny gingerbread passengers with suitcases, warm golden light glowing from sugar-glass windows, a clock tower with a lollipop clock face, pine trees dusted with powdered sugar, deep teal night sky with a crescent moon, rich saturated colours, highly detailed children's book art, cosy and magical --ar 4:5 --v 6.1 --style raw",
+  "howto": [
+    "Open Midjourney and paste the full prompt.",
+    "Generate a grid and upscale the version with the clearest train arrival.",
+    "Vary the scene: ticket hall, platform cafe, night departure — one post per day.",
+    "Crop to 4:5 for Instagram and Facebook feed posts.",
+    "Caption it with a question: 'Where is this train going?'"
+  ],
+  "tips": [
+    "A single location with many scenes is a month of art-page content.",
+    "Warm windows against a teal sky is the colour contrast that stops scrolls.",
+    "Sell the pack later: printable Christmas cards love this style."
+  ],
+  "tags": [
+    "creator-niche",
+    "instagram",
+    "facebook",
+    "illustration",
+    "christmas",
+    "midjourney"
+  ],
+  "trending": true,
+  "popularity": 89
+},
+{
+  "id": "hometown-goldmine-niche-finder-chatgpt",
+  "title": "Hometown Goldmine Niche Finder — ChatGPT Prompt to Turn Your Town Into a Creator Niche Nobody Else Can Copy",
+  "category": "Text Prompts",
+  "tool": "ChatGPT",
+  "difficulty": "Intermediate",
+  "desc": "Your town is an unfair advantage: local food, history, slang, prices and hidden places that big creators cannot fake. This prompt mines it for channel ideas.",
+  "prompt": "Act as a creator-niche strategist who specialises in local content. I live in [TOWN/CITY, COUNTRY], I speak [LANGUAGE], and I can film with [PHONE/CAMERA] for [HOURS] hours a week. Mine my hometown for creator niches nobody outside it can copy. Give me: (1) 10 niche ideas rooted in my town — its food, markets, history, transport, prices, slang, festivals, hidden places and everyday problems — each with a one-line channel concept, (2) for the best 5: the exact first 10 video titles, who watches (locals, diaspora abroad, or curious outsiders) and why they would subscribe, (3) which ideas can later expand to the whole country or region, (4) filming permissions and privacy traps to avoid locally, (5) your single top pick and the first video I should film this week, shot by shot. Be specific to my town, not generic travel advice.",
+  "howto": [
+    "Open ChatGPT and paste the prompt with your town, language and hours filled in.",
+    "Push back once: ask which idea has the least local competition.",
+    "Film the suggested first video before researching further.",
+    "Post it on YouTube and TikTok, then report views back to ChatGPT for round two.",
+    "Pin a comment asking locals what place you should film next."
+  ],
+  "tips": [
+    "Diaspora viewers abroad are the secret audience for hometown content — they watch everything.",
+    "Local niches face almost no competition because outsiders cannot film them.",
+    "Prices and market videos travel furthest: everyone loves comparing costs."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "niche-discovery",
+    "local",
+    "chatgpt"
+  ],
+  "trending": true,
+  "popularity": 93
+},
+{
+  "id": "series-title-lab-gemini",
+  "title": "Series Title Lab — Gemini Prompt to Name a Series Viewers Can Ask For by Name",
+  "category": "Text Prompts",
+  "tool": "Gemini",
+  "difficulty": "Beginner",
+  "desc": "Named series turn random uploads into appointments. This prompt generates series names, episode title formulas and the on-screen ritual that makes viewers return.",
+  "prompt": "Act as a short-form series designer. My channel is about [NICHE] on [PLATFORM], my videos usually show [WHAT HAPPENS IN EACH VIDEO], and my audience is [WHO WATCHES]. Design me a named series viewers can ask for by name. Give me: (1) 12 series name options in 3 styles — curiosity, character-led, and challenge-led — each under 5 words and easy to say out loud, (2) for the best 3 names: the episode title formula with 5 example episode titles, (3) the 3-second opening ritual (same words, sound or visual every episode) that makes the series recognisable in a feed, (4) how to number episodes and use playlists/pinned comments so new viewers binge from episode 1, (5) a 10-episode launch plan that escalates instead of repeating. Avoid names already famous from TV shows.",
+  "howto": [
+    "Open Gemini and paste the prompt with your niche and platform filled in.",
+    "Pick the name you can say out loud without cringing — you will say it 100 times.",
+    "Film episode 1 with the opening ritual exactly as designed.",
+    "Title every episode with the formula plus its number.",
+    "After 5 episodes, ask Gemini to analyse which titles performed best."
+  ],
+  "tips": [
+    "A series name turns 'a video I saw' into 'the new episode is out'.",
+    "Numbering episodes creates binge behaviour and comment requests.",
+    "The opening ritual is free branding — same 3 seconds, every time."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "series",
+    "gemini"
+  ],
+  "trending": true,
+  "popularity": 90
+},
+{
+  "id": "audience-survey-lab-claude",
+  "title": "The Audience Survey Lab — Claude Prompt to Ask Viewers What They Want Next (and Actually Use the Answers)",
+  "category": "Text Prompts",
+  "tool": "Claude",
+  "difficulty": "Intermediate",
+  "desc": "Stop guessing your next 20 videos: design a viewer survey, read the answers like a strategist, and turn them into a content plan your audience asked for.",
+  "prompt": "Act as an audience-research strategist for creators. I run a [PLATFORM] channel about [NICHE] with [FOLLOWERS] followers, posting [FREQUENCY]. I want to ask my audience what they want next — and actually use the answers. Build me: (1) a 7-question survey (mix of multiple choice and one open question) that takes under 60 seconds, written in my voice for [AUDIENCE], plus where to post it (community post, pinned comment, story poll sequence) and the exact wording for each, (2) how to get honest answers instead of polite ones, including one question that reveals what viewers secretly skip, (3) once I paste the results back: how you will cluster answers into themes, spot the loud-minority trap, and rank requests by demand versus effort, (4) a 4-week content plan built from the top answers, with the announcement post that tells viewers 'you asked, I made it'. Start with the survey and posting wording now; I will paste results in my next message.",
+  "howto": [
+    "Open Claude and paste the prompt with your channel details filled in.",
+    "Post the survey exactly as worded — do not add extra questions.",
+    "Leave it up 3 days, then paste every answer back to Claude.",
+    "Follow the ranked plan, starting with the highest demand-to-effort video.",
+    "Announce 'you asked, I made it' — that post itself builds loyalty."
+  ],
+  "tips": [
+    "Viewers who vote feel ownership — they show up to watch 'their' video.",
+    "The 'what do you skip?' question is worth more than all the praise combined.",
+    "Repeat the survey every 90 days; audiences change as channels grow."
+  ],
+  "tags": [
+    "creator-niche",
+    "youtube",
+    "facebook",
+    "instagram",
+    "audience",
+    "claude"
+  ],
+  "trending": true,
+  "popularity": 88
 }
 ];
 
