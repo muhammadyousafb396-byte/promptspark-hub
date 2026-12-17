@@ -26886,7 +26886,317 @@ const PROMPTS = [
   "trending": true,
   "popularity": 90
 }
-
+,
+{
+ "id": "baby-seal-rings-harbour-bell-veo3",
+ "title": "A Baby Seal Rings the Harbour Bell to Guide the Fishing Boats Home — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A round baby seal hauls itself up a snowy pier and rings the great harbour bell through a snowstorm until every fishing boat finds its way home.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy harbour at dusk, thick snow swirling over dark teal water, fishing boats lost in the whiteout with only faint lanterns visible. A round baby seal in a red knitted scarf waddles up the icy pier, grabs the rope of the great brass harbour bell with both flippers and swings with its whole body — BONG, BONG — golden sound rings ripple through the snow. One by one the boat lanterns turn toward the sound and glide safely into the harbour, fishermen waving. The seal flops onto its back, exhausted and proud, as the snow clears and harbour lights glow warm. Vibrant saturated colours, adorable painted 3D animation, deep bell tones and soft waves, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the lost boat lanterns visible in the first frame.",
+  "Generate 3 takes and pick the one where the bell swing reads clearly.",
+  "Time the final boat arrival to land around second six.",
+  "Post as a YouTube Short and ask: 'Who rings the bell for you?'"
+ ],
+ "tips": [
+  "A tiny hero doing a huge job is the most shareable Shorts formula there is.",
+  "The bell sound gives the video an audio hook viewers remember and replay.",
+  "Series it: the seal guides, rescues and greets something new every day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "baby-squirrel-hot-chestnut-cart-veo3",
+ "title": "A Baby Squirrel Runs a Tiny Hot Chestnut Cart for the Whole Winter Forest — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A baby squirrel in a green apron roasts chestnuts on a miniature cart, serving a queue of shivering forest animals one warm paper cone at a time.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy pine forest clearing at golden hour, string lights between the trees. A baby squirrel in a green apron and tiny chef hat tends a miniature wooden cart with a glowing brazier, chestnuts popping and steaming. A queue of shivering animals waits — a hedgehog, two mice sharing one scarf, a robin. The squirrel flips chestnuts with a tiny spatula, fills paper cones, and hands each one over with a proud bow; every customer sighs happily as warmth spreads. Last cone goes to the smallest mouse, who hugs it like treasure. Vibrant warm colours against blue snow, adorable painted 3D animation, gentle crackling fire and soft chimes, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the steaming brazier visible from frame one.",
+  "Generate 3 takes and pick the one with the clearest queue of customers.",
+  "Hold the smallest mouse's hug for the final two seconds.",
+  "Post on TikTok and ask: 'What winter snack would you queue for?'"
+ ],
+ "tips": [
+  "Food plus tiny animals plus kindness is a triple cozy hook.",
+  "The queue makes viewers wait for the last, smallest customer — a built-in payoff.",
+  "Series it: chestnut cart, cocoa cart, soup cart, one stall per day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-fireplace-refuses-to-light-kling",
+ "title": "The Grumpy Fireplace That Refuses to Light Until Someone Says Please — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A grumpy-faced cottage fireplace crosses its poker arms and refuses every match, until a little girl asks politely and it bursts into the warmest fire ever.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a cosy cottage living room on a snowy night, a big stone fireplace with a grumpy old face in the mantel and two crossed poker arms. A man strikes match after match; the fireplace blows each one out with a huff, eyebrows raised. A woman tries kindling; it shakes its head and a puff of soot covers her nose. Then a little girl in pyjamas kneels, clasps her hands and says please. The fireplace's eyes go wide, its lip wobbles, and it bursts into a huge joyful golden fire, warming the whole room as the family cheers and the cat stretches happily. Vibrant saturated colours, expressive cartoon 3D animation, comical huffs and a warm crackle, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy mantel face in the first frame.",
+  "Generate 3 takes and pick the one where each blown-out match lands as a gag.",
+  "Cut on the lip-wobble moment before the fire bursts.",
+  "Post on TikTok and ask: 'What in your house only works when asked nicely?'"
+ ],
+ "tips": [
+  "Escalating refusals then one polite word — a perfect 8-second joke structure.",
+  "The soot-on-the-nose beat gives the middle a visual punchline.",
+  "Series it: grumpy kettle, grumpy oven, grumpy Christmas tree."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "star-catcher-mends-northern-lights-sora",
+ "title": "The Star-Catcher Who Mends Torn Northern Lights With Silver Thread — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "High above a sleeping arctic village, an old woman on a wooden ladder stitches a torn curtain of northern lights back together with glowing silver thread.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: a silent arctic village under deep blue night, snow-covered roofs, one warm window lit. High above, an elderly woman in a fur-trimmed coat stands on an impossibly tall wooden ladder that leans against the sky itself. A curtain of northern lights hangs torn, green and violet ribbons fraying into sparks. She threads a great needle with glowing silver thread and stitches the tear closed, each stitch sending a ripple of colour across the whole sky. Below, a child at the lit window watches in wonder as the mended aurora blooms brighter than ever. Slow crane-up camera, volumetric light, rich teal-versus-amber contrast, gentle strings, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story-style cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the torn aurora as the opening image.",
+  "Generate 3 takes and pick the one where the stitching ripples read clearly.",
+  "Add a calm voiceover line: 'Every winter, she mends the sky.'",
+  "Post on YouTube and ask: 'What would you stitch back together?'"
+ ],
+ "tips": [
+  "One impossible job, one quiet emotional payoff — ideal faceless story material.",
+  "The ladder against the sky is a thumbnail image that stops thumbs instantly.",
+  "Series it: the star-catcher, the moon-polisher, the cloud-shepherd."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "ice-flowers-bloom-frozen-meadow-runway",
+ "title": "A Frozen Meadow Blooms With Crystal Ice Flowers at Sunrise — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Across a frosted meadow, crystal ice flowers unfold one by one in waves of sapphire, rose and gold as the first sunrise light touches them.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: a vast frosted meadow at dawn, pale silver grass under a violet sky. The first ray of sunrise sweeps across the field and crystal ice flowers begin to bloom in a rolling wave — translucent petals of sapphire, rose pink and amber unfolding with soft crystalline chimes, frost sparkling on every edge. The camera glides low over the blooming wave, petals catching the light like stained glass, tiny ice butterflies lifting from the flowers into the golden air. The whole meadow ends radiant, every flower open toward the sun. Hyper-detailed frost textures, vibrant saturated colour, ethereal ambient tones, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the first sunrise ray in second one.",
+  "Generate 3 takes and pick the one with the clearest rolling bloom wave.",
+  "Slow the final glide slightly so viewers can screenshot the full meadow.",
+  "Post as an Instagram Reel with a 'wait for the wave' caption."
+ ],
+ "tips": [
+  "A wave of transformation gives viewers a reason to watch to the very end.",
+  "The blooming meadow is a save-worthy wallpaper frame.",
+  "Series it: ice flowers, ice trees, an entire ice garden, one bloom a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "glossy-clementines-cascade-amber-waterfall-flow",
+ "title": "Glossy Clementines Cascade Into a Golden Amber Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Hundreds of glossy clementines pour over a marble ledge, melting mid-fall into a silky amber waterfall that pools into a swirling sunset.",
+ "prompt": "Vertical 9:16 ultra-satisfying macro video, 8 seconds: hundreds of glossy bright-orange clementines with fresh green leaves pour over a polished white marble ledge in slow motion, bouncing and rolling with soft thuds. Mid-fall the fruit melts seamlessly into a silky amber waterfall, ribbons of tangerine, honey and gold folding over each other. The stream pools into a dark marble basin, swirling into a glowing sunset spiral flecked with tiny golden sparkles. A few whole clementines land on top and float like little suns. Rich saturated colour, glossy reflections, ASMR pouring audio, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the fruit pour in the first second.",
+  "Generate 3 takes and pick the smoothest fruit-to-waterfall melt.",
+  "Trim to a seamless loop so replays feel endless.",
+  "Post as a Facebook Reel and ask: 'What fruit should pour next?'"
+ ],
+ "tips": [
+  "Fruit-to-waterfall melts are endlessly rewatchable and comment-friendly.",
+  "Asking 'what next?' turns one Reel into a viewer-directed series.",
+  "The sunset pool ending is the save-worthy frame."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "asmr",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "snowy-owl-treehouse-library-midjourney",
+ "title": "Snowy Owl Treehouse Library Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A storybook treehouse library inside a giant pine, run by a wise snowy owl, with lantern-lit reading nooks and snow falling outside round windows.",
+ "prompt": "Whimsical storybook illustration, a treehouse library built inside a giant ancient pine at dusk: round glowing windows, a spiral staircase wrapping the trunk, a wise snowy owl in round spectacles stamping books at a tiny desk, shelves of colourful books carved into the bark, lantern-lit reading nooks with cushions, baby rabbits and mice reading by a small fireplace, snow falling softly outside, deep teal night sky with early stars, warm amber light spilling from every window, rich saturated colours, highly detailed children's book art, cosy and magical --ar 4:5 --v 6.1 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt.",
+  "Generate a grid and upscale the version with the clearest owl librarian.",
+  "Vary the scene: reading nook, staircase, story night — one post per day.",
+  "Crop to 4:5 for Instagram and Facebook feed posts.",
+  "Caption it with a question: 'What book would the owl recommend you?'"
+ ],
+ "tips": [
+  "One location with many scenes is a month of art-page content.",
+  "Warm windows against a teal sky is the colour contrast that stops scrolls.",
+  "Sell the pack later: printable winter cards love this style."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "winter",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 89
+},
+{
+ "id": "zero-budget-niche-finder-chatgpt",
+ "title": "Zero-Budget Niche Finder — ChatGPT Prompt to Find Creator Niches That Need Nothing but a Phone",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "No camera, no props, no editing software, no money: this prompt finds creator niches you can start today with only the phone already in your pocket.",
+ "prompt": "Act as a creator-niche strategist who specialises in zero-budget channels. I have only a basic smartphone, no money to spend, [HOURS] hours a week, I speak [LANGUAGE], and I am interested in [INTERESTS]. Find me creator niches that need NOTHING but this phone. Give me: (1) 10 niche ideas that cost literally zero to start — no props, no travel, no paid tools — each with a one-line channel concept and why it works with a phone alone, (2) for the best 5: the exact first 10 video titles, how each is filmed and edited free on the phone, and who watches, (3) which ideas stay free even at 100,000 followers and which eventually need spending, (4) the traps that make zero-budget channels look cheap, and how to avoid each one free, (5) your single top pick and the first video I should film today, shot by shot. Be honest: if an idea secretly needs money, say so and drop it.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your hours, language and interests filled in.",
+  "Push back once: ask which idea has the least competition right now.",
+  "Film the suggested first video today, before researching further.",
+  "Post it on YouTube and TikTok, then report views back to ChatGPT for round two.",
+  "Pin a comment asking viewers what you should film next with just a phone."
+ ],
+ "tips": [
+  "Zero-budget is a feature, not a limit: raw phone footage often beats polished studio video.",
+  "The best niches here monetise attention, not production value.",
+  "Starting today beats the perfect setup next month, every time."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "beginner",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "save-worthy-checklist-lab-gemini",
+ "title": "Save-Worthy Checklist Lab — Gemini Prompt to Turn Any Video Into Content Viewers Save and Share",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Beginner",
+ "desc": "Saves are the quiet superpower of every platform. This prompt rebuilds your video ideas as checklists, cheat-sheets and step-lists viewers cannot resist saving.",
+ "prompt": "Act as a short-form content designer who specialises in save-worthy posts. My channel is about [NICHE] on [PLATFORM], my audience is [WHO WATCHES], and my recent videos cover [TOPICS]. Turn my content into material viewers save and share. Give me: (1) 10 save-worthy video concepts for my niche — checklists, cheat-sheets, step-lists, mistake-lists and 'steal my exact process' formats — each with the exact on-screen title, (2) for the best 3: the full item-by-item list I should show, in the order that keeps viewers watching until the last item, (3) the 3-second opening line for each that promises a save ('Save this before you...'), (4) how to design the final frame so it works as a screenshot people keep, including what text must be on it, (5) a caption template that asks for saves and shares without sounding desperate. Avoid generic advice; every list must be specific to my niche.",
+ "howto": [
+  "Open Gemini and paste the prompt with your niche and platform filled in.",
+  "Pick the concept your audience asks about most in comments.",
+  "Film it with the list appearing item by item, last item held longest.",
+  "End on the screenshot frame for a full two seconds.",
+  "After a week, compare saves against your normal videos and report back to Gemini."
+ ],
+ "tips": [
+  "Saves tell the algorithm your video has lasting value, not just a quick view.",
+  "A screenshot-ready final frame turns viewers into your distribution.",
+  "Mistake-lists get saved even more than how-to lists — fear beats curiosity."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "facebook",
+  "engagement",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "creator-energy-audit-claude",
+ "title": "The Creator Energy Audit — Claude Prompt to Find Which Videos Drain You and Which Ones Fuel You",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Burnout rarely comes from working hard; it comes from making the wrong videos. Audit your energy honestly and rebuild your schedule around what fuels you.",
+ "prompt": "Act as a creator-sustainability coach. I run a [PLATFORM] channel about [NICHE], posting [FREQUENCY], and lately I feel [HOW YOU FEEL]. Help me audit my energy before I burn out. Work in two stages. Stage one, ask me 10 honest questions, one message, covering: which video types I dread and which I look forward to, where my hours actually go (ideas, filming, editing, comments), what I keep doing only because it once worked, and what I would make if views did not matter. Stage two, once I answer: (1) map my content into four boxes — fuels me and performs, fuels me but underperforms, drains me but performs, drains me and underperforms — with a clear action for each box, (2) redesign my weekly schedule to protect the fuel and shrink the drain without killing growth, (3) name the one thing I should stop doing this week and what to say to viewers about it, (4) a 30-day energy check-in plan so this does not creep back. Be kind but direct; do not just tell me to rest more.",
+ "howto": [
+  "Open Claude and paste the prompt with your channel details filled in.",
+  "Answer the 10 questions honestly, in one sitting, without polishing.",
+  "Follow the four-box actions starting with the stop-doing item.",
+  "Post the schedule change to viewers exactly as worded.",
+  "Return in 30 days with your check-in answers for round two."
+ ],
+ "tips": [
+  "The videos that drain you are usually the ones you make from obligation, not interest.",
+  "Protecting energy is a growth strategy: consistent creators outlast talented quitters.",
+  "Viewers can feel when a creator loves the video — and when they do not."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "instagram",
+  "burnout",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 88
+}
 ];
 
 if (typeof module !== "undefined") {
