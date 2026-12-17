@@ -27196,7 +27196,101 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 88
+},
+{
+ "id": "niche-2026-12-17-ai-vegetable-village-cartoons",
+ "title": "AI Vegetable Village Cartoons (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A whole village where vegetables are the people — Uncle Eggplant saves the cow, tomato families escape floods. Videos in this niche have reached 1.8M/855K/642K/418K views.",
+ "image": "images/niches/niche-grid-ai-vegetable-village-cartoons.jpg",
+ "prompt": "Viral YouTube AI vegetable village cartoon, [DURATION: 60-90 seconds or 5-8 minute episode], vertical 9:16 for Shorts / 16:9 for episodes, glossy 3D animated film style, saturated colours: [THE VILLAGE CAST: Uncle Eggplant the brave elder / Mama Tomato and her kids / Chili Pepper the policeman / Potato Grandma], [THE PROBLEM: thieves steal the village cow at night / the river floods the tomato street / onion bandits raid the market], [HOOK (first 2 seconds): the problem fills the frame, everyone gasps], [MIDDLE: three funny beats, the hero tries and fails twice], [PAYOFF: a clever kind-hearted trick saves the day, village celebrates with a feast], [SOUND: cheerful cartoon music, simple dialogue, big sound effects], expressive faces, no text, no watermark",
+ "howto": [
+  "Fix a cast of 4-5 vegetable characters and reuse them in every episode — familiarity is the channel.",
+  "Open on the problem in ONE frame: the stolen cow, the flood, the bandits.",
+  "End with a feast or celebration so every episode feels warm and rewatchable."
+ ],
+ "tips": [
+  "Hook rule: first 2 seconds = the disaster. A crying tomato kid stops the scroll.",
+  "Title trick: 'Thieves Stole the Cow! Uncle Eggplant Did THIS' — story + curiosity in one line.",
+  "Pin a comment: 'Which vegetable should be mayor?' — kids and families flood the comments.",
+  "Why it works: Vegetables with human feelings are instantly readable in any language, and a village cast turns one video into a series viewers return to like a daily cartoon."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "vegetable cartoon",
+  "kids stories",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "niche-2026-12-17-ai-one-photo-template-demos",
+ "title": "AI One-Photo Template Effect Demos (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Upload ONE selfie, get a spectacular AI transformation — astronaut, royal, superhero, pirate. Videos in this niche have reached 430K/386K/312K/248K views.",
+ "image": "images/niches/niche-grid-ai-one-photo-template-demos.jpg",
+ "prompt": "Viral Facebook AI one-photo template demo, [DURATION: 12-15 seconds], vertical 9:16, glossy cinematic 3D style, saturated colours: [REFERENCE PHOTO: one clear front-facing selfie], [THE TRANSFORMATION: astronaut landing on Mars / royal king-queen in a golden palace / superhero flying over a neon city / pirate captain on a treasure ship], [HOOK (first 2 seconds): the plain selfie fills the frame, then a glowing ring sweeps across], [REVEAL: the same face, now in the spectacular scene, camera orbits slowly], [SOUND: whoosh on the sweep, epic music swell on the reveal], keep the face identical to the reference, no text, no watermark",
+ "howto": [
+  "Show the plain selfie FIRST for 2 seconds — the contrast is the whole hook.",
+  "Use image-to-video with the reference photo so the face stays identical.",
+  "End on the most spectacular angle and loop back to the plain selfie."
+ ],
+ "tips": [
+  "Hook rule: first line of caption = 'FREE — one photo did this!' Easy + free stops the Facebook scroll.",
+  "Caption trick: 'Send your photo, I will make yours' turns viewers into commenters.",
+  "Post the before/after as the thumbnail frame — contrast gets the tap.",
+  "Why it works: Everyone wants to see THEMSELVES in the spectacular scene. One-photo templates make the viewer the star, so they comment, share and ask for their own version."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "one photo",
+  "ai template",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "niche-2026-12-17-ai-animals-with-jobs",
+ "title": "AI Animals With Jobs (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A corgi barista, a cat pilot, a frog chef — animals doing human jobs like pros. Videos in this niche have reached 486K/394K/318K/256K views.",
+ "image": "images/niches/niche-grid-ai-animals-with-jobs.jpg",
+ "prompt": "Viral Instagram AI animals-with-jobs Reel, [DURATION: 12-18 seconds], vertical 9:16, glossy 3D animated style, saturated colours: [THE ANIMAL + JOB: corgi barista pouring latte art / cat pilot in a cockpit above clouds / frog chef flipping pancakes / penguin postman in a snowy village], [HOOK (first 2 seconds): the animal in uniform fills the frame, already mid-job], [MIDDLE: three professional beats — greeting a customer, a tiny mistake, a proud fix], [PAYOFF: the finished latte / safe landing / perfect pancake, animal winks at camera], [SOUND: cozy cafe / cockpit / kitchen ambience, soft cheerful music], expressive face, no text, no watermark",
+ "howto": [
+  "Pick ONE animal + ONE job per Reel and keep a recurring star for the series.",
+  "Open mid-job in uniform — the uniform tells the joke instantly.",
+  "End with a wink or proud pose; that frame becomes the shareable screenshot."
+ ],
+ "tips": [
+  "Hook rule: first 2 seconds = uniform + workplace. No setup, straight into the job.",
+  "Caption trick: 'He takes his job VERY seriously ☕' invites tag-a-friend comments.",
+  "Post as a series: 'Day 12 of the corgi cafe' builds followers who wait for the next shift.",
+  "Why it works: Cute animal plus serious human job is an instant visual joke anyone gets in one second, and a recurring character turns single Reels into a follow-worthy series."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "animals with jobs",
+  "cute animals",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 91
 }
+
 ];
 
 if (typeof module !== "undefined") {
