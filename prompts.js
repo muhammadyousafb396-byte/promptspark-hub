@@ -27290,7 +27290,412 @@ const PROMPTS = [
  "trending": true,
  "popularity": 91
 }
-
+,
+{
+ "id": "red-panda-lantern-repair-shop-veo3",
+ "title": "A Tiny Red Panda Runs a Lantern Repair Shop on the Coldest Night — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "On the coldest night of winter, a tiny red panda repairs every broken lantern in the village so the Christmas market can glow again.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village square at blue dusk, market stalls dark because every paper lantern has gone out. A tiny red panda in a teal apron opens a miniature repair shop on a wooden crate, tools laid out like a surgeon. Animals queue with broken lanterns — a mouse with a torn star, a fox with a flickering moon. The red panda patches, rewires and relights each one, golden glow returning lantern by lantern until the whole square blazes warm and the market bursts back to life. Final shot: the red panda hangs the last repaired lantern above its own shop and bows. Vibrant saturated colours, adorable painted 3D animation, soft chimes and paper rustles, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the dark square visible in the first frame.",
+  "Generate 3 takes and pick the one where lanterns relight in a clear sequence.",
+  "Time the full-square glow to land around second six.",
+  "Post as a YouTube Short and ask: 'Who fixes things in your family?'"
+ ],
+ "tips": [
+  "Dark-to-glowing is the strongest visual payoff a Short can have.",
+  "A repair shop queue lets every viewer pick a favourite customer.",
+  "Series it: lantern shop, umbrella shop, toy hospital — one repair a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "baby-fawn-first-snow-bridge-veo3",
+ "title": "A Baby Fawn Takes Its First Steps Across a Snowy Log Bridge — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A wobbly baby fawn must cross a snow-covered log over a sparkling stream to reach its mother, one brave hoof at a time.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a quiet snowy forest at golden dawn, a fallen log bridge dusted with snow over a clear sparkling stream. A baby fawn with a red knitted scarf stands at one end, legs trembling, while its mother waits on the far bank nodding encouragement. The fawn places one hoof, slips slightly, steadies, then tiptoes across as robins flutter alongside like cheerleaders. Halfway, it pauses, looks down at its reflection, and finds its courage. It reaches the far bank and melts into its mother's side as snow sparkles in the sunlight. Vibrant warm colours against blue snow, adorable painted 3D animation, gentle piano and soft stream sounds, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping mother and fawn both visible at the start.",
+  "Generate 3 takes and pick the one with the clearest wobble-to-brave arc.",
+  "Hold the mother reunion for the final two seconds.",
+  "Post on TikTok and ask: 'What was your bravest first step?'"
+ ],
+ "tips": [
+  "A first-step story makes every viewer root for the ending.",
+  "The reflection pause is the emotional beat people replay.",
+  "Series it: first bridge, first hill, first frozen pond — one brave first a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-candy-cane-gatekeeper-kling",
+ "title": "The Grumpy Candy Cane Gatekeeper Who Lets Nobody Into the Gingerbread Village — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A towering grumpy candy cane guards the gingerbread village gate and refuses every visitor, until one tiny mouse offers it a hug.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: the striped gate of a gingerbread village, guarded by a towering candy cane with a grumpy face, crossed peppermint arms and a tiny captain's hat. A fox presents a golden ticket — refused with a huff. A penguin offers a coin — flicked away. A rabbit does a dance — the gatekeeper yawns. Then a tiny mouse walks up, opens its arms and hugs the candy cane's leg. The grumpy face cracks, eyes well up, and it swings the gate wide, waving everyone in while pretending it is not crying. Vibrant saturated colours, expressive cartoon 3D animation, comical huffs and a warm musical swell, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy gatekeeper filling the first frame.",
+  "Generate 3 takes and pick the one where each refusal lands as a gag.",
+  "Cut on the face-crack moment before the gate swings open.",
+  "Post on TikTok and ask: 'Who is the grumpy gatekeeper in your life?'"
+ ],
+ "tips": [
+  "Three refusals then one hug — a joke structure anyone understands instantly.",
+  "The pretending-not-to-cry ending is the shareable frame.",
+  "Series it: grumpy gatekeeper, grumpy bridge troll, grumpy ticket collector."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "snowflake-librarian-sora",
+ "title": "The Librarian Who Catalogues Every Fallen Snowflake — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "In a glass library above a sleeping town, an elderly librarian catches each falling snowflake and shelves it in a glowing crystal catalogue.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: a glass-domed library floating above a sleeping snow-covered town at midnight. Inside, an elderly librarian in a burgundy coat walks between towering shelves of crystal jars, each holding a single glowing snowflake. Snow drifts through an open skylight; she catches one perfect flake on a velvet tray, studies it through a brass magnifier, smiles, and slides it into its labelled jar — the whole shelf lights up like a constellation. Below, the town sleeps on, unaware its winter is being remembered flake by flake. Slow dolly camera, volumetric moonlight, deep blue versus warm amber contrast, gentle strings, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story-style cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the glowing jar shelves as the opening image.",
+  "Generate 3 takes and pick the one where the shelf lights up clearly.",
+  "Add a calm voiceover line: 'No two winters are ever shelved the same.'",
+  "Post on YouTube and ask: 'What would you catalogue forever?'"
+ ],
+ "tips": [
+  "One impossible quiet job is ideal faceless story material.",
+  "The shelf lighting up like stars is a thumbnail that stops thumbs.",
+  "Series it: snowflake librarian, raindrop archivist, autumn-leaf keeper."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "ice-staircase-spiral-aurora-runway",
+ "title": "A Spiral Staircase of Ice Climbs Into the Northern Lights — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "From a frozen lake, crystal ice steps spiral upward into ribbons of green and violet aurora, each step lighting as it forms.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: a mirror-smooth frozen lake under a deep indigo sky, northern lights rippling green and violet above snowy pines. From the ice, translucent crystal steps begin forming one by one, spiralling upward toward the aurora, each step glowing softly as it locks into place with a crystalline chime. The camera rises alongside the staircase, frost sparkles drifting past, until the top step dissolves into the aurora itself in a shower of emerald light. The whole staircase hangs glowing between lake and sky. Hyper-detailed ice textures, vibrant saturated colour, ethereal ambient tones, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the first forming step in second one.",
+  "Generate 3 takes and pick the one with the clearest step-by-step build.",
+  "Slow the final rise slightly so viewers can screenshot the full staircase.",
+  "Post as an Instagram Reel with a 'would you climb it?' caption."
+ ],
+ "tips": [
+  "A build-up transformation gives viewers a reason to watch to the end.",
+  "The finished staircase is a save-worthy wallpaper frame.",
+  "Series it: ice staircase, ice bridge, ice lighthouse — one structure a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "dragon-fruit-cubes-magenta-waterfall-flow",
+ "title": "Glossy Dragon Fruit Cubes Cascade Into a Magenta Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Bright pink dragon fruit cubes pour over dark marble, melting mid-fall into a silky magenta waterfall flecked with tiny seeds.",
+ "prompt": "Vertical 9:16 ultra-satisfying macro video, 8 seconds: hundreds of glossy dragon fruit cubes — vivid magenta flesh with tiny black seeds and white-speckled pieces — pour over a polished dark marble ledge in slow motion, bouncing with soft wet thuds. Mid-fall the cubes melt seamlessly into a silky magenta waterfall, ribbons of hot pink, fuchsia and cream folding over each other. The stream pools into a black marble basin, swirling into a glowing galaxy spiral dotted with seeds like stars. A few perfect cubes land on top and float. Rich saturated colour, glossy reflections, ASMR pouring audio, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the cube pour in the first second.",
+  "Generate 3 takes and pick the smoothest cube-to-waterfall melt.",
+  "Trim to a seamless loop so replays feel endless.",
+  "Post as a Facebook Reel and ask: 'What fruit should pour next?'"
+ ],
+ "tips": [
+  "Magenta on black marble is a colour contrast that stops the scroll.",
+  "Asking 'what next?' turns one Reel into a viewer-directed series.",
+  "The galaxy pool ending is the save-worthy frame."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "asmr",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "moonlit-ice-rink-village-midjourney",
+ "title": "Moonlit Ice Rink Village Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A storybook village built around a glowing frozen pond, with animal skaters, lantern stalls and snow falling under a huge moon.",
+ "prompt": "Whimsical storybook illustration, a tiny winter village built around a glowing frozen pond ice rink at night: colourful cottages with snowy roofs ringing the ice, animal skaters in scarves — a fox in a red coat, penguin twins, a bear cub learning to skate — lantern-lit hot drink stalls, a wooden bridge with fairy lights, gentle snow falling, huge golden full moon in a deep teal sky, reflections shimmering on the ice, rich saturated colours, highly detailed children's book art, cosy and magical --ar 4:5 --v 6.1 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt.",
+  "Generate a grid and upscale the version with the clearest skaters.",
+  "Vary the scene: rink centre, bridge view, stall close-up — one post per day.",
+  "Crop to 4:5 for Instagram and Facebook feed posts.",
+  "Caption it with a question: 'Which skater are you?'"
+ ],
+ "tips": [
+  "One location with many scenes is a month of art-page content.",
+  "Golden moon against a teal sky is the contrast that stops scrolls.",
+  "Sell the pack later: printable winter cards love this style."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "winter",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 89
+},
+{
+ "id": "two-generation-niche-finder-chatgpt",
+ "title": "Two-Generation Niche Finder — ChatGPT Prompt to Build a Channel With a Parent or Grandparent",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Some of the most loved channels pair a young creator with an elder. This prompt finds niche ideas where two generations are the magic.",
+ "prompt": "Act as a creator-niche strategist who specialises in two-generation channels. I am [YOUR AGE] and I could film with my [PARENT/GRANDPARENT], who is [THEIR AGE] and knows a lot about [THEIR SKILLS/STORIES]. We speak [LANGUAGE] and have [HOURS] hours a week. Find us a channel niche where the age gap itself is the attraction. Give me: (1) 10 niche ideas built on our two generations — teaching, reacting, cooking, fixing, storytelling, competing — each with a one-line concept and why viewers will love the pairing, (2) for the best 5: the exact first 10 video titles, how each is filmed simply, and who watches, (3) how to keep my elder comfortable, respected and never the butt of the joke, including consent and pace rules, (4) which ideas can earn beyond views — products, books, local fame — and how, (5) your single top pick and the first video we should film this week, shot by shot. Be honest about what makes these channels fail.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your ages, skills and language filled in.",
+  "Ask which idea your elder would genuinely enjoy, not just tolerate.",
+  "Film the suggested first video this week, keeping it short and fun for them.",
+  "Post it on YouTube and Facebook, then report comments back to ChatGPT.",
+  "Pin a comment asking viewers what the two of you should try next."
+ ],
+ "tips": [
+  "Viewers do not just follow the topic — they fall in love with the elder.",
+  "Respect is the format: the moment it feels mocking, the audience leaves.",
+  "These channels age beautifully because the relationship is the content."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "niche-discovery",
+  "family",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "caption-story-lab-gemini",
+ "title": "Caption Story Lab — Gemini Prompt to Write Captions That Carry the Whole Video",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Beginner",
+ "desc": "Half your viewers watch on mute. This prompt writes captions that tell the story, land the jokes and pull comments — without clutter.",
+ "prompt": "Act as a short-form caption writer who specialises in muted viewing. My channel is about [NICHE] on [PLATFORM], my videos are [LENGTH] seconds, and my style is [FUNNY/CALM/DRAMATIC/EDUCATIONAL]. Help me write captions that carry the whole video for silent viewers. Give me: (1) a caption system for my niche — how many words per caption, where captions sit, when to use one-word punches versus full sentences, (2) 10 caption scripts for my next 10 video ideas on [TOPICS], each timed beat by beat — hook caption, tension captions, payoff caption, comment-question caption, (3) the 5 caption mistakes that kill watch time, with before-and-after rewrites from my niche, (4) how to caption sound, silence and music drops so muted viewers still feel them, (5) a reusable caption template I can fill in for every future video in under five minutes. Keep every caption short enough to read at a glance.",
+ "howto": [
+  "Open Gemini and paste the prompt with your niche, platform and topics filled in.",
+  "Caption your next video beat by beat exactly as scripted.",
+  "Watch it fully muted before posting — if the story lands, publish.",
+  "Compare watch time against your uncaptioned videos after a week.",
+  "Reuse the template for every upload until it becomes habit."
+ ],
+ "tips": [
+  "Muted viewers are not a minority — on many platforms they are the majority.",
+  "One-word punch captions create rhythm even without sound.",
+  "The final caption should ask the question that fills your comments."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "facebook",
+  "engagement",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "first-brand-deal-lab-claude",
+ "title": "The First Brand Deal Lab — Claude Prompt to Price, Pitch and Deliver Your First Sponsorship",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Your first brand deal sets your price for years. This prompt helps you value your channel, pitch with confidence and deliver like a pro.",
+ "prompt": "Act as a creator-business coach who has negotiated hundreds of first brand deals. My channel is about [NICHE] on [PLATFORM], I have [FOLLOWERS] followers, my videos average [AVERAGE VIEWS] views, and my audience is mostly [WHO/WHERE]. Help me land and deliver my first sponsorship properly. Work in stages. Stage one, ask me what I need to know: my recent view numbers, audience demographics, past free product offers, and what I would never promote. Stage two, once I answer: (1) a fair price range for a dedicated video, an integration and a pinned comment, with the maths explained simply, (2) a list of 10 types of brands that fit my niche and where to find their contact details, (3) a short pitch message I can send, in two versions — confident and friendly, (4) what to agree in writing before filming: payment timing, revisions, usage rights, exclusivity and disclosure, (5) how to deliver so the brand comes back, including the results report to send after posting. Warn me clearly about the scams that target small creators.",
+ "howto": [
+  "Open Claude and paste the prompt with your channel numbers filled in.",
+  "Answer the stage-one questions with real numbers from your analytics.",
+  "Send the pitch to five fitting brands this week, personalising the first line.",
+  "Agree everything in writing before filming anything.",
+  "Send the results report within a week of posting, even if views are modest."
+ ],
+ "tips": [
+  "Brands buy trust and audience fit, not just follower counts.",
+  "Usage rights are where small creators lose the most money — price them separately.",
+  "A clear results report is what turns one deal into a returning sponsor."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "instagram",
+  "monetisation",
+  "business",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 88
+},
+{
+ "id": "niche-2026-12-18-ai-in-this-town-roblox-stories",
+ "title": "AI In This Town Roblox Stories (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A blocky game town with ONE strange rule and ONE exception — everyone freezes except one boy. Videos in this niche have reached 94M/24M/18.6M/12.4M views.",
+ "image": "images/niches/niche-grid-ai-in-this-town-roblox-stories.jpg",
+ "prompt": "Viral TikTok AI 'In This Town' blocky-avatar story, [DURATION: 45-60 seconds], vertical 9:16, glossy 3D blocky game animation, saturated colours: [THE TOWN RULE: everyone freezes at noon / nobody can touch the ground / the whole town sleeps standing up], [THE EXCEPTION: one schoolboy / the bus driver / a small girl with a red backpack], [HOOK (first 2 seconds): narrator line 'In this town, everyone freezes at noon — except him' over the frozen town square], [MIDDLE: three beats — the exception explores, almost gets caught, finds the glowing golden door], [CLIFFHANGER END: the door opens a crack, cut to black, 'Part 2?'], [SOUND: calm storyteller voiceover, soft game ambience, one dramatic sting at the door], expressive blocky faces, no text, no watermark",
+ "howto": [
+  "Invent ONE rule + ONE exception per video — the formula never changes, only the rule.",
+  "Open with the rule spoken over the strangest frame (frozen town, floating people).",
+  "End on a cliffhanger door/mystery so comments demand Part 2."
+ ],
+ "tips": [
+  "Hook rule: first line must state the rule AND the exception in under 3 seconds.",
+  "Caption trick: 'What rule should tomorrow's town have?' — viewers write your next scripts.",
+  "Keep the same town and hero avatar every video so it becomes a series, not one-offs.",
+  "Why it works: One impossible rule creates instant curiosity, and the single exception gives viewers a hero to follow — the brain cannot scroll past an unfinished 'except…' story."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "roblox story",
+  "in this town",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 95
+}
+,
+{
+ "id": "niche-2026-12-18-ai-animated-ghost-stories",
+ "title": "AI Animated Ghost Stories (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Spooky cartoon village ghost tales — a ghost procession, a haunted haveli, a lantern girl. Videos in this niche have reached 3.0M/1.8M/1.2M/860K views.",
+ "image": "images/niches/niche-grid-ai-animated-ghost-stories.jpg",
+ "prompt": "Viral YouTube AI animated ghost story, [DURATION: 60-90 seconds for Shorts / 6-10 minute episode], vertical 9:16 for Shorts, glossy animated storybook style, deep teal night with warm lantern glow: [THE VILLAGE: moonlit lanes, banyan tree, old well, haunted haveli on the hill], [THE GHOST: a white procession that passes at midnight / a ghost bride at the well / a tall friendly ghost under the banyan], [THE HERO: a small girl with a lantern / a brave village boy], [HOOK (first 2 seconds): the ghost fills the frame, hero gasps, lantern flickers], [MIDDLE: three scares that turn into a sad secret — the ghost is protecting someone], [PAYOFF: dawn breaks, ghost smiles and fades, village lights its lanterns], [SOUND: hushed storyteller narration, crickets, distant temple bell, one soft jump-scare sting], no gore, no text, no watermark",
+ "howto": [
+  "Pick ONE ghost + ONE village secret per story; scary first, emotional at the end.",
+  "Open on the ghost's face in frame one — no slow village intro.",
+  "Keep the same village and hero so episodes stack into a channel viewers binge."
+ ],
+ "tips": [
+  "Hook rule: first 2 seconds = ghost + gasp. Title trick: 'The Ghost Procession Came at Midnight…'",
+  "Thumbnail: one huge ghost face + one tiny lantern — contrast reads at phone size.",
+  "Pin a comment: 'Should she follow the procession in Part 2?' to farm replies.",
+  "Why it works: Fear grabs attention in one frame, but the sad-secret payoff makes viewers share it with family — scary plus emotional is the most forwarded story mix on YouTube."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "ghost story",
+  "animated stories",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 93
+}
+,
+{
+ "id": "niche-2026-12-18-ai-rust-transformation-reels",
+ "title": "AI Rust Transformation Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Thick orange rust magically melts off a bicycle, a vintage car, a kettle — shiny and new in seconds. Videos in this niche have reached 12.0M/10.4M/8.7M/6.9M views.",
+ "image": "images/niches/niche-grid-ai-rust-transformation-reels.jpg",
+ "prompt": "Viral Facebook AI rust-transformation Reel, [DURATION: 10-15 seconds], vertical 9:16, photorealistic close-up, saturated colours: [THE OBJECT: a rusty bicycle / a junkyard vintage car / a corroded kettle / a rusty iron gate], [HOOK (first 2 seconds): the fully rusted object fills the frame, a hand touches it], [TRANSFORMATION: rust flakes fly off in a sparkling wave from left to right, chrome and fresh paint revealed underneath], [PAYOFF: the object gleams like new, slow orbit shot, sun flare on the shine], [SOUND: metallic scraping ASMR turning into a clean chime, satisfying whoosh], ultra detailed rust texture, no text, no watermark",
+ "howto": [
+  "Start 100% rusted and ugly — the worse the before, the bigger the payoff.",
+  "Make the rust wave travel in ONE clear direction so viewers can follow it.",
+  "Hold the shiny final shot 2 full seconds; that frame gets shared."
+ ],
+ "tips": [
+  "Hook rule: caption first line 'Wait for the shine ✨' — Facebook viewers stay for transformations.",
+  "Caption trick: 'Which one should I restore next?' turns comments into your content list.",
+  "Post the half-rust/half-shine frame as the cover — split contrast stops the thumb.",
+  "Why it works: Rust-to-shine is a before/after the brain reads instantly, and the flying-flake wave is pure satisfying ASMR — viewers rewatch the exact moment it turns clean."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "rust transformation",
+  "satisfying",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 91
+}
 ];
 
 if (typeof module !== "undefined") {
