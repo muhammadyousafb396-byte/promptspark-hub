@@ -28005,6 +28005,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 88
+},
+{
+ "id": "niche-2026-12-19-ai-otter-couple-moments",
+ "title": "AI Otter Couple Moments (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Two cartoon otters living tiny wordless couple moments — sharing an umbrella, holding paws on a river. Videos in this niche have reached 48.6M/36.2M/27.9M/19.4M views.",
+ "image": "images/niches/niche-grid-ai-otter-couple-moments.jpg",
+ "prompt": "Viral Instagram AI otter-couple Reel, [DURATION: 8-12 seconds], vertical 9:16, glossy 3D cartoon animation, vibrant saturated colours, NO dialogue: the SAME two cute cartoon otters every video — [HIM: brown otter, tiny blue scarf], [HER: cream otter, tiny pink bow] — in [TINY COUPLE MOMENT: sharing one tiny umbrella in sparkling rain / floating on their backs holding paws / he surprises her with a glowing pearl / ice-skating under aurora lights], [HOOK (first 2 seconds): the sweetest frame first — paws touching, eyes meeting], [PAYOFF: one small gesture lands — he gives her his scarf, she leans on his shoulder], soft piano + rain/river ambience, expressive faces, seamless loop ending, no text, no watermark",
+ "howto": [
+  "Lock the SAME two otters (scarf + bow) in every Reel so followers recognise the couple instantly.",
+  "One tiny moment per Reel, sweetest frame in the first 2 seconds, zero dialogue.",
+  "End where you started so the Reel loops — loops are the whole game here."
+ ],
+ "tips": [
+  "Hook rule: paws touching in frame one — cuteness must land before the thumb moves.",
+  "Caption trick: 'Tag the person you'd share your umbrella with' — couples tag each other, that is free reach.",
+  "Post the pearl/umbrella frame as cover; save-worthy sweetness beats funny here.",
+  "Why it works: Wordless couple sweetness needs no language and no explanation — viewers instantly project their own relationship onto the otters and tag their partner, which is exactly how Reels travel."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "otter couple",
+  "cute animation",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "niche-2026-12-19-ai-365-elevator-deadpan-exchange",
+ "title": "AI 365 Elevator Deadpan Exchange (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One person waits in an elevator, the other walks in — one deadpan line, zero reaction. Videos in this niche have reached 3.3M/2.8M/1.9M/746K views.",
+ "image": "images/niches/niche-grid-ai-365-elevator-deadpan-exchange.jpg",
+ "prompt": "Viral TikTok AI '365 Elevator' deadpan comedy, [DURATION: 10-15 seconds], vertical 9:16, cinematic photoreal, locked-off camera inside a vintage brass elevator: [PERSON A waits inside holding coffee, staring straight ahead], doors open, [PERSON B walks in: carrying a giant birthday cake / wearing a full astronaut suit / dragging a huge potted palm / surrounded by floating balloons], [THE DEADPAN LINE: A says one flat sentence — 'Third floor?' — B answers 'Every day.' — neither reacts], [PAYOFF: doors close on both staring expressionless at camera], awkward silence, faint elevator hum, one soft ding, no text, no watermark",
+ "howto": [
+  "Same elevator, same two characters, same camera angle every video — only the absurd entrance changes.",
+  "One flat line each, delivered with zero emotion; the silence IS the joke.",
+  "Cut the second the doors close so viewers rewatch to catch the line."
+ ],
+ "tips": [
+  "Hook rule: doors must open by second 2 — the absurd entrance is the hook.",
+  "Caption trick: 'Day 47 of the elevator' numbering makes viewers binge the series in order.",
+  "Never explain the joke in the caption; confused comments boost the video.",
+  "Why it works: Deadpan contrast — something absurd treated as totally normal — is instantly funny in any language, and the identical setup every day turns one joke into a collectible series."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "deadpan comedy",
+  "elevator",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "niche-2026-12-19-ai-ww2-commanders-fate-docs",
+ "title": "AI WW2 Commanders Fate Documentaries (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "What actually became of WWII's famous commanders after the war ended — medals, memoirs, quiet gardens. Videos in this niche have reached 161K/124K/98K/76K views.",
+ "image": "images/niches/niche-grid-ai-ww2-commanders-fate-docs.jpg",
+ "prompt": "Viral YouTube AI WWII commander fate documentary, [DURATION: 8-14 minutes], 16:9, cinematic painted-photoreal documentary visuals, generic uniformed commander (no real identifiable face — seen from behind/side): [THE COMMANDER: a famous WWII general/admiral], [HOOK (first 30 seconds): 'He commanded a million men. He died alone in a small garden house.'], [ACT 1: his wartime peak — bunker maps, troop movements, the famous victory], [ACT 2: the fall — defeat, trial, exile or forgotten retirement], [ACT 3 PAYOFF: his final years — writing memoirs, tending roses, the medals in a wooden box], [SOUND: calm grave narrator, low strings, distant church bell], chapter cards in description only, no text burned in, no watermark",
+ "howto": [
+  "Pick ONE named commander per video and answer one question: what became of him after the war?",
+  "Open with the contrast — wartime power vs quiet ending — in the first 30 seconds.",
+  "Structure peak → fall → final years; end on the human detail (garden, memoirs, medals)."
+ ],
+ "tips": [
+  "Hook rule: title = 'What Happened to [Commander] After WW2?' — a question viewers already ask.",
+  "Thumbnail: commander silhouette + one object (medals box / empty chair) — people beat machines.",
+  "Pin a comment asking which commander next; the requests become your upload calendar.",
+  "Why it works: Viewers already know these names from school, so the curiosity is pre-built — people stories massively outperformed machine stories in measured faceless-channel data."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "ww2 history",
+  "documentary",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 88
 }
 ];
 
