@@ -27695,6 +27695,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 91
+},
+{
+ "id": "mouse-postman-ice-skates-veo3",
+ "title": "A Tiny Mouse Postman Delivers Christmas Cards on Ice Skates — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A tiny mouse postman ice-skates across a frozen pond at dawn, delivering glowing Christmas cards to every animal burrow on the shore.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a frozen pond at pink dawn surrounded by snowy pine trees, tiny burrow doors glowing warm along the shore. A tiny mouse postman in a red uniform and knitted hat ice-skates gracefully across the glassy ice, a satchel of glowing golden Christmas cards bouncing on his back. He spins to a stop at each burrow, slides a card under the door, and a happy animal face peeks out — a rabbit, a mole, a sleepy hedgehog. His skate blades leave sparkling trails that form a heart shape on the ice. Final shot: he delivers the last card to his own tiny door, where his family waits with hot cocoa. Vibrant saturated colours, adorable painted 3D animation, gentle skate sounds and soft bells, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the skating mouse moving in the first frame.",
+  "Generate 3 takes and pick the one with the clearest door-to-door deliveries.",
+  "Time the heart-shaped skate trail to finish around second six.",
+  "Post as a YouTube Short and ask: 'Who would you send a card to?'"
+ ],
+ "tips": [
+  "A delivery route gives the video a built-in beginning, middle and end.",
+  "The heart trail on ice is the frame viewers screenshot and share.",
+  "Series it: card postman, gift postman, birthday postman — one route a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "baby-alpaca-scarf-shop-veo3",
+ "title": "A Baby Alpaca Knits Scarves for Every Shivering Farm Animal — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A fluffy baby alpaca with endless wool knits colourful scarves for every cold animal on the snowy farm, one cosy hug at a time.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy farmyard at golden morning light, animals shivering in a hopeful queue — a piglet, ducklings, an old goat. A fluffy baby alpaca sits on a hay bale, knitting needles clicking, pulling rainbow yarn from its own cloud-like wool. It wraps a striped scarf around the piglet, tiny matching scarves around each duckling, and a grand long scarf around the goat, who sighs with happiness. Snowflakes melt on warm wool as every animal snuggles into its scarf. Final shot: the whole farm poses together in rainbow scarves while the alpaca knits one last tiny scarf for itself. Vibrant saturated colours, adorable painted 3D animation, soft knitting clicks and happy animal sounds, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the shivering queue visible at the start.",
+  "Generate 3 takes and pick the one where each scarf wrapping reads clearly.",
+  "Hold the rainbow group pose for the final two seconds.",
+  "Post on TikTok and ask: 'Which scarf would you pick?'"
+ ],
+ "tips": [
+  "Shivering-to-cosy is a transformation viewers feel in their own bodies.",
+  "Matching duckling scarves are the cute detail people replay.",
+  "Series it: scarf shop, mitten shop, blanket shop — one cosy gift a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-nutcracker-kling",
+ "title": "The Grumpy Nutcracker Who Refuses to Crack a Single Nut — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A proud wooden nutcracker soldier guards the Christmas table and refuses every nut, until a tiny hazelnut asks him politely.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a Christmas dinner table with candles and garlands, a tall wooden nutcracker soldier standing at attention with a grumpy painted face and crossed arms. A walnut rolls up — he shakes his head. A chestnut bows — he turns away. A whole bowl of almonds begs — he yawns dramatically. Then one tiny hazelnut waddles up, clears its throat and says please. The nutcracker's eyes soften, his jaw drops open with a creak, and he cracks the hazelnut perfectly, then proudly cracks the whole bowl in a joyful rhythm while everyone cheers. Vibrant saturated colours, expressive cartoon 3D animation, comical creaks and cracking sounds, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy nutcracker filling the first frame.",
+  "Generate 3 takes and pick the one where each refusal lands as a gag.",
+  "Cut on the jaw-drop moment before the cracking celebration.",
+  "Post on TikTok and ask: 'Who in your family is this grumpy?'"
+ ],
+ "tips": [
+  "Three refusals then one polite please — a joke anyone understands instantly.",
+  "The rhythmic cracking finale is pure satisfying payoff.",
+  "Series it: grumpy nutcracker, grumpy teapot, grumpy grandfather clock."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "cloud-tailor-sora",
+ "title": "The Tailor Who Sews Torn Clouds Back Together — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "High above a sleeping valley, an old tailor floats on a wooden platform, stitching torn winter clouds with silver thread so the snow falls gently.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: high above a sleeping snow-covered valley at midnight, an elderly tailor in a deep green coat sits on a small wooden platform suspended among torn winter clouds. With a giant silver needle and glowing thread, he gently stitches a ripped cloud back together, each stitch sparkling like a star. Where he mends, soft snow begins falling evenly over the village below; where clouds are still torn, the wind howls. He hums, ties the final knot, and pats the cloud like an old friend as it drifts away whole. Slow orbiting camera, volumetric moonlight, deep blue versus warm amber contrast, gentle strings, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story-style cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the glowing stitches as the opening image.",
+  "Generate 3 takes and pick the one where the needlework reads clearly.",
+  "Add a calm voiceover line: 'Somebody has to mend the sky.'",
+  "Post on YouTube and ask: 'What would you repair if you could?'"
+ ],
+ "tips": [
+  "One impossible quiet job is ideal faceless story material.",
+  "Glowing stitches in a torn cloud is a thumbnail that stops thumbs.",
+  "Series it: cloud tailor, moon polisher, wind comber — one sky job a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "frozen-bubble-crystal-globe-runway",
+ "title": "A Giant Soap Bubble Freezes Into a Crystal Snow Globe — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "On a frosty morning, a giant soap bubble slowly freezes from the bottom up, its swirling colours locking into crystal ice patterns.",
+ "prompt": "Vertical 9:16 cinematic macro video, 8 seconds: a giant soap bubble resting on fresh snow at sunrise, rainbow swirls drifting across its surface. Frost crystals begin creeping up from where it touches the snow, branching into delicate fern patterns that chase the rainbow colours upward. The swirling film freezes mid-motion, locking pink, turquoise and gold into crystal. Inside the finished ice globe, a tiny perfect snowflake landscape glitters. The camera slowly pushes in as sunrise light refracts through the frozen bubble, throwing tiny rainbows across the snow. Hyper-detailed ice textures, vibrant saturated colour, soft crystalline chimes, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the first frost crystals in second one.",
+  "Generate 3 takes and pick the one with the clearest bottom-to-top freeze.",
+  "Slow the final push-in so viewers can screenshot the crystal globe.",
+  "Post as an Instagram Reel with a 'real or AI?' caption."
+ ],
+ "tips": [
+  "A slow freeze transformation gives viewers a reason to watch to the end.",
+  "The finished crystal globe is a save-worthy wallpaper frame.",
+  "Series it: frozen bubble, frozen droplet, frozen flower — one freeze a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "starfruit-slices-golden-waterfall-flow",
+ "title": "Glossy Starfruit Slices Cascade Into a Golden Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Translucent golden starfruit slices pour over dark slate, melting mid-fall into a silky amber waterfall of liquid sunlight.",
+ "prompt": "Vertical 9:16 ultra-satisfying macro video, 8 seconds: hundreds of glossy starfruit slices — perfect translucent golden stars with glowing edges — pour over a polished dark slate ledge in slow motion, tumbling and catching the light. Mid-fall the slices melt seamlessly into a silky golden waterfall, ribbons of amber, honey and pale lemon folding over each other. The stream pools into a black stone basin, swirling into a glowing spiral while a few perfect star slices land on top and float like tiny lanterns. Rich saturated colour, glossy reflections, ASMR pouring audio, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the star slice pour in the first second.",
+  "Generate 3 takes and pick the smoothest slice-to-waterfall melt.",
+  "Trim to a seamless loop so replays feel endless.",
+  "Post as a Facebook Reel and ask: 'What fruit should pour next?'"
+ ],
+ "tips": [
+  "Star shapes are instantly recognisable even as a tiny thumbnail.",
+  "Asking 'what next?' turns one Reel into a viewer-directed series.",
+  "The floating star lanterns ending is the save-worthy frame."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "asmr",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "penguin-ski-resort-midjourney",
+ "title": "Penguin Ski Resort Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A storybook penguin ski resort with tiny chairlifts, a hot cocoa lodge and baby penguins learning to ski under falling snow.",
+ "prompt": "Whimsical storybook illustration, a tiny penguin ski resort on a snowy mountainside at dusk: penguins in colourful scarves riding a miniature chairlift, baby penguins on a gentle practice slope with a patient instructor, a cosy wooden lodge with glowing windows serving hot cocoa, pine trees strung with fairy lights, a frozen lake reflecting pink and violet sunset sky, gentle snow falling, rich saturated colours, highly detailed children's book art, cosy and magical --ar 4:5 --v 6.1 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt.",
+  "Generate a grid and upscale the version with the clearest chairlift scene.",
+  "Vary the scene: chairlift view, lodge close-up, baby slope — one post per day.",
+  "Crop to 4:5 for Instagram and Facebook feed posts.",
+  "Caption it with a question: 'Which penguin are you?'"
+ ],
+ "tips": [
+  "One location with many scenes is a month of art-page content.",
+  "Pink sunset against blue snow is the contrast that stops scrolls.",
+  "Sell the pack later: printable winter cards love this style."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "winter",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 89
+},
+{
+ "id": "heritage-language-niche-finder-chatgpt",
+ "title": "Heritage Language Niche Finder — ChatGPT Prompt to Create in Your Mother Tongue for a Global Audience",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Your mother tongue is not a limitation — it is an underserved audience of millions. This prompt finds creator niches in your own language.",
+ "prompt": "Act as a creator-niche strategist who specialises in non-English and diaspora audiences. My mother tongue is [LANGUAGE], I live in [COUNTRY], I speak [OTHER LANGUAGES] at [LEVEL], and I am interested in [INTERESTS]. I have [HOURS] hours a week and a phone. Find me a creator niche in my own language with a global audience. Give me: (1) 10 niche ideas in [LANGUAGE] — stories, history, comedy, cooking, news explainers, kids content, diaspora life — each with a one-line concept and why this audience is underserved, (2) for the best 5: who exactly watches (home country plus which diaspora countries), the exact first 10 video titles in my language, and how each is filmed simply, (3) how to add subtitles or a second language version to double the audience without doubling the work, (4) which ideas earn best with diaspora viewers and why, (5) your single top pick and the first video I should post this week. Be honest about competition in my language versus in English.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your language and interests filled in.",
+  "Ask which idea has the least competition in your language right now.",
+  "Film the suggested first video this week with subtitles in a second language.",
+  "Post it on YouTube and Facebook, where diaspora audiences gather.",
+  "Pin a comment asking viewers which country they are watching from."
+ ],
+ "tips": [
+  "Millions search in their mother tongue and find almost no quality creators.",
+  "Diaspora viewers in rich countries can mean far better ad rates.",
+  "Your language is a moat English-speaking creators cannot cross."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "niche-discovery",
+  "language",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "binge-chain-lab-gemini",
+ "title": "Binge Chain Lab — Gemini Prompt to Design Videos That Send Viewers Straight to the Next One",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Beginner",
+ "desc": "One viral video is luck. A chain of videos viewers binge in order is a channel. This prompt designs the chain link by link.",
+ "prompt": "Act as a binge-watching strategist for short and long video. My channel is about [NICHE] on [PLATFORM], my videos are [LENGTH], and my best video so far is about [TOPIC]. Help me design a binge chain so viewers watch 3-5 videos in a row. Give me: (1) the chain structure for my niche — how each video should end with an open loop the next video closes, with 5 example ending lines, (2) a 7-video chain plan on [THEME]: each video's title, its hook, the question it leaves open, and how the next video answers it while opening a new one, (3) how to name and number the series so viewers can find the next part in one tap, including pinned comments and end screens, (4) the 5 mistakes that break binge chains, with fixes, (5) how to check in analytics whether the chain is working and what to change if viewers drop at a specific link. Keep every link watchable on its own for new viewers too.",
+ "howto": [
+  "Open Gemini and paste the prompt with your niche and theme filled in.",
+  "Film the 7-video chain in order, keeping each ending line exact.",
+  "Pin a comment on each video linking to the next part.",
+  "After two weeks, check where viewers drop and report it back to Gemini.",
+  "Start the next chain from whichever link performed best."
+ ],
+ "tips": [
+  "Platforms promote channels that keep viewers on the platform longest.",
+  "An open loop at the end is worth more than a call to subscribe.",
+  "Series viewers become subscribers; single-video viewers rarely do."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "engagement",
+  "series",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "evergreen-library-plan-claude",
+ "title": "The Evergreen Library Plan — Claude Prompt to Build Videos That Earn for Years, Not Days",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Trend videos die in a week. Evergreen videos get searched and suggested for years. This prompt builds your permanent library.",
+ "prompt": "Act as a long-term channel strategist who builds evergreen video libraries. My channel is about [NICHE] on [PLATFORM], I have [FOLLOWERS] followers and [NUMBER] videos, and I can post [FREQUENCY]. Help me build an evergreen library that earns for years. Work in stages. Stage one, ask me what you need: my niche's most searched questions, my best old videos, and topics I could teach or tell forever. Stage two, once I answer: (1) 20 evergreen video ideas people will still search in 3 years, each with the exact search phrase it targets and why it will not expire, (2) how to structure each video so it stays watchable for years — titles without dates, examples that do not age, endings that point to other library videos, (3) a posting rhythm mixing evergreen library videos with occasional trend videos, (4) how to refresh old library videos yearly with new thumbnails and titles instead of deleting them, (5) a realistic picture of how a 50-video evergreen library compounds in views and income over 3 years. Warn me about topics that look evergreen but secretly expire.",
+ "howto": [
+  "Open Claude and paste the prompt with your niche and numbers filled in.",
+  "Answer the stage-one questions with your real search data and old videos.",
+  "Post the first evergreen video this week with a dateless title.",
+  "Link every new video to two older library videos in the description.",
+  "Review and refresh thumbnails on your top 10 library videos every 6 months."
+ ],
+ "tips": [
+  "Search traffic compounds; trend traffic evaporates.",
+  "A dateless title can rank for years without a single re-upload.",
+  "Your library keeps earning on weeks you cannot post."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "evergreen",
+  "strategy",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 88
 }
 ];
 
