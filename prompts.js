@@ -28408,7 +28408,101 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 88
+},
+{
+ "id": "niche-2026-12-20-ai-narrated-3d-cartoon-stories",
+ "title": "AI Narrated 3D Cartoon Stories (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Glossy 3D cartoon mini-stories with a warm narrator voice — a magical door, a kind dragon, a secret village. Videos in this niche have reached 84.6M/62.3M/47.9M/31.5M views.",
+ "image": "images/niches/niche-grid-ai-narrated-3d-cartoon-stories.jpg",
+ "prompt": "Viral Facebook AI narrated 3D cartoon story, [DURATION: 45-75 seconds], vertical 9:16, glossy Pixar-style 3D animation, vibrant saturated colours: [HERO: a brave cartoon boy with a red cap / a curious girl with curly hair / a kind grandmother], [MAGICAL DISCOVERY: a glowing door inside a giant tree / a friendly dragon guarding a golden key / a tiny village inside a kitchen drawer], [HOOK (first 3 seconds, narrator): 'Nobody believed [HERO] — until the door opened by itself.'], [STORY BEATS: wonder → small danger → kind choice → emotional payoff], [ENDING TWIST: the magic was protecting someone they love], warm storytelling narrator voice, expressive faces, cinematic lighting, gentle orchestral music, big readable captions, no watermark",
+ "howto": [
+  "Write a 120-word story first: one hero, one magical discovery, one kind choice, one twist ending.",
+  "Generate each beat as a separate Veo 3 clip with the SAME hero description pasted every time.",
+  "Add one warm narrator voice over the whole story — never scene-by-scene voices."
+ ],
+ "tips": [
+  "Hook rule: magical discovery must be ON SCREEN in frame one, narrator hook in the first 3 seconds.",
+  "Caption/title trick: 'She opened the door nobody was allowed to touch…' — curiosity gap, never reveal the ending.",
+  "Facebook shares come from emotion: end on kindness/family, not just spectacle.",
+  "Why it works: A narrated cartoon story feels like a tiny movie — viewers stay for the ending, and the emotional payoff makes them share it to family groups, which is Facebook's strongest distribution signal."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "3d cartoon story",
+  "narrated story",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "niche-2026-12-20-ai-sheet-lehar-winter-reels",
+ "title": "AI Sheet Lehar Winter Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Desi winter emotion as a cinematic AI Reel — razai, chai, shawl and foggy mornings from one selfie. Videos in this niche have reached 26.4M/19.8M/14.7M/11.3M views.",
+ "image": "images/niches/niche-grid-ai-sheet-lehar-winter-reels.jpg",
+ "prompt": "Viral Instagram 'Sheet Lehar' winter Reel, [DURATION: 8-12 seconds], vertical 9:16, cinematic photoreal, from ONE clear selfie keep the SAME face: [SCENE 1: wrapped in a colourful embroidered shawl on a foggy rooftop at dawn, holding steaming chai, breath visible in cold air], [SCENE 2: sitting by a small bonfire under misty old-city rooftops, golden firelight], [SCENE 3 PAYOFF: cozy razai quilt corner by a frosted window, string lights, first sip of chai, soft smile], [MOOD: nostalgic desi winter, slow push-in camera], warm golden light against blue fog, soft winter ambience, no text, no watermark",
+ "howto": [
+  "Start from one sharp daylight selfie — face fully visible, no sunglasses — for face consistency.",
+  "Generate the 3 scenes (rooftop chai → bonfire → razai corner) in Google Flow with the same face reference.",
+  "Cut on the steam/breath moments and add a trending winter audio at low volume."
+ ],
+ "tips": [
+  "Hook rule: fog + shawl + steaming chai in frame one — the winter feeling must land instantly.",
+  "Caption trick: one nostalgic line only, e.g. 'Sardiyon ki subah, bas chai aur khamoshi.' — let comments add their memories.",
+  "Post early morning (6-8am) when viewers are literally living this scene.",
+  "Why it works: It dramatizes a feeling every desi viewer already has — winter mornings, razai and chai — so it reads as a memory, not an ad, and memories get saved and shared."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "sheet lehar",
+  "winter reel",
+  "google flow"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "niche-2026-12-20-ai-fox-say-hair-flip-transition",
+ "title": "AI Fox Say Hair-Flip Transition (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "One selfie, one sudden gust of wind, hair blasted straight up on the beat drop — instant comedy. Videos in this niche have reached 20.9M/16.4M/12.8M/9.6M views.",
+ "image": "images/niches/niche-grid-ai-fox-say-hair-flip-transition.jpg",
+ "prompt": "Viral TikTok AI hair-flip transition, [DURATION: 9-10 seconds], vertical 9:16, front-facing close-up, keep the SAME face from the selfie: [BEAT 1: calm casual selfie, slight smile, plain bright background], [BEAT 2 ON THE DROP: a sudden gust of wind blasts hair straight upward, hilarious wind-blown shocked-laughing expression, hair frozen mid-flip], [BEAT 3 PAYOFF: pink neon glow, hair settles into a dramatic slow-motion flip, confident grin at camera], [BACKGROUND: bright pink/teal studio gradient], exaggerated comedy timing, sharp face identity lock, no text, no watermark",
+ "howto": [
+  "Use one front-facing close-up selfie — tight framing keeps the face lock sharp.",
+  "Time the wind blast exactly on the audio drop; generate 3 takes and pick the funniest expression.",
+  "End on the neon-glow grin and loop back to the calm selfie frame."
+ ],
+ "tips": [
+  "Hook rule: calm face for 1 second max — the blast IS the hook, don't delay it.",
+  "Caption trick: 'POV: the wind had other plans' + duet/stitch bait asking viewers to try their version.",
+  "One-photo format = anyone can copy it; post your version fast while the audio is peaking.",
+  "Why it works: A calm selfie exploding into chaos on a familiar beat is instant, language-free comedy — and because it needs only one photo, every viewer imagines themselves in it and tries it."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "hair flip",
+  "one photo trend",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 90
 }
+
 ];
 
 if (typeof module !== "undefined") {
