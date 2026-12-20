@@ -28098,6 +28098,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 88
+},
+{
+ "id": "baby-snow-leopard-roar-veo3",
+ "title": "A Baby Snow Leopard Learns to Roar at the Moon — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A tiny snow leopard cub climbs a snowy peak, takes the biggest breath of his life, and lets out the smallest, proudest roar ever heard.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy mountain ridge under a giant glowing full moon, aurora ribbons drifting overhead. A fluffy baby snow leopard cub with huge paws climbs the last rock, shakes snow off his ears, plants his feet wide and takes a dramatic deep breath, chest puffing up. He opens his mouth for a mighty roar — and out comes the tiniest squeaky 'mewp' that echoes across the valley. Startled birds flutter up, his mother chuckles softly behind him, and the cub looks shocked, then beams with pride and tries again even louder. Snow sparkles in moonlight, vibrant saturated colours, adorable painted 3D animation, squeaky roar and soft wind audio, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the cub mid-climb in the first frame.",
+  "Generate 3 takes and pick the one with the funniest breath-to-squeak timing.",
+  "Hold on his proud face for the final two seconds.",
+  "Post as a YouTube Short and ask: 'Rate his roar from 1 to 10!'"
+ ],
+ "tips": [
+  "The giant breath before a tiny sound is a joke every viewer predicts and still loves.",
+  "The moonlit peak makes one cute frame work as thumbnail and wallpaper.",
+  "Series it: baby leopard roar, baby lion roar, baby tiger roar — one cub a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "tiny-robin-decorates-tree-veo3",
+ "title": "A Tiny Robin Decorates the Village Christmas Tree All by Himself — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "While the village sleeps, one determined robin carries baubles, tinsel and a golden star to finish the giant Christmas tree before dawn.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village square at blue dawn, one giant bare Christmas tree in the centre. A tiny red-breasted robin flies in carrying a shiny red bauble almost as big as himself, wobbling through the air, and hangs it on a branch. In quick joyful trips he adds gold tinsel, candy canes and glowing fairy lights, each flight more confident than the last. For the finale he strains upward with a golden star, places it on the very top, and the whole tree bursts into warm light. Villagers peek from windows in wonder as the robin puffs his red chest proudly on the star. Vibrant saturated colours, adorable painted 3D animation, soft bells and wing flutters, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the robin mid-flight with the bauble first.",
+  "Generate 3 takes and pick the clearest trip-by-trip decorating sequence.",
+  "Time the tree lighting up to the final two seconds.",
+  "Post on TikTok and ask: 'Who decorated your tree this year?'"
+ ],
+ "tips": [
+  "One tiny hero versus one giant job is the cosiest story shape there is.",
+  "The tree bursting into light is the replay moment viewers wait for.",
+  "Series it: robin decorates, robin wraps gifts, robin delivers cocoa."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-snow-shovel-kling",
+ "title": "The Grumpy Snow Shovel Who Refuses to Shovel a Single Path — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A proud old snow shovel leans against the porch and refuses every snowy path, until a tiny kitten gets stuck in a snowdrift.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a snowy cottage porch at morning, a tall red snow shovel with a grumpy painted face leaning against the railing, arms crossed. A pair of boots hops up pointing at the buried path — he shakes his head. A sled begs — he yawns. The mailbox wiggles desperately — he turns away. Then a tiny kitten pops out of a snowdrift with only its ears and pleading eyes showing, mewing softly. The shovel's eyes melt, he leaps up and clears the whole path in a joyful flurry of flying snow, finishing with a perfect ramp the kitten slides down giggling. Vibrant saturated colours, expressive cartoon 3D animation, comical squeaks and snow whooshes, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy shovel filling the first frame.",
+  "Generate 3 takes and pick the one where each refusal lands as a gag.",
+  "Cut on the kitten's pleading eyes before the snow-clearing flurry.",
+  "Post on TikTok and ask: 'Who is the grumpy shovel in your house?'"
+ ],
+ "tips": [
+  "Three refusals then one helpless kitten — a joke anyone understands instantly.",
+  "The flying-snow flurry is pure satisfying payoff after the refusals.",
+  "Series it: grumpy shovel, grumpy rake, grumpy watering can — one tool a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "star-catcher-astronomer-sora",
+ "title": "The Astronomer Who Catches Falling Stars in a Net and Releases Them at Dawn — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "On the roof of a snowy observatory, an old astronomer catches falling stars in a golden net so they do not shatter on the ice.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: the snowy roof of a small stone observatory at midnight, a brass telescope pointing at a sky full of falling stars. An elderly astronomer in a long indigo coat stands with a wide golden net, gently catching each falling star before it hits the ice, cradling the glowing orbs like warm eggs. He places them in a velvet-lined basket where they hum softly, checks his pocket watch, and at the first pink light of dawn tosses them one by one back into the fading sky. Slow orbiting camera, deep blue versus warm gold contrast, volumetric starlight, gentle piano and soft chimes, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story-style cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the first star landing in the net as the opening image.",
+  "Generate 3 takes and pick the one where the catches read clearly.",
+  "Add a calm voiceover line: 'Somebody has to catch them before they break.'",
+  "Post on YouTube and ask: 'What would you wish for?'"
+ ],
+ "tips": [
+  "One impossible quiet job is ideal faceless story material.",
+  "A basket of glowing stars is a thumbnail that stops thumbs.",
+  "Series it: star catcher, moon polisher, comet shepherd — one sky job a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "aurora-ribbon-scarf-runway",
+ "title": "The Northern Lights Weave Themselves Into a Giant Scarf for a Shivering Mountain — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Green and violet aurora ribbons twist down from the sky and knit themselves into a glowing scarf around a cold little mountain peak.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: a lone snowy mountain peak shivering under a starry arctic sky, tiny puffs of frost at its summit. Ribbons of green, violet and pink aurora light swirl down from the heavens like silk threads, looping and weaving around the peak in a slow graceful dance. The ribbons knit themselves into a giant glowing scarf, wrapping twice around the mountain with a cosy tasselled end fluttering in the wind. The peak stops shivering, snow sparkles in aurora colours, and the scarf pulses gently like a heartbeat. The camera slowly pulls back to reveal the whole valley glowing. Hyper-detailed light textures, vibrant saturated colour, soft ethereal chimes, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the shivering peak in the first frame.",
+  "Generate 3 takes and pick the smoothest ribbon-weaving motion.",
+  "Slow the final pull-back so viewers can screenshot the glowing scarf.",
+  "Post as an Instagram Reel with a 'real or AI?' caption."
+ ],
+ "tips": [
+  "A mountain being tucked in is a feeling viewers share with friends.",
+  "The finished aurora scarf is a save-worthy wallpaper frame.",
+  "Series it: aurora scarf, aurora blanket, aurora mittens — one gift a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "pomegranate-seeds-ruby-waterfall-flow",
+ "title": "Glossy Pomegranate Seeds Cascade Into a Ruby Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Thousands of jewel-red pomegranate seeds pour over dark slate, melting mid-fall into a silky ruby waterfall of liquid gemstones.",
+ "prompt": "Vertical 9:16 ultra-satisfying macro video, 8 seconds: thousands of glossy pomegranate seeds — translucent ruby jewels with glowing centres — pour over a polished dark slate ledge in slow motion, tumbling and catching the light like falling gemstones. Mid-fall the seeds melt seamlessly into a silky ruby waterfall, ribbons of crimson, magenta and deep garnet folding over each other. The stream pools into a black stone basin, swirling into a glowing spiral while a few perfect seeds land on top and float like tiny lanterns. Rich saturated colour, glossy reflections, ASMR pouring audio, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the seed pour in the first second.",
+  "Generate 3 takes and pick the smoothest seed-to-waterfall melt.",
+  "Trim to a seamless loop so replays feel endless.",
+  "Post as a Facebook Reel and ask: 'What should pour next?'"
+ ],
+ "tips": [
+  "Jewel-red on black slate is instantly recognisable as a tiny thumbnail.",
+  "Asking 'what next?' turns one Reel into a viewer-directed series.",
+  "The floating ruby lanterns ending is the save-worthy frame."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "asmr",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "polar-bear-bookshop-midjourney",
+ "title": "Cozy Polar Bear Bookshop Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A storybook polar bear bookshop carved into an iceberg, with reading nooks, a cocoa counter and baby seals choosing bedtime stories.",
+ "prompt": "Whimsical storybook illustration, a cosy bookshop carved into a glowing iceberg at dusk: a gentle polar bear bookseller in round glasses and a knitted scarf shelving books, baby seals curled in reading nooks with picture books, a small counter serving steaming cocoa, warm golden light spilling from arched ice windows onto blue snow, aurora ribbons in a violet sky, a tiny signpost buried in snow, gentle snowfall, rich saturated colours, highly detailed children's book art, cosy and magical --ar 4:5 --v 6.1 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt.",
+  "Generate a grid and upscale the version with the clearest bookshop interior.",
+  "Vary the scene: bookseller close-up, seal reading nook, iceberg exterior — one post per day.",
+  "Crop to 4:5 for Instagram and Facebook feed posts.",
+  "Caption it with a question: 'Which book would you pick?'"
+ ],
+ "tips": [
+  "One location with many scenes is a month of art-page content.",
+  "Warm gold windows against blue ice is the contrast that stops scrolls.",
+  "Sell the pack later: printable winter cards love this style."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "winter",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 89
+},
+{
+ "id": "small-town-festival-niche-finder-chatgpt",
+ "title": "Small-Town Festival Niche Finder — ChatGPT Prompt to Turn Local Celebrations Into a Viral Channel",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Every town celebrates something strange and wonderful. This prompt turns local festivals into a creator niche nobody else can copy.",
+ "prompt": "Act as a creator-niche strategist who specialises in local culture and festival content. I live in [TOWN/REGION, COUNTRY], I can travel [DISTANCE] for filming, I speak [LANGUAGES], and I have [HOURS] hours a week and a phone. Help me build a channel around small-town festivals and local celebrations. Give me: (1) 10 festival and celebration content angles near me — harvest festivals, night markets, religious processions, food fairs, seasonal rituals, quirky local competitions — each with a one-line concept and why outsiders would watch, (2) for the best 5: the exact first 10 video titles, how to film each respectfully with just a phone, and the best platform for each (YouTube, TikTok, Facebook or Instagram), (3) a 12-month calendar logic so I never run out of events, including what to post in quiet months, (4) how to get permission and make local organisers want me there, (5) your single top pick and the first festival I should film. Be honest about seasonality and travel costs.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your town and travel range filled in.",
+  "Ask which angle has the least competition in your region right now.",
+  "Film the suggested first festival this month, one long video plus three Shorts.",
+  "Introduce yourself to organisers before filming — access is your moat.",
+  "Post the quiet-month content plan on your wall so the channel never stalls."
+ ],
+ "tips": [
+  "Nobody can copy your hometown — local access is a permanent moat.",
+  "Festival videos get shared by whole communities, not just followers.",
+  "One festival day can become a week of Shorts, Reels and posts."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "niche-discovery",
+  "local",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "silent-video-lab-gemini",
+ "title": "Silent Video Lab — Gemini Prompt to Make Videos That Work Perfectly With the Sound Off",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Most viewers scroll with sound off. This prompt redesigns your videos so the story lands in total silence.",
+ "prompt": "Act as a short-form video strategist who designs for sound-off viewing. My channel is about [NICHE] on [PLATFORM], my videos are [LENGTH], and my current format is [DESCRIBE FORMAT]. Help me make every video work perfectly with the sound off, while rewarding viewers who turn sound on. Give me: (1) a silent-first audit of my format — where a muted viewer gets confused or bored in the first 3 seconds, (2) 10 visual storytelling techniques for my niche: on-screen text placement that does not cover the action, visual hooks, before/after framing, reaction close-ups, progress bars, number countdowns, (3) a rewrite of one of my typical videos, second by second, as a silent storyboard with exact on-screen text lines, (4) caption and subtitle rules: word count per line, timing, placement, and how to tease the audio so viewers unmute, (5) how to test silent performance in analytics and what watch-time numbers to aim for. Keep the sound-on experience delightful too.",
+ "howto": [
+  "Open Gemini and paste the prompt with your niche and format filled in.",
+  "Rebuild your next video from the silent storyboard before filming.",
+  "Watch the finished edit fully muted — if you get bored, fix that second.",
+  "Compare muted versus unmuted watch time after two weeks.",
+  "Apply the winning text style to every future video."
+ ],
+ "tips": [
+  "Sound-off viewers are the silent majority on every platform.",
+  "If it works muted, it works everywhere — trains, offices, late nights.",
+  "One unmute tease per video turns silent scrollers into listeners."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "engagement",
+  "retention",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "second-channel-plan-claude",
+ "title": "The Second Channel Plan — Claude Prompt to Launch a Sister Channel Without Killing the First",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "A second channel can double your income or halve your energy. This prompt decides if, when and how to launch one safely.",
+ "prompt": "Act as a channel portfolio strategist who has launched second channels without burning out creators. My main channel is about [NICHE] on [PLATFORM] with [FOLLOWERS] followers, posting [FREQUENCY], earning roughly [INCOME/STATUS]. I am considering a second channel about [IDEA]. Help me decide and plan. Work in stages. Stage one, ask me what you need: my available hours, why I want a second channel, and what is working or failing on the main one. Stage two, once I answer: (1) an honest verdict — launch now, wait, or fold the idea into the main channel — with reasons, (2) if launching: how the two channels should differ and feed each other, naming and branding that links them, and the first 10 videos, (3) a weekly schedule that protects the main channel's quality and my rest, with a minimum viable posting rhythm for the new channel, (4) the numbers that tell me after 90 days whether to keep, merge or close it, (5) the 5 traps that kill second channels and how I avoid each. Protect my main channel first.",
+ "howto": [
+  "Open Claude and paste the prompt with your real channel numbers filled in.",
+  "Answer the stage-one questions honestly, especially your available hours.",
+  "If the verdict is wait, set a date and the milestone that unlocks launch.",
+  "If launching, film the first 3 videos before announcing anything.",
+  "Review the 90-day numbers with Claude before deciding to continue."
+ ],
+ "tips": [
+  "A second channel is a second job unless the system carries it.",
+  "Your main channel's audience is the cheapest launch audience you will ever get.",
+  "Deciding the kill criteria in advance saves months of guilt-posting."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "strategy",
+  "growth",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 88
 }
 ];
 
