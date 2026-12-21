@@ -28502,7 +28502,317 @@ const PROMPTS = [
  "trending": true,
  "popularity": 90
 }
-
+,
+{
+ "id": "baby-moose-antler-lights-veo3",
+ "title": "A Baby Moose Decorates His Own Antlers With Christmas Lights — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A proud baby moose tangles a string of glowing Christmas lights through his little antlers and becomes the brightest thing in the snowy forest.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy pine forest clearing at dusk, warm light spilling from a distant cabin. A fluffy baby moose with tiny velvet antlers discovers a dropped string of colourful Christmas lights in the snow. Curious, he noses one end, shakes his head, and the whole string wraps itself around his antlers in a perfect glowing spiral. He freezes, cross-eyed, staring up at the twinkling red, gold and teal bulbs, then struts proudly in a little circle like a walking Christmas tree while rabbits and a fox applaud with their paws. Snow sparkles in the coloured light, vibrant saturated colours, adorable painted 3D animation, soft jingle bells and happy snorts, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the moose nose-to-lights in the first frame.",
+  "Generate 3 takes and pick the funniest cross-eyed stare at the bulbs.",
+  "Hold on his proud strut for the final two seconds.",
+  "Post as a YouTube Short and ask: 'Best Christmas tree ever — yes or yes?'"
+ ],
+ "tips": [
+  "A walking Christmas tree is a thumbnail nobody has seen before.",
+  "The cross-eyed stare is the screenshot viewers send to friends.",
+  "Series it: moose lights, deer tinsel, bear baubles — one forest decorator a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "tiny-kitten-lantern-path-veo3",
+ "title": "A Tiny Kitten Carries a Lantern to Light the Village Path Home — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "On the longest night of the year, one tiny kitten carries a glowing lantern down the snowy path so everyone can find their way home.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village path at deep blue twilight, cottage windows glowing amber, snow falling softly. A tiny orange kitten in a knitted red scarf picks up a small brass lantern by its handle with her teeth, the warm light swinging gently with every careful step. She pads down the path leaving tiny pawprints in fresh snow, pausing to light the way for a lost duckling, then a sleepy hedgehog, each joining her little parade. At the village gate she sets the lantern down proudly and the whole path glows behind her like a ribbon of gold. Vibrant saturated colours, adorable painted 3D animation, soft piano and tiny paw crunches in snow, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the kitten picking up the lantern first.",
+  "Generate 3 takes and pick the clearest growing-parade sequence.",
+  "End on the golden path wide shot for the final two seconds.",
+  "Post on TikTok and ask: 'Who lights the way home for you?'"
+ ],
+ "tips": [
+  "The longest-night lantern walk is a solstice story viewers feel in their chest.",
+  "Each new animal joining the parade is a tiny reward that holds attention.",
+  "Series it: kitten lantern, puppy torch, bunny candle — one guide a night."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-ice-skate-kling",
+ "title": "The Grumpy Ice Skate Who Refuses to Skate in Circles — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A proud old ice skate will not go in circles for anyone, until a baby penguin asks him to draw a heart on the ice.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a frozen village pond ringed with fairy lights, skaters gliding in circles. A tall white ice skate with a grumpy painted face and a bent lace stands at the edge, blade crossed, shaking his head at every invitation — a scarf twirls past, he yawns; a mitten begs, he turns away. Then a baby penguin waddles up, points at the ice and draws a wobbly heart shape in the frost with one flipper. The skate's eyes melt. He leaps onto the pond and carves a huge perfect glowing heart in one joyful spiral, finishing with a bow as the penguin claps and the crowd cheers. Vibrant saturated colours, expressive cartoon 3D animation, comical squeaks and ice whooshes, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy skate filling the first frame.",
+  "Generate 3 takes and pick the one where each refusal lands as a gag.",
+  "Cut on the penguin's frost heart before the big spiral.",
+  "Post on TikTok and ask: 'Who would you carve a heart for?'"
+ ],
+ "tips": [
+  "Three refusals then one baby penguin — a joke anyone understands instantly.",
+  "The glowing heart carved in ice is the replay-and-share frame.",
+  "Series it: grumpy skate, grumpy sled, grumpy ski — one winter rebel a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "winter-sun-clockmaker-sora",
+ "title": "The Clockmaker's Daughter Who Winds Up the Winter Sun — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "On the shortest day of the year, a clockmaker's daughter climbs the tower and winds the great brass key that brings the sun back.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: a snow-covered clock tower above a sleeping village on the darkest morning of winter, the sky deep indigo, one window glowing gold. A young clockmaker's daughter in a crimson coat climbs the spiral stairs carrying an enormous brass key on her shoulder, her breath clouding in the cold. At the top she fits the key into the tower's great clockwork heart and turns it with her whole body, gears groaning awake, bells trembling. With each turn, a thin ribbon of dawn light spills over the snowy rooftops, growing warmer and wider until the whole village glows rose-gold and windows light up one by one. Slow orbiting camera, deep blue versus warm gold contrast, volumetric dawn light, gentle piano and deep clock ticks, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story-style cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the girl shouldering the giant key as the opening image.",
+  "Generate 3 takes and pick the one where the dawn ribbon grows most clearly.",
+  "Add a calm voiceover line: 'Somebody has to wind the sun back up.'",
+  "Post on YouTube and ask: 'What would you do with one extra hour of light?'"
+ ],
+ "tips": [
+  "The shortest day is a story hook the whole world shares every December.",
+  "One girl, one giant key, one returning sun — a thumbnail that stops thumbs.",
+  "Series it: wind the sun, polish the moon, tune the northern lights — one sky job a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "crystal-deer-star-trail-runway",
+ "title": "A Crystal Deer Leaps Across the Night Sky Leaving a Trail of Stars — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "A deer made of living crystal bounds over a snowy valley, and every hoofbeat shakes loose a shower of golden stars.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: a moonlit snowy valley under a deep violet sky, pine trees dusted with frost. A majestic deer sculpted from translucent crystal, light refracting through its antlers in rainbow shards, steps onto a frozen lake. It gathers itself and leaps in slow motion high across the frame, and from each hoof a burst of golden stars spills into the air, hanging and twinkling in a glittering arc behind it. It lands without a sound on the far shore, shakes its antlers, and the star trail slowly settles over the valley like gentle snowfall. The camera tilts up following the leap, then holds on the sparkling arc. Hyper-detailed crystal textures, vibrant saturated colour, soft ethereal chimes, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the crystal deer on the ice in the first frame.",
+  "Generate 3 takes and pick the smoothest slow-motion leap.",
+  "Slow the star-trail settle so viewers can screenshot the arc.",
+  "Post as an Instagram Reel with a 'make a wish' caption."
+ ],
+ "tips": [
+  "A leap that paints stars is a feeling viewers share with someone they love.",
+  "The glittering arc over the valley is a save-worthy wallpaper frame.",
+  "Series it: crystal deer, crystal fox, crystal owl — one star animal a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "blood-orange-sunset-waterfall-flow",
+ "title": "Glossy Blood Orange Slices Cascade Into a Sunset Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Thousands of ruby-red blood orange slices pour over dark stone, melting mid-fall into a silky sunset waterfall of crimson and gold.",
+ "prompt": "Vertical 9:16 ultra-satisfying macro video, 8 seconds: thousands of glossy blood orange slices — translucent crimson and amber segments glowing like stained glass — pour over a polished dark stone ledge in slow motion, tumbling and catching the light. Mid-fall the slices melt seamlessly into a silky waterfall of liquid sunset, ribbons of ruby, tangerine and deep garnet folding over each other. The stream pools into a black stone basin, swirling into a glowing spiral while a few perfect slices land on top and float like tiny lanterns. Rich saturated colour, glossy reflections, ASMR pouring audio, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the slice pour in the first second.",
+  "Generate 3 takes and pick the smoothest slice-to-waterfall melt.",
+  "Trim to a seamless loop so replays feel endless.",
+  "Post as a Facebook Reel and ask: 'What should pour next?'"
+ ],
+ "tips": [
+  "Stained-glass citrus on black stone is instantly recognisable as a tiny thumbnail.",
+  "Asking 'what next?' turns one Reel into a viewer-directed series.",
+  "The floating lantern slices ending is the save-worthy frame."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "asmr",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "gingerbread-lighthouse-midjourney",
+ "title": "Gingerbread Lighthouse Harbour Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A storybook gingerbread lighthouse on a snowy harbour, guiding tiny candy boats home through icing waves under the northern lights.",
+ "prompt": "Whimsical storybook illustration, a cosy gingerbread lighthouse on a snowy harbour at dusk: walls of golden gingerbread with white icing trim, gumdrop windows glowing warm amber, a peppermint-striped roof, its beam of light sweeping over icing-white waves where tiny candy boats with marshmallow sails bob safely home, a gingerbread keeper waving from the gallery, candy cane lamp posts along the pier, aurora ribbons in a violet sky, gentle snowfall, rich saturated colours, highly detailed children's book art, cosy and magical --ar 4:5 --v 6.1 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt.",
+  "Generate a grid and upscale the version with the clearest lighthouse beam.",
+  "Vary the scene: keeper close-up, candy boats, harbour wide shot — one post per day.",
+  "Crop to 4:5 for Instagram and Facebook feed posts.",
+  "Caption it with a question: 'Which candy boat are you sailing home in?'"
+ ],
+ "tips": [
+  "One location with many scenes is a month of art-page content.",
+  "Warm gumdrop windows against violet aurora is the contrast that stops scrolls.",
+  "Sell the pack later: printable winter cards love this style."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "winter",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 89
+},
+{
+ "id": "winter-solstice-niche-finder-chatgpt",
+ "title": "Winter Solstice Niche Finder — ChatGPT Prompt to Build a Channel Around the Darkest, Coziest Season",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "The darkest weeks of the year are a content goldmine. This prompt turns cozy-season rituals into a creator niche with a built-in annual peak.",
+ "prompt": "Act as a creator-niche strategist who specialises in seasonal and cozy content. I live in [COUNTRY/CLIMATE], I can film [INDOORS/OUTDOORS/BOTH], I speak [LANGUAGES], and I have [HOURS] hours a week and a phone. Help me build a channel around winter, the solstice and cozy-season rituals. Give me: (1) 10 content angles for the darkest season — longest-night rituals, candlelight routines, winter foods, snow-day traditions, solstice celebrations from different cultures, cozy room transformations, seasonal crafts, winter walks, hot-drink series, light-festival coverage — each with a one-line concept and why viewers worldwide would watch, (2) for the best 5: the exact first 10 video titles, how to film each with just a phone, and the best platform for each (YouTube, TikTok, Facebook or Instagram), (3) a 12-month calendar logic so the channel survives summer, including what the cozy angle becomes in warm months, (4) how to ride the December peak without burning out, including a batch-filming plan, (5) your single top pick and the first video I should film this week. Be honest about seasonality.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your climate and filming setup filled in.",
+  "Ask which angle has the least competition in your language right now.",
+  "Film the suggested first video this week while the season is peaking.",
+  "Batch-film December content in two days so the peak does not burn you out.",
+  "Write the summer version of your angle on your wall before winter ends."
+ ],
+ "tips": [
+  "Cozy season peaks every single year — a niche with a built-in annual surge.",
+  "Darkest-night rituals get shared by people sending warmth to friends.",
+  "One candlelit setup can become a week of Shorts, Reels and posts."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "seasonal",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "thumbnail-promise-lab-gemini",
+ "title": "Thumbnail Promise Lab — Gemini Prompt to Make Your Title and Thumbnail Promise Exactly What the Video Delivers",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Clicks die when the thumbnail promises one thing and the video delivers another. This prompt aligns promise, opening and payoff.",
+ "prompt": "Act as a YouTube packaging strategist who specialises in title, thumbnail and retention alignment. My channel is about [NICHE], my typical video is [DESCRIBE FORMAT AND LENGTH], and my last video was titled [TITLE] with thumbnail text [THUMBNAIL TEXT] and it performed [RESULT]. Help me make every title and thumbnail promise exactly what the video delivers, so clicks turn into watch time. Give me: (1) a promise audit of my last video — what the packaging promised, what the first 30 seconds delivered, and where a viewer would feel tricked, (2) 10 title and thumbnail pairs for my next video about [TOPIC], each with the exact promise it makes in one sentence, (3) for the best 3 pairs: the opening 15 seconds scripted so the promise is confirmed immediately, and where in the video the full payoff must land, (4) rules for my niche: thumbnail word count, face or no face, curiosity without lying, and how to test two packages against each other, (5) a pre-upload checklist I run in 5 minutes. Be blunt about clickbait that backfires.",
+ "howto": [
+  "Open Gemini and paste the prompt with your last video's real packaging filled in.",
+  "Pick the pair whose promise your footage can honestly keep.",
+  "Script the opening 15 seconds from the lab before you film or edit.",
+  "Run the 5-minute checklist before every upload for a month.",
+  "Compare click-through and first-minute retention against your old packaging."
+ ],
+ "tips": [
+  "A kept promise is what turns a click into a subscriber.",
+  "Confirming the thumbnail in 15 seconds is the cheapest retention win there is.",
+  "Honest curiosity beats clickbait in every niche, every year."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "packaging",
+  "retention",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "creator-2027-niche-bet-claude",
+ "title": "The Creator's 2027 Niche Bet — Claude Prompt to Choose One Big Bet for Next Year, With Evidence",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Every December creators guess next year's direction. This prompt turns the guess into one evidence-backed bet with kill criteria.",
+ "prompt": "Act as a channel strategy advisor who helps creators place one big annual bet. My channel is about [NICHE] on [PLATFORM] with [FOLLOWERS] followers, posting [FREQUENCY], and my best and worst videos this year were [BEST] and [WORST]. I am considering these directions for next year: [LIST 2-4 IDEAS]. Help me choose and commit. Work in stages. Stage one, ask me what you need: my available hours, income goal, skills I want to build, and what I am tired of making. Stage two, once I answer: (1) a scorecard for each direction — audience demand, competition, my unfair advantage, production cost, monetisation paths, and how it compounds over 12 months, (2) your single recommended bet and the evidence for it, plus what would have to be true for a different choice to win, (3) a 90-day test plan for the bet: exact first 10 videos, posting rhythm, and the numbers that confirm or kill it, (4) what I should stop doing to fund the bet with time, (5) a December review ritual so next year's bet is even smarter. Protect me from chasing shiny objects.",
+ "howto": [
+  "Open Claude and paste the prompt with your real best and worst videos filled in.",
+  "Answer the stage-one questions honestly, especially what you are tired of.",
+  "Commit to the 90-day test before judging the bet by one video.",
+  "Write the kill criteria down where you will see them weekly.",
+  "Review the test numbers with Claude before doubling down or pivoting."
+ ],
+ "tips": [
+  "One clear bet beats four half-hearted directions every year.",
+  "Kill criteria decided in December save months of guilt-posting later.",
+  "Your worst videos are data too — bring them, do not hide them."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "strategy",
+  "growth",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 88
+}
 ];
 
 if (typeof module !== "undefined") {
