@@ -28812,6 +28812,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 88
+},
+{
+ "id": "niche-2026-12-21-ai-anime-lore-commentary",
+ "title": "AI Anime Lore & TV Commentary (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Faceless anime lore explainers: one hidden secret, one character mystery, one 'you missed this' reveal per video. Videos in this niche have reached 8.4M/6.2M/4.7M/3.1M views.",
+ "image": "images/niches/niche-grid-ai-anime-lore-commentary.jpg",
+ "prompt": "Viral faceless YouTube anime lore video, [DURATION: 8-12 minutes / 45-second Short], 16:9, vibrant cinematic anime style: [ANIME WORLD: a neon Tokyo alley with a glowing portal / a floating sky kingdom / a cursed forest shrine], [MYSTERY: the masked swordsman is secretly the hero's future self / the dragon egg chose the weakest girl / the villain was protecting the city all along], [HOOK (first 5 seconds, narrator): 'Everyone missed the one detail that changes this entire story.'], [STRUCTURE: shocking claim → 3 hidden clues → timeline reveal → emotional payoff], original characters only (no copyrighted characters), expressive faces, dramatic zooms, big readable captions, curious narrator voice, no watermark",
+ "howto": [
+  "Pick ONE mystery per video — a secret identity, hidden clue or timeline twist viewers argue about.",
+  "Generate each clue as a separate Veo 3 clip with the SAME original character description pasted every time.",
+  "Narrate as one continuous story: claim first, clues in rising order, reveal in the final 20%."
+ ],
+ "tips": [
+  "Hook rule: state the shocking claim in the first 5 seconds, then promise the proof — never start with background.",
+  "Title trick: 'The Detail Everyone Missed in [WORLD]' beats 'Anime Lore Explained' — specific curiosity wins clicks.",
+  "Use original characters in a familiar style; never copy a real show's characters or clips.",
+  "Why it works: Anime fans love feeling smarter than casual viewers — a hidden-detail reveal gives them that reward, and the comments fill with theories that push the video further."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "anime lore",
+  "commentary",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "niche-2026-12-21-ai-impossible-capability-demos",
+ "title": "AI Impossible Capability Demos (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Show AI doing something viewers thought was impossible — shredded documents rebuilt, blurry photos restored, maps rising off the screen. Videos in this niche have reached 24.8M/18.3M/14.6M/9.8M views.",
+ "image": "images/niches/niche-grid-ai-impossible-capability-demos.jpg",
+ "prompt": "Viral Facebook AI capability demo Reel, [DURATION: 20-35 seconds], vertical 9:16, photorealistic, vibrant saturated colours: [IMPOSSIBLE TASK: shredded paper strips fly back together into a whole document / a blurry 40-year-old photo becomes a living 3D scene / a flat map rises off a laptop as a holographic city], [HOOK FRAME: the impossible moment already happening in frame one], [BEAT 2: close-up proof it really worked], [PAYOFF: the finished result held up to camera, one line: 'AI just did what humans said was impossible'], hands-only, no face, clean desk, dramatic light, big readable captions, no watermark",
+ "howto": [
+  "Choose one impossible-sounding task with a visible before and after — the transformation IS the video.",
+  "Generate the transformation in Google Flow as one continuous shot so it feels like proof, not editing.",
+  "End holding the finished result to camera for 2 full seconds so viewers can screenshot and share."
+ ],
+ "tips": [
+  "Hook rule: the impossible moment must be ON SCREEN in frame one — no intro, no logo, no talking head.",
+  "Caption trick: 'AI can put shredded documents back together??' — a shocked question outperforms a statement.",
+  "Facebook shares come from disbelief: pick tasks older viewers will forward to family with 'dekho ye'.",
+  "Why it works: Disbelief is the strongest share trigger on Facebook — viewers send impossible demos to friends to ask 'is this real?', and every share restarts the reach cycle."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "ai demo",
+  "impossible",
+  "google flow"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "niche-2026-12-21-ai-impossible-landscape-reels",
+ "title": "AI Impossible Landscape Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "No cast, no plot — just one impossible place the brain wishes was real: lantern forests, glowing dandelion meadows, upward waterfalls. Videos in this niche have reached 18.6M/12.4M/9.7M/7.2M views.",
+ "image": "images/niches/niche-grid-ai-impossible-landscape-reels.jpg",
+ "prompt": "Viral Instagram impossible-landscape Reel, [DURATION: 8-12 seconds], vertical 9:16, dreamy cinematic, vibrant saturated colours, NO people: [IMPOSSIBLE PLACE: a bicycle path through giant glowing pink cherry trees with floating lanterns / a moonlit cabin by a mirror lake under a huge purple moon / a meadow of glowing golden dandelions / a stone portal above an upward-flowing waterfall], [ONE CAMERA MOVE: slow push-in / gentle forward glide], [ONE BURST OF COLOUR: lanterns ignite / aurora sweeps / petals explode], calm ambient sound, seamless loop ending, no text, no watermark",
+ "howto": [
+  "Build ONE impossible place per Reel — one setting, one camera move, one burst of colour. Nothing else.",
+  "Generate in Kling with a slow push-in so the viewer feels placed inside the world.",
+  "Loop the ending back to the first frame and post with a one-line caption naming the place."
+ ],
+ "tips": [
+  "Hook rule: the most colourful frame goes first — Instagram decides in under a second, beauty is the hook.",
+  "Caption trick: 'POV: the forest that doesn't exist' — naming the impossibility invites saves and shares.",
+  "Series it: same world, new road/season each week — returning viewers recognise your world instantly.",
+  "Why it works: There is no story to follow, only a place to wish for — the brain saves it as a tiny holiday, and saves are Instagram's strongest reach signal."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "impossible landscape",
+  "dreamy",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
 }
 ];
 
