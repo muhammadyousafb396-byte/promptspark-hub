@@ -28905,6 +28905,409 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 92
+},
+{
+ "id": "baby-otter-soup-slide-veo3",
+ "title": "A Baby Otter Slides Down an Ice Chute Delivering Hot Soup to the Whole Pond — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One baby otter, one steaming pot of soup, one very long ice slide — and every shivering animal on the pond gets a warm bowl.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a frozen pond at golden dusk, snow-dusted reeds, breath fogging in the cold. A chubby baby otter in a tiny knitted scarf balances a steaming copper pot of tomato soup on his belly at the top of a smooth ice chute. He pushes off, whooshing down the curving slide on his back, soup sloshing but never spilling, steam curling into heart shapes behind him. At the bottom he skids to a stop in front of a shivering duck, a frog in earmuffs and two baby beavers, ladling out glowing bowls of soup one by one. Everyone sips, eyes closing in bliss, steam rising around their happy faces. Vibrant saturated colours, adorable painted 3D animation, joyful whoosh and happy slurps, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the otter at the top of the chute in frame one.",
+  "Generate 3 takes and pick the slide where the soup hearts are clearest.",
+  "Hold on the blissful first sips for the final two seconds.",
+  "Post as a YouTube Short and ask: 'Who would you slide soup to?'"
+ ],
+ "tips": [
+  "A soup-delivery slide is a kindness story viewers forward to family.",
+  "The steam hearts are the screenshot moment — make sure they read clearly.",
+  "Series it: otter soup, penguin cocoa, beaver stew — one warm delivery a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "tiny-mice-hang-stockings-veo3",
+ "title": "Tiny Mice Hang Stockings for Every Animal in the Burrow — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "The night before Christmas, a team of tiny mice climbs the burrow wall hanging a named stocking for every single neighbour.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: inside a warm underground burrow, a crackling fireplace, garlands of holly and dried orange slices, candlelight glowing gold. A team of tiny mice in red nightcaps forms a living ladder up the burrow wall, passing up miniature knitted stockings one by one — a long one for the snake, a round one for the hedgehog, a tiny one for the baby mole. The smallest mouse hangs the last stocking, slips, and lands softly in a pile of pine needles, giggling. The camera pulls back to reveal twenty stockings in a glowing row above the fireplace as every animal peeks in, amazed. Vibrant saturated colours, adorable painted 3D animation, soft fireplace crackle and tiny squeaks, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the mouse ladder forming in the first frame.",
+  "Generate 3 takes and pick the clearest stocking-by-stocking reveal.",
+  "End on the wide shot of the full glowing row of stockings.",
+  "Post on TikTok and ask: 'Whose stocking would you hang first?'"
+ ],
+ "tips": [
+  "A stocking for every neighbour is a belonging story that gets shared.",
+  "Each differently shaped stocking is a tiny visual joke viewers rewatch for.",
+  "Series it: mice hang stockings, mice wrap gifts, mice light candles — one burrow job a night."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-christmas-stocking-kling",
+ "title": "The Grumpy Christmas Stocking Who Refuses to Hold a Single Present — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A proud old stocking will not be stuffed for anyone — until a baby mouse asks him to hold one tiny gift for her grandmother.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a cozy fireplace mantel strung with fairy lights, colourful stockings hanging in a row. One tall red stocking with a grumpy painted face and a droopy cuff twists away from every gift — a candy cane approaches, he shakes his toe; an orange rolls near, he flips himself inside out; a toy train honks, he pretends to sleep. Then a baby mouse in a nightcap holds up one tiny wrapped gift with a tag for her grandmother. The stocking's eyes melt. He stretches taller and taller, swallowing the whole pile of presents in one joyful gulp, finishing plump and proud with a gold star on top as the mouse claps. Vibrant saturated colours, expressive cartoon 3D animation, comical squeaks and jingle bells, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy stocking filling the first frame.",
+  "Generate 3 takes and pick the one where each refusal lands as a gag.",
+  "Cut on the baby mouse's tiny gift before the big stretch.",
+  "Post on TikTok and ask: 'What is the one gift that melts you?'"
+ ],
+ "tips": [
+  "Three refusals then one tiny gift — a joke anyone understands instantly.",
+  "The stocking stretching to hold everything is the replay-and-share frame.",
+  "Series it: grumpy stocking, grumpy wreath, grumpy bauble — one Christmas rebel a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "toymaker-repairs-wishes-sora",
+ "title": "The Toymaker Who Repairs Broken Wishes on Christmas Eve — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "In a workshop above the clouds, an old toymaker mends the wishes that broke during the year so they can fly again by morning.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: a tiny workshop perched on a snowy rooftop above a sleeping village, warm light in frosted windows, stars thick overhead. Inside, an elderly toymaker with silver spectacles sits at a bench covered in glowing glass orbs, each holding a small scene — a reunion, a healed knee, a first bicycle. He picks up one cracked, dim orb, breathes on it gently, and stitches the crack with thread spun from moonlight, the little scene inside brightening as the seam seals. He carries it to the window and releases it; the orb rises like a lantern to join hundreds of repaired wishes drifting over the rooftops toward their homes. Slow push-in camera, deep blue night versus warm gold light, gentle piano and soft glass chimes, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story-style cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the cracked glowing orb as the opening image.",
+  "Generate 3 takes and pick the one where the moonlight stitch glows clearest.",
+  "Add a calm voiceover line: 'Some wishes just need mending.'",
+  "Post on YouTube and ask: 'Which wish would you send back out?'"
+ ],
+ "tips": [
+  "Broken wishes repaired by morning is a Christmas Eve story with real tears in it.",
+  "One cracked orb, one silver thread, one sky full of lanterns — a thumbnail that stops thumbs.",
+  "Series it: mend a wish, polish a dream, rewind a memory — one sky workshop a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "aurora-ties-bow-moon-runway",
+ "title": "The Northern Lights Tie a Giant Bow Around the Moon — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Ribbons of green and violet aurora drift across the Arctic sky and knot themselves into a glowing bow around the full moon.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: a silent Arctic snowfield under a huge full moon, frost sparkling on every drift, a lone pine silhouetted below. Ribbons of emerald and violet aurora begin to stream across the sky from both horizons, flowing like silk scarves in slow motion. They spiral around the moon, loop once, twice, and knot themselves into a perfect glowing bow on top of it, loose ends trailing and shimmering down the sky. A shower of fine golden sparkles falls over the snowfield as the bow pulses softly with light. The camera tilts up slowly following the ribbons, then holds on the gift-wrapped moon. Hyper-detailed aurora textures, vibrant saturated colour, soft ethereal chimes, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the moon large in the first frame.",
+  "Generate 3 takes and pick the smoothest ribbon-knotting motion.",
+  "Slow the sparkle fall so viewers can screenshot the bow.",
+  "Post as an Instagram Reel with a 'the sky wrapped your gift' caption."
+ ],
+ "tips": [
+  "A gift-wrapped moon is a feeling viewers send to someone they love.",
+  "The glowing bow over the snowfield is a save-worthy wallpaper frame.",
+  "Series it: aurora bow, aurora heart, aurora crown — one sky gift a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "aurora",
+  "dreamy",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "candied-cranberries-waterfall-flow",
+ "title": "Glossy Candied Cranberries Cascade Into a Crimson Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Thousands of sugar-frosted cranberries pour in a glittering crimson river over sparkling ice — pure holiday satisfaction.",
+ "prompt": "Vertical 9:16 macro video, 8 seconds, ultra-satisfying slow motion: thousands of glossy candied cranberries, each frosted with sparkling sugar crystals, cascade in a thick crimson river over smooth sculpted ice steps. The berries bounce and roll in waves, catching warm golden light, sugar sparkles drifting like tiny stars. The stream pours into a crystal bowl already brimming with berries and fresh mint leaves, a few berries leaping and settling in perfect slow motion. Fine mist of sugar dust glows in backlight. Deep crimson against icy blue-white, hyper-detailed macro textures, vibrant saturated colour, soft tinkling berry sounds, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the berry cascade already flowing in frame one.",
+  "Generate 3 takes and pick the glossiest sugar-sparkle detail.",
+  "Loop the pour seamlessly so the Reel replays without a visible cut.",
+  "Post on Facebook and ask: 'Cranberries or cherries on top?'"
+ ],
+ "tips": [
+  "Crimson on ice-blue is the highest-contrast holiday palette there is.",
+  "The sugar sparkle in backlight is what makes viewers watch twice.",
+  "Series it: cranberries, candied cherries, frosted grapes — one jewel waterfall a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "macro",
+  "google flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "reindeer-stable-storybook-midjourney",
+ "title": "Cozy Reindeer Stable Storybook Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "Warm storybook illustrations of a lamplit reindeer stable on Christmas Eve — hay beds, name plaques, and one very sleepy baby reindeer.",
+ "prompt": "Cozy storybook illustration, interior of a wooden reindeer stable on Christmas Eve, warm lantern light, deep teal night visible through frosted windows, rows of hay beds with knitted blankets, brass name plaques, garlands of holly and dried oranges, a baby reindeer asleep curled around a plush toy, older reindeer sipping from steaming buckets, gentle falling snow outside the open door, rich reds golds and warm browns, soft gouache texture, whimsical children's book style, ultra detailed --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the prompt, keeping the --ar 4:5 for feed posts.",
+  "Generate a grid and upscale the version with the clearest baby reindeer.",
+  "Vary one element per post: stable interior, feeding time, bedtime story, morning departure.",
+  "Post on Instagram and Facebook as a nightly Christmas Eve series.",
+  "Ask followers: 'Which reindeer's bed would you nap in?'"
+ ],
+ "tips": [
+  "A lamplit stable interior is instant Christmas nostalgia in one frame.",
+  "The sleeping baby reindeer is the detail that earns the save.",
+  "Series it: stable, workshop, post office — one cozy North Pole room a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "christmas",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "micro-celebration-niche-finder-chatgpt",
+ "title": "Micro-Celebration Niche Finder — ChatGPT Prompt to Turn Tiny Daily Celebrations Into a Creator Niche",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Big holidays are crowded. This prompt finds the tiny daily celebrations — first snow, longest day, harvest moons — that nobody owns yet.",
+ "prompt": "Act as a creator-niche strategist who specialises in seasonal and celebration content. I live in [COUNTRY], I speak [LANGUAGES], I can film [INDOORS/OUTDOORS/BOTH], and I have [HOURS] hours a week and a phone. Help me build a channel around micro-celebrations: the small, real moments people quietly mark — first frost, longest day, first rain, harvest moon, a town's founding day, seasonal foods arriving, birds returning. Give me: (1) 12 micro-celebration angles, each with why people emotionally care, when it peaks, and why big channels ignore it, (2) for the best 5: the exact first 10 video titles, how to film each with just a phone, and the best platform for each (YouTube, TikTok, Facebook or Instagram), (3) a 12-month calendar of micro-moments so the channel never runs dry between big holidays, (4) how to make each celebration feel like an event viewers return for every year, (5) your single top pick and the first video I should film this week. Be honest about which moments are too small to carry a channel.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your country and languages filled in.",
+  "Ask which micro-celebration has the least competition in your language.",
+  "Film the suggested first video this week, tied to the nearest real moment.",
+  "Build the 12-month micro-moment calendar into your posting planner.",
+  "Revisit the same celebration next year — returning viewers are the point."
+ ],
+ "tips": [
+  "Micro-celebrations peak every year and nobody is fighting over them.",
+  "Small real moments get shared by people who feel seen, not sold to.",
+  "One town, one season, one ritual — a niche nobody else can copy."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "seasonal",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "pinned-comment-lab-gemini",
+ "title": "Pinned Comment Lab — Gemini Prompt to Turn Your Pinned Comment Into a View Machine",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Most creators waste the pinned comment on a link. This prompt turns it into questions, sequels and second videos.",
+ "prompt": "Act as a short-form growth strategist who specialises in comments and community mechanics. My channel is about [NICHE] on [PLATFORM], my typical video is [DESCRIBE FORMAT], and my last video was about [TOPIC] and got [VIEWS] views and [COMMENTS] comments. Help me turn the pinned comment into a growth tool. Give me: (1) an audit of how I probably use pinned comments now and what it costs me, (2) 10 pinned-comment templates for my niche — the question that starts arguments, the vote that decides part 2, the hidden-detail hunt, the sequel teaser, the viewer-story collector — each with an example written for my last video, (3) a reply system: which comments to heart, which to reply to with a question, and which to turn into tomorrow's video, (4) rules for timing: when to pin, when to swap the pin, and how to use the pin during the first hour, (5) a 7-day test plan with the numbers that prove it is working. Be specific to my niche, no generic 'engage with your audience' advice.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real last video filled in.",
+  "Use the vote template on your next upload and actually film the winner.",
+  "Reply to the first 10 comments with questions, not thanks.",
+  "Swap the pin after 24 hours to tease the sequel.",
+  "Compare comment count and returning viewers after the 7-day test."
+ ],
+ "tips": [
+  "The pinned comment is the only text every viewer is guaranteed to see.",
+  "A vote that decides part 2 turns commenters into co-authors.",
+  "Questions in replies double comment threads without extra filming."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "engagement",
+  "growth",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "creator-holiday-handover-claude",
+ "title": "The Creator Holiday Handover Plan — Claude Prompt to Rest for a Week Without Your Channel Dying",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "You need a break; the algorithm does not care. This prompt builds a one-week handover: banked videos, scheduled posts, and a comeback video.",
+ "prompt": "Act as a creator operations advisor who helps solo creators take real breaks without losing momentum. My channel is about [NICHE] on [PLATFORM] with [FOLLOWERS] followers, posting [FREQUENCY], and I want [DAYS] days fully off starting [DATE]. I have [HOURS] hours to prepare before I leave. Build my handover plan in stages. Stage one, ask me what you need: my best-performing formats, whether I can batch-film, and what my audience expects from me. Stage two, once I answer: (1) the minimum viable posting plan for my break — how many banked videos, which formats survive scheduling, and what to tell viewers and when, (2) a batch-production schedule for my preparation hours, hour by hour, (3) comment and community cover: what to schedule, what to ignore safely, and the one message to pin, (4) the comeback video — title, hook, and how to use the break as content without apologising, (5) the numbers to check on return and what each result means. Protect the rest: if the plan needs me to check my phone daily, redesign it.",
+ "howto": [
+  "Open Claude and paste the prompt with your real break dates filled in.",
+  "Answer the stage-one questions honestly, especially batch-filming capacity.",
+  "Bank the videos before you announce the break, not after.",
+  "Pin the one message, schedule everything, then actually leave.",
+  "Film the comeback video from the plan within 48 hours of returning."
+ ],
+ "tips": [
+  "A planned break beats a burnout disappearance every time.",
+  "Banked evergreen videos keep the channel warm while you rest.",
+  "The comeback video often outperforms the ones before the break."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "instagram",
+  "strategy",
+  "burnout",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 88
+},
+{
+ "id": "niche-2026-12-22-ai-cinematic-romance-mini-movies",
+ "title": "AI Cinematic Romance Mini-Movies (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "60-second AI love stories that open mid-breakup and end on one unforgettable line — snowy Paris, rainy stations, Christmas markets. Videos in this niche have reached 1.7M/1.2M/986K/742K views.",
+ "image": "images/niches/niche-grid-ai-cinematic-romance-mini-movies.jpg",
+ "prompt": "Viral TikTok AI cinematic romance mini-movie, [DURATION: 45-75 seconds], vertical 9:16, photorealistic film look, vibrant warm colours: [COUPLE: Ayaan, 28, dark coat and red scarf / Zara, 26, cream coat, same faces every scene], [SETTING: snowy Paris street at dusk / rainy train station / Christmas market with warm bokeh], [OPENING (frame one, mid-argument): Zara: 'You never came back.' Ayaan: 'I came back every single day.'], [BEAT 2: flashback reveal — he waited at the same bench daily], [PAYOFF LINE: 'Then stop waiting. Walk with me.'], emotional close-ups, shallow depth of field, soft snowfall, big readable captions, no watermark",
+ "howto": [
+  "Open MID-ARGUMENT in frame one — the conflict is the hook, never start with how they met.",
+  "Generate each beat as a separate Veo 3 clip, pasting the exact same couple description every time.",
+  "End on one quotable payoff line viewers will comment and share; tease Part 2 only if it earns it."
+ ],
+ "tips": [
+  "Hook rule: first line must be a wound or a secret ('You never came back') — context comes after.",
+  "Caption trick: name the couple in the caption ('Ayaan & Zara — Part 1') so viewers follow the series, not one video.",
+  "Keep it over 60 seconds when possible so it qualifies for Creator Rewards.",
+  "Why it works: Romance compresses a whole film's emotion into one minute — viewers stay for the payoff line, then share it with the one person it reminds them of."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "romance",
+  "mini movie",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "niche-2026-12-22-ai-biology-evolution-documentaries",
+ "title": "AI Biology & Evolution Documentaries (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Google Flow",
+ "difficulty": "Intermediate",
+ "desc": "One impossible animal ability per video, told like a nature documentary: regenerating axolotls, living fossils, finches that rewrote science. Videos in this niche have reached 412K/286K/198K/142K views.",
+ "image": "images/niches/niche-grid-ai-biology-evolution-documentaries.jpg",
+ "prompt": "Viral faceless YouTube biology and evolution documentary, [DURATION: 8-12 minutes / 45-second Short], 16:9, cinematic nature-documentary style, vibrant saturated colours: [ANIMAL: axolotl that regrows its heart / trilobite fossil that comes alive / Darwin finches of the Galapagos / whale shark the size of a bus], [HOOK (first 5 seconds, narrator): 'This animal can regrow its own brain. Scientists still cannot explain how.'], [STRUCTURE: impossible ability → how evolution built it → what it means for humans], macro close-ups, slow push-ins, scale comparisons with tiny humans, curious calm narrator, big readable captions, no watermark",
+ "howto": [
+  "Pick ONE impossible ability per video — regeneration, immortality, electric organs — and verify the fact first.",
+  "Generate each scene in Google Flow: macro hero shot, habitat wide shot, scale comparison, human payoff.",
+  "Narrate as one continuous story: impossibility first, evolution explanation second, human meaning last."
+ ],
+ "tips": [
+  "Hook rule: state the impossible ability in the first 5 seconds; save the animal's name for after the hook.",
+  "Title trick: 'The Animal That Regrows Its Brain' beats 'Axolotl Facts' — ability first, name second.",
+  "Thumbnail: one animal, one shocked scale contrast, 3 words maximum.",
+  "Why it works: Evolution stories trigger pure wonder plus a personal stake — 'what does this mean for us?' — so viewers watch to the end and subscribe for the next impossible animal."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "biology",
+  "evolution",
+  "google flow"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "niche-2026-12-22-ai-word-origin-stories",
+ "title": "AI Word-Origin Stories (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Where everyday words really came from, told as 30-second animated mini-stories with a recurring cast — Greek harbours, medieval ovens, Viking shores. Videos in this niche have reached 168K/79.7K/43K/28.4K views.",
+ "image": "images/niches/niche-grid-ai-word-origin-stories.jpg",
+ "prompt": "Viral Facebook word-origin story Reel, [DURATION: 25-40 seconds], vertical 9:16, warm animated storybook style, vibrant saturated colours: [WORD: 'salary' / 'breakfast' / 'goodbye'], [HOOK (frame one, narrator): 'You say this word every day. It was never meant for you.'], [SCENE 1: the ancient world where the word was born — Roman soldiers paid in salt / a medieval baker at dawn], [SCENE 2: the word travels through centuries in one flowing transition], [PAYOFF: modern person using the word, narrator reveals the hidden meaning], same recurring animated cast, expressive faces, big readable captions, no watermark",
+ "howto": [
+  "Pick a word viewers own — salary, breakfast, goodbye — and verify its real origin before scripting.",
+  "Animate 6-9 short scenes in Kling with the same cast description pasted every time.",
+  "Structure: shocking claim → ancient scene → journey through time → modern payoff in the last 3 seconds."
+ ],
+ "tips": [
+  "Hook rule: 'You say this word every day' in frame one — personal ownership stops the scroll.",
+  "Caption trick: ask 'Which word should we do next?' — Facebook comments become your content calendar.",
+  "Cross-post the same Reel to Instagram and Shorts; this format travels unchanged.",
+  "Why it works: A word you use daily suddenly having a secret history feels like a gift — viewers share it to look clever, and every share restarts the reach cycle."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "word origin",
+  "etymology",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 91
 }
 ];
 
