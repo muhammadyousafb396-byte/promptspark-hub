@@ -29618,7 +29618,101 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 88
+},
+{
+ "id": "niche-2026-12-23-ai-bouncing-ball-physics-reels",
+ "title": "AI Bouncing Ball Physics Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Glowing balls, live counters and impossible rings — satisfying physics loops viewers cannot stop watching. Videos in this niche have reached 4.4M/3.8M/2.7M/1.9M views.",
+ "image": "images/niches/niche-grid-ai-bouncing-ball-physics-reels.jpg",
+ "prompt": "Viral Instagram bouncing-ball physics Reel, [DURATION: 20-45 seconds], vertical 9:16, glossy 3D simulation, vibrant neon colours on a dark background: [CHALLENGE: one glowing ball must clear 10 golden rings / balls multiply every time one escapes the circle / marble race through piano keys and gears], [COUNTER: big live ball counter top-centre that rises with every bounce], [PAYOFF: final ring cleared exactly as the counter hits the target, then seamless loop back to frame one], smooth physics, motion trails, satisfying bounce sounds, no people, no watermark",
+ "howto": [
+  "Pick ONE clear challenge per Reel: clear the rings, escape the circle, or reach a target count.",
+  "Generate/render the simulation in Kling (or any physics sim tool) with the counter visible from frame one.",
+  "End exactly where you started so the Reel loops seamlessly and watch time stacks."
+ ],
+ "tips": [
+  "Hook rule: show the counter and the impossible target in frame one — viewers stay to see if it makes it.",
+  "Caption trick: ask 'Will it clear the last ring?' — guesses in comments boost reach.",
+  "Post the same loop to TikTok and Shorts; physics needs no translation.",
+  "Why it works: A visible counter plus an unfinished challenge creates an open loop the brain must close — and the seamless replay quietly doubles watch time."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "physics simulation",
+  "satisfying",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "niche-2026-12-23-ai-hydraulic-press-simulations",
+ "title": "AI Hydraulic Press Simulations (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "A giant press, one colourful object, one deeply satisfying crush — rainbow jelly, toy cars, candy towers. Videos in this niche have reached 3.1M/2.4M/1.8M/1.2M views.",
+ "image": "images/niches/niche-grid-ai-hydraulic-press-simulations.jpg",
+ "prompt": "Viral TikTok hydraulic press simulation, [DURATION: 15-30 seconds], vertical 9:16, photorealistic 3D render, vibrant saturated colours: [OBJECT: rainbow layered jelly cube / red toy car / tower of macarons / stack of gold coins], [SETUP: object centred under a huge industrial hydraulic press, press already descending in frame one], [CRUSH: slow-motion flattening with glossy splash, cracks and sparks, ASMR crunch sounds], [REVEAL: press lifts to show the perfectly flat pancake, hold 1 second], dramatic workshop lighting, close-up camera, no people, no watermark",
+ "howto": [
+  "Choose one colourful, crushable object per video — jelly, candy, toy car, coins.",
+  "Generate in Veo 3 with the press already moving in frame one; keep the crush in slow motion.",
+  "Hold the flat reveal for a full second at the end — that is the screenshot moment."
+ ],
+ "tips": [
+  "Hook rule: press descending in frame one, object in danger — no intro, no logo.",
+  "Caption trick: 'What should we crush next?' turns comments into your content calendar.",
+  "Keep some cuts over 60 seconds (three objects in a row) for Creator Rewards.",
+  "Why it works: Destruction plus order — something messy becoming perfectly flat — is pure satisfaction, and every new object is a reason to follow for the next crush."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "hydraulic press",
+  "satisfying",
+  "veo 3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "niche-2026-12-23-ai-tech-rebuild-revenge-stories",
+ "title": "AI Tech Rebuild Revenge Stories (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Google Flow",
+ "difficulty": "Intermediate",
+ "desc": "They charged him to cancel — so he rebuilt their whole app. David-vs-Goliath tech stories told like mini documentaries. Videos in this niche have reached 1.87M/1.42M/986K/724K views.",
+ "image": "images/niches/niche-grid-ai-tech-rebuild-revenge-stories.jpg",
+ "prompt": "Viral faceless YouTube tech rebuild revenge story, [DURATION: 8-12 minutes / 45-second Short], 16:9, cinematic documentary style, vibrant saturated colours: [GIANT: famous software company that angered its users with a price hike / cancellation fee / deleted feature], [HERO: one lone developer in a garage at night], [HOOK (first 5 seconds, narrator): 'They charged him just to cancel. So he rebuilt their entire app — alone.'], [STRUCTURE: the insult → the lonely rebuild montage → launch day → the giant reacts], glowing monitors, giant corporate tower vs tiny garage scale contrast, curious calm narrator, big readable captions, no watermark",
+ "howto": [
+  "Pick a real David-vs-Goliath tech story and verify the facts and timeline first.",
+  "Generate scenes in Google Flow: the insult, the night rebuild, launch day, the giant's reaction.",
+  "Narrate as one continuous story — insult first, rebuild second, revenge payoff last."
+ ],
+ "tips": [
+  "Hook rule: state the insult in the first 5 seconds ('charged him to cancel') — anger is the click.",
+  "Title trick: 'He Rebuilt Adobe Alone' beats 'Indie Developer Story' — giant's name plus impossible feat.",
+  "Thumbnail: tiny garage versus giant tower, 3 words maximum.",
+  "Why it works: Everyone has been squeezed by a big company, so the lone builder's revenge feels personal — viewers watch to the end for the moment the giant notices."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "tech stories",
+  "documentary",
+  "google flow"
+ ],
+ "trending": true,
+ "popularity": 92
 }
+
 ];
 
 if (typeof module !== "undefined") {
