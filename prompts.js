@@ -29308,6 +29308,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 91
+},
+{
+ "id": "baby-penguin-carol-choir-veo3",
+ "title": "A Baby Penguin Conducts a Carol Choir of Baby Seals on the Ice — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One tiny penguin with a candy-cane baton, a choir of baby seals in scarves, and a carol that makes the whole ice shelf glow.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a moonlit ice shelf under green aurora ribbons, snow sparkling like sugar. A baby penguin in a red bow tie stands on an ice block conducting with a candy-cane baton. In front of him, twelve baby seals in knitted scarves sit in neat rows, opening their mouths in a joyful carol, musical notes turning into tiny glowing snowflakes that float upward. One seal sneezes a puff of snow, everyone giggles, then they sing the final note together as warm golden light blooms from the centre of the choir. Vibrant saturated colours, adorable painted 3D animation, sweet choral hums and happy seal squeaks, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the penguin conductor in frame one.",
+  "Generate 3 takes and pick the clearest sneeze-and-giggle moment.",
+  "Hold on the golden final note for the last two seconds.",
+  "Post as a YouTube Short and ask: 'Which seal is the loudest singer?'"
+ ],
+ "tips": [
+  "A tiny conductor with a huge choir is instant scale comedy and cuteness.",
+  "The glowing snowflake notes are the screenshot moment — keep them bright.",
+  "Series it: penguin choir, otter orchestra, fox bell-ringers — one ice concert a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "tiny-hedgehog-gift-sleigh-veo3",
+ "title": "A Tiny Hedgehog Pulls a Gift Sleigh Twice His Size Through the Snow — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "He is small, the sleigh is huge, and every present on it is for a friend who thought nobody remembered them.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy forest path at blue dusk, warm cottage windows glowing between pine trees. A tiny hedgehog in a green scarf strains happily in a harness, pulling a wooden sleigh twice his size stacked with colourful wrapped gifts and a small lantern swinging at the front. His little feet slip, he digs in, and the sleigh glides forward leaving heart-shaped tracks. He stops at a burrow door, nudges one gift off with his nose, rings a tiny bell, and hurries on as a surprised baby rabbit opens the door to find the present. Vibrant saturated colours, adorable painted 3D animation, soft snow crunches and a tiny bell, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the oversized sleigh visible in frame one.",
+  "Generate 3 takes and pick the sweetest door-opening reveal.",
+  "End on the rabbit's surprised face beside the gift.",
+  "Post on TikTok and ask: 'Who would you pull a sleigh for?'"
+ ],
+ "tips": [
+  "Small hero, huge load — viewers root for him in the first second.",
+  "The heart-shaped tracks are a detail people rewatch to spot.",
+  "Series it: hedgehog sleigh, mouse mail cart, mole gift train — one delivery a night."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-gingerbread-man-kling",
+ "title": "The Grumpy Gingerbread Man Who Refuses to Be Decorated — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Every gingerbread man wants icing. This one wants to be left plain — until he sees the plainest cookie of all feeling left out.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a warm bakery counter covered in icing bags, sprinkles and candy buttons. A grumpy gingerbread man with a frowning painted face dodges every decoration — ducking under a swirl of icing, shaking sprinkles off his head, hiding behind a rolling pin. Then he spots a tiny plain gingerbread baby sitting alone at the edge of the tray, undecorated and sad. His frown melts. He grabs the icing bag himself, decorates the baby with a rainbow smile and candy buttons, then proudly holds still while the baby scribbles a wobbly heart on his chest. Vibrant saturated colours, expressive cartoon 3D animation, comical squeaks and bakery sounds, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy gingerbread man filling frame one.",
+  "Generate 3 takes and pick the one where each dodge lands as a gag.",
+  "Cut on the lonely plain baby before the decorating begins.",
+  "Post on TikTok and ask: 'Plain or fully decorated — which are you?'"
+ ],
+ "tips": [
+  "Three dodges then one kind act — a joke anyone understands instantly.",
+  "The wobbly heart he accepts is the replay-and-share frame.",
+  "Series it: grumpy gingerbread, grumpy cupcake, grumpy donut — one bakery rebel a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "night-train-of-dreams-sora",
+ "title": "The Night Train That Carries Sleeping Children's Dreams to the Stars — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Every night a small golden train collects the dreams children whispered before sleep and delivers them to the stars that grant them.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: a quiet snowy village at midnight, bedroom windows glowing amber, chimneys breathing soft smoke. From each window, a tiny glowing bubble drifts out holding a child's dream — a flying bicycle, a healed grandmother, a puppy with a red bow. A small golden train with lantern headlights glides silently along a ribbon of light above the rooftops, collecting each bubble into its open carriages. The train climbs the light-ribbon into the sky, carriages full of glowing dreams, and releases them among the stars where they bloom into new constellations. Slow tracking camera, deep blue night versus warm gold light, gentle music-box melody, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the first dream bubble leaving a window as the opening image.",
+  "Generate 3 takes and pick the clearest dream-bubble details.",
+  "Add a calm voiceover line: 'Every dream gets collected. Every single one.'",
+  "Post on YouTube and ask: 'What dream would your bubble hold?'"
+ ],
+ "tips": [
+  "A train collecting dreams is a bedtime story parents forward to each other.",
+  "One bubble per window means every viewer finds their own dream in it.",
+  "Series it: dream train, wish boat, memory balloon — one night journey a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "frost-ferns-bloom-window-runway",
+ "title": "Frost Ferns Bloom Across a Window and Turn Into Real Flowers — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "On the coldest morning of the year, the frost on a cottage window grows into ferns, then blossoms into living winter flowers.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: extreme close-up of a cottage window at dawn, warm golden room light glowing behind the glass, snow falling softly outside. Delicate frost ferns begin creeping from the corners, branching in intricate crystal patterns across the pane. As the frost reaches the centre, the crystal ferns bloom — ice petals opening one by one into translucent white and pale-blue flowers with golden glowing centres. A child's fingertip touches the glass from inside and a ring of warmth melts a perfect circle, revealing the snowy garden beyond, framed by the frost flowers. Hyper-detailed crystal textures, vibrant icy blues against warm gold, soft glass chimes, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the bare window corners in frame one.",
+  "Generate 3 takes and pick the smoothest frost-blooming motion.",
+  "Slow the fingertip moment so viewers can screenshot the frost flowers.",
+  "Post as an Instagram Reel with a 'winter blooming' caption."
+ ],
+ "tips": [
+  "Frost turning into flowers is a transformation viewers watch twice.",
+  "The warm fingertip circle gives the cold scene a human heartbeat.",
+  "Series it: frost ferns, ice roses, crystal vines — one window garden a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "winter",
+  "dreamy",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-cherries-waterfall-flow",
+ "title": "Glossy Cherries Cascade Into a Ruby Waterfall Over Crushed Ice — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Thousands of jewel-red cherries pour in a glittering river over sparkling crushed ice — pure holiday satisfaction.",
+ "prompt": "Vertical 9:16 macro video, 8 seconds, ultra-satisfying slow motion: thousands of glossy deep-red cherries with green stems cascade in a thick shining river over sculpted steps of crushed ice. The cherries bounce and roll in waves, each one catching warm golden light, fine ice crystals sparkling like diamonds between them. The stream pours into a crystal bowl brimming with cherries and fresh mint, a few cherries leaping and settling in perfect slow motion, droplets of juice glistening. Ruby red against icy blue-white, hyper-detailed macro textures, vibrant saturated colour, soft tinkling fruit sounds, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the cherry cascade already flowing in frame one.",
+  "Generate 3 takes and pick the glossiest ice-sparkle detail.",
+  "Loop the pour seamlessly so the Reel replays without a visible cut.",
+  "Post on Facebook and ask: 'Cherries or strawberries on top?'"
+ ],
+ "tips": [
+  "Ruby on ice-blue is a palette that stops thumbs mid-scroll.",
+  "The stems bouncing in slow motion are what makes it rewatchable.",
+  "Series it: cherries, blackberries, frosted plums — one jewel waterfall a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "macro",
+  "google flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "snow-globe-village-midjourney",
+ "title": "Inside a Snow Globe Village Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A whole glowing village inside a snow globe on a mantelpiece — tiny skaters, a lit church, and snow that never stops falling.",
+ "prompt": "Cozy storybook illustration, a large glass snow globe on a wooden mantelpiece, inside it a miniature glowing village at dusk, tiny church with warm windows, frozen pond with miniature skaters, pine trees dusted with snow, lampposts glowing gold, soft snow swirling inside the glass, a sleeping cat curled beside the globe, garland and candles around the base, deep teal and warm amber palette, soft gouache texture, whimsical children's book style, ultra detailed --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the prompt, keeping --ar 4:5 for feed posts.",
+  "Generate a grid and upscale the version with the clearest tiny skaters.",
+  "Vary one element per post: village pond, church square, market street, night snowfall.",
+  "Post on Instagram and Facebook as a nightly snow-globe series.",
+  "Ask followers: 'Which tiny house in the globe is yours?'"
+ ],
+ "tips": [
+  "A world inside a globe is instant wonder in a single frame.",
+  "The sleeping cat beside it adds the warmth that earns the save.",
+  "Series it: snow globe village, snow globe harbour, snow globe forest — one tiny world a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "christmas",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "grandparent-skills-niche-finder-chatgpt",
+ "title": "Grandparent Skills Niche Finder — ChatGPT Prompt to Turn Old-World Skills Into a Creator Niche",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Hand-sewing, preserving, mending, storytelling — the skills grandparents carry are exactly what younger viewers are hungry to learn.",
+ "prompt": "Act as a creator-niche strategist who specialises in heritage skills and intergenerational content. I have access to [A GRANDPARENT / AN ELDER / MY OWN OLD SKILLS], we speak [LANGUAGES], we can film [INDOORS/OUTDOORS/BOTH], and I have [HOURS] hours a week and a phone. Help me build a channel around old-world skills younger people never learned: mending clothes, preserving food, hand tools, traditional recipes, repair tricks, weather wisdom, storytelling. Give me: (1) 12 skill angles, each with why younger viewers care now, how visual it is on camera, and why big channels cannot copy it, (2) for the best 5: the exact first 10 video titles, how to film each respectfully with just a phone, and the best platform for each (YouTube, TikTok, Facebook or Instagram), (3) how to make the elder the star while I stay behind the camera, including consent and comfort rules, (4) a 90-day filming plan that never exhausts them, (5) your single top pick and the first video to film this week. Be honest about which skills are too slow or too private for camera.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real elder and languages filled in.",
+  "Ask which skill has the least competition in your language.",
+  "Film the suggested first video this week, short and comfortable for them.",
+  "Let the elder approve every video before it posts — trust is the format.",
+  "Build the 90-day plan around their energy, not the algorithm."
+ ],
+ "tips": [
+  "Old skills plus a real elder is a niche nobody can fake or copy.",
+  "Younger viewers share these videos to parents and grandparents.",
+  "One skill, one pair of hands, one story — belonging in every upload."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "heritage",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "comment-to-video-lab-gemini",
+ "title": "Comment-to-Video Lab — Gemini Prompt to Turn Viewer Comments Into Tomorrow's Uploads",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Your comments are a free content calendar. This prompt mines them for questions, dares and stories your audience already asked for.",
+ "prompt": "Act as a short-form growth strategist who specialises in audience-led content. My channel is about [NICHE] on [PLATFORM], I post [FREQUENCY], and here are my last 20 viewer comments: [PASTE COMMENTS]. Help me turn comments into videos. Give me: (1) a sorted map of what viewers are really asking for — questions, challenges, disagreements, personal stories, requests — with counts, (2) 10 video ideas taken directly from these comments, each with the exact comment it came from, a title that quotes or answers it, and the opening line that credits the viewer, (3) a system for collecting better comments: the question to end every video with, and how to spot a comment worth a whole video, (4) rules for disagreements: when a critical comment becomes your best video and when to ignore it, (5) a 14-day plan mixing comment-videos with my own ideas so the channel never feels hijacked. Be specific to my niche and my actual comments, no generic advice.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real last 20 comments.",
+  "Film the top comment-video first and credit the viewer by name on screen.",
+  "End every video with the one collecting question Gemini gives you.",
+  "Keep a running list of comment ideas so you never face a blank page.",
+  "Compare views on comment-videos versus your own ideas after 14 days."
+ ],
+ "tips": [
+  "A video answering a named viewer makes every other viewer comment hoping to be next.",
+  "Comments are proven demand — no guessing what the audience wants.",
+  "Crediting viewers on screen turns an audience into a community."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "engagement",
+  "growth",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "creator-year-review-claude",
+ "title": "The Creator Year-in-Review Plan — Claude Prompt to Audit Your Year and Pick Next Year's Direction",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Before January plans, an honest December audit: what actually worked, what quietly drained you, and the one direction worth doubling down on.",
+ "prompt": "Act as a creator strategy advisor who runs honest year-end reviews. My channel is about [NICHE] on [PLATFORM] with [FOLLOWERS] followers. This year I posted [NUMBER] videos; my best three were [TITLES + VIEWS], my worst three were [TITLES + VIEWS], and the videos I enjoyed making most were [TITLES]. I earned roughly [AMOUNT] and spent about [HOURS] hours a week. Run my year-in-review in stages. Stage one, ask me what you still need: where viewers came from, what changed mid-year, and what I almost quit over. Stage two, once I answer: (1) the honest audit — which formats truly worked and which only felt good, with the evidence from my numbers, (2) my energy ledger: which videos gave energy back and which drained it, and the pattern underneath, (3) three possible directions for next year, each with the upside, the cost, and what I would have to stop doing, (4) your recommended direction and a 90-day starter plan with weekly posting targets I can actually sustain, (5) the one metric to watch monthly and the number that means change course. Be kind but do not flatter me — I need the true picture.",
+ "howto": [
+  "Open Claude and paste the prompt with your real numbers filled in.",
+  "Answer the stage-one questions honestly, especially what you almost quit over.",
+  "Pick one direction only — three half-directions is how years disappear.",
+  "Write the stop-doing list somewhere you will see it weekly.",
+  "Review the one metric monthly and act on the course-change number."
+ ],
+ "tips": [
+  "December honesty beats January motivation every single year.",
+  "The energy ledger matters as much as the view count for solo creators.",
+  "One direction with a stop list is a plan; five directions is a wish."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "instagram",
+  "strategy",
+  "planning",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 88
 }
 ];
 
