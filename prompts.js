@@ -30022,7 +30022,101 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 89
+},
+{
+ "id": "niche-2026-12-24-ai-influencer-vlogger-reels",
+ "title": "AI Influencer Vlogger Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "One consistent virtual influencer living a bright daily vlog life in 10-20 second Reels viewers treat like a real creator. Videos in this niche have reached 102.4M/84.6M/67.2M/48.9M views.",
+ "image": "images/niches/niche-grid-ai-influencer-vlogger-reels.jpg",
+ "prompt": "Viral Facebook AI influencer vlog Reel, [DURATION: 12-20 seconds], vertical 9:16, photorealistic selfie vlog: [CHARACTER: same cheerful young woman influencer every video, long dark wavy hair, gold hoop earrings, natural makeup], [SCENE: sunny luxury apartment coffee morning / colourful street market surprise / cozy journal routine / rooftop golden-hour laugh], [HOOK LINE: she opens mid-sentence with a surprising confession or discovery], handheld selfie camera, bright saturated colours, natural English voiceover, expressive reactions, quick cuts, no text, no watermark",
+ "howto": [
+  "Lock ONE character look and reuse her in every Reel — consistency builds a real following.",
+  "Generate 12-20 second scenes in Veo 3, opening mid-moment with a confession or surprise, never an intro.",
+  "Post daily at the same time so viewers treat her like a real vlogger they check in on."
+ ],
+ "tips": [
+  "Hook rule: first frame is her surprised face + a bold first line — Facebook rewards instant emotion.",
+  "Caption trick: ask a personal question ('Would you live here?') to pull comments from the 35-55 audience.",
+  "Label AI content honestly in the caption and keep scenes wholesome for monetization safety.",
+  "Why it works: A familiar face plus daily-life intimacy creates parasocial loyalty — viewers return for the person, not the topic, and every Reel compounds the last."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "ai influencer",
+  "vlog",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "niche-2026-12-24-ai-marble-generative-art-loops",
+ "title": "AI Marble Generative Art Loops (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Thousands of glossy marbles flowing into spirals, flowers and eyes — silent generative art loops that hold viewers to the final shape. Videos in this niche have reached 2.9M/2.4M/1.8M/1.3M views.",
+ "image": "images/niches/niche-grid-ai-marble-generative-art-loops.jpg",
+ "prompt": "Viral Instagram marble generative art loop, [DURATION: 15-30 seconds], vertical 9:16, glossy 3D render on deep black: [PATTERN: rainbow glass marbles swirling into a spiral galaxy / golden marbles blooming into a flower mandala / neon marbles flowing like a river / pearl marbles assembling into a giant eye], [MOTION: marbles stream in from the edges and lock into the final shape piece by piece], [LOOP: final shape dissolves back into the opening swirl seamlessly], saturated colours, sparkling reflections, satisfying clicks, no people, no text, no watermark",
+ "howto": [
+  "Pick ONE final shape per Reel — flower, eye, spiral — so viewers wait for the reveal.",
+  "Generate in Kling with marbles flowing in continuously; keep the background pure black for contrast.",
+  "Loop the ending into the opening frame so replays stack watch time silently."
+ ],
+ "tips": [
+  "Hook rule: start mid-swirl with colours already moving — motion in frame one stops the thumb.",
+  "Caption trick: 'Wait for the final shape 👀' plus a guess question drives comments and saves.",
+  "Post the same loop to TikTok and Shorts; silent art needs no translation.",
+  "Why it works: Order emerging from chaos is deeply satisfying, and the unfinished pattern keeps the brain watching until the shape completes — then the loop restarts it."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "generative art",
+  "satisfying",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "niche-2026-12-24-ai-gaming-tips-news",
+ "title": "AI Gaming Tips & News (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One hidden game trick, secret location or update explained in 60 seconds over cinematic AI gameplay visuals. Videos in this niche have reached 6.4M/4.9M/3.7M/2.6M views.",
+ "image": "images/niches/niche-grid-ai-gaming-tips-news.jpg",
+ "prompt": "Viral TikTok gaming tips video, [DURATION: 60-75 seconds], vertical 9:16, cinematic AI game visuals: [GAME: blocky voxel sandbox / futuristic racer / battle arena], [TIP: hidden treasure cave entrance / secret shortcut only pros use / one setting that doubles your aim], [STRUCTURE: open on the secret already working, then show the 3 exact steps to reach it], fast energetic voiceover, neon saturated colours, zoom-ins on each step, end with 'Part 2 has the rarer one', no readable text, no watermark",
+ "howto": [
+  "Pick one specific secret per video — a location, setting or shortcut players can copy today.",
+  "Generate the gameplay visuals in Veo 3 and narrate the 3 steps fast, result first.",
+  "End on a rarer secret teaser so gamers follow for Part 2."
+ ],
+ "tips": [
+  "Hook rule: show the reward working in frame one, explain after — proof before steps.",
+  "Caption trick: '99% of players miss this' + the game name pulls search and shares.",
+  "Keep videos over 60 seconds for Creator Rewards eligibility.",
+  "Why it works: Gamers save and share anything that gives them an edge, and a secret most players miss triggers instant curiosity plus comment debates."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "gaming",
+  "tips",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 92
 }
+
 ];
 
 if (typeof module !== "undefined") {
