@@ -29712,7 +29712,317 @@ const PROMPTS = [
  "trending": true,
  "popularity": 92
 }
-
+,
+{
+ "id": "baby-reindeer-first-gift-veo3",
+ "title": "A Baby Reindeer Delivers His Very First Gift on Christmas Eve — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "His antlers are tiny, the gift is bigger than he is, and tonight a baby reindeer has one very important delivery to make.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy pine forest at Christmas Eve dusk, warm cottage lights glowing far below. A baby reindeer with tiny antlers and a red scarf struggles to carry a gift box bigger than himself, tied with a golden ribbon. He slips on the ice, the box bounces, he catches it with his nose, then takes three wobbly running steps and leaps into the air, little legs kicking. He lands softly on a cottage roof, nudges the gift down the chimney, and watches golden light burst from the windows below as a child inside gasps with joy. Vibrant saturated colours, adorable painted 3D animation, jingle bells and happy squeaks, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the oversized gift visible in frame one.",
+  "Generate 3 takes and pick the wobbliest, cutest first flight.",
+  "Hold on the golden windows glowing for the final two seconds.",
+  "Post as a YouTube Short and ask: 'What was inside his first gift?'"
+ ],
+ "tips": [
+  "A tiny hero with an impossible load earns the root-for-him reaction instantly.",
+  "The chimney drop with light bursting from windows is the shareable payoff.",
+  "Series it: first gift, first snowstorm delivery, first lost present — one flight a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "christmas",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-fox-lantern-lighter-veo3",
+ "title": "A Tiny Fox Lights Every Lantern in the Village on the Longest Night — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One small fox, one box of matches, and a whole dark village waiting for its Christmas Eve lights.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snow-covered village in deep blue twilight, every lantern dark. A tiny orange fox in a knitted green vest trots down the cobbled lane carrying a glowing matchbox lantern in his mouth. He stops at each lamppost, stands on his hind legs, and lights it — warm golden light blooming across the snow one lamp at a time. Windows begin to glow in answer, a baker opens his door with a tray of buns for the fox, and the final wide shot shows the whole village shining like a string of stars while the fox sits proudly in the middle of the lane. Vibrant saturated colours, cozy painted 3D animation, soft snow crunches and a tiny bell, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the dark village and single lantern in frame one.",
+  "Generate 3 takes and pick the smoothest lamp-by-lamp lighting.",
+  "End on the wide glowing village with the fox centred.",
+  "Post on TikTok and ask: 'Who lights the lights in your town?'"
+ ],
+ "tips": [
+  "Dark to glowing, one lamp at a time, is a transformation viewers finish watching.",
+  "The baker's thank-you buns give the cozy scene its emotional beat.",
+  "Series it: fox lamplighter, owl postman, mouse baker — one village job a night."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "grumpy-reindeer-bells-kling",
+ "title": "The Grumpy Reindeer Who Refuses to Wear His Bells — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Every reindeer jingles on Christmas Eve. This one has buried his bells in the snow — until a lost fawn needs to hear him coming.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a festive stable yard strung with lights, reindeer prancing past wearing golden bells. One grumpy reindeer shakes his bells off, kicks them into a snowdrift, and covers his ears at every jingle. Then, from the dark forest edge, a tiny lost fawn cries, unable to find the stable. The grumpy reindeer stares at the snowdrift, sighs the biggest sigh in reindeer history, digs his bells out, and gallops into the trees jingling as loudly as he can. The fawn follows the sound home, and the final shot shows the grumpy reindeer pretending not to smile while the fawn sleeps against his bells. Vibrant saturated colours, expressive cartoon 3D animation, comical jingles and snorts, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a text-to-video generation in 9:16.",
+  "Paste the full prompt, keeping the grumpy reindeer shaking off bells in frame one.",
+  "Generate 3 takes and pick the one with the biggest sigh.",
+  "Cut on the lost fawn's cry before the rescue gallop.",
+  "Post on TikTok and ask: 'Team jingle or team silence?'"
+ ],
+ "tips": [
+  "Grumpy character forced into kindness is a comedy formula that never fails.",
+  "The buried bells becoming the rescue signal makes the story feel complete.",
+  "Series it: grumpy reindeer, grumpy elf, grumpy snowman — one holiday rebel a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "facebook",
+  "comedy",
+  "christmas",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "inside-a-christmas-card-sora",
+ "title": "The Village That Wakes Up Inside a Christmas Card — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Every December, a painted village on a Christmas card comes alive for exactly one night — and tonight, someone is watching.",
+ "prompt": "Cinematic 16:9 story video, 12 seconds, painterly realism: a vintage Christmas card propped on a mantelpiece beside candles, painted with a snowy village, a church and a frozen pond. As the clock strikes midnight, the painted scene begins to move — tiny painted skaters glide across the pond, church windows glow, painted snow starts falling inside the card. The camera slowly pushes into the card until we are inside the village, walking its painted street as a tiny painted postman waves at us. Then we pull back out to the mantelpiece, where an elderly hand gently touches the card and whispers, 'Merry Christmas, old friends.' Deep teal and warm gold, visible brushstrokes, gentle piano, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new generation in 16:9 for a story cut, or 9:16 for Shorts.",
+  "Paste the full prompt, keeping the still card and candles as the opening image.",
+  "Generate 3 takes and pick the smoothest push into the painting.",
+  "Add a calm voiceover line: 'Some places only exist one night a year.'",
+  "Post on YouTube and ask: 'Which Christmas card from your childhood do you still remember?'"
+ ],
+ "tips": [
+  "A painting coming alive is wonder adults forward to each other in December.",
+  "The elderly hand at the end turns a visual trick into a memory story.",
+  "Series it: Christmas card village, birthday card garden, postcard harbour — one card a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "story",
+  "christmas",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "paper-stars-constellation-runway",
+ "title": "Paper Stars Fold Themselves and Rise Into a Constellation — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "On a quiet desk, flat sheets of golden paper fold into stars, lift off, and arrange themselves into a glowing constellation.",
+ "prompt": "Vertical 9:16 cinematic video, 8 seconds: a wooden desk at night beside a frosty window, flat sheets of gold and cream paper scattered under warm lamplight. One sheet begins folding itself — creases appearing in sequence — until it becomes a perfect origami star that lifts gently into the air, glowing from within. Dozens more sheets fold and rise, swirling upward in a slow spiral, then settle into a constellation shape above the desk, each star pulsing softly like a heartbeat. The camera tilts up as the constellation reflects in the frosty window, doubling the stars. Hyper-detailed paper textures, vibrant gold against deep blue night, soft paper rustles and chimes, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the flat paper sheets in frame one.",
+  "Generate 3 takes and pick the clearest self-folding sequence.",
+  "Slow the constellation settle so viewers can screenshot the star shape.",
+  "Post as an Instagram Reel with a 'make a wish' caption."
+ ],
+ "tips": [
+  "Self-folding paper is origami magic viewers watch to the last crease.",
+  "The window reflection doubling the stars is the detail people rewatch for.",
+  "Series it: paper stars, paper cranes, paper moons — one desk constellation a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "dreamy",
+  "origami",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "candied-orange-slices-waterfall-flow",
+ "title": "Glossy Candied Orange Slices Cascade Into a Golden Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Hundreds of jewel-like candied orange slices pour in a glowing amber river over sparkling sugar crystals — pure festive satisfaction.",
+ "prompt": "Vertical 9:16 macro video, 8 seconds, ultra-satisfying slow motion: hundreds of glossy candied orange slices, translucent amber with visible citrus segments, cascade in a thick shining river over sculpted steps of sparkling sugar crystals. The slices slide and tumble in waves, each one catching warm golden light like stained glass, fine sugar crystals glittering between them. The stream pours onto a dark slate platter dusted with powdered sugar, slices settling in overlapping layers, a few landing in perfect slow motion with tiny sugar puffs. Amber and gold against deep slate, hyper-detailed macro textures, vibrant saturated colour, soft crystalline tinkling, seamless loop, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the orange cascade already flowing in frame one.",
+  "Generate 3 takes and pick the most translucent, stained-glass slices.",
+  "Loop the pour seamlessly so the Reel replays without a visible cut.",
+  "Post on Facebook and ask: 'Candied orange or candied lemon?'"
+ ],
+ "tips": [
+  "Translucent amber slices read as jewels, not food — that stops the scroll.",
+  "The sugar-crystal steps glittering between slices keep eyes locked.",
+  "Series it: candied orange, candied kiwi, candied pineapple — one jewel waterfall a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "macro",
+  "google flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "christmas-eve-market-midjourney",
+ "title": "Christmas Eve Market Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "Lantern-lit wooden stalls, steam rising from cocoa mugs, and a giant tree in the square — the whole market glowing on its busiest night.",
+ "prompt": "Cozy storybook illustration, a Christmas Eve market in a snowy town square at dusk, rows of wooden stalls with striped awnings and warm lantern light, steam curling from mugs of hot cocoa, a giant decorated tree glowing in the centre, tiny bundled-up shoppers carrying gift boxes, a brass band of animal musicians in scarves, snow falling softly through golden light, deep teal and warm amber palette, soft gouache texture, whimsical children's book style, ultra detailed --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the prompt, keeping --ar 4:5 for feed posts.",
+  "Generate a grid and upscale the version with the clearest market stalls.",
+  "Vary one element per post: cocoa stall, toy stall, tree lighting, brass band.",
+  "Post on Instagram and Facebook as a nightly market series.",
+  "Ask followers: 'Which stall do you visit first?'"
+ ],
+ "tips": [
+  "A glowing market at dusk is instant December nostalgia in one frame.",
+  "The animal brass band gives viewers a detail to hunt for and comment on.",
+  "Series it: market square, market morning, market closing time — one scene a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "christmas",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "small-town-heroes-niche-finder-chatgpt",
+ "title": "Small-Town Heroes Niche Finder — ChatGPT Prompt to Turn Local Legends Into a Creator Niche",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Every small town has a beloved baker, a one-man repair shop, a coach who changed lives — and almost nobody is filming them.",
+ "prompt": "Act as a creator-niche strategist who specialises in local, human-interest storytelling. I live in or near [TOWN/REGION], I speak [LANGUAGES], I can film with [PHONE/CAMERA], and I have [HOURS] hours a week. Help me build a channel celebrating small-town heroes: the baker up at 3am, the last traditional craftsman, the volunteer coach, the shopkeeper everyone trusts, the person who quietly helps the whole street. Give me: (1) 12 hero archetypes to look for, each with why viewers far beyond my town will care, how filmable their day is, and why big channels cannot copy this, (2) for the best 5: the exact first 3 video titles, how to approach them respectfully for permission, and the best platform for each (YouTube, TikTok, Facebook or Instagram), (3) a simple filming pattern for one hero story in under 2 hours, (4) a 90-day plan of one hero a week, (5) your single top pick for my first hero and the exact opening line of the video. Be honest about privacy, consent and which stories to never film.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real town and languages filled in.",
+  "Ask which hero archetype has the least competition in your language.",
+  "Approach the suggested first hero this week with the permission script.",
+  "Film short, warm and respectful — one hero, one day, one story.",
+  "Post the first story and ask viewers: 'Who is the hero of your town?'"
+ ],
+ "tips": [
+  "Local heroes are a niche big channels physically cannot copy — you live there.",
+  "Viewers nominating their own town heroes turns comments into your casting list.",
+  "One hero a week is a pace a solo creator can hold for years."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "niche-discovery",
+  "storytelling",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 89
+},
+{
+ "id": "series-cliffhanger-lab-gemini",
+ "title": "Series Cliffhanger Lab — Gemini Prompt to End Every Short on a Question Viewers Must Answer",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Views bring people in; cliffhangers bring them back tomorrow. This prompt designs endings that make part two unmissable.",
+ "prompt": "Act as a short-form series strategist who designs cliffhangers for YouTube Shorts, TikTok, Facebook Reels and Instagram Reels. My niche is [NICHE], my series idea is [SERIES IDEA], each episode is [LENGTH] seconds, and my audience is [AUDIENCE]. Design my cliffhanger system: (1) 10 cliffhanger types that fit my niche (the interrupted reveal, the wrong-door choice, the countdown, the unanswered message, the vote), each with a worked example ending line and final frame description, (2) a 14-episode arc map showing how each ending opens the next episode, (3) the exact first 2 seconds of the next episode that pays off the previous cliffhanger without boring new viewers, (4) comment prompts that make viewers predict the outcome, and how to use their predictions, (5) cliffhanger mistakes that make viewers feel tricked and unfollow, with fixes. Keep every cliffhanger honest — the payoff must always arrive.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real niche and series idea filled in.",
+  "Pick the 3 cliffhanger types that fit your format best.",
+  "Map your next 14 episodes using the arc before filming episode one.",
+  "End every Short on the designed question, never on a summary.",
+  "Reply to prediction comments with the next episode link."
+ ],
+ "tips": [
+  "A series with honest cliffhangers converts casual viewers into daily regulars.",
+  "Prediction comments are algorithm gold and free script research.",
+  "Paying off yesterday's cliffhanger in 2 seconds keeps new viewers too."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "instagram",
+  "hooks",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "one-channel-focus-plan-claude",
+ "title": "The One-Channel Focus Plan — Claude Prompt to Pick One Channel and Grow It for a Full Year",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Five half-grown channels or one channel that actually breaks out? This prompt forces the choice and builds the year around it.",
+ "prompt": "Act as a creator strategy coach who has seen solo creators spread across too many channels. I currently run or am considering these channels: [LIST EACH CHANNEL: NICHE, PLATFORM, FOLLOWERS, VIEWS LAST 30 DAYS, HOURS IT TAKES WEEKLY]. I have [TOTAL HOURS] hours a week and my income goal is [GOAL]. Help me choose ONE focus channel for the next 12 months: (1) score each channel honestly on growth momentum, monetization potential, my energy for it, and how copyable it is, (2) recommend the single winner and say plainly what happens to the others (pause, archive, or 1 post a month), (3) build a 12-month plan for the winner in 4 quarters: content pillars, upload rhythm I can actually hold, one experiment per quarter, and the metric that decides if it is working, (4) a weekly schedule inside my real hours, including rest, (5) the 3 temptations that will try to pull me back to the other channels and what to do instead. Be direct: if none of my channels deserves a year, say so and tell me what to test instead.",
+ "howto": [
+  "Open Claude and paste the prompt with your real channel numbers filled in.",
+  "Be honest with the hours and energy scores — the plan depends on them.",
+  "Announce the focus channel and pause the others the same week.",
+  "Follow the quarterly experiment and judge it by the named metric only.",
+  "Review the scores again in 90 days before changing anything."
+ ],
+ "tips": [
+  "One channel getting all your hours compounds; five channels split them.",
+  "A written pause plan for the other channels stops guilt-posting.",
+  "Quarterly experiments keep the year fresh without changing direction monthly."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "strategy",
+  "planning",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 89
+}
 ];
 
 if (typeof module !== "undefined") {
