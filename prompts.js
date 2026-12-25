@@ -30116,7 +30116,317 @@ const PROMPTS = [
  "trending": true,
  "popularity": 92
 }
-
+,
+{
+ "id": "baby-penguin-christmas-morning-veo3",
+ "title": "A Baby Penguin Wakes the Whole Village on Christmas Morning — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "He cannot wait one more minute — so a baby penguin with a tiny bell wakes every cottage in the village himself.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village at Christmas morning dawn, pink and gold sky, every cottage still asleep. A baby penguin wearing a red Santa hat waddles down the lane ringing a golden hand bell as loud as he can, belly-sliding between cottages. One by one windows burst open with warm light, children in pyjamas gasp and wave, a baker throws open his door with steaming buns, and the whole village pours into the lane laughing in the snow. The baby penguin ends centre-frame, bell raised high, doing a proud little spin as golden confetti snow falls. Vibrant saturated colours, adorable painted 3D animation, cheerful bells and happy squeaks, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the bell-ringing penguin in frame one.",
+  "Generate 3 takes and pick the funniest belly-slide.",
+  "Hold on the proud spin with golden snow for the final two seconds.",
+  "Post as a YouTube Short and ask: 'Who wakes your house on Christmas morning?'"
+ ],
+ "tips": [
+  "A tiny hero with a loud mission earns the root-for-him reaction instantly.",
+  "Windows bursting open one by one is a satisfying, shareable chain reaction.",
+  "Series it: Christmas morning, New Year morning, first day of spring — one wake-up call a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "christmas",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-mice-decorate-giant-tree-veo3",
+ "title": "Tiny Mice Decorate a Giant Christmas Tree From the Inside — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Inside the branches of a giant Christmas tree, a team of tiny mice is running the most adorable decorating operation ever.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: inside the glowing branches of a giant Christmas tree, warm fairy lights everywhere. A team of tiny mice in knitted scarves works like a cheerful crew: one mouse rides a bauble like a swing to hang it, two mice pass a golden star up a ladder of candy canes, another slides down a tinsel ribbon holding a string of lights. The camera pulls back through the branches to reveal the whole tree blazing with colour in a cozy living room, the tiny mice waving from the branches. Vibrant saturated colours, cozy painted 3D animation, soft squeaks and jingling baubles, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting inside the branches for the reveal.",
+  "Generate 3 takes and pick the clearest pull-back reveal.",
+  "Hold on the full glowing tree for the final two seconds.",
+  "Post on TikTok and ask: 'Which mouse job would you pick?'"
+ ],
+ "tips": [
+  "The inside-the-tree viewpoint is a fresh angle viewers have not seen before.",
+  "A crew of tiny workers doing one big job is endlessly rewatchable.",
+  "Series it: decorating, gift-wrapping, cookie-baking — one mouse crew job a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "animals",
+  "christmas",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-snowman-christmas-sweater-kling",
+ "title": "The Grumpy Snowman Who Refuses to Wear His Christmas Sweater — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Everyone in the village got a Christmas sweater. The snowman would rather melt than wear his.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a snowy village square on Christmas Day, villagers and animals all wearing matching red Christmas sweaters. In the centre stands a grumpy snowman with crossed stick arms, glaring at a tiny knitted sweater a baby rabbit is holding up to him. He shakes his head, turns away, then peeks back. The rabbit's ears droop. The snowman sighs a puff of frost, squeezes into the sweater — it stretches comically over his round belly — and the whole square cheers as he tries not to smile, carrot nose twitching. Vibrant saturated colours, funny painted 3D animation, comic grumbles and crowd cheers, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the sweater standoff in frame one.",
+  "Generate 3 takes and pick the best almost-smile at the end.",
+  "Hold on the stretched sweater and twitching carrot nose.",
+  "Post on TikTok and ask: 'Who in your family is this snowman?'"
+ ],
+ "tips": [
+  "Grumpy character plus one sweet kid is a proven comedy formula.",
+  "The almost-smile ending drives comments and shares from families.",
+  "Series it: grumpy snowman vs scarf, vs carol singing, vs group photo."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "christmas",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "last-letter-to-santa-sora",
+ "title": "The Last Letter to Santa Arrives One Day Late — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Christmas is over, the sleigh is parked — then one small envelope slides under the North Pole door.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: the quiet North Pole workshop on Christmas morning, elves asleep, fairy lights dimmed. A small crumpled envelope slides under the great wooden door. An old elf picks it up, reads it, and his eyes widen — he rings the big brass bell. Doors burst open, reindeer gallop into harness, Santa pulls on his coat laughing, and the sleigh launches into a pink dawn sky trailing golden sparkles, one last gift glowing in the back. Vibrant saturated colours, emotional painted 3D animation, a single bell then joyful orchestral swell, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the envelope slide as the opening hook.",
+  "Generate 3 takes and pick the strongest bell-ring reaction.",
+  "Hold on the dawn launch with golden sparkles to close.",
+  "Post as a YouTube Short and ask: 'What would your late letter say?'"
+ ],
+ "tips": [
+  "A story that starts after Christmas ends is a fresh, emotional angle.",
+  "The one-last-gift mystery makes viewers comment their guesses.",
+  "Series it: late letters, lost gifts, forgotten wishes — one rescue a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "christmas",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "frost-flowers-window-garden-runway",
+ "title": "Frost Flowers Bloom Across a Window and Grow Into a Real Garden — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "It starts as frost on glass — then the flowers keep growing, right off the window and into the room.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: extreme close-up of a frosty window on Christmas morning, delicate ice ferns spreading across the glass in real time. The frost flowers gain colour — soft pink, violet, gold — then lift off the glass as real glowing blossoms, drifting into a cozy room and arranging themselves into a floating garden around a steaming mug and an open book. One blossom lands on the book's page and opens like a tiny sunrise. Seamless loop back to plain frost. Vibrant saturated colours, magical painted animation, soft chimes and gentle piano, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on plain frost for the transformation.",
+  "Generate 3 takes and pick the smoothest loop point.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending audio."
+ ],
+ "tips": [
+  "Frost-to-flowers is a transformation viewers replay to catch the moment.",
+  "Cozy window scenes save and share heavily in winter feeds.",
+  "Series it: frost garden, frost forest, frost ocean — one window a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-cherries-cream-waterfall-flow",
+ "title": "Glossy Cherries Cascade Into a Cream Waterfall Over Warm Cake — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Shiny red cherries, thick pouring cream, warm golden cake — the most satisfying Christmas dessert loop on the feed.",
+ "prompt": "Vertical 9:16 macro food animation, 8 seconds: extreme close-up of a warm golden Christmas cake on a festive table, fairy lights bokeh behind. Glossy deep-red cherries cascade from above in slow motion, bouncing softly and piling into a glistening mound, then thick white cream pours over them in a smooth waterfall, coating every cherry before pooling and dripping down the cake's sides. A final cherry drops in the centre with a tiny cream splash. Seamless loop. Vibrant saturated colours, ultra-detailed macro food cinematography, soft pouring and gentle plop sounds, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the cherry cascade in frame one.",
+  "Generate 3 takes and pick the glossiest cream pour.",
+  "Check the loop point where the final cherry lands.",
+  "Post as a Facebook Reel and ask: 'Cream or custard on yours?'"
+ ],
+ "tips": [
+  "Glossy fruit plus pouring cream is a proven satisfying combination.",
+  "The cream-vs-custard question sparks friendly comment debates.",
+  "Series it: cherries, strawberries, candied oranges — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "christmas-morning-village-midjourney",
+ "title": "Christmas Morning Village Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "Golden windows, fresh snow, and a village just waking up — a full pack of Christmas morning illustrations ready to post.",
+ "prompt": "cozy storybook illustration of a small snow-covered village on Christmas morning, golden light glowing in every cottage window, fresh footprints in sparkling snow, a giant decorated Christmas tree in the village square, children in colourful scarves pulling a sled, a baker carrying a tray of steaming buns, pink and gold dawn sky, falling snowflakes catching the light, warm nostalgic children's book style, rich saturated colours, highly detailed --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the prompt as-is.",
+  "Generate 4 variations and upscale the warmest, brightest one.",
+  "Re-run with one change each time: market square, ice pond, train station, bakery lane.",
+  "Post one illustration per day as a Christmas morning series.",
+  "Ask followers: 'Which cottage would you wake up in?'"
+ ],
+ "tips": [
+  "Golden windows against blue snow is the most saved winter colour palette.",
+  "A daily series from one prompt builds a loyal seasonal audience.",
+  "Print-ready storybook style also sells as cards and wallpapers."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "christmas",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "forgotten-traditions-niche-finder-chatgpt",
+ "title": "Forgotten Traditions Niche Finder — ChatGPT Prompt to Turn Vanishing Customs Into a Creator Niche",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Every culture has traditions quietly disappearing — and almost nobody is filming them before they are gone.",
+ "prompt": "Act as a creator-niche strategist who specialises in cultural heritage storytelling. I am from [COUNTRY/REGION], I speak [LANGUAGES], I can film with [PHONE/CAMERA], and I have [HOURS] hours a week. Help me build a channel documenting forgotten and vanishing traditions: crafts, foods, festivals, games, greetings, wedding and harvest customs that younger generations are abandoning. Give me: (1) 12 tradition categories to hunt for, each with why viewers worldwide will care, how filmable it is, and why big channels cannot copy it, (2) for the best 5: the exact first 3 video titles, how to find and approach the last practitioners respectfully, and the best platform for each (YouTube, TikTok, Facebook or Instagram), (3) a simple filming pattern for one tradition in under 2 hours, (4) a 90-day plan of one tradition a week, (5) your single top pick for my first video and its exact opening line. Be honest about consent, sacred customs never to film, and accuracy.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real region and languages filled in.",
+  "Ask which tradition category has the least competition in your language.",
+  "Find the first practitioner this week using the approach script.",
+  "Film short, warm and respectful — one tradition, one elder, one story.",
+  "Post the first video and ask viewers: 'What tradition is disappearing in your town?'"
+ ],
+ "tips": [
+  "Vanishing traditions are a niche big channels physically cannot copy — you live there.",
+  "Viewers nominating their own traditions turns comments into your filming list.",
+  "Heritage content earns loyal, older, high-watch-time audiences on Facebook and YouTube."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "niche-discovery",
+  "culture",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "first-three-seconds-hook-lab-gemini",
+ "title": "First-Three-Seconds Lab — Gemini Prompt to Rewrite Any Opening Until Viewers Cannot Swipe Away",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Your video is not failing at second thirty. It is failing at second one — this prompt fixes the opening.",
+ "prompt": "Act as a short-form retention specialist who obsesses over the first 3 seconds of YouTube Shorts, TikTok, Facebook Reels and Instagram Reels. My niche is [NICHE], my next video idea is [IDEA], my current opening line/frame is [CURRENT OPENING], and my audience is [AUDIENCE]. Rebuild my opening: (1) diagnose exactly why my current opening loses viewers, in plain words, (2) give me 10 rewritten openings using different hooks (mid-action start, impossible question, visible payoff first, wrong-way demo, countdown, before/after flash), each with the exact first frame description and first spoken line, (3) rank the 10 by likely retention for my niche and explain the top pick, (4) show how each top-3 opening must connect to second 4-10 so viewers stay, (5) give me a simple A/B test plan: post two versions, what numbers to compare, and how to read the result. No clickbait that the video does not pay off.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real idea and current opening filled in.",
+  "Pick the top-ranked opening and film it exactly as described.",
+  "Post the A/B versions on different days at the same time.",
+  "Compare retention at 3 seconds, not total views, to pick the winner.",
+  "Feed the winner back into Gemini to build your personal hook library."
+ ],
+ "tips": [
+  "Most creators fix titles and thumbnails while the real leak is second one.",
+  "A personal hook library compounds — every video starts stronger than the last.",
+  "Honest hooks that pay off build trust and returning viewers."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "instagram",
+  "hooks",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-2027-one-page-plan-claude",
+ "title": "The Creator 2027 One-Page Plan — Claude Prompt to Fit Your Whole Year on a Single Page",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "If your plan needs a spreadsheet to understand, you will not follow it. One page, one year, no excuses.",
+ "prompt": "Act as a creator strategy coach who turns messy ambitions into one clear page. My channel/niche is [NICHE + PLATFORM], my current followers and average views are [NUMBERS], I have [HOURS] hours a week, my income goal for 2027 is [GOAL], and my biggest weakness last year was [WEAKNESS]. Build my one-page 2027 plan: (1) one sentence that defines the year (the single outcome that matters), (2) 4 quarterly missions, each with one measurable target and one experiment, (3) my weekly rhythm inside my real hours, including one full rest day, (4) the 3 numbers I check every Sunday and what each number tells me to do, (5) my stop-doing list: 5 things from last year I officially quit, (6) the exact words to write at the top of the page for the days I want to give up. Keep the whole plan short enough to print on one page and pin above my desk.",
+ "howto": [
+  "Open Claude and paste the prompt with your real numbers filled in.",
+  "Print the one-page plan and pin it where you film or edit.",
+  "Check the 3 Sunday numbers every week, no exceptions.",
+  "Judge each quarter by its one measurable target only.",
+  "Re-run the prompt in 90 days with fresh numbers to update the page."
+ ],
+ "tips": [
+  "A plan you can see on one page beats a perfect plan buried in an app.",
+  "A written stop-doing list frees more hours than any productivity trick.",
+  "Quarterly missions keep the year fresh without changing direction monthly."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "strategy",
+  "planning",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
+}
 ];
 
 if (typeof module !== "undefined") {
