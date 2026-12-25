@@ -30426,7 +30426,101 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2026-12-25-ai-animated-life-stories",
+ "title": "AI Animated Life Stories (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Emotional 3D animated life stories where a poor or lonely hero earns a life-changing payoff — the highest-earning faceless animation format. Videos in this niche have reached 2.8M/2.1M/1.6M/1.2M views.",
+ "image": "images/niches/niche-grid-ai-animated-life-stories.jpg",
+ "prompt": "Viral YouTube animated life story, [DURATION: 8-14 minutes long-form or 60-second Short], glossy 3D Pixar-style animation, vibrant saturated colours: [HERO: poor orphan boy with a torn backpack / lonely grandmother / brave girl in a red hoodie], [WOUND: the one unfair thing that broke his life, shown in the first 10 seconds], [JOURNEY: 5 escalating scenes where he chooses kindness when it costs him most], [TWIST: the stranger he helped returns with a life-changing secret], [PAYOFF: tearful reunion / golden city gate opens / dream finally reached], warm emotional narrator voiceover, cinematic lighting, expressive faces, no text, no watermark",
+ "howto": [
+  "Write the story backwards from the payoff — the reunion or reveal is the whole video.",
+  "Generate each scene in Veo 3 keeping the SAME hero design, outfit and colours in every clip.",
+  "Open on the wound in frame one, then stack kindness choices until the twist pays off."
+ ],
+ "tips": [
+  "Hook rule: first 10 seconds show the injustice or loss — viewers stay to see it fixed.",
+  "Title trick: 'The Poor Boy Who Shared His Last Bread…' — hero + sacrifice + open loop.",
+  "Pin a comment asking 'What would you have done?' to farm emotional replies.",
+  "Why it works: Viewers project themselves into the hero, so every kindness feels like their own — and the delayed payoff makes leaving before the reunion feel impossible."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "animated stories",
+  "emotional",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 96
+},
+{
+ "id": "niche-2026-12-25-ai-photoreal-baby-adult-reels",
+ "title": "AI Photoreal Baby Doing Adult Jobs Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One adorable photoreal baby running an office, a kitchen, a cockpit and a cafe — impossible-cute Reels the whole family shares. Videos in this niche have reached 70.4M/54.2M/38.6M/27.3M views.",
+ "image": "images/niches/niche-grid-ai-photoreal-baby-adult-reels.jpg",
+ "prompt": "Viral Facebook photoreal baby Reel, [DURATION: 10-20 seconds], vertical 9:16, photorealistic: [BABY: same chubby baby with big expressive eyes every video], [JOB: serious CEO in a tiny suit on a phone call / chef flipping a pancake / pilot giving thumbs up in a cockpit / barista pouring latte art], [GAG: one funny adult moment — signing papers, tasting the soup, checking the flight plan], bright saturated colours, expressive reactions, natural baby giggles and ambient sound, quick cuts, no text, no watermark",
+ "howto": [
+  "Lock ONE baby look and reuse him in every Reel so followers recognise 'the boss baby' instantly.",
+  "Generate 10-20 second job scenes in Veo 3, one job and one gag per Reel.",
+  "Post daily — a new job every day becomes a collectible series families wait for."
+ ],
+ "tips": [
+  "Hook rule: baby already in costume doing the job in frame one — no setup, instant smile.",
+  "Caption trick: 'POV: your boss is 8 months old 😂' + ask 'Which job next?' for comments.",
+  "Label AI content honestly in the caption and keep every scene wholesome and safe.",
+  "Why it works: Cuteness plus competence is an irresistible contrast — the brain cannot look away from a baby acting like a pro, and parents share it to every family group."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "baby",
+  "cute",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "niche-2026-12-25-ai-living-stone-figures-reels",
+ "title": "AI Living Stone Figures Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Intermediate",
+ "desc": "Ancient stone statues with glowing golden cracks come alive to play, ride and dance — magical Reels viewers rewatch. Videos in this niche have reached 33.2M/24.6M/18.4M/12.9M views.",
+ "image": "images/niches/niche-grid-ai-living-stone-figures-reels.jpg",
+ "prompt": "Viral Instagram living stone figures Reel, [DURATION: 10-20 seconds], vertical 9:16, cinematic: [FIGURES: grey carved stone people and animals with glowing golden cracks, same stone family every video], [SCENE: stone figures playing beach volleyball / stone rider galloping at neon sunset / baby stone elephant spraying water at laughing stone children / stone family dancing around a campfire under a purple moon], [MOTION: statues crack awake in the first second, then move joyfully and fluidly], vibrant saturated background, magical golden light from the cracks, no text, no watermark",
+ "howto": [
+  "Design one stone family with glowing golden cracks and reuse them in every Reel.",
+  "Generate in Kling: statues frozen for half a second, then cracking awake into joyful motion.",
+  "Pick ONE playful activity per Reel — a game, a ride, a dance — so the loop replays cleanly."
+ ],
+ "tips": [
+  "Hook rule: the crack-awake moment must happen in the first second — stillness, then life.",
+  "Caption trick: 'They waited 2,000 years for this day 🗿✨' + ask what they should do next.",
+  "Sunset and moonlight scenes outperform daylight — golden cracks need a colourful sky.",
+  "Why it works: Stone is supposed to be dead and still, so joyful stone movement breaks a deep expectation — the brain replays it to enjoy the impossibility again."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "stone figures",
+  "magical",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 94
 }
+
 ];
 
 if (typeof module !== "undefined") {
