@@ -30830,6 +30830,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2026-12-26-ai-ball-escape-physics-loops",
+ "title": "AI Ball Escape Physics Loops (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A glowing ball trapped in shrinking rings, every bounce playing a musical note — will it escape before the tune ends? Silent looping physics viewers cannot scroll past. Videos in this niche have reached 18.6M/14.2M/9.8M/7.4M views.",
+ "image": "images/niches/niche-grid-ai-ball-escape-physics-loops.jpg",
+ "prompt": "Viral TikTok ball-escape physics loop, [DURATION: 30-51 seconds], vertical 9:16, glossy 3D simulation, dark neon arena: [BALL: glowing orange / electric blue / rainbow marble], [TRAP: 12 concentric shrinking rings / golden spiral maze / piano-key floor], [RULE: every bounce plays one note of [TUNE: a famous melody / nursery rhyme / original hook] and breaks one ring], [PAYOFF: the ball escapes through the final gap exactly as the tune resolves, then loops seamlessly], motion trails, sparks on every hit, a small live counter of rings remaining, satisfying physics, no text, no watermark",
+ "howto": [
+  "Pick a tune everyone recognises in 3 notes — the melody is the retention engine.",
+  "Generate the simulation in Kling (or render it) keeping ONE ball colour and ONE trap design per series.",
+  "End exactly on escape + tune resolution so the loop restart feels invisible."
+ ],
+ "tips": [
+  "Hook rule: frame one shows the ball already bouncing with rings breaking — no intro, instant question: will it escape?",
+  "Caption trick: 'Wait for the last ring…' plus the tune name — viewers stay to hear it finish.",
+  "Post the same trap with a new tune daily; series recognition compounds follows.",
+  "Why it works: The brain craves pattern completion: an unfinished tune plus a shrinking trap makes leaving mid-loop feel physically wrong, so viewers watch to the escape — then the loop restarts."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "physics loop",
+  "satisfying",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "niche-2026-12-26-ai-game-lore-iceberg-documentaries",
+ "title": "AI Game Lore Iceberg Documentaries (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Game lore icebergs: surface facts everyone knows, then deeper and darker secrets layer by layer until the final disturbing reveal. Videos in this niche have reached 993K/876K/642K/418K views.",
+ "image": "images/niches/niche-grid-ai-game-lore-iceberg-documentaries.jpg",
+ "prompt": "Viral YouTube game-lore iceberg documentary, [DURATION: 12-25 minutes], 16:9, cinematic AI visuals: [GAME WORLD: a beloved game universe / forgotten retro game / viral indie horror game], [STRUCTURE: 6 iceberg layers from surface facts to the deepest secret, each layer darker], [VISUALS: glowing iceberg cross-section between chapters, then in-world scenes — ruined temples, hidden portals, colossal bosses], [NARRATION: calm documentary voice, one shocking detail per layer, save the most disturbing for last], [HOOK: open on the deepest secret for 5 seconds, then rewind to the surface], dramatic lighting, no text overlays except layer titles, no watermark",
+ "howto": [
+  "Research one game world and sort 18-24 facts into 6 layers, weirdest last.",
+  "Generate chapter visuals in Veo 3 with one consistent art style per video.",
+  "Tease the deepest layer in the first 15 seconds, then start at the surface."
+ ],
+ "tips": [
+  "Hook rule: show the final secret first — '…and at the bottom, this' — then rewind.",
+  "Title trick: 'The [Game] Iceberg Explained — The Bottom Layer Is Disturbing'.",
+  "Chapters in the description named by layer boost search and rewatch.",
+  "Why it works: Each layer promises a stranger secret below it, so curiosity compounds instead of fading — viewers stay for the bottom even if they only came for the surface."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "game lore",
+  "iceberg",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "niche-2026-12-26-ai-moments-that-changed-america-reels",
+ "title": "AI Moments That Changed America Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One ticking-clock American history moment per Reel — a rocket launch, a golden spike, a harbor arrival — told in 45 cinematic seconds. Videos in this niche have reached 12.4M/9.8M/7.6M/5.9M views.",
+ "image": "images/niches/niche-grid-ai-moments-that-changed-america-reels.jpg",
+ "prompt": "Viral Facebook history Reel, [DURATION: 40-50 seconds], vertical 9:16, cinematic golden-hour AI visuals: [MOMENT: the first moon rocket launch / the golden spike joining two railroads / immigrants first seeing the Statue of Liberty / the first transcontinental flight], [STRUCTURE: ticking-clock countdown — 3 beats of rising tension, the historic second, then the emotional aftermath], [NARRATION: warm documentary voice, one sentence per beat, end on why it still matters today], [VISUALS: period-accurate crowds, dramatic skies, slow push-ins], nostalgic colour grade, no text, no watermark",
+ "howto": [
+  "Pick ONE moment with a single dramatic second — the launch, the spike, the arrival.",
+  "Generate 4-5 period scenes in Veo 3, golden light, same colour grade throughout.",
+  "Narrate as a countdown and land the historic second at ~35 seconds."
+ ],
+ "tips": [
+  "Hook rule: first frame is the moment about to happen + 'In 10 seconds, America changed forever.'",
+  "Caption trick: name the year and ask 'Did your grandparents remember this?' — nostalgia comments explode.",
+  "Post in the evening US time when the 35-55 Facebook audience is scrolling.",
+  "Why it works: Nostalgia plus a ticking clock: viewers feel personal pride in the moment and cannot leave before the famous second lands."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "history",
+  "nostalgia",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
 }
 ];
 
