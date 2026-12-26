@@ -30520,7 +30520,317 @@ const PROMPTS = [
  "trending": true,
  "popularity": 94
 }
-
+,
+{
+ "id": "baby-seal-thank-you-cards-veo3",
+ "title": "A Baby Seal Delivers Thank-You Cards the Day After Christmas — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Christmas is over, but one baby seal has a satchel full of thank-you cards and a whole snowy village to visit.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy coastal village on the bright morning after Christmas, pink and gold sky, fairy lights still twinkling. A baby seal wearing a tiny red postman cap slides on his belly down the lane pulling a miniature sled stacked with colourful thank-you cards. At each cottage he pops up, taps the door with his flipper, and hands over a card — a baker gasps with joy, two children hug him, an old lady kisses his nose. He ends centre-frame on the sled, flippers raised in triumph, as golden snow sparkles fall. Vibrant saturated colours, adorable painted 3D animation, happy squeaks and jingling bells, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the card sled in frame one.",
+  "Generate 3 takes and pick the cutest door-tap reaction chain.",
+  "Hold on the flippers-raised triumph for the final two seconds.",
+  "Post as a YouTube Short and ask: 'Who deserves your thank-you card today?'"
+ ],
+ "tips": [
+  "The day-after-Christmas angle is fresh when every other channel has moved on.",
+  "One delivery per door is a satisfying chain reaction viewers rewatch.",
+  "Series it: thank-you cards, New Year cards, birthday cards — one delivery round a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "christmas",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-squirrel-ribbon-bunting-veo3",
+ "title": "A Tiny Squirrel Turns Leftover Christmas Ribbons Into New Year Bunting — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Everyone else throws the ribbons away. One tiny squirrel is turning them into the prettiest bunting in the forest.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a cozy forest clearing on a bright winter morning, snow sparkling on pine branches. A tiny squirrel in a knitted green scarf gathers colourful leftover Christmas ribbons — red, gold, teal, pink — from beneath a decorated tree, then leaps branch to branch stringing them into a long fluttering bunting across the clearing. Baby rabbits and a robin help hold the ends. The camera pulls back to reveal the whole clearing transformed into a rainbow ribbon festival, animals dancing underneath as sunlight bursts through the pines. Vibrant saturated colours, cozy painted 3D animation, soft chitters and fluttering ribbon sounds, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting with the ribbon gathering.",
+  "Generate 3 takes and pick the clearest pull-back reveal.",
+  "Hold on the rainbow bunting festival for the final two seconds.",
+  "Post on TikTok and ask: 'What do you do with leftover ribbons?'"
+ ],
+ "tips": [
+  "Recycling-into-beauty is a feel-good transformation that saves and shares well.",
+  "The pull-back reveal rewards viewers who stay to the end.",
+  "Series it: ribbons to bunting, wrapping paper to kites, baubles to garden lights."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "animals",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-christmas-tree-refuses-kling",
+ "title": "The Grumpy Christmas Tree Who Refuses to Be Taken Down — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "It is Boxing Day and the family wants the tree gone. The tree has other plans.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a cozy living room on Boxing Day morning, wrapping paper everywhere. A dad in pyjamas reaches to take the baubles off the Christmas tree — the tree suddenly sprouts grumpy cartoon eyes, crosses its branches like arms, and shakes its head so hard baubles jingle. It shuffles away from him on its trunk, dodges around the sofa, then plonks itself by the window, lights flashing defiantly, wearing a tiny party hat it grabbed on the way. The whole family bursts out laughing as the tree does a proud little wiggle. Vibrant saturated colours, funny painted 3D animation, comic grumbles and jingling baubles, no text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the bauble standoff in frame one.",
+  "Generate 3 takes and pick the funniest sofa-dodge.",
+  "Hold on the party-hat wiggle at the end.",
+  "Post on TikTok and ask: 'When does YOUR tree come down?'"
+ ],
+ "tips": [
+  "Every family has this exact argument — instant comment bait.",
+  "A grumpy object with a personality is a repeatable comedy character.",
+  "Series it: tree vs vacuum, tree vs New Year guests, tree finally agrees in January."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "christmas",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "snow-globe-keeper-last-snowfall-sora",
+ "title": "The Snow Globe Keeper Who Shakes One Last Snowfall — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "In a tiny shop of snow globes, one old keeper saves his very last shake of snow for someone who needs it most.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a tiny magical shop at dusk, shelves of glowing snow globes each holding a miniature winter scene. An old keeper with a silver beard lifts the last unshaken globe — inside it, a small lonely cottage with one dark window. He shakes it gently, and golden snow swirls inside the glass while, through the shop window, real snow begins falling over the real cottage across the street. Its window bursts into warm light, a child's silhouette presses to the glass in wonder, and the keeper smiles, setting the glowing globe in the window. Vibrant saturated colours, emotional painted 3D animation, soft glass chimes and gentle piano, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the last unshaken globe as the hook.",
+  "Generate 3 takes and pick the strongest window-light payoff.",
+  "Hold on the glowing globe in the shop window to close.",
+  "Post as a YouTube Short and ask: 'Who would you shake the last snowfall for?'"
+ ],
+ "tips": [
+  "A magical cause-and-effect story earns saves, shares and emotional comments.",
+  "The dark-to-lit window is a payoff viewers wait for.",
+  "Series it: one globe, one wish, one snowfall — a new keeper story a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "golden-firework-flowers-rooftops-runway",
+ "title": "Golden Fireworks Bloom Into Flowers Over Snowy Rooftops — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "New Year fireworks that do not explode — they bloom, petal by petal, over a snowy little town.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: a snowy storybook town at blue-hour dusk, warm windows glowing, chimneys trailing soft smoke. A single golden firework rises silently and blooms into a giant glowing flower — petals of light unfurling in pink, violet and gold — then more firework-flowers bloom across the sky, their petals drifting down as sparkling snow over the rooftops. One petal lands on a rooftop and opens like a tiny sunrise. Seamless loop back to the quiet town. Vibrant saturated colours, magical painted animation, soft chimes and distant celebration cheers, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the quiet town for contrast.",
+  "Generate 3 takes and pick the smoothest bloom and loop point.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending New Year audio."
+ ],
+ "tips": [
+  "Fireworks reimagined as flowers is a shareable New Year visual twist.",
+  "Blue-hour rooftops plus golden light is a proven save-worthy palette.",
+  "Series it: firework flowers, firework butterflies, firework snowflakes — one sky a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "new-year",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-pomegranate-sparkling-waterfall-flow",
+ "title": "Glossy Pomegranate Seeds Cascade Into a Sparkling Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Ruby-red pomegranate seeds, sparkling juice, crushed ice — the most satisfying New Year dessert loop on the feed.",
+ "prompt": "Vertical 9:16 macro food animation, 8 seconds: extreme close-up of a crystal glass bowl of crushed ice on a festive table, golden fairy lights bokeh behind. Glossy ruby-red pomegranate seeds cascade from above in slow motion, bouncing and piling into a glistening jewel mound, then sparkling pomegranate juice pours over them in a smooth crimson waterfall, bubbles rising through the ice as mint leaves flutter down. A final seed drops in the centre with a tiny sparkling splash. Seamless loop. Vibrant saturated colours, ultra-detailed macro food cinematography, soft pouring and gentle fizz sounds, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the seed cascade in frame one.",
+  "Generate 3 takes and pick the glossiest juice pour.",
+  "Check the loop point where the final seed lands.",
+  "Post as a Facebook Reel and ask: 'Pomegranate juice or seeds on dessert?'"
+ ],
+ "tips": [
+  "Jewel-like seeds plus sparkling pour is a proven satisfying combination.",
+  "The juice-vs-seeds question sparks friendly comment debates.",
+  "Series it: pomegranate, passion fruit, blood orange — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "cozy-winter-cabin-new-year-midjourney",
+ "title": "Cozy Winter Cabin New Year Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A snow-covered cabin, golden windows, and fireworks blooming over the pines — a full pack of New Year illustrations ready to post.",
+ "prompt": "cozy storybook illustration of a small snow-covered wooden cabin in a pine forest on New Year eve, golden light glowing in every window, smoke curling from the chimney, a wreath on the door, colourful bunting strung between the pines, children in bright scarves building a snowman with a party hat, golden and pink fireworks blooming like flowers in a deep blue starry sky, sparkling snow catching the light, warm nostalgic children's book style, rich saturated colours, highly detailed --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the prompt as-is.",
+  "Generate 4 variations and upscale the warmest, brightest one.",
+  "Re-run with one change each time: lakeside cabin, mountain cabin, village cabin, forest clearing party.",
+  "Post one illustration per day as a New Year countdown series.",
+  "Ask followers: 'Which cabin would you spend New Year in?'"
+ ],
+ "tips": [
+  "Golden windows against blue snow is the most saved winter colour palette.",
+  "A daily countdown series from one prompt builds a loyal seasonal audience.",
+  "Print-ready storybook style also sells as cards and wallpapers."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "new-year",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "new-year-reset-niche-finder-chatgpt",
+ "title": "New Year Reset Niche Finder — ChatGPT Prompt to Turn January Resolutions Into a Creator Niche",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Every January millions of people search for a fresh start — this prompt finds the reset niche nobody is serving yet.",
+ "prompt": "Act as a creator-niche strategist who specialises in seasonal search demand. I am from [COUNTRY/REGION], I speak [LANGUAGES], my skills are [SKILLS], I can film with [PHONE/CAMERA], and I have [HOURS] hours a week. Help me build a channel around the New Year reset: habits, money, health, home, learning, faith, family or work. Give me: (1) 12 reset niche angles for January 2027, each with who is searching, why big channels will miss it, and how it survives past January, (2) for the best 5: the exact first 3 video titles, the best platform for each (YouTube, TikTok, Facebook or Instagram), and a 30-day daily posting idea list, (3) a simple filming pattern I can repeat in under 1 hour, (4) a plan to turn January viewers into year-round followers, (5) your single top pick for my first video and its exact opening line. Be honest about competition and burnout risk.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real skills and hours filled in.",
+  "Ask which reset angle has the least competition in your language.",
+  "Film the first video this week, before the January search wave peaks.",
+  "Post daily through January using the 30-day idea list.",
+  "Ask viewers: 'What is the one thing you are resetting this year?'"
+ ],
+ "tips": [
+  "January reset searches spike every year — timing is a free traffic boost.",
+  "A niche that survives past January turns a seasonal wave into a real channel.",
+  "Viewers sharing their own resets turns comments into your content list."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "new-year",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "year-end-recap-lab-gemini",
+ "title": "Year-End Recap Lab — Gemini Prompt to Turn 12 Months Into One Viral Recap Video",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Your year holds a story viewers will share — if you cut it right. This prompt finds the recap angle hiding in your uploads.",
+ "prompt": "Act as a short-form storytelling editor who specialises in year-end recap videos for YouTube, TikTok, Facebook and Instagram. My niche is [NICHE], my platform is [PLATFORM], my best videos this year were [BEST VIDEOS + VIEWS], my hardest moments were [STRUGGLES], and my audience loves [AUDIENCE FAVOURITES]. Build my recap: (1) diagnose the one emotional story my year actually tells, in one sentence, (2) give me 5 recap angles (comeback, lessons, gratitude, funny fails, before/after) each with an exact opening frame and first spoken line, (3) a second-by-second structure for a 45-second recap using my real clips, (4) the exact caption and pinned comment that invite viewers to share their own year, (5) how to end the recap so it launches my January content. No fake numbers, no humble-bragging — honest and warm.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real best videos and struggles filled in.",
+  "Pick the recap angle that made you feel something — that is the one.",
+  "Cut the 45-second structure using your actual clips, nothing stock.",
+  "Post it in the last week of December when recap searches peak.",
+  "Pin the comment asking viewers for their one-word year."
+ ],
+ "tips": [
+  "Honest recaps outperform highlight reels because viewers see themselves in them.",
+  "A recap that launches January content converts nostalgia into new followers.",
+  "One-word-year comments are easy to answer, so comment counts explode."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "instagram",
+  "recap",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-boxing-day-cleanup-claude",
+ "title": "The Creator Boxing Day Cleanup Plan — Claude Prompt to Audit, Archive and Start the New Year Light",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Old drafts, dead series, messy folders — one honest cleanup day now buys you a clear head for the whole new year.",
+ "prompt": "Act as a creator operations coach who runs ruthless but kind year-end cleanups. My channel/niche is [NICHE + PLATFORM], I have [NUMBER] videos, my unfinished drafts and ideas are [DRAFTS/IDEAS], my files and folders are [STATE OF FILES], and my biggest time-waster this year was [TIME-WASTER]. Build my one-day cleanup plan: (1) an audit table: what to keep, archive, delete or finish, with the rule for each decision, (2) a folder and naming system I can maintain in 5 minutes a week, (3) which 3 old videos deserve a fresh thumbnail, title or pinned comment instead of new uploads, (4) my official stop-doing list for the new year, (5) a 2-hour schedule for cleanup day itself, hour by hour, ending with writing next year's first video idea on a clean page. Keep it doable in one day — no perfectionism.",
+ "howto": [
+  "Open Claude and paste the prompt with your real drafts and file state filled in.",
+  "Block one full day and follow the 2-hour schedule exactly.",
+  "Apply the keep/archive/delete rules without re-arguing each item.",
+  "Refresh the 3 old videos the plan picks before filming anything new.",
+  "End the day by writing next year's first video idea on a clean page."
+ ],
+ "tips": [
+  "A light archive makes January filming faster from day one.",
+  "Refreshing proven old videos often beats uploading unproven new ones.",
+  "A written stop-doing list protects your hours all year."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "strategy",
+  "cleanup",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
+}
 ];
 
 if (typeof module !== "undefined") {
