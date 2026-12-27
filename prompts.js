@@ -30923,6 +30923,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 93
+},
+{
+ "id": "baby-fox-countdown-lanterns-veo3",
+ "title": "A Baby Fox Lights One Lantern Every Night Until New Year — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Five nights left in the year, five dark lanterns on the hill — and one baby fox determined to light them all.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy hill above a glowing winter village at dusk, five tall paper lanterns standing dark in a row. A baby fox in a tiny teal scarf trots up carrying a glowing ember in a glass jar, lights the first lantern, and it bursts into warm golden light with snowflakes swirling up like sparks. He looks at the four dark lanterns, then straight at the camera with a determined grin, tail wagging. The village lights twinkle below as the sky turns pink and violet. Vibrant saturated colours, adorable painted 3D animation, soft crackle and happy squeaks, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the five lanterns visible in frame one.",
+  "Generate 3 takes and pick the warmest lantern burst.",
+  "Hold on the determined grin at the camera to close.",
+  "Post as a YouTube Short and ask: 'One lantern a night — will he finish by New Year?'"
+ ],
+ "tips": [
+  "A countdown series gives viewers a reason to return every single night.",
+  "The look at camera turns a cute clip into a promise viewers follow.",
+  "Series it: one lantern per night until all five blaze on New Year Eve."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-hedgehog-snowball-delivery-veo3",
+ "title": "A Tiny Hedgehog Delivers the Perfect Snowball to Every Burrow — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Every animal in the forest ordered one perfect snowball. The delivery hedgehog takes his job very seriously.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a bright snowy forest morning, burrow doors dotted along a winding path. A tiny hedgehog in a red delivery cap pushes a miniature wooden cart stacked with perfectly round, sparkling snowballs, each tied with a different coloured ribbon. He stops at each burrow: a baby rabbit receives hers with a gasp, twin mice roll theirs inside giggling, an old mole polishes his like a jewel. The hedgehog ends centre-frame, cart empty, doing a proud little bow as golden snow sparkles fall. Vibrant saturated colours, cozy painted 3D animation, soft squeaks and crunching snow, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting with the ribbon snowball cart.",
+  "Generate 3 takes and pick the cutest delivery reactions.",
+  "Hold on the proud bow for the final two seconds.",
+  "Post on TikTok and ask: 'What colour ribbon would your snowball get?'"
+ ],
+ "tips": [
+  "One delivery per door is a satisfying chain viewers rewatch to the end.",
+  "Ribbon colours give viewers an easy comment to leave.",
+  "Series it: snowballs, acorn parcels, flower deliveries — one round a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-snow-shovel-refuses-kling",
+ "title": "The Grumpy Snow Shovel Who Refuses to Shovel One More Driveway — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "It has shovelled all December. Today the shovel is on strike, and it brought a tiny picket sign.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a snowy driveway on a bright winter morning, fresh snow everywhere. A man in a puffy coat reaches for his snow shovel — the shovel suddenly sprouts grumpy cartoon eyes, hops backwards out of reach, and plants itself upright in the snow holding a tiny blank picket sign, shaking its handle 'no'. It dodges left, dodges right, then flops dramatically into a snowdrift wearing sunglasses it pulled from nowhere. The man bursts out laughing, grabs a second shovel, and the first one peeks over the drift, secretly relieved. Vibrant saturated colours, funny painted 3D animation, comic grumbles and squeaking snow, no readable text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the reach-and-dodge in frame one.",
+  "Generate 3 takes and pick the funniest sunglasses flop.",
+  "Hold on the relieved peek over the snowdrift at the end.",
+  "Post on TikTok and ask: 'Is your shovel on strike too?'"
+ ],
+ "tips": [
+  "Everyone who shovels snow feels this in their back — instant relatability.",
+  "A grumpy tool with a personality is a repeatable comedy character.",
+  "Series it: shovel vs snowblower, shovel's beach holiday, shovel returns in January."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "last-train-of-the-year-sora",
+ "title": "The Last Train of the Year Carries Everyone Home — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "One small train, one snowy valley, and every passenger carrying a wish for the year ahead.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a tiny red train with golden windows winding through a snowy valley at blue-hour dusk, steam curling into a starry sky. Through each window a small story glows: a grandmother knitting a scarf, two children pressing noses to the glass, a young man holding flowers, an old couple sharing one blanket. The train crosses a stone bridge over a frozen river, its reflection shimmering on the ice, and rounds the last bend toward a village where every window lights up to welcome it home. Vibrant saturated colours, emotional painted 3D animation, soft train chuffs and gentle piano, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the glowing windows as the hook.",
+  "Generate 3 takes and pick the strongest bridge reflection.",
+  "Hold on the village windows lighting up to close.",
+  "Post as a YouTube Short and ask: 'Who are you travelling home to this year?'"
+ ],
+ "tips": [
+  "A window-by-window story rewards viewers who watch to the last carriage.",
+  "Homecoming at year-end is an emotion every audience shares.",
+  "Series it: the last train, the first train of January, the night bus home."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "ice-crystal-kaleidoscope-runway",
+ "title": "Ice Crystals Grow Into a Living Kaleidoscope — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Frost that does not just spread — it dances, mirrors itself, and blooms into a jewel of ice.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: extreme macro of a dark blue glass surface as a single ice crystal sparkles into life at the centre, then frost ferns race outward in perfect symmetry, branching into a glowing kaleidoscope of turquoise, violet and silver. Golden light pulses through the crystal veins like a heartbeat, tiny snowflakes orbit the pattern, and the whole design blooms open like a frozen flower before melting back to the single sparkling crystal. Seamless loop. Vibrant saturated colours, magical macro animation, soft glass chimes and a gentle shimmer, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the single crystal for contrast.",
+  "Generate 3 takes and pick the most symmetrical bloom.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending winter audio."
+ ],
+ "tips": [
+  "Perfect symmetry plus glowing colour is a proven save-and-share combination.",
+  "Macro frost feels premium and calming in a fast-scrolling feed.",
+  "Series it: ice kaleidoscope, snowflake mandala, frozen bubble bloom — one loop a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "tiktok",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-blood-orange-cascade-flow",
+ "title": "Glossy Blood Orange Slices Cascade Into a Sunset Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Ruby-orange slices, sparkling juice, crushed ice — a winter citrus loop that looks like bottled sunset.",
+ "prompt": "Vertical 9:16 macro food animation, 8 seconds: extreme close-up of a crystal glass of crushed ice on a bright kitchen counter, golden morning light streaming in. Glossy blood orange slices cascade from above in slow motion, their ruby flesh glistening, stacking into a jewel-like spiral against the glass, then sparkling blood orange juice pours over them in a smooth sunset-red waterfall, bubbles racing up through the ice as a mint sprig lands on top. A final slice drops in with a tiny sparkling splash. Seamless loop. Vibrant saturated colours, ultra-detailed macro food cinematography, soft pouring and gentle fizz sounds, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the slice cascade in frame one.",
+  "Generate 3 takes and pick the glossiest juice pour.",
+  "Check the loop point where the final slice lands.",
+  "Post as a Facebook Reel and ask: 'Blood orange or regular orange juice?'"
+ ],
+ "tips": [
+  "Winter citrus is in season, so the colours feel fresh and timely.",
+  "The juice-choice question sparks friendly comment debates.",
+  "Series it: blood orange, grapefruit, pomelo — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "snowy-village-countdown-midjourney",
+ "title": "Snowy Village New Year Countdown Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Beginner",
+ "desc": "A storybook village under falling snow, a clock tower nearing midnight, and lanterns in every window.",
+ "prompt": "cozy storybook illustration of a small snowy village on New Year eve, a clock tower with glowing golden face nearing midnight, warm light in every cottage window, paper lanterns strung across the main street, children in bright scarves and hats carrying sparklers through falling snow, a giant decorated pine in the square, deep blue starry sky with the first pink and gold fireworks blooming above the rooftops, sparkling snow catching the light, warm nostalgic children's book style, rich saturated colours, highly detailed --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the prompt as-is.",
+  "Generate 4 variations and upscale the warmest, brightest one.",
+  "Re-run with one change each time: harbour village, mountain village, forest village, lakeside village.",
+  "Post one illustration per day as a countdown-to-midnight series.",
+  "Ask followers: 'Which village would you ring in the New Year in?'"
+ ],
+ "tips": [
+  "A glowing clock tower near midnight tells the whole story in one image.",
+  "A daily countdown series from one prompt builds a loyal seasonal audience.",
+  "Print-ready storybook style also sells as cards and wallpapers."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "new-year",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "quiet-week-niche-finder-chatgpt",
+ "title": "Quiet Week Niche Finder — ChatGPT Prompt to Turn the Slow Days Between Christmas and New Year Into Content Gold",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Everyone else stops posting this week. Viewers are home, scrolling, and bored — this prompt finds the niche that wins the quiet week.",
+ "prompt": "Act as a creator-niche strategist who specialises in seasonal attention gaps. I am from [COUNTRY/REGION], I speak [LANGUAGES], my niche or skills are [NICHE/SKILLS], and I can post on [PLATFORMS]. The days between Christmas and New Year are when big channels rest but audiences scroll more than ever. Help me win this quiet week and turn it into a lasting niche: (1) 10 content angles made for this exact week — reflection, leftovers, family time, planning, gratitude, funny in-between-days moments — each with why it works now and how it continues in January, (2) for the best 5: exact first video titles for YouTube, TikTok, Facebook and Instagram, plus the best posting time for each, (3) a 5-day posting sprint I can film in one afternoon, (4) how to convert quiet-week viewers into subscribers before January, (5) your single top pick for my first video and its exact opening line. Be honest about what will flop this week.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real niche and platforms filled in.",
+  "Ask which angle big channels in your language are ignoring this week.",
+  "Film the 5-day sprint in one afternoon while competitors rest.",
+  "Post daily through the quiet week at the suggested times.",
+  "Ask viewers: 'What do you do with these strange in-between days?'"
+ ],
+ "tips": [
+  "Attention is cheapest when competitors stop posting — this is that week.",
+  "A sprint filmed in one afternoon beats daily filming during family time.",
+  "Quiet-week viewers who subscribe become your January launch audience."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "new-year",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "countdown-series-lab-gemini",
+ "title": "Countdown Series Lab — Gemini Prompt to Turn Any Idea Into a 5-Day Countdown Viewers Must Finish",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "A countdown is the oldest retention trick in the world — this prompt builds one your viewers cannot abandon halfway.",
+ "prompt": "Act as a short-form series designer who specialises in countdown formats for YouTube, TikTok, Facebook and Instagram. My niche is [NICHE], my platform is [PLATFORM], my audience loves [AUDIENCE FAVOURITES], and I can film [FILMING LIMITS]. Design a 5-day countdown series ending on New Year Eve (or any deadline I name): (1) 5 countdown concepts for my niche, each with the final-day payoff viewers are waiting for, (2) for the best concept: the exact hook, title and opening frame for each of the 5 days, so day 1 sells day 5, (3) how each episode recaps the story in 3 seconds for new viewers without boring loyal ones, (4) the pinned comment and caption formula that makes viewers tag friends by day 3, (5) what to post on day 6 so the audience stays after the countdown ends. No fake stakes — the payoff must be real.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real niche and limits filled in.",
+  "Pick the concept whose final payoff you can genuinely deliver.",
+  "Film day 1 today — the countdown only works if it starts on time.",
+  "Pin the progress comment on every episode so newcomers catch up fast.",
+  "Ask viewers each day: 'What should happen on the final day?'"
+ ],
+ "tips": [
+  "A visible finish line turns casual viewers into daily returners.",
+  "Recapping in 3 seconds lets the series grow instead of shrinking.",
+  "Planning day 6 now stops the audience vanishing after the finale."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "instagram",
+  "series",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-five-day-finish-claude",
+ "title": "The Creator Five-Day Finish Plan — Claude Prompt to End the Year With Five Small Wins Instead of One Big Panic",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Five days left in the year. Not enough for a reinvention — exactly enough for five small wins that change January.",
+ "prompt": "Act as a creator coach who specialises in calm, realistic year-end finishes. My channel/niche is [NICHE + PLATFORM], my unfinished business this year is [UNFINISHED LIST], my energy level is [ENERGY 1-10], and my January goal is [JANUARY GOAL]. Build my five-day finish plan: (1) sort my unfinished list into finish now, park for January, and let go forever — with one honest reason each, (2) one small win per day for the next five days, each under 2 hours, each visibly moving my January goal closer, (3) the one message I should send my audience before the year ends, drafted in my voice, (4) a simple New Year Eve closing ritual: what to review, what to write down, what to forgive, (5) my first three January actions, scheduled, so the new year starts itself. Protect my rest — no heroic all-nighters.",
+ "howto": [
+  "Open Claude and paste the prompt with your real unfinished list filled in.",
+  "Do exactly one small win per day — no doubling up to 'catch up'.",
+  "Send the audience message on the day the plan suggests.",
+  "Keep New Year Eve for the closing ritual, not for filming.",
+  "Write the three January actions into your calendar before the year ends."
+ ],
+ "tips": [
+  "Five finished small wins beat one abandoned big project every time.",
+  "Letting go of dead tasks on purpose frees more energy than finishing them.",
+  "A scheduled January start removes the blank-page panic of day one."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "strategy",
+  "new-year",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
