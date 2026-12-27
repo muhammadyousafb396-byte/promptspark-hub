@@ -31233,6 +31233,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2026-12-27-ai-faceless-3d-explainer-reels",
+ "title": "AI Faceless 3D Explainer Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "One curious 'what happens if…' question answered in 30 seconds of clean minimal 3D — white faceless character, pastel world, one slow camera move per shot. A December 2026 workflow reel on this format pulled 3,600+ comments and a single Short hit 1.5M views.",
+ "image": "images/niches/niche-grid-ai-faceless-3d-explainer-reels.jpg",
+ "prompt": "Viral Instagram faceless 3D explainer Reel, [DURATION: 25-40 seconds], vertical 9:16, clean minimal 3D animation, soft pastel world, white faceless 3D character: [QUESTION: What happens if you fall into a black hole? / Why do planes avoid Tibet? / How deep is the ocean really? / What happens inside your brain when you dream?], [STRUCTURE: hook question in frame one, 4-5 simple 3D shots that answer it step by step, final wow reveal], [CAMERA: one slow push-in or orbit per shot, never cuts mid-motion], [NARRATION: calm AI voiceover, 50-70 words, one idea per sentence], big captions, bright saturated colours, no watermark",
+ "howto": [
+  "Pick ONE question a 10-year-old would ask — curiosity is the whole format.",
+  "Write a 50-70 word script, then generate 4-5 matching 3D shots in Kling keeping the same white character and pastel style.",
+  "Add voiceover + big captions and post as a Reel; the same file works on Shorts and TikTok."
+ ],
+ "tips": [
+  "Hook rule: frame one IS the question on screen over the most dramatic shot — no intro, no logo.",
+  "Caption trick: end with 'Which question should I answer next?' — comment suggestions become your content calendar.",
+  "Post 5-10 a week; one consistent character style makes the series instantly recognisable in the feed.",
+  "Why it works: A question the viewer has secretly wondered about, answered visually in 30 seconds — the brain gets a complete curiosity payoff with zero effort, so it saves, shares and asks for the next one."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "3d explainer",
+  "what if",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "niche-2026-12-27-ai-guess-the-animal-counter",
+ "title": "AI Guess-the-Animal Counter Videos (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "A camouflaged animal hidden in plain sight while a counter races upward — guess it before the number hits 8,192. The top hook in this format has reached 28.8M views.",
+ "image": "images/niches/niche-grid-ai-guess-the-animal-counter.jpg",
+ "prompt": "Viral TikTok guess-the-animal counter video, [DURATION: 20-35 seconds], vertical 9:16, hyper-detailed wildlife scene: [ANIMAL: camouflaged owl in autumn bark / rainbow octopus on a coral reef / snow leopard among golden rocks / chameleon in jungle leaves], [RULE: the animal stays perfectly still and hidden while a counter doubles on screen — 2, 4, 8, 16 … up to 8,192], [REVEAL: at the final number the animal suddenly moves, blinks or lunges toward camera], [AUDIO: rising tension tone that stops dead on the reveal], vibrant saturated colours, no text except the counter, no watermark",
+ "howto": [
+  "Pick an animal with elite camouflage and generate the hidden scene in Kling — stillness is what makes people stare.",
+  "Overlay a doubling counter (2 → 8,192) timed so the reveal lands on the last number.",
+  "End on the animal's sudden move, then loop back to the still frame."
+ ],
+ "tips": [
+  "Hook rule: first frame shows the hidden scene + 'Guess the animal before 8,192' — the challenge starts instantly.",
+  "Caption trick: 'Most people guess wrong at 512…' — viewers comment their number to prove they got it early.",
+  "One animal per video, same counter speed every time; series recognition drives follows.",
+  "Why it works: It is a game, not a video: the doubling counter creates a deadline the viewer races against, and commenting your guess number is free social proof — so people watch, rewatch and argue in the comments."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "guess the animal",
+  "camouflage",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "niche-2026-12-27-ai-self-improvement-documentaries",
+ "title": "AI Self-Improvement Documentaries (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Calm documentary storytelling about habits, discipline and starting over — golden-hour AI visuals, one life-changing idea per video. A 3.5-month-old example channel averages ~57,000 views per video at an estimated $7.65 RPM, the highest in its December 2026 niche list.",
+ "image": "images/niches/niche-grid-ai-self-improvement-documentaries.jpg",
+ "prompt": "Viral YouTube self-improvement documentary, [DURATION: 10-16 minutes], 16:9, cinematic golden-hour AI visuals: [TOPIC: the 5AM habit that rewires your brain / why discipline beats motivation / the Japanese rule for starting over / how to rebuild your life in 90 days], [STRUCTURE: painful opening scene, the hidden science, 3 practical steps, emotional sunrise payoff], [VISUALS: lone climber at dawn, runner in a neon city, messy desk becoming organised, meditation above the ocean], [NARRATION: calm, warm documentary voice, short sentences, one idea at a time], soft piano score, no text overlays, no watermark",
+ "howto": [
+  "Pick ONE transformation viewers want but keep failing at — the pain point is the title.",
+  "Generate 10-14 golden-hour scenes in Veo 3 with one consistent colour grade.",
+  "Narrate as a story: struggle first, science second, steps last — payoff at the end."
+ ],
+ "tips": [
+  "Hook rule: open on the viewer's worst morning, not the solution — 'You are not lazy. Your system is broken.'",
+  "Title trick: 'The [Number] [Habit/Rule] That [Big Result]' — specific numbers out-click vague motivation.",
+  "Pin a comment asking 'Day 1 — who is starting with me?' to turn viewers into a community.",
+  "Why it works: Viewers are not buying information, they are buying hope with a plan: a calm documentary voice makes change feel achievable, and the sunrise payoff leaves them emotionally rewarded for finishing."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "self improvement",
+  "documentary",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 92
 }
 ];
 
