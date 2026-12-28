@@ -31326,6 +31326,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 92
+},
+{
+ "id": "baby-arctic-hare-snow-painting-veo3",
+ "title": "A Baby Arctic Hare Paints the Snow With Berry Juice — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "The whole meadow is white and boring, so one baby hare decides the snow needs colour before New Year.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a sparkling white snow meadow under a pink winter sunrise, completely plain and empty. A baby arctic hare in a tiny rainbow scarf hops in dragging three little pots of berry juice — raspberry red, blueberry violet and golden cloudberry. She dips her fluffy tail in the red pot and sweeps a huge heart across the snow, then paints swirling violet stars and a golden sun with her paws, hopping in joyful circles. Baby mice and a robin gather at the edge gasping as the meadow becomes a giant colourful painting. She ends centre-frame, paws up, covered in paint spots, grinning at the camera. Vibrant saturated colours, adorable painted 3D animation, happy squeaks and soft snow crunches, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the plain white meadow in frame one for contrast.",
+  "Generate 3 takes and pick the clearest heart-and-stars painting.",
+  "Hold on the paint-spotted grin at the camera to close.",
+  "Post as a YouTube Short and ask: 'What should she paint tomorrow?'"
+ ],
+ "tips": [
+  "White-to-colour transformation in 8 seconds is a perfect scroll-stopper.",
+  "Asking what to paint next turns one clip into a daily series.",
+  "Series it: a new snow painting every morning until spring."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-dormouse-cocoa-stand-veo3",
+ "title": "A Tiny Dormouse Opens a Hot Cocoa Stand for the Whole Forest — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Three days left in the year and the forest is freezing — the smallest dormouse has the warmest idea.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy forest clearing at golden dusk, animal footprints winding between frosted pines. A tiny dormouse in a red knitted hat stands on a tree stump behind a miniature wooden cocoa stand, steam curling from a copper pot. She ladles cocoa into acorn cups topped with tiny marshmallow clouds: a shivering baby rabbit hugs hers with both paws, twin squirrels clink cups, an old badger sighs with happiness as steam fogs his glasses. Snowflakes drift through warm lantern light. The dormouse ends by raising her own tiny cup to the camera in a toast. Vibrant saturated colours, cozy painted 3D animation, soft squeaks and gentle bubbling, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting with the steaming copper pot.",
+  "Generate 3 takes and pick the cutest cup-clinking moment.",
+  "Hold on the toast to camera for the final two seconds.",
+  "Post on TikTok and ask: 'Who needs a hot cocoa right now?'"
+ ],
+ "tips": [
+  "Warm drinks plus cold snow is a contrast viewers feel in their chest.",
+  "Each customer reaction is a mini payoff that keeps eyes locked.",
+  "Series it: cocoa stand, soup stand, baked-apple stand — one stall a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-calendar-january-kling",
+ "title": "The Grumpy Calendar Who Refuses to Turn to January — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "December is ending and the wall calendar has decided it is simply not ready to be replaced.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a cozy kitchen wall on a bright winter morning, a big December calendar hanging beside a window with snow outside. A hand reaches in to flip the page to January — the calendar suddenly sprouts grumpy cartoon eyes, clutches its December page with tiny paper arms and shakes its whole body 'no'. It dodges left, dodges right, then wraps itself around the nail and sticks out a paper tongue. The hand gives up and pins a tiny party hat on December instead; the calendar blushes, loosens its grip, and flips to January by itself, wearing the hat proudly. Vibrant saturated colours, funny painted 3D animation, comic paper rustles and grumbles, no readable text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the reach-and-clutch in frame one.",
+  "Generate 3 takes and pick the funniest page-dodging.",
+  "Hold on the proud party-hat flip at the end.",
+  "Post on TikTok and ask: 'Are you ready for January, or still clinging to December?'"
+ ],
+ "tips": [
+  "Everyone feels this exact resistance in the last days of December.",
+  "A grumpy everyday object with feelings is an endlessly repeatable character.",
+  "Series it: calendar vs January, alarm clock vs Monday, suitcase vs unpacking."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "new-year",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "keeper-last-sunset-sora",
+ "title": "The Keeper of the Last Sunsets Who Bottles Golden Light for January — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "January will be dark and grey, so one old keeper spends December's last evenings saving the light.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a snowy cliff above a frozen sea at sunset, the sky molten gold and rose. An elderly keeper in a long teal coat stands beside a wooden rack of glass bottles, catching ribbons of golden light with a brass funnel and sealing each bottle with a cork as it glows like a tiny sun. She labels them by touch, carries the rack down a lantern-lit path to a small village, and leaves one glowing bottle on every doorstep. Windows open one by one, faces lit warm, as the last bottle is placed and the whole street glows against the blue dusk. Vibrant saturated colours, emotional painted 3D animation, soft sea wind and gentle piano, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the bottling of light as the hook.",
+  "Generate 3 takes and pick the warmest doorstep glow.",
+  "Hold on the whole street lighting up to close.",
+  "Post as a YouTube Short and ask: 'Who would you leave a bottle of light for?'"
+ ],
+ "tips": [
+  "Bottled sunset is a visual idea viewers have never seen before.",
+  "Doorstep-by-doorstep delivery builds emotion with every window.",
+  "Series it: bottled light, bottled laughter, bottled first snow."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "golden-star-river-runway",
+ "title": "A River of Golden Stars Flows Through a Frozen Forest — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "The forest river froze weeks ago — tonight it flows again, but with stars instead of water.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: a moonlit frozen forest of snow-heavy pines, a still ice river winding between them. A single golden star drops from the sky, lands on the ice with a soft chime, and melts a glowing channel; suddenly hundreds of tiny stars pour down like a slow waterfall and stream along the riverbed in a shimmering golden current, reflecting on the ice banks and lighting the pine branches from below. The star-river curls around a bend, sparkles brighten into a gentle pulse, then the flow slows back to one last star resting on the ice. Seamless loop. Vibrant saturated colours, magical winter animation, soft chimes and flowing shimmer, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the still ice for contrast.",
+  "Generate 3 takes and pick the smoothest star current.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending winter audio."
+ ],
+ "tips": [
+  "A river made of stars is instantly save-worthy and shareable.",
+  "Looping glow content performs beautifully in quiet evening feeds.",
+  "Series it: star river, moonlight waterfall, aurora stream — one loop a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-kumquats-waterfall-flow",
+ "title": "Glossy Candied Kumquats Cascade Into a Golden Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Hundreds of tiny candied kumquats, one slow golden cascade — the most satisfying 8 seconds on the feed.",
+ "prompt": "Vertical 9:16 ultra-satisfying food animation, 8 seconds, extreme close-up: a mountain of glossy candied kumquats, each tiny orange fruit lacquered in shining amber syrup with a green leaf still attached, piled on crushed ice under warm golden light. The top kumquats begin to roll, then the whole pile cascades in slow motion like a waterfall of glowing amber jewels, syrup stretching in glassy threads between them, tiny sugar crystals sparkling as they tumble and settle into a glistening pool of golden syrup at the bottom. One last kumquat drops in slow motion and sends a perfect ripple across the syrup. Vibrant saturated colours, photorealistic macro food cinematography, soft syrup sounds and gentle glassy clinks, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the extreme close-up framing.",
+  "Generate 3 takes and pick the glossiest slow-motion cascade.",
+  "Hold on the final syrup ripple for the last two seconds.",
+  "Post as a Facebook Reel and ask: 'Have you ever tried a candied kumquat?'"
+ ],
+ "tips": [
+  "Tiny glossy fruit in slow motion is proven satisfying-content gold.",
+  "Kumquats are unfamiliar enough to make viewers stop and ask questions.",
+  "Series it: candied kumquats, glazed figs, syrup cherries — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "ice-carousel-fair-midjourney",
+ "title": "Winter Ice Carousel Fair Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Intermediate",
+ "desc": "A whole fair built on a frozen lake: carousel horses carved from ice, lantern stalls, and skating children.",
+ "prompt": "Cozy storybook illustration pack, winter ice carousel fair on a frozen lake at blue-hour dusk: a grand carousel with horses carved from translucent glowing ice, golden lanterns strung between snow-capped stalls selling roasted chestnuts and cocoa, children ice-skating in colourful scarves, a tiny Ferris wheel of frosted wood, pine forest and aurora ribbons in a deep teal sky, warm amber window light reflecting on the ice. Six variations: wide fair panorama, carousel close-up, skating children, cocoa stall, Ferris wheel at dusk, aerial view of the glowing fair on the dark lake. Rich saturated colours, detailed gouache storybook style, soft snow sparkle, no text --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt including the --ar 4:5 flag.",
+  "Generate the grid and upscale the wide panorama first for the cover post.",
+  "Re-roll with 'carousel close-up' emphasised for the second image.",
+  "Export all six variations as a carousel post set.",
+  "Post on Instagram and Facebook and ask: 'Which ride first — ice carousel or Ferris wheel?'"
+ ],
+ "tips": [
+  "A full illustration pack gives followers a reason to swipe every slide.",
+  "Ice-carved rides are a fresh twist on the usual winter market art.",
+  "Series it: ice fair, snow lantern festival, frozen harbour market."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "winter",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "january-challenge-niche-finder-chatgpt",
+ "title": "January Challenge Niche Finder — ChatGPT Prompt to Build a Channel Around 30-Day Challenges",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "January is when the whole world starts a challenge. This prompt finds the one your channel can own.",
+ "prompt": "Act as a creator-niche strategist who specialises in challenge-based channels for YouTube, TikTok, Facebook and Instagram. I am from [COUNTRY/REGION], I speak [LANGUAGES], my skills or interests are [SKILLS/INTERESTS], and I can film [FILMING LIMITS]. January is challenge season — help me build a channel around one 30-day challenge that continues all year: (1) 10 challenge niche ideas that fit my skills, each with why January viewers will join, how hard day 1 is for a beginner, and what the channel becomes in February, (2) for the best 3: exact series title, day 1 video title and hook for each platform, and the daily format that takes under an hour to film, (3) the rules that make viewers do the challenge WITH me instead of just watching, (4) how to handle the day I want to quit, on camera, without losing the audience, (5) your single top pick and my exact day 1 opening line. Be honest about challenges that die by day 10.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real skills and limits filled in.",
+  "Ask which challenge has the least competition in your language.",
+  "Film day 1 before January 1 so you launch with the crowd, not behind it.",
+  "Pin a comment where viewers post their own day count daily.",
+  "Ask viewers: 'Day 1 — who is starting with me?'"
+ ],
+ "tips": [
+  "Challenges turn viewers into participants, and participants subscribe.",
+  "Planning February now stops the channel dying when January ends.",
+  "The honest quit-day plan is what separates real series from abandoned ones."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "new-year",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "january-comeback-lab-gemini",
+ "title": "January Comeback Lab — Gemini Prompt to Relaunch a Quiet Channel in the New Year",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Your channel went quiet this year. January is the one month viewers forgive a comeback — use it properly.",
+ "prompt": "Act as a channel relaunch strategist for YouTube, TikTok, Facebook and Instagram creators. My channel/niche is [NICHE + PLATFORM], I stopped posting because [REASON], my best old video was [BEST VIDEO + VIEWS], and I can now post [POSTS PER WEEK]. Design my January comeback: (1) an honest diagnosis of why the channel stalled, in plain words, (2) 3 comeback angles — same niche refreshed, new niche with old skills, or series-based relaunch — with pros, cons and which fits my situation, (3) for the best angle: the exact comeback video title, thumbnail idea and first 15 seconds script, (4) a 4-week January posting plan that rebuilds momentum without burnout, (5) what to say to old subscribers and what to never apologise for, (6) the one metric that tells me by January 31 whether the comeback is working. No motivational fluff — practical steps only.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real channel history filled in.",
+  "Pick the comeback angle you can sustain for 4 weeks, not the exciting one.",
+  "Film the comeback video this week so January 1 is launch day.",
+  "Reply to every comment on the comeback video within 24 hours.",
+  "Ask old viewers: 'What should this channel become in 2027?'"
+ ],
+ "tips": [
+  "A comeback framed as a new chapter beats a quiet return every time.",
+  "One clear January metric stops you judging success by mood.",
+  "Old subscribers are your warmest audience — the plan treats them that way."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "facebook",
+  "strategy",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "letter-to-next-year-self-claude",
+ "title": "The Creator Letter to Next Year's Self — Claude Prompt to Write the Letter You Will Open in 12 Months",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "One honest letter, written today, opened next December. This prompt makes sure it actually changes your year.",
+ "prompt": "Act as a thoughtful creator coach who specialises in year-end reflection that leads to action. My channel/niche is [NICHE + PLATFORM], this year I achieved [ACHIEVEMENTS], I struggled with [STRUGGLES], and next year I want [GOALS]. Help me write a letter to myself to open in exactly 12 months: (1) 10 questions I must answer honestly before writing, including what I am avoiding and what I would do if I knew I could not fail, (2) a letter structure that covers gratitude, hard truths, promises with numbers, and permission to change direction, (3) draft the opening and closing paragraphs in my voice from my answers, (4) turn my promises into 4 quarterly checkpoints with exact dates and measurable targets, (5) how to store the letter and set the reminder so I actually open it, (6) a short public version I can post for my audience without sharing anything private. Warm but honest — no empty motivation.",
+ "howto": [
+  "Open Claude and paste the prompt with your real year filled in.",
+  "Answer the 10 questions in writing before reading the draft structure.",
+  "Write the full letter in one sitting, then seal it the same day.",
+  "Put the quarterly checkpoints in your calendar before closing the chat.",
+  "Post the short public version and ask viewers: 'What would your letter say?'"
+ ],
+ "tips": [
+  "A sealed letter creates accountability no app can match.",
+  "Quarterly checkpoints turn one emotional evening into a year of direction.",
+  "The public version builds community without oversharing your private goals."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "strategy",
+  "new-year",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
