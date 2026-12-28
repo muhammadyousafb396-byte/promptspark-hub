@@ -31636,6 +31636,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2026-12-28-ai-3d-body-science-longevity-reels",
+ "title": "AI 3D Body Science & Longevity Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Glowing 3D journeys inside the human body — heart, brain, gut and bones — explaining one longevity habit per Reel. 3D body science & longevity is a top-5 faceless Facebook Reels niche in December 2026, driving huge saves and comments from the 35-55 audience.",
+ "image": "images/niches/niche-grid-ai-3d-body-science-longevity-reels.jpg",
+ "prompt": "Viral Facebook 3D body science Reel, [DURATION: 30-45 seconds], vertical 9:16, glowing translucent 3D medical visualization: [ORGAN: beating heart with golden energy streams / brain with electric neural pathways / gut microbiome world / spine with radiant joints], [HABIT: the one morning habit that protects it / the food that feeds it / the sleep rule that repairs it], [STRUCTURE: shocking inside-body hook in frame one, zoom into the organ, habit revealed, before/after glow payoff], [NARRATION: warm clear voiceover, 60-80 words, one fact per sentence], bright saturated colours, big captions, no watermark",
+ "howto": [
+  "Pick ONE organ + ONE habit viewers can do today — saveable advice is the format.",
+  "Generate 4-5 glowing 3D inside-body shots in Kling with the same translucent style.",
+  "Add voiceover + big captions; end with the habit on screen so viewers save it."
+ ],
+ "tips": [
+  "Hook rule: frame one is inside the body with 'Your heart does this every night…' — curiosity before explanation.",
+  "Caption trick: 'Send this to someone who needs it' — Facebook shares to family drive reach.",
+  "Post for the 35-55 audience: clear voice, big text, no slang.",
+  "Why it works: People cannot resist seeing inside their own body, and a single doable habit turns wonder into a save — viewers keep it for themselves and share it with family they worry about."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "body science",
+  "longevity",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "niche-2026-12-28-ai-digital-circus-wildlife-shows",
+ "title": "AI Digital Circus Wildlife Shows (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Impossible animals performing in a magical digital circus — peacocks, tigers and elephants under neon lights. The biggest AI video on Instagram in 2026 is a digital-circus peacock at 337M views, with a typical Reel around 595K views for its creator.",
+ "image": "images/niches/niche-grid-ai-digital-circus-wildlife-shows.jpg",
+ "prompt": "Viral Instagram digital circus wildlife Reel, [DURATION: 15-30 seconds], vertical 9:16, magical neon circus arena with confetti and spotlights: [ANIMAL: peacock fanning iridescent digital feathers / white tiger leaping through a golden ring / baby elephant balancing on a glowing ball / parrots spiralling above the tent], [ACT: one impossible graceful trick, slow-motion finale], [CAMERA: slow orbit push-in, audience silhouettes cheering in foreground], cinematic sparkle, vibrant saturated colours, no text, no watermark",
+ "howto": [
+  "Pick ONE majestic animal + ONE impossible circus act — spectacle is the whole pitch.",
+  "Generate in Veo 3 keeping the same neon circus arena across every video for series recognition.",
+  "Post as a Reel with a question caption; loop the finale back to the opening pose."
+ ],
+ "tips": [
+  "Hook rule: the animal's most spectacular pose IS frame one — no build-up, instant wonder.",
+  "Caption trick: 'Which animal should perform next?' — suggestions become your series calendar.",
+  "Keep one consistent arena/lighting style so followers recognise your circus in the feed.",
+  "Why it works: It combines two scroll-stoppers — beautiful animals and circus spectacle — in a scene that could never exist in real life, so the brain stops to check if it is real and stays for the trick."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "digital circus",
+  "wildlife",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 96
+},
+{
+ "id": "niche-2026-12-28-ai-2d-history-stories",
+ "title": "AI 2D History Stories (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Flat 2D illustrated true history stories in 60-90 seconds — one dramatic name from history per video. A December 2026 example channel pulled 13.5M views in four weeks from just 21 uploads.",
+ "image": "images/niches/niche-grid-ai-2d-history-stories.jpg",
+ "prompt": "Viral TikTok 2D history story, [DURATION: 60-90 seconds], vertical 9:16, flat 2D illustrated storybook animation, rich colours, dramatic torchlight: [FIGURE: a Roman emperor's last night / a Viking captain facing the storm / an Egyptian queen's secret / a medieval knight vs the dragon], [STRUCTURE: shocking true fact hook, 6-8 illustrated scenes, twist ending nobody expects], [NARRATION: gripping storyteller voiceover, short punchy sentences], layered parallax movement, big captions, no watermark",
+ "howto": [
+  "Pick ONE true story with a twist — verify the facts, then write a 130-180 word script.",
+  "Generate 6-8 matching 2D illustrated scenes in Kling, same character design throughout.",
+  "Add storyteller voiceover + captions; end on the twist, then tease tomorrow's figure."
+ ],
+ "tips": [
+  "Hook rule: first line is the shocking fact — 'This emperor was betrayed by his own son…'",
+  "Caption trick: 'Part 2 tomorrow — who should I cover next?' builds series follows.",
+  "One figure per video, same illustration style; recognisable series beat random topics.",
+  "Why it works: History feels like homework until it is told as a 60-second drama with a twist — viewers get the thrill of a movie scene plus a fact they can repeat, so they follow for the next story."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "history stories",
+  "2d animation",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 92
 }
 ];
 
