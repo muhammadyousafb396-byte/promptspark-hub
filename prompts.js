@@ -32039,6 +32039,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2026-12-29-ai-illustrated-battles-sieges",
+ "title": "AI Illustrated Battles & Sieges (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Intermediate",
+ "desc": "Dramatic illustrated historical battles and castle sieges told like a war documentary — one famous siege per video. A December 2026 faceless channel doing illustrated battles pulled about 402K views a day from just 14 videos, with a middle video near 399K views.",
+ "image": "images/niches/niche-grid-ai-illustrated-battles-sieges.jpg",
+ "prompt": "Viral YouTube illustrated battle documentary, [DURATION: 8-12 minutes], 16:9, dramatic painterly historical illustration, cinematic torchlight and smoke: [BATTLE: a medieval castle siege / a Roman legion vs cavalry / Viking longships attacking a fortress / a samurai army crossing a river], [STRUCTURE: open on the most dangerous moment, rewind to why the battle happened, 8-10 illustrated scenes as the siege tightens, the turning-point decision, the aftermath nobody expected], [NARRATION: gripping documentary voiceover, short tense sentences, one fact per scene], slow push-ins and parallax on every illustration, battle ambience under narration, no watermark",
+ "howto": [
+  "Pick ONE famous battle or siege with a clear turning point — verify the facts first.",
+  "Generate 8-10 matching painterly illustrations in Kling, same style and colour grade throughout.",
+  "Edit with slow push-ins, documentary voiceover and battle ambience; end on the aftermath."
+ ],
+ "tips": [
+  "Hook rule: title and first 10 seconds name the danger — 'The castle that held out for 9 months…'",
+  "Title trick: '[Battle]: The Siege Nobody Expected to Survive' — curiosity plus a searchable name.",
+  "One battle per video, same illustration style; series recognition beats random wars.",
+  "Why it works: A siege is a ready-made story engine — walls, a clock, and one decision that changes everything — so viewers stay to learn whether the defenders survive, and the illustrated style makes huge battles feel epic without a film budget."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "battles",
+  "history",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "niche-2026-12-29-ai-neighbor-drama-episodes",
+ "title": "AI Neighbor Drama Episodes (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Serialized AI neighbor-drama episodes — a fence dispute, a buried secret, a mysterious package — each ending on a cliffhanger. Serialized AI story series with numbered episodes were among the fastest-rising faceless formats in December 2026, with one neighbor-drama episode 2 at 341K views.",
+ "image": "images/niches/niche-grid-ai-neighbor-drama-episodes.jpg",
+ "prompt": "Viral Facebook serialized neighbor drama, [DURATION: 45-75 seconds], vertical 9:16, glossy 3D cartoon style, warm suburban street: [CONFLICT: a broken fence nobody admits to / a dog digging up a buried box / a mysterious glowing package on the porch / an elderly neighbor's secret kindness], [CAST: same 3 recurring neighbors with fixed looks and outfits every episode], [STRUCTURE: open mid-argument, one new clue, emotional twist, cliffhanger final line that demands Episode 2], [DIALOGUE: short emotional lines, big captions], bright saturated colours, no watermark",
+ "howto": [
+  "Fix 3 recurring neighbor characters with the same looks — viewers follow people, not plots.",
+  "Generate the episode in Veo 3 opening mid-argument; keep one clue and one twist per episode.",
+  "End on a cliffhanger line, caption it 'Episode 2 tomorrow' and pin the next part when posted."
+ ],
+ "tips": [
+  "Hook rule: frame one is the argument already happening — no introductions on Facebook.",
+  "Caption trick: 'Wait for what the dog found…' plus 'Episode 2?' in comments drives follows.",
+  "Number every episode in the caption; serialized parts invite the next watch.",
+  "Why it works: Neighbor drama feels like real life everyone recognises, and the numbered cliffhanger turns one Reel into a habit — viewers follow the page just to learn what happens next door."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "neighbor drama",
+  "serialized stories",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "niche-2026-12-29-ai-goodbye-2026-hello-2027-reels",
+ "title": "AI Goodbye 2026 Hello 2027 Transition Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One-photo New Year transition Reels: the old year dissolves into golden sparks as fireworks and a bright new beginning rise behind you. The Goodbye 2026, Hello 2027 AI Reel is all over Instagram in late December 2026, pulling views by the million with comment sections full of 'prompt please!'.",
+ "image": "images/niches/niche-grid-ai-goodbye-2026-hello-2027-reels.jpg",
+ "prompt": "Viral Instagram New Year transition Reel, [DURATION: 10-15 seconds], vertical 9:16, cinematic golden and neon light: [SUBJECT: a woman in a golden dress / a man on a rooftop at midnight / friends on a beach at dawn / a child releasing a glowing lantern], [TRANSITION: old calendar pages and grey light dissolve into golden sparks on the left while fireworks, confetti and a bright futuristic skyline rise on the right], [CAMERA: slow push-in, subject turns to camera and smiles on the beat], [AUDIO CUE: countdown whoosh into a fireworks pop], vibrant saturated colours, no text, no watermark",
+ "howto": [
+  "Pick ONE hero subject and one golden/neon palette — the transition is the whole pitch.",
+  "Generate in Veo 3 with the dissolve-to-fireworks moment landing on the music beat.",
+  "Post with a 'comment for prompt' caption while the trend is hot; reply to every comment fast."
+ ],
+ "tips": [
+  "Hook rule: frame one is the grey 'before' already starting to sparkle — the change must be visible instantly.",
+  "Caption trick: 'Goodbye 2026, Hello 2027 — comment PROMPT and I will send it' turns viewers into comments.",
+  "Post before midnight on 31 December; seasonal trends reward whoever ships first.",
+  "Why it works: Everyone wants a cinematic fresh start, and this format lets any viewer picture themselves in it — the before/after sparkle is instantly readable, deeply shareable, and the prompt itself becomes the comment bait."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "new year",
+  "transition reels",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
 }
 ];
 
