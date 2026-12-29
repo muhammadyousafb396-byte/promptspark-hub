@@ -31729,6 +31729,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 92
+},
+{
+ "id": "baby-lynx-lantern-countdown-veo3",
+ "title": "A Baby Lynx Lights Ten Snow Lanterns to Count Down to New Year — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Only three days left in the year, so one baby lynx starts the countdown early — one glowing lantern at a time.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village lane at pink-and-gold dusk, ten unlit snow lanterns carved like tiny houses lining the path. A baby lynx with tufted ears and a scarlet scarf trots in carrying a glowing ember in a brass spoon, touches the first lantern and it blooms with warm light, then hops from lantern to lantern lighting each one faster and faster, tail wagging, snow sparkling. Baby rabbits and a robin peek from doorways gasping as the whole lane glows. She ends centre-frame between the ten lit lanterns, paws raised in triumph, grinning at the camera as soft fireworks bloom far above the rooftops. Vibrant saturated colours, adorable painted 3D animation, happy squeaks and gentle snow crunches, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the ten unlit lanterns in frame one.",
+  "Generate 3 takes and pick the clearest lantern-to-lantern hop.",
+  "Hold on the triumphant grin between the lit lanterns to close.",
+  "Post as a YouTube Short and ask: 'How many days left in your year?'"
+ ],
+ "tips": [
+  "A countdown viewers can count along with is instant engagement.",
+  "Lighting one lantern per day turns this into a perfect 3-day mini-series.",
+  "Series it: ten lanterns, nine bells, eight stars — count down to midnight."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-vole-moon-buns-veo3",
+ "title": "A Tiny Vole Bakes Golden Moon Buns for the Whole Burrow — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "The last moon of the year is rising, and the smallest baker in the burrow is honouring it the only way she knows.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a miniature underground bakery with a round window showing snow and a rising golden moon. A tiny vole in a flour-dusted apron pulls a tray of crescent moon-shaped buns from a tiny brick oven, each bun glowing golden with steam curling into little hearts. She brushes them with honey until they shine, then carries the tray through a tunnel doorway where baby mice, a hedgehog and an old mole wait with wide eyes; each takes a warm bun and sighs with happiness. She ends holding the last bun up to the window so it matches the real moon outside. Vibrant saturated colours, cozy painted 3D animation, soft oven crackles and happy squeaks, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting with the oven door opening.",
+  "Generate 3 takes and pick the shiniest honey-brushing moment.",
+  "Hold on the bun matching the moon in the window to close.",
+  "Post on TikTok and ask: 'What would you bake for the last moon of the year?'"
+ ],
+ "tips": [
+  "Food plus moonlight is a combination viewers save without thinking.",
+  "The bun-moon match at the end is a perfect screenshot moment.",
+  "Series it: moon buns, star pies, sun bread — one sky bake a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "animals",
+  "cozy",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-party-popper-kling",
+ "title": "The Grumpy Party Popper Who Refuses to Pop — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "Everyone is counting down, the confetti is loaded, and the party popper has decided it is simply not in the mood.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a bright party table with balloons, cake and sparkling drinks, a colourful party popper standing centre-frame. A hand reaches in and pulls its string — the popper sprouts grumpy cartoon eyes, crosses its tiny paper arms, shakes its whole body 'no' and holds its top shut with both hands, cheeks puffed. It dodges left, dodges right, then sits down in a huff. Someone places a tiny party hat on it and offers it a slice of cake; its eyes soften, it blushes, stands up proudly — and pops by itself in a huge joyful explosion of confetti and streamers, wearing the hat. Vibrant saturated colours, funny painted 3D animation, comic squeaks and a triumphant pop, no readable text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the string-pull refusal in frame one.",
+  "Generate 3 takes and pick the funniest arm-crossed sulk.",
+  "Hold on the confetti explosion with the party hat to close.",
+  "Post on TikTok and ask: 'Who else is not ready to celebrate yet?'"
+ ],
+ "tips": [
+  "A party object refusing to party is instantly relatable comedy.",
+  "The cake bribe gives the grump a heart viewers root for.",
+  "Series it: popper vs party, balloon vs inflating, candle vs birthday."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "new-year",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "clock-tower-keeper-sora",
+ "title": "The Clock Tower Keeper Who Slows the Last Minutes of the Year — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Everyone wants the year to end faster. One old keeper knows the last minutes are the ones worth savouring.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a snow-capped clock tower above a glowing village on a clear winter night, giant golden clock face near midnight. An elderly keeper in a long teal coat climbs the tower stairs with a lantern, reaches the great gears, and gently lays both hands on the largest wheel; the ticking slows, snowflakes hang sparkling in the air, and below, the village savours one stretched minute — a grandmother hugging grandchildren, old friends laughing, a child catching a snowflake on her tongue. The keeper smiles, releases the wheel, and the clock chimes midnight as fireworks bloom and the whole village cheers. Vibrant saturated colours, emotional painted 3D animation, soft chimes and distant cheering, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the hands-on-gear moment as the hook.",
+  "Generate 3 takes and pick the most magical frozen-snowflake minute.",
+  "Hold on the midnight fireworks and village cheer to close.",
+  "Post as a YouTube Short and ask: 'What would you do with one extra minute this year?'"
+ ],
+ "tips": [
+  "Slowing time is a wish every viewer has felt in December.",
+  "The village vignettes inside one minute make it deeply shareable.",
+  "Series it: slowed minutes, saved sunsets, borrowed mornings."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "new-year",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "aurora-wreath-runway",
+ "title": "The Northern Lights Braid Themselves Into a Glowing Wreath — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "On the last clear night of the year, the aurora decides to leave the forest a gift.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: a moonlit frozen lake ringed by snow-heavy pines under a starry teal sky. Ribbons of green, violet and pink northern lights ripple overhead, then slowly curl and braid together into a giant glowing wreath hanging above the lake, its light reflecting perfectly in the ice below. Tiny golden stars sparkle along the braid like ornaments, a soft pulse of light travels around the wreath, then the ribbons gently unbraid back into flowing curtains of aurora. Seamless loop. Vibrant saturated colours, magical winter animation, soft chimes and shimmering air, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the plain aurora curtains.",
+  "Generate 3 takes and pick the smoothest braiding motion.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending winter audio."
+ ],
+ "tips": [
+  "A wreath made of aurora is a visual nobody has saved before.",
+  "Perfect ice reflections double the beauty in every frame.",
+  "Series it: aurora wreath, aurora river, aurora spiral — one loop a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-blackberries-waterfall-flow",
+ "title": "Glossy Blackberries Cascade Into a Violet Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Hundreds of jewel-dark blackberries, one slow violet cascade — pure satisfying gold for the feed.",
+ "prompt": "Vertical 9:16 ultra-satisfying food animation, 8 seconds, extreme close-up: a mountain of glossy ripe blackberries, each cluster of tiny drupelets shining deep violet-black, piled on crushed ice under warm golden light with a few green mint leaves. The top berries begin to roll, then the whole pile cascades in slow motion like a waterfall of dark jewels, violet juice stretching in glassy threads between them, tiny sugar crystals sparkling as they tumble and settle into a glistening pool of deep purple syrup at the bottom. One last blackberry drops in slow motion and sends a perfect ripple across the syrup. Vibrant saturated colours, photorealistic macro food cinematography, soft juicy sounds and gentle glassy clinks, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the extreme close-up framing.",
+  "Generate 3 takes and pick the glossiest slow-motion cascade.",
+  "Hold on the final syrup ripple for the last two seconds.",
+  "Post as a Facebook Reel and ask: 'Blackberries or raspberries — which wins?'"
+ ],
+ "tips": [
+  "Dark glossy fruit against golden light stops thumbs instantly.",
+  "Slow-motion cascades are proven watch-time machines on Facebook.",
+  "Series it: blackberries, blueberries, glazed plums — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "new-year-rooftop-lantern-midjourney",
+ "title": "New Year Rooftop Lantern Festival Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Intermediate",
+ "desc": "Snowy rooftops, a hundred glowing lanterns, and fireworks blooming like flowers — the whole village celebrating above the streets.",
+ "prompt": "Cozy storybook illustration pack, New Year rooftop lantern festival in a snowy village at blue-hour dusk: steep snow-capped rooftops strung with hundreds of glowing paper lanterns in red, gold, teal and violet, tiny animal families in scarves celebrating on rooftop terraces with cocoa and sparklers, a clock tower in the distance, fireworks blooming like giant flowers in a deep teal starry sky, warm amber window light reflecting on the snow below. Six variations: wide rooftop panorama, lantern close-up, animal family terrace, clock tower countdown, fireworks over chimneys, aerial view of the glowing village. Rich saturated colours, detailed gouache storybook style, soft snow sparkle, no text --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt including the --ar 4:5 flag.",
+  "Generate the grid and upscale the wide panorama first for the cover post.",
+  "Re-roll with 'lantern close-up' emphasised for the second image.",
+  "Export all six variations as a carousel post set.",
+  "Post on Instagram and Facebook and ask: 'Which rooftop would you celebrate on?'"
+ ],
+ "tips": [
+  "A full illustration pack gives followers a reason to swipe every slide.",
+  "Rooftop celebrations are a fresh angle on the usual street-party art.",
+  "Series it: rooftop lanterns, harbour fireworks, mountain-top countdown."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "new-year",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "first-week-january-niche-finder-chatgpt",
+ "title": "First-Week-of-January Niche Finder — ChatGPT Prompt to Own the Week Everyone Is Searching",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "The first week of January is when the whole internet searches for a fresh start. This prompt finds the niche you can own in that week.",
+ "prompt": "Act as a creator-niche strategist who specialises in seasonal search demand on YouTube, TikTok, Facebook and Instagram. I am from [COUNTRY/REGION], I speak [LANGUAGES], my skills or interests are [SKILLS/INTERESTS], and I can film [FILMING LIMITS]. The first week of January is the biggest fresh-start search week of the year — help me own a niche in it: (1) 10 niche ideas that spike in the first week of January and fit my skills, each with what people actually search for, why January 1-7 is the window, and what the niche becomes in February, (2) for the best 3: exact channel or series name, the January 1 video title and hook for each platform, and a 7-day posting plan that rides the search wave, (3) how to turn one week of search traffic into subscribers who stay, (4) the mistake that makes January channels die by February and how I avoid it, (5) your single top pick and my exact January 1 opening line. Be honest about niches that are already saturated.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real skills and limits filled in.",
+  "Ask which niche has the least competition in your language.",
+  "Film the January 1 video this week so it is ready before the wave.",
+  "Pin a comment asking viewers their one goal for the year.",
+  "Ask viewers: 'What is your fresh start this January?'"
+ ],
+ "tips": [
+  "Search demand in week one is free traffic most creators waste.",
+  "Planning February now is what separates a niche from a spike.",
+  "The honest saturation check saves you a wasted January."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "new-year",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "new-year-series-premiere-lab-gemini",
+ "title": "New Year Series Premiere Lab — Gemini Prompt to Launch a Series Viewers Binge From Episode One",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "January 1 is premiere day. This prompt designs a series launch that hooks viewers in episode one and keeps them for episode ten.",
+ "prompt": "Act as a series-launch strategist for YouTube, TikTok, Facebook and Instagram creators. My niche is [NICHE + PLATFORM], my series idea is [SERIES IDEA], I can post [POSTS PER WEEK], and each video can be [LENGTH]. Design my New Year series premiere: (1) sharpen the series concept into one sentence a stranger understands instantly, with 3 stronger title options, (2) episode 1 in detail: exact title, thumbnail idea, first 15 seconds script, and the cliffhanger that forces episode 2, (3) the first 5 episodes mapped so each one raises the stakes, (4) how to announce the premiere in the last days of December to build anticipation, (5) the comment and pinned-comment strategy for premiere week, (6) the metric after episode 3 that tells me to continue, adjust or pivot. Practical steps only — no motivational fluff.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real series idea filled in.",
+  "Film episode 1 before December 31 so premiere day is pure promotion.",
+  "Tease the series in your last December posts with the exact launch date.",
+  "Reply to every premiere-week comment within 24 hours.",
+  "Ask viewers: 'Episode 2 drops tomorrow — what should happen next?'"
+ ],
+ "tips": [
+  "A series premiere turns one video into a reason to subscribe.",
+  "Mapping five episodes now prevents the episode-3 slump.",
+  "One clear metric stops you quitting a series too early."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "instagram",
+  "strategy",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-three-day-finish-claude",
+ "title": "The Creator Three-Day Finish — Claude Prompt to End the Year With Three Small Wins",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Three days left in the year. Not a panic, not a pity party — three small, finished wins you carry into January.",
+ "prompt": "Act as a calm, practical creator coach who specialises in finishing strong without burnout. My channel/niche is [NICHE + PLATFORM], this year I achieved [ACHIEVEMENTS], I left unfinished [UNFINISHED WORK], and I have [HOURS PER DAY] for the next three days. Design my three-day finish: (1) help me choose exactly three small wins — one to finish, one to publish, one to prepare for January — each completable in a single day, (2) a day-by-day plan for December 29, 30 and 31 with exact tasks and time blocks, (3) what to deliberately NOT do in these three days, and why leaving it is a win, (4) a short year-end post or video script that thanks my audience and teases January without overpromising, (5) how to close December 31 so January 1 starts rested, not drained, (6) the one sentence I should write down tonight to remember this year honestly. Warm, honest and practical — no empty motivation.",
+ "howto": [
+  "Open Claude and paste the prompt with your real unfinished work filled in.",
+  "Choose the three wins before reading the day-by-day plan.",
+  "Protect December 31 evening — finishing rested beats finishing exhausted.",
+  "Post the year-end thank-you and ask viewers their one win this year.",
+  "Ask viewers: 'What is your one small win before the year ends?'"
+ ],
+ "tips": [
+  "Three finished small wins beat one abandoned big project.",
+  "Deliberately not doing things is a skill this plan teaches.",
+  "Starting January rested is a competitive advantage nobody posts about."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "strategy",
+  "new-year",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
