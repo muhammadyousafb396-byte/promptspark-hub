@@ -32132,6 +32132,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 95
+},
+{
+ "id": "baby-red-panda-wish-jar-veo3",
+ "title": "A Baby Red Panda Releases a Jar of Wishes Into the New Year Sky — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Tomorrow the year turns. Tonight, one baby red panda opens the wish jar the whole forest filled all year.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy bamboo clearing at deep-blue dusk, paper lanterns strung between the stalks. A baby red panda with a cream scarf waddles in carrying a big glass jar glowing from inside, stuffed with folded paper wishes. She sets it on a stump, twists the lid with both paws, and hundreds of glowing paper stars spiral upward into the night sky, each one bursting into tiny golden fireworks. Baby rabbits, a fawn and an owl gasp and clap as the stars form a shining ring above the clearing. She ends centre-frame, paws raised, grinning up at the sky as snow sparkles around her. Vibrant saturated colours, adorable painted 3D animation, happy squeaks and soft firework pops, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the glowing jar in frame one.",
+  "Generate 3 takes and pick the clearest spiral of paper stars.",
+  "Hold on the raised-paws grin under the star ring to close.",
+  "Post as a YouTube Short and ask: 'What is your one wish for next year?'"
+ ],
+ "tips": [
+  "A jar of wishes is a visual every viewer instantly wants to open.",
+  "New Year wishes are the most commented topic of the whole week.",
+  "Series it: wish jar, wish lantern, wish river — one release a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "firefly-countdown-village-veo3",
+ "title": "Tiny Fireflies Spell Out the Countdown Above a Snowy Village — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "The village has no clock tower, so the fireflies do the counting — one glowing number at a time.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a cozy snow-covered village at night, warm windows, smoke curling from chimneys, a frozen pond reflecting the moon. Thousands of golden fireflies rise from the pine trees and swirl together above the rooftops, forming a giant glowing number 3, then dissolving and reforming as a shining 2, then a radiant 1. Below, tiny villagers in scarves pour out of their doors, children jumping and pointing as the fireflies finally burst into a shower of golden sparks over the whole village. Everyone cheers, lanterns swinging. Vibrant saturated colours, magical painted 3D animation, soft chimes and happy cheering, no readable text except the glowing numbers, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting with the fireflies rising from the pines.",
+  "Generate 3 takes and pick the cleanest 3-2-1 number formations.",
+  "Hold on the golden spark shower over the cheering village to close.",
+  "Post on TikTok and ask: 'Counting down from where in the world?'"
+ ],
+ "tips": [
+  "A living countdown makes viewers watch to the very last second.",
+  "Firefly numbers are a countdown visual nobody else is posting.",
+  "Series it: firefly countdown, star countdown, lantern countdown."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "cozy",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-confetti-cannon-kling",
+ "title": "The Grumpy Confetti Cannon Who Fires Too Early — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "It was told to wait for midnight. It waited a whole eleven seconds.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a bright New Year party room with balloons, a snack table and a big clock near midnight. A colourful confetti cannon with grumpy cartoon eyes stands centre-frame, trembling with effort, tiny paper arms hugging itself, cheeks puffed, sweating as it tries not to fire. A party guest whispers 'not yet…' and the cannon nods bravely — then sneezes. BOOM: a huge explosion of confetti, streamers and glitter covers the whole room, the cake, and every guest. Silence. The cannon blushes, shrugs with a sheepish grin, and everyone bursts out laughing, throwing confetti back at it. Vibrant saturated colours, funny painted 3D animation, comic squeaks and a triumphant boom, no readable text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the trembling cannon in frame one.",
+  "Generate 3 takes and pick the funniest sneeze timing.",
+  "Hold on the sheepish shrug under falling confetti to close.",
+  "Post on TikTok and ask: 'Who else celebrates too early?'"
+ ],
+ "tips": [
+  "Trying not to explode is comedy tension viewers cannot scroll past.",
+  "The sneeze payoff lands in under eight seconds — perfect retention.",
+  "Series it: confetti cannon, champagne cork, party horn — all too eager."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "new-year",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "last-sunset-of-the-year-sora",
+ "title": "The Last Sunset of the Year, Watched by Everyone Who Needed It — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "One hill, one sunset, and a whole year of people quietly saying thank you and goodbye.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a grassy hill above a small town on a clear winter evening, the sky melting from gold to rose to violet. One by one, people arrive and sit facing the sunset: an elderly couple holding hands, a young mother with a baby, two old friends with a thermos, a teenager with a guitar, a man in work clothes finally sitting down. Nobody speaks. The camera drifts slowly along the row of silhouettes as the sun touches the horizon and the first star appears. The teenager strums one soft chord, the elderly woman rests her head on her husband's shoulder, and the whole hill glows in the last light. Vibrant saturated colours, emotional painted 3D animation, gentle wind and one guitar chord, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the empty hill and golden sky as frame one.",
+  "Generate 3 takes and pick the most emotional row of silhouettes.",
+  "Hold on the first star above the hill to close.",
+  "Post as a YouTube Short and ask: 'What are you thanking this year for?'"
+ ],
+ "tips": [
+  "The last sunset of the year is a feeling the whole internet shares this week.",
+  "Silent storytelling with no dialogue travels across every language.",
+  "Series it: last sunset, first sunrise, longest night — one sky story a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "new-year",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "firework-roses-frozen-river-runway",
+ "title": "Fireworks Bloom Into Roses Over a Frozen River — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Every firework opens like a flower, and the frozen river keeps every petal.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: a wide frozen river at night between snow-covered banks, a small town's warm lights in the distance. A single golden firework rises and blooms into a giant glowing rose in the sky, petals of light slowly opening. More fireworks follow — crimson, violet, pink — each one blooming into a perfect rose, their reflections shimmering on the ice below. Rose petals of light drift down and settle on the frozen river, glowing softly, then fade as the next firework rises. Seamless loop. Vibrant saturated colours, magical winter animation, soft firework blooms and shimmering air, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the quiet frozen river.",
+  "Generate 3 takes and pick the clearest rose-bloom fireworks.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending New Year audio."
+ ],
+ "tips": [
+  "Fireworks that bloom into roses are a New Year visual nobody has saved yet.",
+  "Ice reflections double every bloom in every frame.",
+  "Series it: firework roses, firework lilies, firework peonies — one loop a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "satisfying",
+  "new-year",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-dragon-fruit-waterfall-flow",
+ "title": "Glossy Dragon Fruit Slices Cascade Into a Magenta Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Neon-pink skin, snow-white flesh, a thousand tiny seeds — dragon fruit was made for the feed.",
+ "prompt": "Vertical 9:16 ultra-satisfying food animation, 8 seconds, extreme close-up: a mountain of glossy dragon fruit halves and thick slices, neon-pink rinds curling like flower petals, white flesh speckled with tiny black seeds, piled on crushed ice under warm golden light with mint leaves and lime wedges. The top slices begin to slide, then the whole pile cascades in slow motion like a magenta waterfall, pink juice stretching in glassy threads, seeds sparkling as slices tumble and settle into a glistening pool of vivid pink syrup. One last slice drops in slow motion and sends a perfect ripple across the syrup. Vibrant saturated colours, photorealistic macro food cinematography, soft juicy sounds and gentle glassy clinks, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the extreme close-up framing.",
+  "Generate 3 takes and pick the glossiest slow-motion cascade.",
+  "Hold on the final syrup ripple for the last two seconds.",
+  "Post as a Facebook Reel and ask: 'Dragon fruit — love it or never tried it?'"
+ ],
+ "tips": [
+  "Neon pink against golden light is the strongest scroll-stopper on Facebook.",
+  "Slow-motion fruit cascades are proven watch-time machines.",
+  "Series it: dragon fruit, passion fruit, glazed figs — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "midnight-wish-market-midjourney",
+ "title": "Midnight Wish Market Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Intermediate",
+ "desc": "A market that only opens on the last night of the year, where every stall sells a different kind of hope.",
+ "prompt": "Whimsical storybook illustration, a magical midnight market on a snowy cobblestone square on New Year's Eve: striped stalls selling glowing wish jars, bottled starlight, paper moons, tiny bottled sunrises for January mornings, and clocks that sell extra minutes. A fox in a velvet coat sells golden keys labelled with hopes, an owl librarian stamps wish cards, children trade paper stars for warm cocoa, strings of lanterns and fireworks blooming as flowers above the rooftops, snow sparkling in warm lantern light, rich teal, gold and crimson palette, ultra-detailed, cozy and joyful --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt with the --ar 4:5 ratio.",
+  "Generate a grid and upscale the version with the clearest stalls.",
+  "Vary one stall at a time — wish jars, bottled sunrises, extra minutes — for a pack.",
+  "Export at full size and post as a carousel on Instagram and Facebook.",
+  "Caption it: 'The market opens once a year. What are you buying?'"
+ ],
+ "tips": [
+  "A market selling hopes is an illustration viewers zoom into and save.",
+  "Each stall is a comment prompt — viewers pick what they would buy.",
+  "Series it: wish market, dream market, memory market — one pack a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "new-year",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "new-years-eve-niche-finder-chatgpt",
+ "title": "New Year's Eve Niche Finder — ChatGPT Prompt to Launch a Channel on January 1",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Tomorrow the whole internet starts over. This prompt finds the niche you can launch into that wave on day one.",
+ "prompt": "Act as a creator-niche strategist who specialises in launch timing on YouTube, TikTok, Facebook and Instagram. I am from [COUNTRY/REGION], I speak [LANGUAGES], my skills or interests are [SKILLS/INTERESTS], and I can film [FILMING LIMITS]. I want to launch a brand-new channel on January 1 and ride the New Year wave: (1) 10 niche ideas that spike in the first two weeks of January and fit my skills, each with what people actually search for, why January is the window, and what the niche becomes by March, (2) for the best 3: exact channel or series name, the January 1 video title and opening hook for each platform, and a 14-day posting plan that rides the search wave, (3) how to turn January search traffic into subscribers who stay past February, (4) the launch mistake that kills most January channels and how I avoid it, (5) your single top pick and my exact January 1 opening line. Be honest about niches that are already saturated.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real skills and limits filled in.",
+  "Ask which niche has the least competition in your language.",
+  "Film the January 1 video today so launch day is pure posting.",
+  "Pin a comment asking viewers their one goal for the year.",
+  "Ask viewers: 'What are you starting this January?'"
+ ],
+ "tips": [
+  "January search demand is free traffic most new channels waste.",
+  "Planning March now is what separates a niche from a spike.",
+  "The honest saturation check saves you a wasted launch."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "new-year",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "resolution-series-lab-gemini",
+ "title": "Resolution Series Lab — Gemini Prompt to Turn One Goal Into a 30-Day Series Viewers Follow",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Everyone posts a resolution. Almost nobody turns it into a series people check every day. This prompt does.",
+ "prompt": "Act as a series-design strategist for YouTube, TikTok, Facebook and Instagram creators. My resolution or goal is [GOAL], my niche is [NICHE + PLATFORM], I can post [POSTS PER WEEK], and each video can be [LENGTH]. Turn my resolution into a 30-day series viewers follow daily: (1) sharpen the goal into one measurable promise a stranger understands instantly, with 3 stronger series title options, (2) day 1 in detail: exact title, thumbnail idea, first 15 seconds script, and the cliffhanger that forces day 2, (3) the 30 days mapped in 4 weekly arcs so the stakes rise and viewers see real progress, (4) how to handle the day I fail or want to quit — the episode that saves the series, (5) the comment strategy that turns viewers into accountability partners, (6) what the series becomes on day 31 so the audience stays. Practical steps only — no motivational fluff.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real goal filled in.",
+  "Film day 1 before January 1 so the series starts on time.",
+  "Post the series title and day count in every caption.",
+  "Reply to accountability comments within 24 hours.",
+  "Ask viewers: 'Day 1 of what, for you?'"
+ ],
+ "tips": [
+  "A daily progress series turns one resolution into 30 reasons to follow.",
+  "Planning the failure episode now is what keeps the series alive.",
+  "Day 31 planning stops the audience leaving when the challenge ends."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "instagram",
+  "strategy",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-final-page-claude",
+ "title": "The Creator Final-Page Plan — Claude Prompt to Close the Year and Write January's First Post",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "One page to close this year honestly, and one first post that opens the next one with momentum.",
+ "prompt": "Act as a calm, practical creator coach who specialises in year-end reviews that actually change next year. My channel/niche is [NICHE + PLATFORM], this year I achieved [ACHIEVEMENTS], I struggled with [STRUGGLES], and my audience responded most to [BEST CONTENT]. Help me close the year on one page: (1) the honest review — what worked, what did not, and the one pattern underneath both, in plain language, (2) three things to keep, three to drop, and one to start in January, each with a one-line reason, (3) a short final post or video script for December 31 that thanks my audience, shares one true lesson, and teases January without overpromising, (4) my January 1 first post: exact title, opening line, and the promise it makes, (5) the one sentence I write at the top of next year's page tonight. Warm, honest and practical — no empty motivation.",
+ "howto": [
+  "Open Claude and paste the prompt with your real year filled in.",
+  "Read the honest review before looking at the January plan.",
+  "Post the December 31 thank-you while the year is still open.",
+  "Film the January 1 post today so tomorrow starts rested.",
+  "Ask viewers: 'What is your one lesson from this year?'"
+ ],
+ "tips": [
+  "One honest page beats a hundred vague resolutions.",
+  "Keep/drop/start turns a review into actual January behaviour.",
+  "Writing January's first post tonight removes launch-day panic."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "strategy",
+  "new-year",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
