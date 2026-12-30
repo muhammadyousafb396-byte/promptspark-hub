@@ -32442,6 +32442,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2026-12-30-ai-3d-why-stories",
+ "title": "AI 3D Why Stories (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Intermediate",
+ "desc": "Clean glossy 3D stories that answer one everyday why-question — why ears pop, why tongues taste, why eyes flip the world — with one curious character inside the body. 3D why stories are one of the five faceless formats pulling millions of views in December 2026; the format's biggest channel sits at 29.3M subscribers.",
+ "image": "images/niches/niche-grid-ai-3d-why-stories.jpg",
+ "prompt": "Viral TikTok 3D why-story, [DURATION: 40-60 seconds], vertical 9:16, clean glossy 3D animation, bright pastel world, one curious white 3D character with big eyes: [QUESTION: why do your ears pop on a plane / why does spicy food feel hot / why do you see stars when you stand up fast / why does your stomach growl], [STRUCTURE: open inside the body part mid-action with the question as a hook line, character rides/explores the mechanism in 4 fast scenes, the surprising cause revealed, final scene loops back to the opening frame], [NARRATION: fast friendly voiceover, one short sentence per scene, answer saved for the last 5 seconds], smooth camera dives and zooms, satisfying sound effects, no watermark",
+ "howto": [
+  "Pick ONE why-question a child would ask — if it needs a paragraph to explain, it is too big.",
+  "Generate the 4 scenes in Kling keeping the same white character, colours and lighting every time.",
+  "Edit fast: hook question in second 1, answer in the last 5 seconds, end frame matching the start for the loop."
+ ],
+ "tips": [
+  "Hook rule: first frame is already inside the body with the question on screen — no intro, no logo.",
+  "Caption trick: caption = the question plus 'the answer shocked me' — comments guess before the reveal.",
+  "One character, one style, every video: series recognition is what turns views into followers.",
+  "Why it works: everyone has felt the sensation but nobody knows the mechanism, so the open loop forces a full watch — and the loop ending quietly doubles watch time."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "3d",
+  "why-stories",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "niche-2026-12-30-ai-countries-as-cartoon-characters",
+ "title": "AI Countries as Cartoon Characters (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Countries drawn as cartoon characters with personalities — arguing over islands, racing, stealing fries at dinner — one tiny geography story per video. A December 2026 faceless channel doing exactly this pulled about 290K views a day from 121 videos with 31K subscribers.",
+ "image": "images/niches/niche-grid-ai-countries-as-cartoon-characters.jpg",
+ "prompt": "Viral YouTube cartoon geography story, [DURATION: 60-90 seconds Short or 5-8 minutes long], bright flat cartoon style, country-shaped characters with expressive faces and simple outfits in their flag colours: [STORY: two neighbours argue over a tiny island / a small country outsmarts a giant one / countries race to build the tallest tower / a dinner party where one country keeps stealing the fries], [CAST: same 4-6 country characters with fixed shapes, outfits and personalities every episode], [STRUCTURE: open mid-argument, one true geography/history fact hidden inside the joke, twist ending], [VOICE: playful narrator plus squeaky character voices, big captions], fast cuts, no watermark",
+ "howto": [
+  "Fix 4-6 country characters first — same shape, outfit and personality in every video.",
+  "Write the joke around ONE true fact (a border, an island, a record) and verify it before generating.",
+  "Generate scenes in Veo 3, add narrator + character voices, end on a twist that sets up the next episode."
+ ],
+ "tips": [
+  "Hook rule: first 3 seconds show the argument already happening — 'He stole my island again!'",
+  "Title trick: '[Country] vs [Country]: The Island Fight' — searchable names plus instant conflict.",
+  "Keep facts true and jokes gentle; geography fans share accurate videos to prove a point.",
+  "Why it works: a map is boring but a character is not — turning countries into personalities makes geography feel like a soap opera viewers follow episode to episode."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "geography",
+  "cartoon",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "niche-2026-12-30-ai-quiet-wealth-reels",
+ "title": "AI Quiet Wealth & Personal Finance Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Calm 'quiet wealth' money lessons — the modest house, the old car, the coin-leaf tree — one saving/investing habit per Reel for the 30-55 Facebook audience. Personal finance and quiet wealth is a top-5 faceless Facebook Reels niche in December 2026, attracting top-tier financial advertisers.",
+ "image": "images/niches/niche-grid-ai-quiet-wealth-reels.jpg",
+ "prompt": "Viral Facebook quiet-wealth finance Reel, [DURATION: 30-45 seconds], vertical 9:16, warm cinematic AI visuals, golden-hour light: [LESSON: why rich people drive old cars / the 50-30-20 rule explained with a garden / compound growth shown as a tree growing coin leaves / renting vs buying in one street], [STRUCTURE: open on the surprising calm-rich scene, flashy-spending contrast for 3 seconds, the habit explained in 3 visual beats, peaceful payoff scene], [NARRATION: calm trustworthy voiceover, exact simple numbers spoken slowly, big captions], gentle piano, no watermark",
+ "howto": [
+  "Pick ONE money habit and one exact number — vague advice does not get shared.",
+  "Generate the calm-vs-flashy contrast scenes in Veo 3 with the same warm golden grade.",
+  "Voiceover slowly with big captions; end on the peaceful payoff and a save-this reminder."
+ ],
+ "tips": [
+  "Hook rule: first frame is the calm rich scene with 'Rich people don't look rich' energy — contrast stops the scroll.",
+  "Caption trick: put the exact number in the caption ('$200/month from age 25 = ...') — numbers get saved and shared.",
+  "Speak to 30-55 viewers: family, home and retirement angles outperform hustle angles on Facebook.",
+  "Why it works: it flatters the viewer's quiet choices instead of shaming them, so they share it to family as proof they were right all along."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "finance",
+  "quiet-wealth",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 92
 }
 ];
 
