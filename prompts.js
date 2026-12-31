@@ -32845,6 +32845,99 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2026-12-31-ai-ancient-civilization-save-reels",
+ "title": "AI Ancient Civilization Save-Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Ancient Rome, Egypt, the Indus Valley and Maya cities brought back to life in cinematic 30-second Reels — the single highest-save faceless category on Instagram, with save rates often above 20%.",
+ "image": "images/niches/niche-grid-ai-ancient-civilization-save-reels.jpg",
+ "prompt": "Viral Instagram ancient-civilization Reel, [DURATION: 25-35 seconds], vertical 9:16, cinematic photorealistic AI recreation, golden-hour light, saturated colours: [CIVILIZATION: ancient Rome at its peak / ancient Egypt on the Nile / Mohenjo-daro and the Indus Valley / a Maya jungle pyramid city], [STRUCTURE: open on the most jaw-dropping wide shot already alive with people, slow push-in past markets and daily life in 3 beats, one shocking fact as voiceover, end on the sunset wide shot that begs a save], [NARRATION: calm awe-filled voiceover, one fact only, saved for second 10], epic strings, no watermark",
+ "howto": [
+  "Pick ONE civilization and ONE shocking fact — a Reel that teaches two things gets saved for neither.",
+  "Generate the wide shot first in Veo 3, then the market/daily-life beats in the same golden grade.",
+  "Voiceover the single fact at second 10, big captions, end on the sunset wide with 'Save this'."
+ ],
+ "tips": [
+  "Hook rule: frame one is the civilization already alive and crowded — never ruins, never an empty landscape.",
+  "Caption trick: caption = the fact plus 'save this before it disappears' — saves are the ranking signal here.",
+  "Post the same civilization 3 days in a row; series saves compound faster than random topics.",
+  "Why it works: It shows viewers a world they can never visit, alive and beautiful, so saving it feels like keeping a ticket — that save impulse is exactly what Instagram rewards most."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "ancient-history",
+  "civilizations",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "niche-2026-12-31-ai-satellite-map-zoom-facts",
+ "title": "AI Satellite Map Zoom Facts (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "One jaw-dropping geography fact per video told as a satellite zoom — tiny island countries, river borders, desert-green lines. The map-facts format leader pulled about 1.1 billion views across 120 Shorts checked in December 2026.",
+ "image": "images/niches/niche-grid-ai-satellite-map-zoom-facts.jpg",
+ "prompt": "Viral TikTok satellite map-fact video, [DURATION: 40-60 seconds], vertical 9:16, photorealistic satellite imagery, vivid earth colours, glowing border lines: [FACT: the tiny island country you can walk across in an hour / the river that is two countries at once / where desert stops and green begins in one straight line / the city that glows brighter than its country], [STRUCTURE: start from space, fast zoom to the exact spot in 3 seconds, the fact revealed as the border glows, one comparison zoom-out for scale, final frame loops back to space], [NARRATION: fast curious voiceover, question in second 1, answer at second 20], whoosh zooms, no watermark",
+ "howto": [
+  "Pick ONE map fact with a visible line, border or shape — if you cannot point at it, skip it.",
+  "Generate the space-to-spot zoom in Kling keeping the same vivid satellite colours every video.",
+  "Voiceover: question in second 1, answer at second 20, end frame matching the space opening for the loop."
+ ],
+ "tips": [
+  "Hook rule: the zoom starts in frame one with the question on screen — no title card, no intro.",
+  "Caption trick: caption = 'You have never seen this border' plus the country names — locals flood the comments.",
+  "Same zoom speed and glow colour every video turns one viral clip into a recognisable series.",
+  "Why it works: A zoom from space makes any fact feel like a secret being revealed just for you, and the glowing border gives the brain a shape to remember and argue about in comments."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "map-facts",
+  "geography",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 96
+},
+{
+ "id": "niche-2026-12-31-ai-insect-thriller-documentaries",
+ "title": "AI Insect Thriller Documentaries (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Insects told like a thriller — mantis ambushes, ant armies, jewel beetles and golden webs in macro cinematic detail. A December 2026 faceless channel doing exactly this pulled about 133K views a day from just 20 videos.",
+ "image": "images/niches/niche-grid-ai-insect-thriller-documentaries.jpg",
+ "prompt": "Viral YouTube insect thriller documentary, [DURATION: 60-90 seconds Short or 6-10 minutes long], macro cinematic photorealism, dramatic backlight, saturated jungle colours: [INSECT: praying mantis the silent assassin / army ants on the march / jewel beetle in rainbow armour / the spider who builds a golden trap], [STRUCTURE: open mid-ambush with the prey already in frame, the hunt explained in 4 tense beats, the strike in slow motion, final twist about how this insect survives], [NARRATION: deep calm documentary voiceover, thriller pacing, cliffhanger line before the strike], tense strings and jungle ambience, no watermark",
+ "howto": [
+  "Pick ONE insect and ONE hunt or survival trick — thriller needs a single villain or hero.",
+  "Generate macro scenes in Veo 3 with the same dramatic backlight so episodes look like one series.",
+  "Narrate like a thriller: ambush first, explanation second, slow-motion strike as the payoff."
+ ],
+ "tips": [
+  "Hook rule: title is a thriller question ('The Assassin Hiding in Your Garden') and frame one is already the ambush.",
+  "Caption trick: pin a comment asking 'Who wins: mantis or spider?' — debate drives the next episode.",
+  "Shorts tease the strike, long videos tell the full hunt — one production, two uploads.",
+  "Why it works: Macro scale turns a garden insect into a movie monster, and thriller pacing makes viewers wait for the strike — curiosity plus tension is a watch-time machine."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "insects",
+  "documentary",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 92
 }
 ];
 
