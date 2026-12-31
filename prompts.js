@@ -32535,6 +32535,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 92
+},
+{
+ "id": "baby-elephant-midnight-bell-veo3",
+ "title": "A Baby Elephant Rings the Village Bell Twelve Times at Midnight — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Twelve rings, one tiny trunk, and a whole village counting along under the fireworks.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy village square at midnight, strings of golden lanterns, a tall bell tower wrapped in ribbons. A baby elephant in a red scarf stretches his trunk up, grabs the bell rope, and pulls with his whole body — the great bell swings and rings, golden sound rings rippling into the night sky. He pulls again and again, ears flapping with effort, as villagers, children and animals count along, jumping higher with every ring. On the final mighty pull, fireworks burst above the tower in gold and crimson, confetti snows down, and the baby elephant trumpets proudly, trunk raised to the sky. Vibrant saturated colours, adorable painted 3D animation, deep bell tones and joyful cheering, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the bell rope pull in frame one.",
+  "Generate 3 takes and pick the clearest trunk-pull and bell swing.",
+  "Hold on the proud trumpet under the fireworks to close.",
+  "Post as a YouTube Short and ask: 'Where are you ringing in the New Year?'"
+ ],
+ "tips": [
+  "Counting rings gives viewers a reason to watch to the final pull.",
+  "A baby elephant doing a grown-up job is instant share bait.",
+  "Series it: midnight bell, morning bell, festival bell — one ring a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-mouse-countdown-cake-veo3",
+ "title": "A Tiny Mouse Lights the Twelve Candles on the Countdown Cake — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One candle for every month behind them, lit by the smallest baker in the burrow.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a cozy burrow bakery at night, warm lamplight, garlands of paper stars. A tiny mouse in a baker's apron carries a long matchstick like a torch and climbs a spiral staircase of stacked books beside a magnificent three-tier countdown cake. She lights the twelve golden candles one by one, each flame blooming into a tiny sparkler, while baby mice below gasp and count on their fingers. On the twelfth candle, the whole cake glows like a lantern, golden sparks swirl upward, and every mouse cheers, hugging as snow sparkles past the round window. Vibrant saturated colours, adorable painted 3D animation, soft crackles and happy squeaks, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting with the mouse carrying the matchstick.",
+  "Generate 3 takes and pick the cleanest candle-by-candle lighting.",
+  "Hold on the glowing cake and cheering mice to close.",
+  "Post on TikTok and ask: 'What are your twelve wishes, one per month?'"
+ ],
+ "tips": [
+  "Twelve candles turn one cake into a countdown viewers must finish.",
+  "Cozy bakery light is the most saved look of the season.",
+  "Series it: countdown cake, wish pie, midnight muffins — one bake a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "cozy",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-party-hat-kling",
+ "title": "The Grumpy Party Hat Who Refuses to Stay on Anyone's Head — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "It has one job tonight. It would rather be anywhere else.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a bright New Year party room with balloons and a snack table. A glittery cone party hat with grumpy cartoon eyes and tiny arms sits on a chair, arms crossed, refusing to be worn. A cheerful guest picks it up and puts it on — the hat immediately pops off and lands back on the chair. Again. And again, faster each time, the guest chasing it around the room as it hops from head to head, dodging hands like a tiny acrobat. Finally it lands on the family dog, sighs in defeat, and stays — and the whole room cheers as the dog struts past wearing it proudly. Vibrant saturated colours, funny painted 3D animation, comic boings and party laughter, no readable text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the grumpy hat in frame one.",
+  "Generate 3 takes and pick the funniest pop-off timing.",
+  "Hold on the proud dog strutting past in the hat to close.",
+  "Post on TikTok and ask: 'Who in your family refuses the party hat?'"
+ ],
+ "tips": [
+  "A chase in eight seconds is perfect comedy retention.",
+  "The dog payoff is the frame viewers screenshot and share.",
+  "Series it: party hat, party horn, paper crown — all refusing."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "new-year",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "lighthouse-keeper-new-year-sora",
+ "title": "The Lighthouse Keeper Who Guides the New Year In — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Every ship needs a light to come home. So does a brand-new year.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a striped lighthouse on snowy rocks above a dark winter sea, waves glowing faintly with moonlight. Inside the lamp room, an elderly keeper with a white beard polishes the great lens, then looks at a wall calendar on its last page and smiles. At midnight he throws the lever — the beam sweeps out across the water, and where it touches, the sea lights up with a golden path. A small fishing boat follows the path home, its crew waving, while distant fireworks bloom over the harbour town. The keeper raises his mug to the boat, to the town, and to the year arriving on the light. Vibrant saturated colours, emotional painted 3D animation, gentle waves and a distant foghorn, no text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the dark sea and lighthouse as frame one.",
+  "Generate 3 takes and pick the clearest golden path across the water.",
+  "Hold on the keeper raising his mug to close.",
+  "Post as a YouTube Short and ask: 'Who guided you through this year?'"
+ ],
+ "tips": [
+  "Guiding the New Year home is a story angle nobody else is telling tonight.",
+  "Silent, visual storytelling travels across every language.",
+  "Series it: lighthouse keeper, bridge keeper, harbour keeper — one guide a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "new-year",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "midnight-clock-golden-birds-runway",
+ "title": "Midnight Clock Hands Melt Into Golden Birds — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "When both hands meet at twelve, time itself takes flight.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: a grand antique clock face filling the frame, deep teal enamel, ornate golden numerals, snow drifting past a window behind it. The minute hand glides upward and meets the hour hand at twelve — both hands shiver, glow, and melt into a flock of tiny golden birds that burst from the clock face and spiral upward in a shining ribbon. The birds circle once, trailing sparks, then stream back down and reform into the two hands just past twelve as the pendulum swings on, calm and steady. Seamless loop. Vibrant saturated colours, magical winter animation, soft chimes and fluttering wings, no readable text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the clock face near midnight.",
+  "Generate 3 takes and pick the clearest bird-flock transformation.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending New Year audio."
+ ],
+ "tips": [
+  "Time turning into birds is a midnight visual viewers save instantly.",
+  "A perfect loop doubles watch time without a single cut.",
+  "Series it: clock birds, calendar butterflies, hourglass stars."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "satisfying",
+  "new-year",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-persimmon-waterfall-flow",
+ "title": "Glossy Persimmon Slices Cascade Into an Amber Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Sunset-orange, honey-glossed, impossibly juicy — persimmons glow like lanterns.",
+ "prompt": "Vertical 9:16 ultra-satisfying food animation, 8 seconds, extreme close-up: a pyramid of glossy persimmons and thick amber slices on crushed ice, translucent orange flesh glowing in warm golden light, green calyx crowns, droplets of honey catching the light, cinnamon sticks and star anise beside them. The top slices begin to slide, then the whole pile cascades in slow motion like an amber waterfall, honey stretching in glassy threads, slices tumbling and settling into a glistening pool of golden syrup. One last slice drops in slow motion and sends a perfect ripple across the syrup. Vibrant saturated colours, photorealistic macro food cinematography, soft juicy sounds and gentle glassy clinks, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the extreme close-up framing.",
+  "Generate 3 takes and pick the glossiest slow-motion cascade.",
+  "Hold on the final syrup ripple for the last two seconds.",
+  "Post as a Facebook Reel and ask: 'Persimmon — have you ever tried one?'"
+ ],
+ "tips": [
+  "Glowing amber against golden light stops the Facebook scroll cold.",
+  "Slow-motion fruit cascades are proven watch-time machines.",
+  "Series it: persimmon, glazed figs, honeyed pears — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "starlit-rooftop-garden-midjourney",
+ "title": "Starlit New Year Rooftop Garden Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Intermediate",
+ "desc": "Above the city noise, one rooftop garden is counting down under the stars.",
+ "prompt": "Whimsical storybook illustration, a magical rooftop garden on New Year's Eve high above a glowing city: potted pine trees wrapped in fairy lights, a tiny greenhouse glowing amber, cats wearing paper crowns asleep on cushions, a telescope pointed at a sky blooming with flower-shaped fireworks, a long table set with twelve golden cups, string lanterns swaying, snow sparkling on the railings, neighbours in scarves raising mugs toward the fireworks, rich teal, gold and crimson palette, ultra-detailed, cozy and joyful --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt with the --ar 4:5 ratio.",
+  "Generate a grid and upscale the version with the clearest garden details.",
+  "Vary one element at a time — greenhouse, telescope, twelve cups — for a pack.",
+  "Export at full size and post as a carousel on Instagram and Facebook.",
+  "Caption it: 'Where would you watch the fireworks from?'"
+ ],
+ "tips": [
+  "A rooftop garden above the city is a scene viewers zoom into and save.",
+  "Every detail — cats, cups, telescope — is a comment prompt.",
+  "Series it: rooftop garden, balcony garden, greenhouse party."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "new-year",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "2027-micro-niche-finder-chatgpt",
+ "title": "2027 Micro-Niche Finder — ChatGPT Prompt to Spot 10 Tiny Niches Before They Trend",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "Big niches are crowded. Tiny niches with hungry audiences are where new channels win in 2027.",
+ "prompt": "Act as a creator-niche strategist who specialises in spotting micro-niches before they trend on YouTube, TikTok, Facebook and Instagram. I am from [COUNTRY/REGION], I speak [LANGUAGES], my skills or interests are [SKILLS/INTERESTS], and I can film [FILMING LIMITS]. Find me micro-niches for 2027: (1) 10 tiny, specific niches that fit my skills — each narrow enough that a new channel can become the obvious name in it, with who the audience is, what they search for, and why 2027 is the window, (2) for the best 3: exact channel or series name, the first 5 video titles, and the posting rhythm for each platform, (3) how to tell a micro-niche with room to grow from a dead end, with the warning signs, (4) how to expand sideways once I own the tiny niche, without losing the first audience, (5) your single top pick and my exact first video hook. Be honest about niches that look small because nobody wants them.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real skills and limits filled in.",
+  "Ask which micro-niche has the least competition in your language.",
+  "Check the top pick's search terms yourself before committing.",
+  "Film the first video within 48 hours while the idea is fresh.",
+  "Ask viewers: 'What tiny topic do you wish someone made videos about?'"
+ ],
+ "tips": [
+  "Owning a tiny niche beats fighting for scraps in a huge one.",
+  "Planning the sideways expansion now prevents a dead-end channel.",
+  "The honest dead-end check saves you months of wasted uploads."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "2027",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "comment-countdown-lab-gemini",
+ "title": "Comment Countdown Lab — Gemini Prompt to Turn Midnight Comments Into January Content",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Tonight your comments section fills with wishes, goals and confessions. This prompt mines it for a month of videos.",
+ "prompt": "Act as a content strategist for YouTube, TikTok, Facebook and Instagram creators who turns audience comments into series. My niche is [NICHE + PLATFORM], my audience size is [FOLLOWERS/SUBSCRIBERS], and tonight I will post [NEW YEAR POST IDEA]. Build my January from the comments: (1) the exact question to pin tonight that makes viewers confess goals, struggles and wishes in detail — 3 options ranked, (2) how to sort the replies into content buckets: questions, confessions, challenges and stories, with what each bucket becomes, (3) a 4-week January plan where every video visibly comes from a real comment, with titles that quote the commenter, (4) the reply strategy that turns commenters into regulars who return for 'their' video, (5) how to handle the comment that reveals a problem I cannot solve on camera. Practical steps only — no motivational fluff.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real niche filled in.",
+  "Pin the winning question before midnight, not after.",
+  "Screenshot the best comments tonight before they scroll away.",
+  "Credit commenters by name in the January videos.",
+  "Ask viewers: 'What should I make a video about in January?'"
+ ],
+ "tips": [
+  "Content your audience asked for by name outperforms any trend guess.",
+  "Quoting commenters in titles turns one viewer into a loyal regular.",
+  "Tonight's emotional comments are the richest content mine of the year."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "instagram",
+  "strategy",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-one-word-year-claude",
+ "title": "The Creator One-Word Year — Claude Prompt to Pick the Word That Guides Your Channel in 2027",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Resolutions break by February. One honest word, chosen well, steers every upload all year.",
+ "prompt": "Act as a calm, practical creator coach who helps creators choose one guiding word for the year — and actually use it. My channel/niche is [NICHE + PLATFORM], this year I achieved [ACHIEVEMENTS], I struggled with [STRUGGLES], and next year I want [HOPE FOR 2027]. Help me choose my word: (1) five candidate words drawn from my real year — not generic ones — each with what it would change in my weekly decisions, (2) the honest test: which word survives a bad month, a flop video and a tempting distraction, (3) my final word, plus how it shapes my content choices, posting rhythm and what I say no to, (4) a short New Year's Eve post or video script announcing the word without overpromising, (5) three monthly check-in questions so the word stays alive past February. Warm, honest and practical — no empty motivation.",
+ "howto": [
+  "Open Claude and paste the prompt with your real year filled in.",
+  "Read all five candidate words before choosing the comfortable one.",
+  "Post the announcement tonight while the year is still turning.",
+  "Write the word where you plan your uploads.",
+  "Ask viewers: 'What is your one word for next year?'"
+ ],
+ "tips": [
+  "One word is a decision filter you can use before every upload.",
+  "Testing the word against a bad month is what makes it last.",
+  "Monthly check-ins stop the word dying by February."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "strategy",
+  "new-year",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
