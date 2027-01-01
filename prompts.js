@@ -33248,6 +33248,96 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2027-01-01-ai-anti-scam-finance-reels",
+ "title": "AI Anti-Scam & Budget Rescue Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "One scam exposed and one budget rescued per Reel — fake lottery calls, phishing hooks and glowing budget jars that save families real money. Finance + anti-scam ranked among the top profitable faceless Facebook niches for 2027.",
+ "image": "images/niches/niche-grid-ai-anti-scam-finance-reels.jpg",
+ "prompt": "Viral Facebook anti-scam finance Reel, [DURATION: 35-50 seconds], vertical 9:16, vibrant 3D illustration, warm family colours: [SCAM: fake lottery prize call / phishing bank-card hook / too-good investment message / impersonator asking for a code], [STRUCTURE: hook — the scam message lands in second 1, the red flag zooms in at second 5, a glowing shield blocks it, then the budget-rescue tip with jars filling with coins, final line viewers share to family], [NARRATION: clear friendly voiceover, one red flag and one money tip only], alert sound then relief chime, no watermark",
+ "howto": [
+  "Pick ONE scam your audience actually receives and ONE budget tip that fixes the damage.",
+  "Generate the scam scene and shield block in Veo 3, keeping the same family/jar style every Reel.",
+  "Voiceover: red flag in 5 seconds, rescue tip in the last 10 seconds, end with 'share this to protect someone'."
+ ],
+ "tips": [
+  "Hook rule: the scam message appears in frame one — Facebook viewers stop for danger to their own money.",
+  "Caption trick: caption = 'Send this to your parents before the next fake call' — shares to family drive reach.",
+  "Why it works: Fear of losing money plus a simple rescue makes viewers watch to the end and share it as protection, not entertainment."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "finance",
+  "anti-scam",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "niche-2027-01-01-ai-city-as-character-reels",
+ "title": "AI City-as-Character Reels (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Intermediate",
+ "desc": "Your city as a funny living character — tired in traffic, proud at sunrise, sleepy under the moon. A recurring stylised character is what turns Instagram viewers into followers in 2027.",
+ "image": "images/niches/niche-grid-ai-city-as-character-reels.jpg",
+ "prompt": "Viral Instagram city-as-character Reel, [DURATION: 15-25 seconds], vertical 9:16, vibrant 3D cartoon, same city character every episode: [CITY MOOD: tired in traffic jam / proud flexing its bridge at sunrise / sleepy yawning under the moon / holding an umbrella in neon rain], [STRUCTURE: character reacts in second 1, one relatable complaint or proud moment, tiny visual gag, loop back to the opening pose], [VOICE: one short funny line in the city's voice, captions on screen], city ambience and soft pop music, no watermark",
+ "howto": [
+  "Design ONE city character (skyline head, bridge arms, window freckles) and reuse the exact look every Reel.",
+  "Generate each mood in Kling from the same character reference so followers recognise it instantly.",
+  "Post one mood a day tied to real weather/traffic so locals tag friends from that city."
+ ],
+ "tips": [
+  "Hook rule: the city's face fills frame one with its mood already visible — no establishing shot.",
+  "Caption trick: caption = 'POV: your city on Monday morning' plus the city name — locals flood comments.",
+  "Why it works: People defend and tag their own city like a friend, and a recurring character gives them a reason to follow, not just watch."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "city",
+  "character-series",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "niche-2027-01-01-ai-assembly-videos",
+ "title": "AI Assembly Videos (TikTok Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Intermediate",
+ "desc": "Cars, bikes, jets and robots built piece by piece in one smooth satisfying shot — parts fly in, snap together, engine roars. Listed among the 5 viral AI niches pulling millions of views on brand-new faceless channels for 2027.",
+ "image": "images/niches/niche-grid-ai-assembly-videos.jpg",
+ "prompt": "Viral TikTok AI assembly video, [DURATION: 20-35 seconds], vertical 9:16, photorealistic 3D, glossy studio light: [MACHINE: red sports car / neon motorcycle / jet airplane / glowing-core robot], [STRUCTURE: empty floor in second 1, parts fly in one by one and snap into place in rhythm, final part clicks, machine starts/roars/lights up, slow hero orbit, last frame loops to empty floor], [SOUND: crisp clicks, whooshes, deep engine start — no talking], no watermark",
+ "howto": [
+  "Pick ONE machine and list its parts in build order — frame, engine, wheels, body, lights.",
+  "Generate in Kling with parts flying in on a beat; keep the same studio background every video.",
+  "End on the start-up roar and loop to the empty floor so replays feel seamless."
+ ],
+ "tips": [
+  "Hook rule: first part flies in during second 1 — TikTok rewards motion before explanation.",
+  "Caption trick: caption = 'Wait for the last piece' — completion comments and rewatches spike.",
+  "Why it works: The brain loves watching chaos become order, and each snap is a tiny payoff that keeps viewers until the machine roars."
+ ],
+ "tags": [
+  "viral-niche",
+  "tiktok",
+  "creator-niche",
+  "assembly",
+  "satisfying",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
 }
 ];
 
