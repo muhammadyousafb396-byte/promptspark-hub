@@ -32938,6 +32938,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 92
+},
+{
+ "id": "baby-lamb-first-sunrise-veo3",
+ "title": "A Baby Lamb Takes His First Steps Into the First Sunrise of the Year — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "New year, first light, and the wobbliest little legs on the whole hillside.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a frosty green hillside at dawn on the first morning of the year, pink and gold sky, a small stone cottage with smoke curling from the chimney. A newborn baby lamb with a tiny red ribbon around his neck takes his first wobbly steps through sparkling frost toward the rising sun, knees buckling, mother sheep watching proudly behind him. He stumbles, catches himself, then breaks into a joyful bouncing run as the sun crests the hill and bathes him in golden light, frost crystals glittering around his hooves like tiny stars. Vibrant saturated colours, adorable painted 3D animation, soft bleats and gentle morning birdsong, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the wobbly first steps in frame one.",
+  "Generate 3 takes and pick the clearest stumble-to-run moment.",
+  "Hold on the lamb glowing in the sunrise to close.",
+  "Post as a YouTube Short and ask: 'What is your first step this year?'"
+ ],
+ "tips": [
+  "First steps on the first morning is a double hook viewers feel instantly.",
+  "The stumble before the run is the moment that earns the replay.",
+  "Series it: first sunrise, first rain, first snowfall — one first a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-hedgehog-first-post-veo3",
+ "title": "A Tiny Hedgehog Delivers the First Letter of the New Year — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "One golden envelope, one snowy path, and a promise kept before breakfast.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy forest path at soft dawn, lanterns still glowing from the night before, pine branches heavy with snow. A tiny hedgehog in a green postman's cap and scarf trudges through fresh snow carrying a big golden envelope on his back, leaving a dotted trail of footprints. He reaches a hollow-tree house, stands on tiptoes, and slides the envelope under the round door — a warm light flicks on inside, the door opens, and a sleepy baby rabbit reads the letter and gasps with joy, hugging the hedgehog as snow sparkles down. Vibrant saturated colours, adorable painted 3D animation, soft snow crunches and a happy squeak, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting with the hedgehog on the snowy path.",
+  "Generate 3 takes and pick the cleanest letter-delivery moment.",
+  "Hold on the hug in the doorway light to close.",
+  "Post on TikTok and ask: 'Who would you send the first letter of the year to?'"
+ ],
+ "tips": [
+  "A first letter of the year makes viewers think of their own person.",
+  "Cozy dawn light plus a hug is the most saved combination of January.",
+  "Series it: first letter, first parcel, first postcard — one delivery a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "cozy",
+  "new-year",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-alarm-clock-kling",
+ "title": "The Grumpy Alarm Clock Who Refuses to Wake Anyone on January 1st — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "It rang all year. Today, it is officially on strike.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a cozy bedroom on a bright January morning, sunlight through curtains, a sleeping person buried under blankets. On the nightstand, a round alarm clock with grumpy cartoon eyes and tiny arms crosses its arms and shakes its head at its own bells. The bells try to ring by themselves — the clock grabs them, stuffs them with a tiny pillow, and pulls a miniature blanket over itself. Then the smell of coffee drifts in, the clock's eyes pop open, and it rings at full volume by itself, bouncing off the nightstand as the person sits up laughing. Vibrant saturated colours, funny painted 3D animation, comic muffled dings and a final triumphant ring, no readable text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the grumpy clock in frame one.",
+  "Generate 3 takes and pick the funniest bell-stuffing timing.",
+  "Hold on the clock bouncing with its own ring to close.",
+  "Post on TikTok and ask: 'Be honest — what time did you wake up today?'"
+ ],
+ "tips": [
+  "Everyone who slept in today feels personally seen by this clock.",
+  "The coffee payoff lands in the final second, perfect for replays.",
+  "Series it: alarm clock, gym bag, salad bowl — all refusing January."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "new-year",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "first-page-keeper-sora",
+ "title": "The Keeper of the First Page Who Opens the Village's New Book — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Every year, the village writes its story in one giant book. Today, page one.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a snowy village square at dawn, villagers in scarves gathered around a giant leather book on a stone pedestal, its cover dusted with frost. An elderly keeper with silver braids brushes the frost away, unlocks the brass clasp with a golden key, and slowly opens the book to a blank cream page that glows softly in the morning light. A small child steps forward and draws the first line — a tiny golden sun — and the drawing lifts off the page as real light, warming every face. The villagers cheer, the keeper smiles, and the page waits, ready for the year. Vibrant saturated colours, emotional painted 3D animation, gentle page rustle and soft cheering, no readable text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the giant frosted book as frame one.",
+  "Generate 3 takes and pick the clearest glowing first page.",
+  "Hold on the child's golden sun lifting off the page to close.",
+  "Post as a YouTube Short and ask: 'What goes on your first page this year?'"
+ ],
+ "tips": [
+  "A blank first page is the exact feeling everyone has on January 1st.",
+  "Silent visual storytelling travels across every language.",
+  "Series it: first page, first seed, first brick — one beginning a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "new-year",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "aurora-ribbons-new-dawn-runway",
+ "title": "Aurora Ribbons Weave Themselves Into a Giant Glowing Knot — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Green, violet and gold, braiding themselves over a silent snowy lake.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: a still frozen lake under a deep blue night sky, snow-covered pines framing the edges, a tiny cabin window glowing amber on the far shore. Ribbons of aurora — emerald, violet and gold — pour down from the stars and weave over and under each other like silk, slowly braiding into a giant glowing knot above the lake. The knot pulses once, scattering sparks that reflect in the ice, then gently unweaves back into flowing ribbons as the first pink line of dawn touches the horizon. Seamless loop. Vibrant saturated colours, magical winter animation, soft ambient hum and distant owl, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the ribbons pouring from the sky.",
+  "Generate 3 takes and pick the clearest braiding transformation.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending New Year audio."
+ ],
+ "tips": [
+  "Aurora light is the most saved winter visual on Instagram.",
+  "A perfect loop doubles watch time without a single cut.",
+  "Series it: aurora knot, aurora waterfall, aurora spiral."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "satisfying",
+  "new-year",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-passion-fruit-waterfall-flow",
+ "title": "Glossy Passion Fruit Halves Cascade Into a Golden Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Purple shells, golden seeds, and juice that pours like liquid sunshine.",
+ "prompt": "Vertical 9:16 ultra-satisfying food animation, 8 seconds, extreme close-up: a pyramid of glossy purple passion fruit halves on crushed ice, golden seed pulp glistening inside each shell, mint leaves and droplets of juice catching warm light. The top halves begin to tilt, then the whole pile cascades in slow motion like a golden waterfall, seeds and juice streaming in glassy threads, shells tumbling and settling into a sparkling pool of amber pulp. One last half drops in slow motion and sends a perfect ripple across the golden pool. Vibrant saturated colours, photorealistic macro food cinematography, soft juicy sounds and gentle glassy clinks, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the extreme close-up framing.",
+  "Generate 3 takes and pick the glossiest slow-motion cascade.",
+  "Hold on the final golden ripple for the last two seconds.",
+  "Post as a Facebook Reel and ask: 'Passion fruit — sweet or sour for you?'"
+ ],
+ "tips": [
+  "Purple against gold is a colour clash that stops the Facebook scroll.",
+  "Slow-motion fruit cascades are proven watch-time machines.",
+  "Series it: passion fruit, glazed figs, honeyed pears — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "first-morning-market-midjourney",
+ "title": "First Morning Market Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Intermediate",
+ "desc": "The year's first market: hot bread, paper stars, and everyone still smiling from midnight.",
+ "prompt": "Whimsical storybook illustration, a magical village market on the first morning of the new year: striped awnings in crimson and teal dusted with snow, a baker handing warm golden loaves to a queue of neighbours in scarves, stalls of oranges, honey jars and paper stars, a cat asleep on a crate of apples, children pulling a sled loaded with a tiny pine tree, string lanterns still glowing in the pale dawn, church tower and soft pink sky behind, rich gold, teal and crimson palette, ultra-detailed, cozy and joyful --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt with the --ar 4:5 ratio.",
+  "Generate a grid and upscale the version with the clearest stall details.",
+  "Vary one element at a time — baker, cat, sled — for a full pack.",
+  "Export at full size and post as a carousel on Instagram and Facebook.",
+  "Caption it: 'What would you buy at the first market of the year?'"
+ ],
+ "tips": [
+  "A first-morning market is a scene viewers zoom into and save.",
+  "Every stall detail is a ready-made comment prompt.",
+  "Series it: first market, night market, harvest market."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "new-year",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "january-search-demand-finder-chatgpt",
+ "title": "January Search-Demand Finder — ChatGPT Prompt to Catch What Everyone Is Searching Right Now",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "January is the biggest search month of the year. This prompt maps it to your niche before the wave passes.",
+ "prompt": "Act as a creator-niche strategist who specialises in seasonal search demand on YouTube, TikTok, Facebook and Instagram. I am from [COUNTRY/REGION], I speak [LANGUAGES], my niche or interests are [NICHE/INTERESTS], and I can post [POSTS PER WEEK]. Map January for me: (1) the 10 things people in my audience search for most in the first two weeks of January that connect to my niche — with the exact search phrases they type, (2) for the best 3: a video title using that exact phrase, the hook for the first 3 seconds, and which platform fits it best, (3) which January topics are already saturated and which still have room for a small channel, and how to tell the difference, (4) how to turn one January search video into a series that still works in February, (5) your single top pick for this week and my exact first upload. Be honest about demand that dies by January 15.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real niche filled in.",
+  "Ask which search phrase has the least competition in your language.",
+  "Check the top phrase yourself in YouTube/TikTok search before filming.",
+  "Post the first video this week while demand is at its peak.",
+  "Ask viewers: 'What did you search for this January?'"
+ ],
+ "tips": [
+  "Exact search phrases beat clever titles for small channels.",
+  "Knowing what dies by January 15 stops wasted uploads.",
+  "Turning one search video into a series compounds the January wave."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "2027",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "first-thousand-fans-lab-gemini",
+ "title": "First Thousand True Fans Lab — Gemini Prompt to Turn January Viewers Into Regulars",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Views fade. Regulars return. This prompt builds the system that converts one into the other.",
+ "prompt": "Act as a content strategist for YouTube, TikTok, Facebook and Instagram creators who builds loyal audiences, not just views. My niche is [NICHE + PLATFORM], my current audience is [FOLLOWERS/SUBSCRIBERS], and I post [POSTS PER WEEK]. Build my first-thousand-true-fans system: (1) the 3 rituals my regulars will recognise — a greeting, a recurring segment and a sign-off — designed for my niche, (2) a 4-week January plan where every video rewards returning viewers and still welcomes new ones, with titles, (3) the comment-reply system: which comments to pin, which to turn into videos, and how fast to reply, (4) one small community moment per week that costs nothing — a question, a vote or a shout-out — and how to run it, (5) how I will know it is working: the 3 numbers to watch instead of total views. Practical steps only — no motivational fluff.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real niche filled in.",
+  "Start the greeting ritual in your very next upload.",
+  "Pin the best returning-viewer comment on every video this month.",
+  "Run the first community vote this week, however small the audience.",
+  "Ask viewers: 'What should our regulars be called?'"
+ ],
+ "tips": [
+  "Rituals are what turn a viewer into a regular who returns daily.",
+  "Watching returning-viewer numbers beats chasing raw views.",
+  "A named community is a niche viewers join, not just watch."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "instagram",
+  "strategy",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-first-week-plan-claude",
+ "title": "The Creator First-Week Plan — Claude Prompt to Start 2027 With Seven Small Wins",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "Forget the perfect year. Win the first week, and the year has somewhere to stand.",
+ "prompt": "Act as a calm, practical creator coach who turns big-year pressure into one winnable week. My channel/niche is [NICHE + PLATFORM], last year I achieved [ACHIEVEMENTS], I struggled with [STRUGGLES], and this year I hope for [HOPE FOR 2027]. Plan my first week: (1) seven small, specific wins — one per day — each finishable in under an hour and visibly moving my channel forward, (2) the one upload that matters most this week, with its title and hook, and why it beats the others, (3) what to deliberately NOT do this week, so January energy is not wasted, (4) a short January 1st post or video script that starts the year honestly without overpromising, (5) a Sunday check-in: five questions to review the week and set week two. Warm, honest and practical — no empty motivation.",
+ "howto": [
+  "Open Claude and paste the prompt with your real year filled in.",
+  "Do day one's win today, before planning anything bigger.",
+  "Post the honest January 1st script while the year is fresh.",
+  "Write the seven wins where you plan your uploads.",
+  "Ask viewers: 'What is your one small win this week?'"
+ ],
+ "tips": [
+  "Seven finishable wins beat one giant resolution every January.",
+  "Knowing what not to do protects the month's best energy.",
+  "A Sunday check-in turns one good week into a system."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "strategy",
+  "new-year",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
