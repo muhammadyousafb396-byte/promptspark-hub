@@ -33648,6 +33648,96 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 90
+},
+{
+ "id": "niche-2027-01-02-ai-real-or-ai-quiz-shorts",
+ "title": "AI Real-or-AI Quiz Shorts (YouTube Niche)",
+ "category": "Viral Niches",
+ "tool": "Veo 3",
+ "difficulty": "Intermediate",
+ "desc": "Two identical clips, one real, one AI — viewers guess before the timer ends. A real-or-AI quiz Short passed 220K views in about 7 hours on New Year's Day 2027.",
+ "image": "images/niches/niche-grid-ai-real-or-ai-quiz-shorts.jpg",
+ "prompt": "Viral YouTube Short, [DURATION: 25-35 seconds], vertical 9:16, vibrant split-screen quiz: [SUBJECT: two identical puppies / neon street / tropical waterfall / cat on beach — one real, one AI], [STRUCTURE: both clips play side by side in second 1, big question 'REAL OR AI?' voiceover, 5-second countdown with ticking, zoom into the fake detail, reveal with a pop, end 'How many did you get right?'], [VOICE: fast excited narrator, one clue only], ticking clock then reveal chime, no watermark",
+ "howto": [
+  "Pick ONE subject and generate a near-identical AI twin clip in Veo 3 — keep one small tell (extra sparkle, warped paw, impossible reflection).",
+  "Edit side-by-side in CapCut: question in second 1, 5-second timer, zoom reveal on the tell.",
+  "Post as a series (Day 1, Day 2...) and pin a comment asking viewers their score out of 5."
+ ],
+ "tips": [
+  "Hook rule: both clips and the question must be visible in frame one — YouTube Shorts viewers decide in 1 second.",
+  "Caption trick: title = 'Real or AI? 99% get this wrong' — the challenge, not the subject, drives the click.",
+  "Why it works: Everyone wants to prove AI cannot fool them, so viewers watch to the reveal, argue in comments, and replay to check the clue."
+ ],
+ "tags": [
+  "viral-niche",
+  "youtube",
+  "creator-niche",
+  "quiz",
+  "real-or-ai",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "niche-2027-01-02-ai-2027-you-will-prediction-reels",
+ "title": "AI 2027 You-Will Prediction Reels (Facebook Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Intermediate",
+ "desc": "A golden ball drops through a fortune pegboard and lands on your 2027 fate. The '2027 you will' trend passed 1.2 million videos before New Year.",
+ "image": "images/niches/niche-grid-ai-2027-you-will-prediction-reels.jpg",
+ "prompt": "Viral Facebook prediction Reel, [DURATION: 12-18 seconds], vertical 9:16, glossy 3D fortune pegboard, purple-gold carnival lights: [OUTCOME SLOT: money tree / wedding ring / dream house / travel plane / new business], [STRUCTURE: shiny golden ball drops in second 1, bounces through rainbow pegs with rising tension, lands in the glowing slot at second 8, confetti burst, final line 'In 2027, you will [OUTCOME]'], [VOICE: warm fortune-teller voiceover, one prediction only], peg clicks then celebration chime, no watermark",
+ "howto": [
+  "Pick ONE outcome your audience secretly wants this year — money, love, house, travel or business.",
+  "Generate the pegboard drop in Kling; keep the same board and ball every Reel so it becomes your signature.",
+  "End on the landing + confetti, and caption it 'Tag someone who needs this in 2027'."
+ ],
+ "tips": [
+  "Hook rule: the ball is already falling in frame one — Facebook viewers stay to see where it lands.",
+  "Caption trick: caption = 'Your 2027 prediction is waiting...' plus a tag-a-friend line — shares drive Facebook reach.",
+  "Why it works: A prediction feels personal even when it is random, so viewers watch for their fate and share it as a blessing to friends."
+ ],
+ "tags": [
+  "viral-niche",
+  "facebook",
+  "creator-niche",
+  "prediction",
+  "2027",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "niche-2027-01-02-ai-talking-chai-cup-motivation",
+ "title": "AI Talking Chai Cup Motivation (Instagram Niche)",
+ "category": "Viral Niches",
+ "tool": "Kling",
+ "difficulty": "Intermediate",
+ "desc": "One cute talking chai cup, one motivational line every morning. Recurring stylised characters are a top Instagram growth format for 2027.",
+ "image": "images/niches/niche-grid-ai-talking-chai-cup-motivation.jpg",
+ "prompt": "Viral Instagram motivation Reel, [DURATION: 15-25 seconds], vertical 9:16, vibrant 3D cartoon, SAME cute chai-cup character every episode (big eyes, steam swirls, tiny arms): [SCENE: sunrise cafe / dawn jog / late-night study desk / climbing glowing stairs], [STRUCTURE: chai cup looks at camera in second 1, delivers ONE short motivational line, tiny visual gag, warm smile to camera, loop to opening pose], [VOICE: cheerful friendly voice, captions word by word], soft morning music, no watermark",
+ "howto": [
+  "Design ONE chai-cup character and reuse the exact look in Kling every Reel — recognition builds followers.",
+  "Write one line per Reel only: a morning push, a study tip, a never-give-up line.",
+  "Post at 7-8am when viewers scroll with their first chai, and ask 'Who needs this today?' in the caption."
+ ],
+ "tips": [
+  "Hook rule: the chai cup's face and first words land in second 1 — no cafe establishing shot.",
+  "Caption trick: caption = 'Send this to someone who is about to give up' — saves and shares are Instagram's strongest signal.",
+  "Why it works: A cute recurring character delivering one warm line feels like a friend, so viewers save it for bad days and send it to people they care about."
+ ],
+ "tags": [
+  "viral-niche",
+  "instagram",
+  "creator-niche",
+  "motivation",
+  "character-series",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
