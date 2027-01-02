@@ -33338,6 +33338,316 @@ const PROMPTS = [
  ],
  "trending": true,
  "popularity": 93
+},
+{
+ "id": "baby-calf-frozen-pond-veo3",
+ "title": "A Baby Calf Discovers His Own Reflection in a Frozen Pond — Veo 3 Prompt for Viral YouTube Shorts",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "He thinks there is another calf under the ice — and he is determined to say hello.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: a snowy farm meadow at golden morning, red barn and frosted fence behind, breath misting in the cold air. A fluffy baby calf with a blue knitted scarf trots up to a frozen pond, looks down, and gasps — another calf is staring back from under the ice. He taps the ice with one hoof, tilts his head, the reflection tilts too. He does a happy spin, slips, lands sitting with legs splayed, and the reflection does the same — he bursts into delighted bouncing as sunbeams sparkle across the ice like scattered diamonds. Vibrant saturated colours, adorable painted 3D animation, soft moo and gentle ice tinkles, no text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the calf's first look at the ice in frame one.",
+  "Generate 3 takes and pick the clearest head-tilt reflection moment.",
+  "Hold on the happy bouncing in the sparkles to close.",
+  "Post as a YouTube Short and ask: 'When did your pet first see a mirror?'"
+ ],
+ "tips": [
+  "A baby animal meeting its reflection is a proven replay moment.",
+  "The slip-and-sit landing turns cute into comedy in one beat.",
+  "Series it: frozen pond, puddle, mirror, window — one reflection a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "animals",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 95
+},
+{
+ "id": "tiny-mole-lantern-library-veo3",
+ "title": "A Tiny Mole Opens a Lantern Library Under the Snow — Veo 3 Prompt for Cozy TikTok Niches",
+ "category": "Video Prompts",
+ "tool": "Veo 3",
+ "difficulty": "Beginner",
+ "desc": "Deep under the snow, the smallest librarian keeps the warmest room in the forest.",
+ "prompt": "Vertical 9:16 cinematic animation, 8 seconds: snow-covered forest floor at dusk, one tiny round door glowing warmly between the roots of an old oak. The door opens and a tiny mole in round spectacles and a burgundy cardigan steps out, hangs a glowing paper lantern on a twig, and rings a miniature brass bell. One by one, baby mice, a shrew and a sleepy dormouse arrive through little snow tunnels carrying tiny books to swap. Inside the doorway we glimpse shelves of miniature books and a fireplace; the mole stamps each book with a paw print and hands out acorn-cup cocoa as snow falls softly. Vibrant saturated colours, adorable painted 3D animation, soft bell chime and muffled cozy chatter, no readable text, no watermark.",
+ "howto": [
+  "Open Veo 3 and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the glowing door in the snow.",
+  "Generate 3 takes and pick the clearest arrivals-through-tunnels moment.",
+  "Hold on the cocoa handout in the doorway light to close.",
+  "Post on TikTok and ask: 'What book would you borrow from the mole?'"
+ ],
+ "tips": [
+  "A hidden cozy room under snow is pure January comfort content.",
+  "Every arriving animal is a new character viewers will name in comments.",
+  "Series it: lantern library, seed bank, mitten shop — one tiny business a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "instagram",
+  "cozy",
+  "winter",
+  "veo3"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "grumpy-snow-boots-kling",
+ "title": "The Grumpy Snow Boots Who Refuse to Go Outside — Kling Prompt for Viral TikTok Comedy Niches",
+ "category": "Video Prompts",
+ "tool": "Kling",
+ "difficulty": "Beginner",
+ "desc": "They survived December. January is where they draw the line.",
+ "prompt": "Vertical 9:16 comedy animation, 8 seconds: a bright hallway by a front door, snow visible through the glass, a person in a winter coat holding a leash while a happy dog bounces. By the door, a pair of chunky snow boots with grumpy cartoon eyes and tiny arms shuffle backward away from the mat, shake their laces like heads, and hide behind an umbrella stand. The person reaches for them — the boots hop into a laundry basket and pull a sock over themselves. Then the dog drops a tennis ball in front of them and gives them puppy eyes; the boots sigh, hop out, lace themselves up heroically, and march to the door as the dog celebrates. Vibrant saturated colours, funny painted 3D animation, comic squeaks and a heroic little drumroll, no readable text, no watermark.",
+ "howto": [
+  "Open Kling and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the boots shuffling away in frame one.",
+  "Generate 3 takes and pick the funniest hide-in-the-basket timing.",
+  "Hold on the boots marching heroically to the door to close.",
+  "Post on TikTok and ask: 'Who else negotiates with their boots every morning?'"
+ ],
+ "tips": [
+  "Every dog owner in winter has lived this exact negotiation.",
+  "The puppy-eyes surrender is a payoff viewers replay and share.",
+  "Series it: snow boots, ice scraper, winter coat — all refusing January."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "comedy",
+  "winter",
+  "kling"
+ ],
+ "trending": true,
+ "popularity": 93
+},
+{
+ "id": "mapmaker-hidden-roads-sora",
+ "title": "The Mapmaker Who Draws Roads Only Children Can See — Sora Prompt for Faceless YouTube Story Niches",
+ "category": "Video Prompts",
+ "tool": "Sora",
+ "difficulty": "Intermediate",
+ "desc": "Her maps never show the way adults expect. That is exactly why they work.",
+ "prompt": "Vertical 9:16 cinematic story animation, 10 seconds: a snowy village at blue-hour dusk, warm windows glowing, an elderly mapmaker with silver hair and a teal cloak unrolls a huge parchment map across the village well. As her quill moves, golden roads draw themselves across the parchment — and matching trails of golden light appear on the real snow, winding between houses, over the frozen stream, up to the hilltop pine. Adults squint and see nothing; children gasp, grab sleds, and race along the glowing paths laughing, lanterns bobbing. The mapmaker winks at the camera and adds one last road that curls up toward the rising moon. Vibrant saturated colours, emotional painted 3D animation, gentle quill scratches and distant children's laughter, no readable text, no watermark.",
+ "howto": [
+  "Open Sora and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the unrolling map as frame one.",
+  "Generate 3 takes and pick the clearest golden roads appearing on snow.",
+  "Hold on the final road curling toward the moon to close.",
+  "Post as a YouTube Short and ask: 'Where would your hidden road go?'"
+ ],
+ "tips": [
+  "Magic only children can see is a story hook in a single image.",
+  "Silent visual storytelling travels across every language.",
+  "Series it: hidden roads, hidden doors, hidden bridges — one secret map a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "storytelling",
+  "winter",
+  "sora"
+ ],
+ "trending": true,
+ "popularity": 94
+},
+{
+ "id": "icicle-crystal-piano-runway",
+ "title": "Icicles Play Themselves Like a Crystal Piano in the Forest — Runway Prompt for Viral Instagram Reels",
+ "category": "Video Prompts",
+ "tool": "Runway",
+ "difficulty": "Beginner",
+ "desc": "Every drop that falls strikes a note, and the whole forest is listening.",
+ "prompt": "Vertical 9:16 dreamy animation loop, 8 seconds: a sunlit winter forest clearing, a row of long clear icicles hanging from a snow-covered branch like piano keys, rainbow light refracting through each one. A single droplet slides down the longest icicle and falls — as it drops, the icicle glows and rings with a soft crystal note, sending a ripple of light to its neighbours. One by one the icicles light up in sequence, playing a gentle melody, sparkles drifting down like slow snow, a robin on the branch tilting its head at each note. The melody resolves, the glow fades, and the first droplet forms again. Seamless loop. Vibrant saturated colours, magical winter animation, soft crystal chimes and quiet forest ambience, no text, no watermark.",
+ "howto": [
+  "Open Runway and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, starting on the droplet sliding down the icicle.",
+  "Generate 3 takes and pick the clearest note-by-note lighting sequence.",
+  "Check the first and last frames match for a clean loop.",
+  "Post as an Instagram Reel with a calm trending winter audio."
+ ],
+ "tips": [
+  "Light plus music in one image is the most saved winter combination.",
+  "A perfect loop doubles watch time without a single cut.",
+  "Series it: icicle piano, frozen waterfall harp, snowbell choir."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "satisfying",
+  "winter",
+  "runway"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "glossy-kiwi-waterfall-flow",
+ "title": "Glossy Kiwi Slices Cascade Into an Emerald Waterfall — Google Flow Prompt for Satisfying Facebook Reels",
+ "category": "Video Prompts",
+ "tool": "Google Flow",
+ "difficulty": "Beginner",
+ "desc": "Emerald green, jewel-bright, and pouring like liquid glass.",
+ "prompt": "Vertical 9:16 ultra-satisfying food animation, 8 seconds, extreme close-up: a pyramid of glossy kiwi slices on crushed ice, emerald flesh and tiny black seeds glistening, droplets of juice catching warm light, mint leaves tucked between the slices. The top slices begin to tilt, then the whole pile cascades in slow motion like an emerald waterfall, glassy juice streaming in threads, slices tumbling and settling into a sparkling green pool. One last slice drops in slow motion and sends a perfect ripple across the pool, seeds swirling like tiny stars. Vibrant saturated colours, photorealistic macro food cinematography, soft juicy sounds and gentle glassy clinks, no text, no watermark.",
+ "howto": [
+  "Open Google Flow and start a new text-to-video generation in 9:16 vertical.",
+  "Paste the full prompt, keeping the extreme close-up framing.",
+  "Generate 3 takes and pick the glossiest slow-motion cascade.",
+  "Hold on the final emerald ripple for the last two seconds.",
+  "Post as a Facebook Reel and ask: 'Kiwi — skin on or skin off?'"
+ ],
+ "tips": [
+  "Emerald green against ice is a colour pop that stops the Facebook scroll.",
+  "Slow-motion fruit cascades are proven watch-time machines.",
+  "Series it: kiwi, glazed plums, honeyed figs — one cascade a day."
+ ],
+ "tags": [
+  "creator-niche",
+  "facebook",
+  "instagram",
+  "satisfying",
+  "food",
+  "google-flow"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "snowy-observatory-midjourney",
+ "title": "Snowy Observatory Night Illustration Pack — Midjourney Prompt for Instagram & Facebook Art Pages",
+ "category": "Image Prompts",
+ "tool": "Midjourney",
+ "difficulty": "Intermediate",
+ "desc": "A brass telescope, a spiral staircase of books, and a sky full of impossible stars.",
+ "prompt": "Whimsical storybook illustration, a cozy stone observatory tower on a snowy hill at night: copper dome open to a sky of oversized golden stars and a crescent moon, a huge brass telescope angled through the opening, warm amber light spilling from round windows, a spiral of tiny bookcases visible inside, an astronomer cat in a knitted scarf sitting on the snowy steps with a mug, pine trees heavy with snow, a winding path of lanterns leading down to a tiny village, deep indigo, gold and teal palette, ultra-detailed, magical and cozy --ar 4:5 --style raw",
+ "howto": [
+  "Open Midjourney and paste the full prompt with the --ar 4:5 ratio.",
+  "Generate a grid and upscale the version with the clearest telescope detail.",
+  "Vary one element at a time — cat, dome, village — for a full pack.",
+  "Export at full size and post as a carousel on Instagram and Facebook.",
+  "Caption it: 'What would you look at first through this telescope?'"
+ ],
+ "tips": [
+  "A glowing tower under giant stars is a scene viewers save as wallpaper.",
+  "Every window detail is a ready-made comment prompt.",
+  "Series it: observatory, lighthouse, clock tower — one tower a week."
+ ],
+ "tags": [
+  "creator-niche",
+  "instagram",
+  "facebook",
+  "illustration",
+  "winter",
+  "midjourney"
+ ],
+ "trending": true,
+ "popularity": 92
+},
+{
+ "id": "january-habit-stack-niche-finder-chatgpt",
+ "title": "January Habit-Stack Niche Finder — ChatGPT Prompt to Build a Channel Around Tiny Daily Habits",
+ "category": "Text Prompts",
+ "tool": "ChatGPT",
+ "difficulty": "Intermediate",
+ "desc": "January viewers do not want a new life. They want one small habit that sticks — film that.",
+ "prompt": "Act as a creator-niche strategist who specialises in habit and self-improvement content on YouTube, TikTok, Facebook and Instagram. I am from [COUNTRY/REGION], I speak [LANGUAGES], my interests are [INTERESTS], and I can post [POSTS PER WEEK]. Find my January habit niche: (1) 10 tiny daily habits people search for every January that fit my interests — with the exact search phrases they type, (2) for the best 3: how to film each habit as a repeatable daily series a small channel can sustain for 30 days, with titles for day 1, day 7 and day 30, (3) which habit niches are saturated with big channels and which still have room, and how to tell, (4) how to stack a second habit in February without losing January viewers, (5) your single top pick and my exact first upload. Be honest about habits viewers abandon by week two — and how to design around that.",
+ "howto": [
+  "Open ChatGPT and paste the prompt with your real interests filled in.",
+  "Ask which habit has the least competition in your language.",
+  "Check the top search phrase yourself in YouTube/TikTok search before filming.",
+  "Post day 1 this week while January motivation is at its peak.",
+  "Ask viewers: 'Which tiny habit are you starting today?'"
+ ],
+ "tips": [
+  "A daily habit series gives viewers a reason to return every single day.",
+  "Designing for the week-two drop-off is what separates series that finish.",
+  "Stacking habits monthly compounds one January idea into a year of content."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "tiktok",
+  "niche-discovery",
+  "2027",
+  "chatgpt"
+ ],
+ "trending": true,
+ "popularity": 90
+},
+{
+ "id": "two-video-test-lab-gemini",
+ "title": "Two-Video Test Lab — Gemini Prompt to Test the Same Idea With Two Hooks and Keep the Winner",
+ "category": "Text Prompts",
+ "tool": "Gemini",
+ "difficulty": "Intermediate",
+ "desc": "Stop guessing which opening works. Post both, read the numbers, and let viewers decide.",
+ "prompt": "Act as a content strategist for YouTube, TikTok, Facebook and Instagram creators who runs small, honest experiments instead of chasing trends. My niche is [NICHE + PLATFORM], my audience is [FOLLOWERS/SUBSCRIBERS], and my next video idea is [IDEA]. Build my two-video test: (1) two genuinely different hooks for the same idea — one curiosity-based, one emotion-based — written word for word for the first 3 seconds, with matching titles and thumbnail/first-frame text, (2) what must stay identical between the two videos so the test is fair, and what is allowed to change, (3) when to post each one and how long to wait before judging, (4) the 3 numbers that decide the winner for a channel my size — and why views alone can lie, (5) how to turn the winning hook style into my default opening for the next 10 videos. Practical steps only — no motivational fluff.",
+ "howto": [
+  "Open Gemini and paste the prompt with your real next idea filled in.",
+  "Film both versions in one session so the test stays fair.",
+  "Post them on the schedule the plan gives you, then wait before judging.",
+  "Write the winner's hook style where you plan your uploads.",
+  "Ask viewers on the winner: 'What made you stop scrolling?'"
+ ],
+ "tips": [
+  "Testing two hooks on one idea teaches more than ten random uploads.",
+  "Fair-test rules stop small numbers from misleading you.",
+  "A proven default opening removes the hardest decision from every video."
+ ],
+ "tags": [
+  "creator-niche",
+  "tiktok",
+  "youtube",
+  "instagram",
+  "strategy",
+  "gemini"
+ ],
+ "trending": true,
+ "popularity": 91
+},
+{
+ "id": "creator-january-energy-budget-claude",
+ "title": "The Creator January Energy Budget — Claude Prompt to Spend Your Energy Where It Actually Grows the Channel",
+ "category": "Text Prompts",
+ "tool": "Claude",
+ "difficulty": "Intermediate",
+ "desc": "January energy is real but limited. This prompt budgets it like money.",
+ "prompt": "Act as a calm, practical creator coach who treats energy as a budget, not a mood. My channel/niche is [NICHE + PLATFORM], I have about [HOURS PER WEEK] for content, last year I burned out on [WHAT DRAINED YOU], and this January I want [JANUARY GOAL]. Build my energy budget: (1) where my energy actually goes now — filming, editing, ideas, comments, scrolling competitors — and which of those grew the channel last year, (2) a weekly budget in hours that protects the one activity that matters most and caps the drains, (3) what to deliberately do badly or not at all in January, and why that is safe, (4) a low-energy version of my upload for the weeks I am tired, so the streak survives without heroics, (5) a Sunday check-in: five questions to rebalance the budget for the week ahead. Warm, honest and practical — no empty motivation.",
+ "howto": [
+  "Open Claude and paste the prompt with your real hours filled in.",
+  "Cap your biggest drain this week, before adding anything new.",
+  "Prepare the low-energy upload format now, while you feel fine.",
+  "Write the weekly budget where you plan your uploads.",
+  "Ask viewers: 'What drains your energy most in January?'"
+ ],
+ "tips": [
+  "Protecting the one activity that grows the channel beats doing everything.",
+  "A low-energy format ready in advance saves the streak on tired weeks.",
+  "Knowing what to do badly on purpose is a creator superpower."
+ ],
+ "tags": [
+  "creator-niche",
+  "youtube",
+  "facebook",
+  "strategy",
+  "new-year",
+  "claude"
+ ],
+ "trending": true,
+ "popularity": 90
 }
 ];
 
